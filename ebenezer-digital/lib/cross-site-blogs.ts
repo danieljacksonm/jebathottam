@@ -19,7 +19,7 @@ export const CROSS_SITE_BLOGS: CrossSiteBlog[] = [
     category: "Ebenezer Store",
     excerpt: "Invoice templates, WhatsApp kits, and billing tools that help retail shops go digital without heavy software.",
     tags: ["store", "retail", "digital products", "pillar"],
-    content: `## Why digital kits matter\n\nSmall shops often start on paper and WhatsApp. Digital products — templates, checklists, and lightweight apps — bridge that gap without a big IT project.\n\n## What to look for\n\n- **Instant download** — no waiting for shipping\n- **Print-ready formats** — A4 and thermal where needed\n- **Clear license** — know what you can reuse\n\n## Ebenezer Store picks\n\n- [Invoice & receipt templates](https://ebenezerdigital.store/products/invoice-receipt-templates)\n- [WhatsApp Business kit](https://ebenezerdigital.store/products/whatsapp-business-kit)\n- [Ebenezer SaaS](https://ebenezerdigital.store/products/ebenezer-saas) for cloud billing\n\n## Related tools\n\nTry our free [invoice generator](https://tools.ebenezerdigital.com/tools/invoice-generator) on tools.ebenezerdigital.com.\n\n## FAQ\n\n### Are these products physical?\nNo — instant digital delivery worldwide.\n\n### Do I need GST billing?\nIf you sell in India with tax invoices, pair templates with [Yegova Billing](https://saas.ebenezerdigital.com).`,
+    content: `## Why digital kits matter\n\nSmall shops often start on paper and WhatsApp. Digital products — templates, checklists, and lightweight apps — bridge that gap without a big IT project.\n\n## What to look for\n\n- **Instant download** — no waiting for shipping\n- **Print-ready formats** — A4 and thermal where needed\n- **Clear license** — know what you can reuse\n\n## Ebenezer Store picks\n\n- [Invoice & receipt templates](https://ebenezerdigital.store/products/invoice-generator)\n- [WhatsApp Business kit](https://ebenezerdigital.store/products)\n- [Ebenezer SaaS](https://ebenezerdigital.store/products/ebenezer-saas) for cloud billing\n\n## Related tools\n\nTry our free [invoice generator](https://tools.ebenezerdigital.com/tools/invoice-generator) on tools.ebenezerdigital.com.\n\n## FAQ\n\n### Are these products physical?\nNo — instant digital delivery worldwide.\n\n### Do I need GST billing?\nIf you sell in India with tax invoices, pair templates with [Ebenezer SaaS](https://saas.ebenezerdigital.com).`,
     relatedSlugs: ["what-is-gst-billing", "shop-inventory-guide"],
   },
   {
@@ -28,7 +28,7 @@ export const CROSS_SITE_BLOGS: CrossSiteBlog[] = [
     category: "Ebenezer Store",
     excerpt: "Catalog messages, quick replies, and customer scripts for shops selling on WhatsApp.",
     tags: ["store", "whatsapp", "retail"],
-    content: `## Overview\n\nThe WhatsApp Business kit bundles scripts and templates so shop owners can answer faster and look professional.\n\n## Inside the kit\n\n- Product catalog message templates\n- Payment reminder scripts\n- FAQ blocks for delivery and returns\n\n## Buy on Ebenezer Store\n\n[WhatsApp Business kit →](https://ebenezerdigital.store/products/whatsapp-business-kit)\n\n## Also explore\n\n- [Ebenezer Journal Learn posts](/blog) for simple tech explainers\n- [Yegova SaaS](https://saas.ebenezerdigital.com) when you outgrow spreadsheets`,
+    content: `## Overview\n\nThe WhatsApp Business kit bundles scripts and templates so shop owners can answer faster and look professional.\n\n## Inside the kit\n\n- Product catalog message templates\n- Payment reminder scripts\n- FAQ blocks for delivery and returns\n\n## Buy on Ebenezer Store\n\nThe WhatsApp Business kit is being rebuilt and will return soon. Meanwhile, try the [free business tools on Ebenezer Store →](https://ebenezerdigital.store/products)\n\n## Also explore\n\n- [Ebenezer Journal Learn posts](/blog) for simple tech explainers\n- [Ebenezer billing](https://saas.ebenezerdigital.com) when you outgrow spreadsheets`,
   },
   {
     slug: "website-templates-for-local-business",
@@ -75,19 +75,19 @@ export const CROSS_SITE_BLOGS: CrossSiteBlog[] = [
   {
     slug: "what-is-gst-billing",
     title: "What is GST billing software?",
-    category: "Yegova SaaS",
+    category: "Ebenezer billing",
     excerpt: "How Indian shops create tax invoices, track stock, and print on thermal paper.",
     tags: ["saas", "gst", "billing", "pillar"],
-    content: `## Definition\n\nGST billing software helps retailers create tax-compliant invoices with HSN codes, CGST/SGST splits, and customer ledgers.\n\n## Yegova Billing\n\nEbenezer's product [Yegova Billing](https://saas.ebenezerdigital.com) offers a free start for small shops.\n\n## Learn more\n\n- [GST billing capability page](https://saas.ebenezerdigital.com/saas/gst-billing)\n- [Shop inventory software](https://saas.ebenezerdigital.com/saas/shop-inventory)\n- [Invoice templates on the Store](https://ebenezerdigital.store/products/invoice-receipt-templates)`,
+    content: `## Definition\n\nGST billing software helps retailers create tax-compliant invoices with HSN codes, CGST/SGST splits, and customer ledgers.\n\n## Ebenezer billing\n\nEbenezer's product [Ebenezer SaaS](https://saas.ebenezerdigital.com) offers a free start for small shops.\n\n## Learn more\n\n- [GST billing capability page](https://ebenezerdigital.net/saas/gst-billing)\n- [Shop inventory software](https://ebenezerdigital.net/saas/shop-inventory)\n- [Invoice templates on the Store](https://ebenezerdigital.store/products/invoice-generator)`,
     relatedSlugs: ["shop-inventory-guide"],
   },
   {
     slug: "shop-inventory-guide",
     title: "Shop inventory tracking for retail stores",
-    category: "Yegova SaaS",
+    category: "Ebenezer billing",
     excerpt: "Stock in, stock out, and billing in one cloud dashboard.",
     tags: ["saas", "inventory", "retail"],
-    content: `## The problem\n\nMany shops track stock in a notebook while billing in another app.\n\n## The solution\n\nConnect inventory movements to invoices so quantities stay accurate.\n\n## Try Yegova\n\n[Shop inventory software →](https://saas.ebenezerdigital.com/saas/shop-inventory)\n\n## Templates\n\nDownload [POS UI templates](https://ebenezerdigital.store/products/pos-ui-templates) from the Store for design reference.`,
+    content: `## The problem\n\nMany shops track stock in a notebook while billing in another app.\n\n## The solution\n\nConnect inventory movements to invoices so quantities stay accurate.\n\n## Try Ebenezer billing\n\n[Shop inventory software →](https://ebenezerdigital.net/saas/shop-inventory)\n\n## Templates\n\nDownload [POS UI templates](https://ebenezerdigital.store/products/pos-ui-templates) from the Store for design reference.`,
   },
   {
     slug: "seo-services-for-multilingual-sites",
@@ -112,6 +112,6 @@ export const CROSS_SITE_BLOGS: CrossSiteBlog[] = [
     category: "Ebenezer Digital",
     excerpt: "Combine templates, free tools, and SaaS to remove repetitive shop work.",
     tags: ["automation", "store", "tools"],
-    content: `## Start small\n\nAutomation does not require a six-month ERP project.\n\n## Stack example\n\n1. [Quotation generator](https://tools.ebenezerdigital.com/tools/quotation-generator)\n2. [Invoice templates](https://ebenezerdigital.store/products/invoice-receipt-templates)\n3. [Yegova Billing](https://saas.ebenezerdigital.com) when volume grows\n\n## Services\n\n[Business automation services →](https://ebenezerdigital.com/services/business-automation)`,
+    content: `## Start small\n\nAutomation does not require a six-month ERP project.\n\n## Stack example\n\n1. [Quotation generator](https://tools.ebenezerdigital.com/tools/quotation-generator)\n2. [Invoice templates](https://ebenezerdigital.store/products/invoice-generator)\n3. [Ebenezer SaaS](https://saas.ebenezerdigital.com) when volume grows\n\n## Services\n\n[Business automation services →](https://ebenezerdigital.com/services/business-automation)`,
   },
 ];

@@ -1,4 +1,6 @@
 import Link from "next/link";
+import type { Metadata } from "next";
+import { canonicalFor } from "@/lib/site-url";
 import { CatalogNav } from "../components/CatalogNav";
 import { SmartSearch } from "../components/SmartSearch";
 import { CatalogAskAi } from "../components/CatalogAskAi";
@@ -8,6 +10,12 @@ import { discloseAffiliate } from "@/lib/catalog/affiliate";
 import type { RecommendationBucket } from "../types";
 
 type Props = { searchParams: { q?: string; explain?: string } };
+
+export const metadata: Metadata = {
+  title: "Product recommendations",
+  description: "Describe what you need and get ranked picks — best overall, best value, best performance and best budget.",
+  alternates: { canonical: canonicalFor("/catalog/recommend") },
+};
 
 const LABELS: Record<RecommendationBucket, string> = {
   best_overall: "Best Overall",
@@ -66,13 +74,13 @@ export default function RecommendPage({ searchParams }: Props) {
                       {LABELS[key]}
                     </p>
                     <Link
-                      href={`/catalog/p/${item.product.slug}`}
+                      href={`/p/${item.product.slug}`}
                       className="mt-2 block text-lg font-bold hover:text-[var(--c-brand-dk)]"
                     >
                       {item.product.name}
                     </Link>
                     <p className="mt-1 text-sm text-[var(--c-muted)]">
-                      {item.bestOffer ? formatINR(item.bestOffer.price) : "Information unavailable"} · Score{" "}
+                      Check latest price · Score{" "}
                       {Math.round(item.score)}
                     </p>
                     <ul className="mt-3 space-y-1.5 text-sm text-[var(--c-ink-2)]">
@@ -105,12 +113,12 @@ export default function RecommendPage({ searchParams }: Props) {
                   >
                     <div>
                       <span className="text-[var(--c-muted)] text-sm mr-2">#{i + 1}</span>
-                      <Link href={`/catalog/p/${s.product.slug}`} className="font-semibold hover:underline">
+                      <Link href={`/p/${s.product.slug}`} className="font-semibold hover:underline">
                         {s.product.name}
                       </Link>
                     </div>
                     <div className="text-sm text-[var(--c-muted)] shrink-0">
-                      {s.bestOffer ? formatINR(s.bestOffer.price) : "—"} · {Math.round(s.score)}
+                      Check latest price · {Math.round(s.score)}
                     </div>
                   </li>
                 ))}

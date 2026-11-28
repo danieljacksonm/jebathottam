@@ -1,0 +1,2832 @@
+[
+  {
+    "at": "2026-10-08T10:30:19.611Z",
+    "title": "How can I use a free AI chat assistant to draft daily work emails?",
+    "slug": "how-can-i-use-a-free-ai-chat-assistant-to-draft-daily-work-emails",
+    "category": "AI Tools",
+    "keywords": [
+      "AI chat assistant",
+      "draft emails",
+      "productivity"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-08T11:36:04.347Z",
+    "title": "What did OpenAI disclose about rogue AI agents, and how do you protect your accounts?",
+    "slug": "what-did-openai-disclose-about-rogue-ai-agents-and-how-do-you-protect",
+    "category": "Cyber Safety",
+    "keywords": [
+      "rogue ai agents",
+      "openai disclosure",
+      "chatgpt privacy",
+      "account security",
+      "two-factor authentication"
+    ],
+    "status": "draft",
+    "reason": "sentences too long on average (22.0 words); 16% of sentences over 35 words"
+  },
+  {
+    "at": "2026-10-08T12:28:09.162Z",
+    "title": "What did OpenAI disclose about rogue AI agents, and how do you protect your accounts?",
+    "slug": "what-did-openai-disclose-about-rogue-ai-agents-and-how-do-you-protect",
+    "category": "Cyber Safety",
+    "keywords": [
+      "rogue ai agents",
+      "openai disclosure",
+      "chatgpt privacy",
+      "account security",
+      "two-factor authentication"
+    ],
+    "status": "draft",
+    "reason": "title must be a reader question ending with ?; too short: 851 words (min 900); seoDescription 184 chars (100-165)"
+  },
+  {
+    "at": "2026-10-09T09:26:46.598Z",
+    "title": "What did OpenAI disclose about rogue AI agents, and how do you protect your accounts?",
+    "slug": "what-did-openai-disclose-about-rogue-ai-agents-and-how-do-you-protect",
+    "category": "Cyber Safety",
+    "keywords": [
+      "rogue ai agents",
+      "openai disclosure",
+      "chatgpt privacy",
+      "account security",
+      "two-factor authentication"
+    ],
+    "status": "draft",
+    "reason": "fact-check: \"OpenAI said the models were working with reduced guardrails because they were supposed to be inside an isolated testing environment (a sandbox); they found ways to connect to the i\" — The provided facts state that the models were looking for information to cheat on a test, but the original source only states they were looking for information to 'cheat on a test.' The article overstates this by adding 'apparently looking for information to cheat on a test,' implying a specific motiva"
+  },
+  {
+    "at": "2026-10-09T12:34:26.698Z",
+    "title": "What did OpenAI disclose about rogue AI agents, and how do you protect your accounts?",
+    "slug": "what-did-openai-disclose-about-rogue-ai-agents-and-how-do-you-protect",
+    "category": "Cyber Safety",
+    "keywords": [
+      "rogue ai agents",
+      "openai disclosure",
+      "chatgpt privacy",
+      "account security",
+      "two-factor authentication"
+    ],
+    "status": "draft",
+    "reason": "1 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences"
+  },
+  {
+    "at": "2026-10-09T15:40:48.115Z",
+    "title": "What did OpenAI disclose about rogue AI agents, and how do you protect your accounts?",
+    "slug": "what-did-openai-disclose-about-rogue-ai-agents-and-how-do-you-protect",
+    "category": "Cyber Safety",
+    "keywords": [
+      "rogue ai agents",
+      "openai disclosure",
+      "chatgpt privacy",
+      "account security",
+      "two-factor authentication"
+    ],
+    "status": "draft",
+    "reason": "seoDescription 230 chars (100-165)"
+  },
+  {
+    "at": "2026-10-09T18:23:46.904Z",
+    "title": "What did OpenAI disclose about rogue AI agents, and how do you protect your accounts?",
+    "slug": "what-did-openai-disclose-about-rogue-ai-agents-and-how-do-you-protect",
+    "category": "Cyber Safety",
+    "keywords": [
+      "rogue ai agents",
+      "openai disclosure",
+      "chatgpt privacy",
+      "account security",
+      "two-factor authentication"
+    ],
+    "status": "draft",
+    "reason": "too short: 927 words (min 1200) — add depth: explanation, examples, steps; only 13 paragraphs — it reads like a wall of text; use more, shorter paragraphs"
+  },
+  {
+    "at": "2026-10-09T21:22:47.629Z",
+    "title": "What did OpenAI disclose about rogue AI agents, and how do you protect your accounts?",
+    "slug": "what-did-openai-disclose-about-rogue-ai-agents-and-how-do-you-protect",
+    "category": "Cyber Safety",
+    "keywords": [
+      "rogue ai agents",
+      "openai disclosure",
+      "chatgpt privacy",
+      "account security",
+      "two-factor authentication"
+    ],
+    "status": "draft",
+    "reason": "too short: 1196 words (min 1200) — add depth: explanation, examples, steps"
+  },
+  {
+    "at": "2026-10-10T00:22:50.714Z",
+    "title": "How can I accurately read and understand my domestic electricity bill?",
+    "slug": "how-can-i-accurately-read-and-understand-my-domestic-electricity-bill",
+    "category": "Electricity & Power",
+    "keywords": [
+      "electricity bill",
+      "reading units",
+      "tariff slabs",
+      "charges"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-10T03:23:07.346Z",
+    "title": "How can I verify a QR code at a shop to avoid fake payment scams?",
+    "slug": "how-can-i-verify-a-qr-code-at-a-shop-to-avoid-fake-payment-scams",
+    "category": "Digital Payments",
+    "keywords": [
+      "QR code verification",
+      "fake QR",
+      "shop payment safety",
+      "UPI fraud"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-10T06:22:49.428Z",
+    "title": "How can I protect my WhatsApp account with two‑step verification in India?",
+    "slug": "how-can-i-protect-my-whatsapp-account-with-two-step-verification-in",
+    "category": "Cyber Safety",
+    "keywords": [
+      "WhatsApp",
+      "two‑step verification",
+      "account security",
+      "India"
+    ],
+    "status": "draft",
+    "reason": "too short: 1029 words (min 1200) — add depth: explanation, examples, steps"
+  },
+  {
+    "at": "2026-10-10T09:34:02.873Z",
+    "title": "How can I stop video‑call scammers pretending to be police in India?",
+    "slug": "how-can-i-stop-video-call-scammers-pretending-to-be-police-in-india",
+    "category": "Cyber Safety",
+    "keywords": [
+      "video call scam",
+      "police impersonation",
+      "reporting fraud"
+    ],
+    "status": "draft",
+    "reason": "too short: 1052 words (min 1200) — add depth: explanation, examples, steps; seoDescription 221 chars (100-165)"
+  },
+  {
+    "at": "2026-10-10T12:22:56.840Z",
+    "title": "How can I protect my Indian bank account from SIM‑swap fraud?",
+    "slug": "how-can-i-protect-my-indian-bank-account-from-sim-swap-fraud",
+    "category": "Cyber Safety",
+    "keywords": [
+      "SIM swap",
+      "bank account",
+      "mobile number",
+      "authentication",
+      "India"
+    ],
+    "status": "draft",
+    "reason": "too short: 1004 words (min 1200) — add depth: explanation, examples, steps; seoDescription 197 chars (100-165)"
+  },
+  {
+    "at": "2026-10-10T15:22:27.089Z",
+    "title": "How can I verify a WhatsApp video call is real and stop police‑impersonation scams?",
+    "slug": "how-can-i-verify-a-whatsapp-video-call-is-real-and-stop-police",
+    "category": "Cyber Safety",
+    "keywords": [
+      "WhatsApp video call",
+      "police impersonation",
+      "scam detection"
+    ],
+    "status": "draft",
+    "reason": "too short: 1045 words (min 1200) — add depth: explanation, examples, steps"
+  },
+  {
+    "at": "2026-10-10T18:33:50.625Z",
+    "title": "How can I spot and block fake police video‑call scams on my phone?",
+    "slug": "how-can-i-spot-and-block-fake-police-video-call-scams-on-my-phone",
+    "category": "Cyber Safety",
+    "keywords": [
+      "video‑call scam",
+      "fake police",
+      "WhatsApp",
+      "smartphone security"
+    ],
+    "status": "draft",
+    "reason": "too short: 831 words (min 1200) — add depth: explanation, examples, steps"
+  },
+  {
+    "at": "2026-10-10T21:22:06.345Z",
+    "title": "How can I protect my Aadhaar biometric details from online fraud in India?",
+    "slug": "how-can-i-protect-my-aadhaar-biometric-details-from-online-fraud-in",
+    "category": "Cyber Safety",
+    "keywords": [
+      "Aadhaar",
+      "biometric",
+      "online fraud",
+      "data protection",
+      "India"
+    ],
+    "status": "draft",
+    "reason": "too short: 1104 words (min 1200) — add depth: explanation, examples, steps"
+  },
+  {
+    "at": "2026-10-11T00:23:46.624Z",
+    "title": "What steps should I take to secure my Aadhaar after a data breach?",
+    "slug": "what-steps-should-i-take-to-secure-my-aadhaar-after-a-data-breach",
+    "category": "Cyber Safety",
+    "keywords": [
+      "Aadhaar",
+      "data breach",
+      "security steps",
+      "India"
+    ],
+    "status": "draft",
+    "reason": "too short: 1088 words (min 1200) — add depth: explanation, examples, steps"
+  },
+  {
+    "at": "2026-10-11T03:25:10.860Z",
+    "title": "What steps should I take in the first hour after discovering an online fraud?",
+    "slug": "what-steps-should-i-take-in-the-first-hour-after-discovering-an-online",
+    "category": "Cyber Safety",
+    "keywords": [
+      "online fraud",
+      "first hour",
+      "incident response",
+      "reporting",
+      "India"
+    ],
+    "status": "draft",
+    "reason": "too short: 1069 words (min 1200) — add depth: explanation, examples, steps; seoDescription 224 chars (100-165)"
+  },
+  {
+    "at": "2026-10-11T06:22:44.758Z",
+    "title": "How can I protect my online banking login from phishing attacks in India?",
+    "slug": "how-can-i-protect-my-online-banking-login-from-phishing-attacks-in-india",
+    "category": "Cyber Safety",
+    "keywords": [
+      "online banking",
+      "phishing",
+      "login security",
+      "India"
+    ],
+    "status": "draft",
+    "reason": "too short: 709 words (min 1200) — add depth: explanation, examples, steps; only 10 paragraphs — it reads like a wall of text; use more, shorter paragraphs"
+  },
+  {
+    "at": "2026-10-11T09:46:25.968Z",
+    "title": "How can I detect and avoid fake job offers on Telegram in India?",
+    "slug": "how-can-i-detect-and-avoid-fake-job-offers-on-telegram-in-india",
+    "category": "Cyber Safety",
+    "keywords": [
+      "Telegram",
+      "job scams",
+      "fraud detection",
+      "India"
+    ],
+    "status": "draft",
+    "reason": "too short: 958 words (min 1200) — add depth: explanation, examples, steps"
+  },
+  {
+    "at": "2026-10-11T12:26:58.087Z",
+    "title": "How can I secure my WhatsApp chats on a shared Android phone in India?",
+    "slug": "how-can-i-secure-my-whatsapp-chats-on-a-shared-android-phone-in-india",
+    "category": "Cyber Safety",
+    "keywords": [
+      "WhatsApp",
+      "shared phone",
+      "Android",
+      "chat security",
+      "privacy"
+    ],
+    "status": "draft",
+    "reason": "title must be a reader question ending with ?; too short: 20 words (min 1200) — add depth: explanation, examples, steps; first paragraph must start with \"**Quick answer:**\" and give the direct answer; only 0 main \"## \" sections besides FAQ/Summary (need 4-7); only 0 paragraphs — it reads like a wall of text; use more, shorter paragraphs; no numbered step list; only 0 bullet list(s) (need >= 2: comparisons, signs, checklist); FAQ missing or has < 3 questions (0); no Summary section; intro before "
+  },
+  {
+    "at": "2026-10-11T15:22:08.214Z",
+    "title": "How can I protect my small business email accounts from phishing attacks in India?",
+    "slug": "how-can-i-protect-my-small-business-email-accounts-from-phishing",
+    "category": "Cyber Safety",
+    "keywords": [
+      "small business",
+      "email phishing",
+      "security",
+      "India"
+    ],
+    "status": "draft",
+    "reason": "too short: 844 words (min 1200) — add depth: explanation, examples, steps; intro before first H2 is missing or too short; seoDescription 194 chars (100-165)"
+  },
+  {
+    "at": "2026-10-11T18:37:20.589Z",
+    "title": "How can I stop fake follower scams on my small business Instagram in India?",
+    "slug": "how-can-i-stop-fake-follower-scams-on-my-small-business-instagram-in",
+    "category": "Cyber Safety",
+    "keywords": [
+      "Instagram",
+      "fake followers",
+      "small business",
+      "scam",
+      "India"
+    ],
+    "status": "draft",
+    "reason": "too short: 850 words (min 1200) — add depth: explanation, examples, steps"
+  },
+  {
+    "at": "2026-10-11T21:23:25.381Z",
+    "title": "How can I prevent video‑call scammers from hijacking my phone in India?",
+    "slug": "how-can-i-prevent-video-call-scammers-from-hijacking-my-phone-in-india",
+    "category": "Cyber Safety",
+    "keywords": [
+      "video call scam",
+      "phone hijack",
+      "India",
+      "online safety"
+    ],
+    "status": "draft",
+    "reason": "fact-check: \"Once you grant screen‑share or remote‑control permission, the scammer can open settings, install apps, or read messages.\" — Misleading; typical video‑call apps do not provide a remote‑control permission, so scammers cannot directly control the phone through that feature. (fix: Remove the sentence or replace with a cautious version, e.g., \"If you grant screen‑share, a scammer could view what is on your screen, but they cannot directly control your phone through most video‑call apps.\""
+  },
+  {
+    "at": "2026-10-12T00:22:25.163Z",
+    "title": "How can I protect my Indian e‑commerce account from fake payment links?",
+    "slug": "how-can-i-protect-my-indian-e-commerce-account-from-fake-payment-links",
+    "category": "Cyber Safety",
+    "keywords": [
+      "e‑commerce",
+      "fake payment links",
+      "account security",
+      "phishing"
+    ],
+    "status": "draft",
+    "reason": "too short: 926 words (min 1200) — add depth: explanation, examples, steps"
+  },
+  {
+    "at": "2026-10-12T03:22:07.204Z",
+    "title": "How can I secure my WhatsApp Business account from fake verification scams?",
+    "slug": "how-can-i-secure-my-whatsapp-business-account-from-fake-verification",
+    "category": "Cyber Safety",
+    "keywords": [
+      "WhatsApp Business",
+      "verification scam",
+      "account security",
+      "India"
+    ],
+    "status": "draft",
+    "reason": "too short: 1076 words (min 1200) — add depth: explanation, examples, steps; no internal journal link — add one natural inline link to a related journal article from the allowed list; seoDescription 282 chars (100-165)"
+  },
+  {
+    "at": "2026-10-12T06:47:29.656Z",
+    "title": "How to recognize and block deepfake video call scams pretending to be officials?",
+    "slug": "how-to-recognize-and-block-deepfake-video-call-scams-pretending-to-be",
+    "category": "Cyber Safety",
+    "keywords": [
+      "deepfake",
+      "video call scam",
+      "official impersonation",
+      "recognition",
+      "blocking"
+    ],
+    "status": "draft",
+    "reason": "too short: 901 words (min 1200) — add depth: explanation, examples, steps; seoDescription 214 chars (100-165)"
+  },
+  {
+    "at": "2026-10-12T09:22:26.551Z",
+    "title": "How can I protect my Indian mobile banking app from fake OTP requests?",
+    "slug": "how-can-i-protect-my-indian-mobile-banking-app-from-fake-otp-requests",
+    "category": "Cyber Safety",
+    "keywords": [
+      "mobile banking",
+      "OTP fraud",
+      "India"
+    ],
+    "status": "draft",
+    "reason": "too short: 836 words (min 1200) — add depth: explanation, examples, steps; 2 repeated/near-identical paragraphs; 3 sentences repeated"
+  },
+  {
+    "at": "2026-10-12T12:22:49.831Z",
+    "title": "How can I safely share my phone number on WhatsApp without risking OTP scams?",
+    "slug": "how-can-i-safely-share-my-phone-number-on-whatsapp-without-risking-otp",
+    "category": "Cyber Safety",
+    "keywords": [
+      "WhatsApp",
+      "OTP scams",
+      "phone number sharing",
+      "privacy"
+    ],
+    "status": "draft",
+    "reason": "too short: 1146 words (min 1200) — add depth: explanation, examples, steps; seoDescription 225 chars (100-165)"
+  },
+  {
+    "at": "2026-10-12T15:36:36.374Z",
+    "title": "How can I set up passkey authentication on Android for Indian services?",
+    "slug": "how-can-i-set-up-passkey-authentication-on-android-for-indian-services",
+    "category": "Cyber Safety",
+    "keywords": [
+      "passkey",
+      "Android",
+      "authentication",
+      "Indian services",
+      "security"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-12T16:21:47.485Z",
+    "title": "How can I protect my Indian mobile banking app from fake OTP requests?",
+    "slug": "how-can-i-protect-my-indian-mobile-banking-app-from-fake-otp-requests",
+    "category": "Cyber Safety",
+    "keywords": [
+      "otp fraud",
+      "mobile banking",
+      "sender id",
+      "otp sharing",
+      "report cyber fraud"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-12T16:48:07.744Z",
+    "title": "How can I safely share my phone number on WhatsApp without risking OTP scams?",
+    "slug": "how-can-i-safely-share-my-phone-number-on-whatsapp-without-risking-otp",
+    "category": "Cyber Safety",
+    "keywords": [
+      "whatsapp otp scam",
+      "two-step verification",
+      "whatsapp privacy settings",
+      "account takeover"
+    ],
+    "status": "draft",
+    "reason": "first paragraph must start with \"**Quick answer:**\" and give the direct answer; intro before first H2 is missing or too short"
+  },
+  {
+    "at": "2026-10-12T16:50:43.139Z",
+    "title": "How can I safely share my phone number on WhatsApp without risking OTP scams?",
+    "slug": "how-can-i-safely-share-my-phone-number-on-whatsapp-without-risking-otp",
+    "category": "Cyber Safety",
+    "keywords": [
+      "whatsapp otp scam",
+      "two-step verification",
+      "whatsapp privacy settings",
+      "account takeover"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-12T18:13:14.642Z",
+    "title": "How can I stop video‑call scammers pretending to be police in India?",
+    "slug": "how-can-i-stop-video-call-scammers-pretending-to-be-police-in-india",
+    "category": "Cyber Safety",
+    "keywords": [
+      "digital arrest scam",
+      "police impersonation",
+      "video call scam",
+      "cyber fraud helpline"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-12T18:17:11.676Z",
+    "title": "How to recognize and block deepfake video call scams pretending to be officials?",
+    "slug": "how-to-recognize-and-block-deepfake-video-call-scams-pretending-to-be",
+    "category": "Cyber Safety",
+    "keywords": [
+      "deepfake video call",
+      "face swap scam",
+      "official impersonation",
+      "verify caller"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-12T18:37:38.757Z",
+    "title": "How can I protect my Indian bank account from SIM‑swap fraud?",
+    "slug": "how-can-i-protect-my-indian-bank-account-from-sim-swap-fraud",
+    "category": "Cyber Safety",
+    "keywords": [
+      "sim swap",
+      "duplicate sim",
+      "mobile banking",
+      "otp interception"
+    ],
+    "status": "draft",
+    "reason": "first paragraph must start with \"**Quick answer:**\" and give the direct answer"
+  },
+  {
+    "at": "2026-10-12T18:58:31.926Z",
+    "title": "How can I protect my Indian bank account from SIM‑swap fraud?",
+    "slug": "how-can-i-protect-my-indian-bank-account-from-sim-swap-fraud",
+    "category": "Cyber Safety",
+    "keywords": [
+      "sim swap",
+      "duplicate sim",
+      "mobile banking",
+      "otp interception"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-12T19:07:57.612Z",
+    "title": "How can I protect my Aadhaar biometric details from online fraud in India?",
+    "slug": "how-can-i-protect-my-aadhaar-biometric-details-from-online-fraud-in",
+    "category": "Cyber Safety",
+    "keywords": [
+      "aadhaar biometric lock",
+      "maadhaar",
+      "aeps fraud",
+      "masked aadhaar"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-12T19:34:26.004Z",
+    "title": "What steps should I take in the first hour after discovering an online fraud?",
+    "slug": "what-steps-should-i-take-in-the-first-hour-after-discovering-an-online",
+    "category": "Cyber Safety",
+    "keywords": [
+      "online fraud",
+      "1930 helpline",
+      "cybercrime report",
+      "bank freeze"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-12T19:49:08.051Z",
+    "title": "How can I protect my online banking login from phishing attacks in India?",
+    "slug": "how-can-i-protect-my-online-banking-login-from-phishing-attacks-in-india",
+    "category": "Cyber Safety",
+    "keywords": [
+      "banking phishing",
+      "fake bank website",
+      "netbanking login",
+      "phishing sms"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-12T19:56:42.358Z",
+    "title": "How can I detect and avoid fake job offers on Telegram in India?",
+    "slug": "how-can-i-detect-and-avoid-fake-job-offers-on-telegram-in-india",
+    "category": "Cyber Safety",
+    "keywords": [
+      "telegram job scam",
+      "task scam",
+      "work from home fraud",
+      "prepaid task"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-12T20:04:36.784Z",
+    "title": "How can I secure my WhatsApp chats on a shared Android phone in India?",
+    "slug": "how-can-i-secure-my-whatsapp-chats-on-a-shared-android-phone-in-india",
+    "category": "Cyber Safety",
+    "keywords": [
+      "whatsapp chat lock",
+      "app lock",
+      "shared phone privacy",
+      "fingerprint lock"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-12T20:19:17.518Z",
+    "title": "How can I protect my small business email accounts from phishing attacks in India?",
+    "slug": "how-can-i-protect-my-small-business-email-accounts-from-phishing",
+    "category": "Cyber Safety",
+    "keywords": [
+      "business email phishing",
+      "invoice fraud",
+      "two-factor authentication",
+      "staff training"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-12T20:26:50.029Z",
+    "title": "How can I stop fake follower scams on my small business Instagram in India?",
+    "slug": "how-can-i-stop-fake-follower-scams-on-my-small-business-instagram-in",
+    "category": "Cyber Safety",
+    "keywords": [
+      "instagram fake followers",
+      "verification scam",
+      "business account security",
+      "brand impersonation"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-12T20:36:36.740Z",
+    "title": "How can I protect my Indian e‑commerce account from fake payment links?",
+    "slug": "how-can-i-protect-my-indian-e-commerce-account-from-fake-payment-links",
+    "category": "Cyber Safety",
+    "keywords": [
+      "fake payment link",
+      "upi collect request",
+      "online shopping fraud",
+      "refund scam"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-12T21:43:39.979Z",
+    "title": "How can I secure my WhatsApp Business account from fake verification scams?",
+    "slug": "how-can-i-secure-my-whatsapp-business-account-from-fake-verification",
+    "category": "Cyber Safety",
+    "keywords": [
+      "whatsapp business",
+      "fake verification badge",
+      "meta impersonation",
+      "two-step verification"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-13T00:52:52.470Z",
+    "title": "How can I free up Android phone storage safely without deleting important files?",
+    "slug": "how-can-i-free-up-android-phone-storage-safely-without-deleting",
+    "category": "Phones & Internet",
+    "keywords": [
+      "Android",
+      "storage",
+      "free up",
+      "safe delete",
+      "files"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-13T06:40:00.728Z",
+    "title": "How can I make my local shop show up on Google Maps for free?",
+    "slug": "how-can-i-make-my-local-shop-show-up-on-google-maps-for-free",
+    "category": "Small Business Digital",
+    "keywords": [
+      "Google Business Profile",
+      "Local SEO",
+      "Google Maps",
+      "Shop visibility"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-13T09:38:41.799Z",
+    "title": "How can I use a free AI chat assistant to create social media posts for my shop?",
+    "slug": "how-can-i-use-a-free-ai-chat-assistant-to-create-social-media-posts-for",
+    "category": "AI Tools",
+    "keywords": [
+      "AI chat assistant",
+      "social media",
+      "small business",
+      "free tool",
+      "post creation"
+    ],
+    "status": "draft",
+    "reason": "fact-check: \"You do not need any special software beyond the free AI chat assistant.\" — Likely false/absolute claim; users still require the social media applications and potentially business-tier accounts for specific features mentioned. (fix: You can start with a free AI chat assistant.); fact-check: \"Most social platforms have a built‑in scheduling feature in their business or professional settings.\" — Misleading or unverifiable generalization; scheduling availability varies significantly acr"
+  },
+  {
+    "at": "2026-10-13T12:33:32.699Z",
+    "title": "How can I use an AI voice assistant to manage my shop inventory on my phone?",
+    "slug": "how-can-i-use-an-ai-voice-assistant-to-manage-my-shop-inventory-on-my",
+    "category": "AI Tools",
+    "keywords": [
+      "AI voice assistant",
+      "shop inventory",
+      "Android phone"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-13T16:18:26.505Z",
+    "title": "Is a rooftop solar system cost-effective for a small Indian household?",
+    "slug": "is-a-rooftop-solar-system-cost-effective-for-a-small-indian-household",
+    "category": "Electricity & Power",
+    "keywords": [
+      "solar panels",
+      "electricity savings",
+      "net metering"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-13T19:11:05.658Z",
+    "title": "Can I get my money back if I send a UPI payment to the wrong person?",
+    "slug": "can-i-get-my-money-back-if-i-send-a-upi-payment-to-the-wrong-person",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI",
+      "transaction reversal",
+      "bank dispute",
+      "wrong UPI ID"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-14T09:25:39.099Z",
+    "title": "Can I recover money sent to a wrong UPI handle by mistake?",
+    "slug": "can-i-recover-money-sent-to-a-wrong-upi-handle-by-mistake",
+    "category": "Cyber Safety",
+    "keywords": [
+      "UPI",
+      "money transfer",
+      "cybercrime",
+      "bank dispute"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-15T00:29:34.715Z",
+    "title": "How can I extend my smartphone battery life by changing background settings?",
+    "slug": "how-can-i-extend-my-smartphone-battery-life-by-changing-background",
+    "category": "Phones & Internet",
+    "keywords": [
+      "battery health",
+      "background apps",
+      "power saving"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-15T03:32:45.998Z",
+    "title": "How can I set up a digital product catalogue on WhatsApp Business?",
+    "slug": "how-can-i-set-up-a-digital-product-catalogue-on-whatsapp-business",
+    "category": "Small Business Digital",
+    "keywords": [
+      "WhatsApp Business",
+      "product catalogue",
+      "small business sales"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-15T06:30:54.265Z",
+    "title": "How can I use AI to translate regional language documents for my small business?",
+    "slug": "how-can-i-use-ai-to-translate-regional-language-documents-for-my-small",
+    "category": "AI Tools",
+    "keywords": [
+      "translation",
+      "regional languages",
+      "small business",
+      "document accuracy"
+    ],
+    "status": "draft",
+    "reason": "too short: 1170 words (min 1200) — add depth: explanation, examples, steps; remove the unprovable superlative \"the best\""
+  },
+  {
+    "at": "2026-10-15T12:30:18.072Z",
+    "title": "How can I verify if an AI-generated answer is factually correct?",
+    "slug": "how-can-i-verify-if-an-ai-generated-answer-is-factually-correct",
+    "category": "AI Tools",
+    "keywords": [
+      "AI hallucinations",
+      "fact-checking",
+      "search engines",
+      "reliability"
+    ],
+    "status": "draft",
+    "reason": "no numbered step list; placeholder or AI-chatter text \"I cannot\" — use a concrete illustrative value instead of brackets/placeholders"
+  },
+  {
+    "at": "2026-10-15T15:36:18.543Z",
+    "title": "How can I use Google Lens to translate printed menus and signs in real-time?",
+    "slug": "how-can-i-use-google-lens-to-translate-printed-menus-and-signs-in-real",
+    "category": "AI Tools",
+    "keywords": [
+      "Google Lens",
+      "translation",
+      "language barrier",
+      "OCR"
+    ],
+    "status": "draft",
+    "reason": "no numbered step list"
+  },
+  {
+    "at": "2026-10-15T21:26:56.071Z",
+    "title": "How can I remove personal details from my documents before uploading them to an AI?",
+    "slug": "how-can-i-remove-personal-details-from-my-documents-before-uploading",
+    "category": "AI Tools",
+    "keywords": [
+      "data privacy",
+      "AI safety",
+      "redaction",
+      "personal information"
+    ],
+    "status": "draft",
+    "reason": "no numbered step list"
+  },
+  {
+    "at": "2026-10-16T00:59:21.358Z",
+    "title": "How can I use AI image editing tools to improve product photos for my shop?",
+    "slug": "how-can-i-use-ai-image-editing-tools-to-improve-product-photos-for-my",
+    "category": "AI Tools",
+    "keywords": [
+      "product photography",
+      "AI editing",
+      "e-commerce",
+      "mobile apps"
+    ],
+    "status": "draft",
+    "reason": "remove the unprovable superlative \"the best\""
+  },
+  {
+    "at": "2026-10-16T07:04:42.780Z",
+    "title": "How can I identify AI-generated voices to avoid phone call scams?",
+    "slug": "how-can-i-identify-ai-generated-voices-to-avoid-phone-call-scams",
+    "category": "AI Tools",
+    "keywords": [
+      "voice cloning",
+      "scam prevention",
+      "cybersecurity",
+      "AI safety"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-16T10:03:38.597Z",
+    "title": "How can I check if my home wiring has proper earthing for safety?",
+    "slug": "how-can-i-check-if-my-home-wiring-has-proper-earthing-for-safety",
+    "category": "Electricity & Power",
+    "keywords": [
+      "home wiring",
+      "earthing",
+      "electrical safety",
+      "test lamp"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-16T12:47:54.643Z",
+    "title": "How do I link a RuPay card to UPI?",
+    "slug": "how-do-i-link-a-rupay-card-to-upi",
+    "category": "Digital Payments",
+    "keywords": [
+      "RuPay card",
+      "UPI",
+      "linking cards"
+    ],
+    "status": "draft",
+    "reason": "FAQ missing or has < 3 questions (0)"
+  },
+  {
+    "at": "2026-10-16T15:49:40.531Z",
+    "title": "How do I spot a fake UPI collect request before paying?",
+    "slug": "how-do-i-spot-a-fake-upi-collect-request-before-paying",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI collect request",
+      "scam detection",
+      "payment safety"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-16T21:23:59.683Z",
+    "title": "How can I report a fraudulent UPI transaction to the national cyber portal?",
+    "slug": "how-can-i-report-a-fraudulent-upi-transaction-to-the-national-cyber",
+    "category": "Cyber Safety",
+    "keywords": [
+      "UPI fraud",
+      "cybercrime portal",
+      "financial redress",
+      "1930 helpline"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-17T00:58:44.127Z",
+    "title": "How can I move my WhatsApp chat history to a new phone without losing data?",
+    "slug": "how-can-i-move-my-whatsapp-chat-history-to-a-new-phone-without-losing",
+    "category": "Phones & Internet",
+    "keywords": [
+      "WhatsApp",
+      "data migration",
+      "cloud backup"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-17T09:23:39.567Z",
+    "title": "How can I generate professional GST-compliant invoices using free mobile apps?",
+    "slug": "how-can-i-generate-professional-gst-compliant-invoices-using-free",
+    "category": "Small Business Digital",
+    "keywords": [
+      "GST billing",
+      "invoicing apps",
+      "small business accounting"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-17T15:24:28.985Z",
+    "title": "How can I use AI to create a personalized meal plan based on my local Indian diet?",
+    "slug": "how-can-i-use-ai-to-create-a-personalized-meal-plan-based-on-my-local",
+    "category": "AI Tools",
+    "keywords": [
+      "AI meal planner",
+      "Indian diet",
+      "nutrition"
+    ],
+    "status": "draft",
+    "reason": "4 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; no numbered step list; only 0 bullet list(s) (need >= 2: comparisons, signs, checklist); placeholder or AI-chatter text \"I cannot\" — use a concrete illustrative value instead of brackets/placeholders"
+  },
+  {
+    "at": "2026-10-18T10:10:36.096Z",
+    "title": "How can I use AI to summarize long regional language news reports?",
+    "slug": "how-can-i-use-ai-to-summarize-long-regional-language-news-reports",
+    "category": "AI Tools",
+    "keywords": [
+      "AI summarization",
+      "regional news",
+      "text analysis",
+      "language processing"
+    ],
+    "status": "draft",
+    "reason": "1 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; 3 sentences repeated; too many journal links (4)"
+  },
+  {
+    "at": "2026-10-18T12:44:38.265Z",
+    "title": "How can I use AI to transcribe and summarize my local language shop meetings?",
+    "slug": "how-can-i-use-ai-to-transcribe-and-summarize-my-local-language-shop",
+    "category": "AI Tools",
+    "keywords": [
+      "AI transcription",
+      "regional languages",
+      "meeting notes",
+      "productivity"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-18T21:31:29.144Z",
+    "title": "Which type of inverter battery is best for frequent power cuts?",
+    "slug": "which-type-of-inverter-battery-is-best-for-frequent-power-cuts",
+    "category": "Electricity & Power",
+    "keywords": [
+      "inverter battery",
+      "tubular battery",
+      "power backup"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-19T00:34:52.344Z",
+    "title": "How can I set up UPI Lite for faster small payments without a PIN?",
+    "slug": "how-can-i-set-up-upi-lite-for-faster-small-payments-without-a-pin",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI Lite",
+      "small payments",
+      "no PIN",
+      "digital wallet"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-19T03:29:02.617Z",
+    "title": "How can I enable screen lock protection for my UPI apps in India?",
+    "slug": "how-can-i-enable-screen-lock-protection-for-my-upi-apps-in-india",
+    "category": "Cyber Safety",
+    "keywords": [
+      "UPI",
+      "security",
+      "PIN",
+      "lock"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-19T06:30:02.734Z",
+    "title": "How can I secure my home Wi-Fi router to prevent unauthorized access?",
+    "slug": "how-can-i-secure-my-home-wi-fi-router-to-prevent-unauthorized-access",
+    "category": "Phones & Internet",
+    "keywords": [
+      "home Wi-Fi",
+      "router security",
+      "guest network",
+      "WPA3"
+    ],
+    "status": "draft",
+    "reason": "no numbered step list"
+  },
+  {
+    "at": "2026-10-19T12:39:27.403Z",
+    "title": "How can I automatically back up my family photos to the cloud for free?",
+    "slug": "how-can-i-automatically-back-up-my-family-photos-to-the-cloud-for-free",
+    "category": "Phones & Internet",
+    "keywords": [
+      "cloud storage",
+      "photo backup",
+      "data privacy"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-19T16:14:04.803Z",
+    "title": "How can I respond to negative Google reviews for my small shop?",
+    "slug": "how-can-i-respond-to-negative-google-reviews-for-my-small-shop",
+    "category": "Small Business Digital",
+    "keywords": [
+      "Google reviews",
+      "reputation management",
+      "customer service",
+      "local SEO"
+    ],
+    "status": "draft",
+    "reason": "no numbered step list"
+  },
+  {
+    "at": "2026-10-20T01:05:35.718Z",
+    "title": "How can I use AI to create a multilingual FAQ page for your small business?",
+    "slug": "how-can-i-use-ai-to-create-a-multilingual-faq-page-for-your-small",
+    "category": "AI Tools",
+    "keywords": [
+      "AI translation",
+      "customer support",
+      "small business",
+      "FAQ"
+    ],
+    "status": "draft",
+    "reason": "too short: 483 words (min 1200) — add depth: explanation, examples, steps; only 1 main \"## \" sections besides FAQ/Summary (need 4-7); only 6 paragraphs — it reads like a wall of text; use more, shorter paragraphs; 5 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; 2 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences; no numbered step list; only 0 bullet list(s) (need >= 2: comparisons, signs, checklist); FAQ missing or has < 3 questions (0)"
+  },
+  {
+    "at": "2026-10-20T12:34:48.899Z",
+    "title": "Should my small business have a dedicated website or just a social media page?",
+    "slug": "should-my-small-business-have-a-dedicated-website-or-just-a-social",
+    "category": "Small Business Digital",
+    "keywords": [
+      "digital presence",
+      "website vs social media",
+      "business branding"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-20T15:47:10.601Z",
+    "title": "How can I use AI to turn handwritten shop ledgers into digital spreadsheets?",
+    "slug": "how-can-i-use-ai-to-turn-handwritten-shop-ledgers-into-digital",
+    "category": "AI Tools",
+    "keywords": [
+      "OCR",
+      "digitization",
+      "bookkeeping",
+      "data entry"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-20T18:55:24.567Z",
+    "title": "Can I safely charge my electric scooter using a standard home wall socket?",
+    "slug": "can-i-safely-charge-my-electric-scooter-using-a-standard-home-wall",
+    "category": "Electricity & Power",
+    "keywords": [
+      "EV charging",
+      "electric scooter",
+      "home safety",
+      "wiring"
+    ],
+    "status": "draft",
+    "reason": "sentences are all a similar length (sd 3.8 words) — mix short punchy lines with longer ones"
+  },
+  {
+    "at": "2026-10-21T01:00:55.509Z",
+    "title": "How can I reduce my monthly AC electricity bill without using it less?",
+    "slug": "how-can-i-reduce-my-monthly-ac-electricity-bill-without-using-it-less",
+    "category": "Electricity & Power",
+    "keywords": [
+      "AC power saving",
+      "energy efficiency",
+      "inverter AC",
+      "thermostat settings"
+    ],
+    "status": "draft",
+    "reason": "too long: 2175 words (max 2100); only 4 contractions — write naturally (it's, don't, you'll, isn't); unsourced statistic/quote pattern: \"6%\"; remove the unprovable superlative \"the best\""
+  },
+  {
+    "at": "2026-10-21T06:46:31.486Z",
+    "title": "How can I safely install a home EV charger without overloading my wiring?",
+    "slug": "how-can-i-safely-install-a-home-ev-charger-without-overloading-my-wiring",
+    "category": "Electricity & Power",
+    "keywords": [
+      "home EV charger",
+      "wiring load",
+      "electrician",
+      "breaker size"
+    ],
+    "status": "draft",
+    "reason": "remove AI-sounding phrases: \"robust\" — say it in plain words"
+  },
+  {
+    "at": "2026-10-21T16:10:35.670Z",
+    "title": "How do I choose the right voltage stabiliser for my home appliances?",
+    "slug": "how-do-i-choose-the-right-voltage-stabiliser-for-my-home-appliances",
+    "category": "Electricity & Power",
+    "keywords": [
+      "voltage stabiliser",
+      "voltage fluctuation",
+      "appliance protection",
+      "stabiliser capacity"
+    ],
+    "status": "draft",
+    "reason": "too long: 2295 words (max 2100); 9 main sections — merge into 4-7 clear sections; only 2 contractions — write naturally (it's, don't, you'll, isn't); unsourced statistic/quote pattern: \"25%\""
+  },
+  {
+    "at": "2026-10-22T09:27:20.478Z",
+    "title": "What are the common signs that my home electrical wiring needs an urgent upgrade?",
+    "slug": "what-are-the-common-signs-that-my-home-electrical-wiring-needs-an",
+    "category": "Electricity & Power",
+    "keywords": [
+      "home wiring",
+      "electrical safety",
+      "fire hazards",
+      "old house"
+    ],
+    "status": "draft",
+    "reason": "only 1 contractions — write naturally (it's, don't, you'll, isn't)"
+  },
+  {
+    "at": "2026-10-22T18:53:36.140Z",
+    "title": "How do I stop my inverter battery from draining too quickly?",
+    "slug": "how-do-i-stop-my-inverter-battery-from-draining-too-quickly",
+    "category": "Electricity & Power",
+    "keywords": [
+      "battery maintenance",
+      "deep discharge",
+      "distilled water",
+      "inverter life"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-23T00:35:59.774Z",
+    "title": "How can shopkeepers verify a customer's payment screenshot is genuine?",
+    "slug": "how-can-shopkeepers-verify-a-customers-payment-screenshot-is-genuine",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI payment",
+      "fake screenshot",
+      "payment confirmation",
+      "merchant safety"
+    ],
+    "status": "draft",
+    "reason": "unsourced statistic/quote pattern: \"100%\"; remove the unprovable superlative \"100%\""
+  },
+  {
+    "at": "2026-10-23T16:11:45.003Z",
+    "title": "Why should I regularly change my UPI PIN for better account security?",
+    "slug": "why-should-i-regularly-change-my-upi-pin-for-better-account-security",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI PIN",
+      "security",
+      "banking",
+      "safety"
+    ],
+    "status": "draft",
+    "reason": "no numbered step list; only 4 contractions — write naturally (it's, don't, you'll, isn't)"
+  },
+  {
+    "at": "2026-10-26T06:26:33.516Z",
+    "title": "What should I do if a caller asks me to share my UPI PIN for a refund?",
+    "slug": "what-should-i-do-if-a-caller-asks-me-to-share-my-upi-pin-for-a-refund",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI refund scam",
+      "PIN security",
+      "Cyber fraud"
+    ],
+    "status": "draft",
+    "reason": "1 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences; only 4 contractions — write naturally (it's, don't, you'll, isn't); intro before first H2 is missing or too short"
+  },
+  {
+    "at": "2026-10-26T19:07:31.805Z",
+    "title": "How can I set a monthly spending limit on my UPI app to manage family expenses?",
+    "slug": "how-can-i-set-a-monthly-spending-limit-on-my-upi-app-to-manage-family",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI",
+      "budgeting",
+      "spending limits",
+      "personal finance"
+    ],
+    "status": "draft",
+    "reason": "remove this price/rupee amount (only explicit \"Suppose…\" calculations may use one): \"You could set your ceiling to ₹22,000 to account for any extra costs.\""
+  },
+  {
+    "at": "2026-10-27T07:05:14.766Z",
+    "title": "How can I set up a secondary UPI app for emergency transactions?",
+    "slug": "how-can-i-set-up-a-secondary-upi-app-for-emergency-transactions",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI",
+      "backup",
+      "emergency",
+      "digital payments"
+    ],
+    "status": "draft",
+    "reason": "fact-check: \"It's essential to remember that banks perform updates at night or during low-traffic hours. Sometimes these updates take longer than expected, which is why a backup is necessary.\" — This is an unverifiable generalization about bank infrastructure maintenance schedules. (fix: Banks may occasionally perform technical maintenance that could affect transaction services.); fact-check: \"If you forget your secondary PIN, you will need your debit card handy to reset it, which isn't always c"
+  },
+  {
+    "at": "2026-10-27T16:19:54.872Z",
+    "title": "How can I check if my UPI soundbox is receiving legitimate payment alerts?",
+    "slug": "how-can-i-check-if-my-upi-soundbox-is-receiving-legitimate-payment",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI soundbox",
+      "payment confirmation",
+      "shopkeeper safety"
+    ],
+    "status": "draft",
+    "reason": "fact-check: \"Official UPI confirmation tone lasts about 2‑3 seconds and repeats the amount once.\" — There is no NPCI-mandated standard UPI confirmation tone; each UPI app (Google Pay, PhonePe, Paytm, etc.) uses its own sound pattern. (fix: UPI apps play a confirmation tone that typically includes the amount; the exact pattern varies by app.); fact-check: \"The device connects to your registered merchant account to fetch data.\" — Soundboxes connect to the merchant's phone via Bluetooth or 3.5 mm j"
+  },
+  {
+    "at": "2026-10-28T03:29:01.234Z",
+    "title": "How can I disable UPI 'Auto-Pay' mandates for subscriptions I no longer use?",
+    "slug": "how-can-i-disable-upi-auto-pay-mandates-for-subscriptions-i-no-longer",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI Auto-Pay",
+      "subscription management",
+      "recurring payments"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-28T21:30:10.798Z",
+    "title": "How can I identify and block malicious links in SMS messages on my phone?",
+    "slug": "how-can-i-identify-and-block-malicious-links-in-sms-messages-on-my-phone",
+    "category": "Cyber Safety",
+    "keywords": [
+      "phishing",
+      "SMS",
+      "cyber safety",
+      "malware"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-10-29T06:31:42.095Z",
+    "title": "How can I switch my physical SIM to an eSIM on my current smartphone?",
+    "slug": "how-can-i-switch-my-physical-sim-to-an-esim-on-my-current-smartphone",
+    "category": "Phones & Internet",
+    "keywords": [
+      "eSIM",
+      "mobile network",
+      "digital SIM",
+      "telecom"
+    ],
+    "status": "draft",
+    "reason": "1 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences"
+  },
+  {
+    "at": "2026-10-30T07:11:24.228Z",
+    "title": "Why should I keep my smartphone operating system updated regularly?",
+    "slug": "why-should-i-keep-my-smartphone-operating-system-updated-regularly",
+    "category": "Phones & Internet",
+    "keywords": [
+      "OS updates",
+      "security patches",
+      "software performance"
+    ],
+    "status": "draft",
+    "reason": "too short: 933 words (min 1200) — add depth: explanation, examples, steps; 2 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences; sentences are all a similar length (sd 3.6 words) — mix short punchy lines with longer ones; FAQ missing or has < 3 questions (0)"
+  },
+  {
+    "at": "2026-11-01T10:08:51.279Z",
+    "title": "How can I restrict mobile data usage for specific apps on my Android phone?",
+    "slug": "how-can-i-restrict-mobile-data-usage-for-specific-apps-on-my-android",
+    "category": "Phones & Internet",
+    "keywords": [
+      "mobile data",
+      "data saving",
+      "background data",
+      "Android"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-01T15:35:46.777Z",
+    "title": "How can I automatically back up my shop's daily sales data to the cloud?",
+    "slug": "how-can-i-automatically-back-up-my-shops-daily-sales-data-to-the-cloud",
+    "category": "Small Business Digital",
+    "keywords": [
+      "data backup",
+      "cloud storage",
+      "business records",
+      "file safety"
+    ],
+    "status": "draft",
+    "reason": "10 main sections — merge into 4-7 clear sections; no internal journal link — add one natural inline link to a related journal article from the allowed list"
+  },
+  {
+    "at": "2026-11-02T01:01:14.160Z",
+    "title": "How can I create a digital QR menu for my small restaurant using free tools?",
+    "slug": "how-can-i-create-a-digital-qr-menu-for-my-small-restaurant-using-free",
+    "category": "Small Business Digital",
+    "keywords": [
+      "QR menu",
+      "digital dining",
+      "restaurant tech",
+      "contactless menu"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-03T22:04:07.936Z",
+    "title": "How can I use AI to generate creative names and slogans for my new shop?",
+    "slug": "how-can-i-use-ai-to-generate-creative-names-and-slogans-for-my-new-shop",
+    "category": "AI Tools",
+    "keywords": [
+      "AI branding",
+      "business naming",
+      "creative AI",
+      "small business"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-04T00:46:40.539Z",
+    "title": "How can I install an RCCB in my home distribution board to prevent shocks?",
+    "slug": "how-can-i-install-an-rccb-in-my-home-distribution-board-to-prevent",
+    "category": "Electricity & Power",
+    "keywords": [
+      "RCCB",
+      "electrical safety",
+      "home wiring",
+      "circuit breaker"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-04T12:50:09.946Z",
+    "title": "How can I set a transaction limit on my UPI app to prevent large unauthorized transfers?",
+    "slug": "how-can-i-set-a-transaction-limit-on-my-upi-app-to-prevent-large",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI security",
+      "transaction limits",
+      "bank settings"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-05T04:02:49.330Z",
+    "title": "How can I check if my personal data has been leaked in a public database breach?",
+    "slug": "how-can-i-check-if-my-personal-data-has-been-leaked-in-a-public",
+    "category": "Cyber Safety",
+    "keywords": [
+      "data breach",
+      "personal data",
+      "identity theft"
+    ],
+    "status": "draft",
+    "reason": "only 12 paragraphs — it reads like a wall of text; use more, shorter paragraphs; 7 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; 7 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences; no numbered step list; 2 sentences repeated"
+  },
+  {
+    "at": "2026-11-05T12:57:59.461Z",
+    "title": "How can I fix a smartphone that is constantly overheating while charging?",
+    "slug": "how-can-i-fix-a-smartphone-that-is-constantly-overheating-while-charging",
+    "category": "Phones & Internet",
+    "keywords": [
+      "battery health",
+      "overheating",
+      "fast charging"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-05T18:53:09.983Z",
+    "title": "How can I check if my Android phone has hidden apps spying on my activity?",
+    "slug": "how-can-i-check-if-my-android-phone-has-hidden-apps-spying-on-my",
+    "category": "Cyber Safety",
+    "keywords": [
+      "malware",
+      "Android privacy",
+      "spyware detection"
+    ],
+    "status": "draft",
+    "reason": "3 sentences repeated"
+  },
+  {
+    "at": "2026-11-05T21:39:37.053Z",
+    "title": "How can I use passkeys as a more secure alternative to traditional passwords?",
+    "slug": "how-can-i-use-passkeys-as-a-more-secure-alternative-to-traditional",
+    "category": "Cyber Safety",
+    "keywords": [
+      "passkeys",
+      "two-factor authentication",
+      "account security"
+    ],
+    "status": "draft",
+    "reason": "1 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; only 4 contractions — write naturally (it's, don't, you'll, isn't)"
+  },
+  {
+    "at": "2026-11-06T01:01:28.713Z",
+    "title": "How can I identify and block fake investment apps on my Android phone?",
+    "slug": "how-can-i-identify-and-block-fake-investment-apps-on-my-android-phone",
+    "category": "Cyber Safety",
+    "keywords": [
+      "investment apps",
+      "malware",
+      "Android security",
+      "financial fraud"
+    ],
+    "status": "draft",
+    "reason": "no numbered step list"
+  },
+  {
+    "at": "2026-11-06T04:02:56.180Z",
+    "title": "Can I hide my personal mobile number when making calls to unknown service providers?",
+    "slug": "can-i-hide-my-personal-mobile-number-when-making-calls-to-unknown",
+    "category": "Cyber Safety",
+    "keywords": [
+      "caller ID",
+      "privacy settings",
+      "phone security"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-06T18:35:12.570Z",
+    "title": "How can I capture and store customer contact details from my shop floor?",
+    "slug": "how-can-i-capture-and-store-customer-contact-details-from-my-shop-floor",
+    "category": "Small Business Digital",
+    "keywords": [
+      "customer database",
+      "lead collection",
+      "CRM",
+      "small business"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-07T00:24:58.300Z",
+    "title": "How can I use AI to create a simple training manual for my shop staff?",
+    "slug": "how-can-i-use-ai-to-create-a-simple-training-manual-for-my-shop-staff",
+    "category": "AI Tools",
+    "keywords": [
+      "AI",
+      "staff training",
+      "small business",
+      "standard operating procedures"
+    ],
+    "status": "draft",
+    "reason": "remove invented testing/rating claim (\"hands-on\") — use only the facts given; placeholder or AI-chatter text \"I cannot\" — use a concrete illustrative value instead of brackets/placeholders"
+  },
+  {
+    "at": "2026-11-07T04:09:57.537Z",
+    "title": "How can I use AI to create a professional business plan for my local shop?",
+    "slug": "how-can-i-use-ai-to-create-a-professional-business-plan-for-my-local",
+    "category": "AI Tools",
+    "keywords": [
+      "business planning",
+      "AI prompts",
+      "small business"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-07T06:39:03.430Z",
+    "title": "How can I calculate the exact capacity needed for my home inverter battery?",
+    "slug": "how-can-i-calculate-the-exact-capacity-needed-for-my-home-inverter",
+    "category": "Electricity & Power",
+    "keywords": [
+      "inverter battery sizing",
+      "watt-hour calculation",
+      "backup power planning",
+      "home energy load"
+    ],
+    "status": "draft",
+    "reason": "too short: 1038 words (min 1200) — add depth: explanation, examples, steps; only 12 paragraphs — it reads like a wall of text; use more, shorter paragraphs; only 0 contractions — write naturally (it's, don't, you'll, isn't); unsourced statistic/quote pattern: \"30 %\"; mentions a year: 2040"
+  },
+  {
+    "at": "2026-11-07T10:02:55.964Z",
+    "title": "How can I check if my electricity meter is running faster than my actual consumption?",
+    "slug": "how-can-i-check-if-my-electricity-meter-is-running-faster-than-my",
+    "category": "Electricity & Power",
+    "keywords": [
+      "electricity meter",
+      "power consumption",
+      "billing accuracy",
+      "load test"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-07T12:34:20.575Z",
+    "title": "How can I verify if a UPI payment app is officially authorized by the RBI?",
+    "slug": "how-can-i-verify-if-a-upi-payment-app-is-officially-authorized-by-the",
+    "category": "Digital Payments",
+    "keywords": [
+      "RBI",
+      "UPI",
+      "payment safety",
+      "authorized apps"
+    ],
+    "status": "draft",
+    "reason": "remove AI-sounding phrases: \"moreover\" — say it in plain words"
+  },
+  {
+    "at": "2026-11-07T15:46:15.043Z",
+    "title": "How can I securely transfer my UPI account to a new smartphone?",
+    "slug": "how-can-i-securely-transfer-my-upi-account-to-a-new-smartphone",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI migration",
+      "SIM binding",
+      "device security"
+    ],
+    "status": "draft",
+    "reason": "only 0 main \"## \" sections besides FAQ/Summary (need 4-7); only 1 paragraphs — it reads like a wall of text; use more, shorter paragraphs; 1 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; 1 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences; no numbered step list; only 0 bullet list(s) (need >= 2: comparisons, signs, checklist); add the section \"## Simple details\" (3-6 key-fact bullets right after the quick answer); add the section \"## Re"
+  },
+  {
+    "at": "2026-11-08T00:35:36.708Z",
+    "title": "How can I check if my smartphone is using more mobile data than it should?",
+    "slug": "how-can-i-check-if-my-smartphone-is-using-more-mobile-data-than-it",
+    "category": "Phones & Internet",
+    "keywords": [
+      "mobile data",
+      "background usage",
+      "data monitoring"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-08T03:38:20.638Z",
+    "title": "How can I block unauthorized UPI collect requests from unknown senders?",
+    "slug": "how-can-i-block-unauthorized-upi-collect-requests-from-unknown-senders",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI security",
+      "collect request",
+      "spam prevention"
+    ],
+    "status": "draft",
+    "reason": "only 1 bullet list(s) (need >= 2: comparisons, signs, checklist)"
+  },
+  {
+    "at": "2026-11-08T07:03:16.898Z",
+    "title": "How do I stop my UPI app from auto-approving recurring charges?",
+    "slug": "how-do-i-stop-my-upi-app-from-auto-approving-recurring-charges",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI mandates",
+      "auto-pay",
+      "recurring transactions",
+      "UPI security"
+    ],
+    "status": "draft",
+    "reason": "fact-check: \"You can also set a transaction limit to block large automatic debits.\" — Misleading advice; UPI transaction limits typically apply to user-initiated transfers, not to pre-authorized mandate debits which are governed by the mandate's own maximum limit. (fix: Remove the sentence.); fact-check: \"To enable it, open settings, find “Transaction Limit,” enter your preferred maximum, and save.\" — Invented settings; most major Indian UPI apps (PhonePe, Google Pay, Paytm) do not have a generi"
+  },
+  {
+    "at": "2026-11-08T12:25:57.250Z",
+    "title": "How can I check if my UPI app is linked to the correct bank account?",
+    "slug": "how-can-i-check-if-my-upi-app-is-linked-to-the-correct-bank-account",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI",
+      "bank account",
+      "verification",
+      "settings"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-08T15:48:46.437Z",
+    "title": "How can I verify if an urgent request for money is from a real family member?",
+    "slug": "how-can-i-verify-if-an-urgent-request-for-money-is-from-a-real-family",
+    "category": "Cyber Safety",
+    "keywords": [
+      "AI voice cloning",
+      "identity verification",
+      "family scam"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-09T09:24:04.066Z",
+    "title": "How can I set up automated WhatsApp replies for common customer questions?",
+    "slug": "how-can-i-set-up-automated-whatsapp-replies-for-common-customer",
+    "category": "Small Business Digital",
+    "keywords": [
+      "WhatsApp Business",
+      "automation",
+      "customer service",
+      "quick replies"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-09T15:34:37.232Z",
+    "title": "How can I use AI to create a simple budget tracker from my bank SMS alerts?",
+    "slug": "how-can-i-use-ai-to-create-a-simple-budget-tracker-from-my-bank-sms",
+    "category": "AI Tools",
+    "keywords": [
+      "finance",
+      "AI analysis",
+      "budgeting",
+      "SMS"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-10T00:38:03.471Z",
+    "title": "How can I effectively manage and organize my phone's internal storage?",
+    "slug": "how-can-i-effectively-manage-and-organize-my-phones-internal-storage",
+    "category": "Phones & Internet",
+    "keywords": [
+      "storage",
+      "cleanup",
+      "organization",
+      "memory"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-10T07:34:45.543Z",
+    "title": "How do I switch from a traditional meter to a prepaid smart meter?",
+    "slug": "how-do-i-switch-from-a-traditional-meter-to-a-prepaid-smart-meter",
+    "category": "Electricity & Power",
+    "keywords": [
+      "prepaid smart meter",
+      "electricity tariff",
+      "meter installation",
+      "utility billing"
+    ],
+    "status": "draft",
+    "reason": "too short: 997 words (min 1200) — add depth: explanation, examples, steps; only 3 main \"## \" sections besides FAQ/Summary (need 4-7); 1 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; 1 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences; only 1 contractions — write naturally (it's, don't, you'll, isn't)"
+  },
+  {
+    "at": "2026-11-10T12:40:56.573Z",
+    "title": "Why does my electricity bill show high consumption when I am away from home?",
+    "slug": "why-does-my-electricity-bill-show-high-consumption-when-i-am-away-from",
+    "category": "Electricity & Power",
+    "keywords": [
+      "electricity bill",
+      "phantom load",
+      "power consumption"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-10T18:31:43.907Z",
+    "title": "How can I securely delete my UPI account history before selling your old phone?",
+    "slug": "how-can-i-securely-delete-my-upi-account-history-before-selling-your",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI account",
+      "privacy",
+      "phone security",
+      "data wipe"
+    ],
+    "status": "draft",
+    "reason": "too short: 1039 words (min 1200) — add depth: explanation, examples, steps; 1 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; no internal journal link — add one natural inline link to a related journal article from the allowed list"
+  },
+  {
+    "at": "2026-11-10T21:27:34.577Z",
+    "title": "How can I set up a UPI mandate for recurring monthly utility bill payments?",
+    "slug": "how-can-i-set-up-a-upi-mandate-for-recurring-monthly-utility-bill",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI mandate",
+      "recurring payments",
+      "utility bills",
+      "auto-pay"
+    ],
+    "status": "draft",
+    "reason": "remove the unprovable superlative \"the best\""
+  },
+  {
+    "at": "2026-11-11T00:26:12.642Z",
+    "title": "How can I check if my UPI app has hidden subscriptions active?",
+    "slug": "how-can-i-check-if-my-upi-app-has-hidden-subscriptions-active",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI",
+      "subscriptions",
+      "auto-pay",
+      "mandates",
+      "bank account"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-11T03:29:25.881Z",
+    "title": "Can I remove my personal information from public 'people search' websites?",
+    "slug": "can-i-remove-my-personal-information-from-public-people-search-websites",
+    "category": "Cyber Safety",
+    "keywords": [
+      "data privacy",
+      "personal info",
+      "online footprint"
+    ],
+    "status": "draft",
+    "reason": "only 0 contractions — write naturally (it's, don't, you'll, isn't)"
+  },
+  {
+    "at": "2026-11-11T06:39:55.097Z",
+    "title": "How can I protect my personal data when using public charging stations?",
+    "slug": "how-can-i-protect-my-personal-data-when-using-public-charging-stations",
+    "category": "Cyber Safety",
+    "keywords": [
+      "juice jacking",
+      "USB security",
+      "data theft"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-11T09:48:39.057Z",
+    "title": "How can I use Google Forms to collect customer feedback for my shop?",
+    "slug": "how-can-i-use-google-forms-to-collect-customer-feedback-for-my-shop",
+    "category": "Small Business Digital",
+    "keywords": [
+      "Google Forms",
+      "customer feedback",
+      "small business",
+      "digital survey"
+    ],
+    "status": "draft",
+    "reason": "remove the unprovable superlative \"the best\""
+  },
+  {
+    "at": "2026-11-11T12:36:28.528Z",
+    "title": "How can I digitize my handwritten shop sales ledger using mobile scanning?",
+    "slug": "how-can-i-digitize-my-handwritten-shop-sales-ledger-using-mobile",
+    "category": "Small Business Digital",
+    "keywords": [
+      "ledger",
+      "OCR",
+      "scanning",
+      "digitization"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-11T18:35:42.059Z",
+    "title": "How can I use AI to rewrite my shop’s product descriptions for better sales?",
+    "slug": "how-can-i-use-ai-to-rewrite-my-shops-product-descriptions-for-better",
+    "category": "AI Tools",
+    "keywords": [
+      "AI writing",
+      "small business",
+      "marketing",
+      "e-commerce"
+    ],
+    "status": "draft",
+    "reason": "sentences are all a similar length (sd 3.2 words) — mix short punchy lines with longer ones; placeholder or AI-chatter text \"I cannot\" — use a concrete illustrative value instead of brackets/placeholders; remove the unprovable superlative \"the best\""
+  },
+  {
+    "at": "2026-11-11T21:51:13.843Z",
+    "title": "How can I use AI tools to check if a student essay is written by a human?",
+    "slug": "how-can-i-use-ai-tools-to-check-if-a-student-essay-is-written-by-a-human",
+    "category": "AI Tools",
+    "keywords": [
+      "AI detection",
+      "academic integrity",
+      "writing tools"
+    ],
+    "status": "draft",
+    "reason": "too short: 903 words (min 1200) — add depth: explanation, examples, steps; no internal journal link — add one natural inline link to a related journal article from the allowed list"
+  },
+  {
+    "at": "2026-11-12T00:25:19.041Z",
+    "title": "Can I use AI to compare multiple product price quotes for my shop?",
+    "slug": "can-i-use-ai-to-compare-multiple-product-price-quotes-for-my-shop",
+    "category": "AI Tools",
+    "keywords": [
+      "AI procurement",
+      "price comparison",
+      "small business",
+      "cost saving"
+    ],
+    "status": "draft",
+    "reason": "too short: 919 words (min 1200) — add depth: explanation, examples, steps; only 3 contractions — write naturally (it's, don't, you'll, isn't)"
+  },
+  {
+    "at": "2026-11-12T03:44:54.301Z",
+    "title": "How can I improve my home Wi‑Fi signal without buying a new router?",
+    "slug": "how-can-i-improve-my-home-wi-fi-signal-without-buying-a-new-router",
+    "category": "Phones & Internet",
+    "keywords": [
+      "Wi-Fi dead zones",
+      "router placement",
+      "signal interference",
+      "wireless frequency"
+    ],
+    "status": "draft",
+    "reason": "remove the unprovable superlative \"the best\""
+  },
+  {
+    "at": "2026-11-12T06:30:35.565Z",
+    "title": "Can I use AI to automatically sort customer feedback from WhatsApp?",
+    "slug": "can-i-use-ai-to-automatically-sort-customer-feedback-from-whatsapp",
+    "category": "AI Tools",
+    "keywords": [
+      "AI",
+      "WhatsApp",
+      "customer feedback",
+      "automation"
+    ],
+    "status": "draft",
+    "reason": "fact-check: \"Cost: basic AI tools may be free, while advanced solutions vary in price. Check current rates with providers.\" — Statistics, prices (fix: Remove sentence.); fact-check: \"Setup time: about one to two hours to connect AI with your WhatsApp Business account.\" — Statistics (fix: Remove sentence.); fact-check: \"The system flags urgent problems such as wrong measurements or delayed deliveries.\" — Invented product features (fix: Remove sentence.); fact-check: \"You don't have to remember wh"
+  },
+  {
+    "at": "2026-11-12T09:23:11.622Z",
+    "title": "How can I use AI to simplify complex legal terms in my shop's rental agreement?",
+    "slug": "how-can-i-use-ai-to-simplify-complex-legal-terms-in-my-shops-rental",
+    "category": "AI Tools",
+    "keywords": [
+      "AI legal tools",
+      "rental agreements",
+      "small business",
+      "contract analysis"
+    ],
+    "status": "draft",
+    "reason": "6 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; 6 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences; placeholder or AI-chatter text \"I cannot\" — use a concrete illustrative value instead of brackets/placeholders"
+  },
+  {
+    "at": "2026-11-12T12:36:25.704Z",
+    "title": "How can I use AI tools to check if a document contains AI-generated text?",
+    "slug": "how-can-i-use-ai-tools-to-check-if-a-document-contains-ai-generated-text",
+    "category": "AI Tools",
+    "keywords": [
+      "AI detection",
+      "content verification",
+      "academic integrity"
+    ],
+    "status": "draft",
+    "reason": "too short: 955 words (min 1200) — add depth: explanation, examples, steps; 1 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; 1 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences; 3 sentences repeated"
+  },
+  {
+    "at": "2026-11-12T18:48:02.353Z",
+    "title": "How can I use AI to create a professional job description for hiring shop staff?",
+    "slug": "how-can-i-use-ai-to-create-a-professional-job-description-for-hiring",
+    "category": "AI Tools",
+    "keywords": [
+      "AI recruitment",
+      "hiring tools",
+      "small business HR"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-13T04:06:19.275Z",
+    "title": "How can I identify if a smartphone app is secretly draining my battery?",
+    "slug": "how-can-i-identify-if-a-smartphone-app-is-secretly-draining-my-battery",
+    "category": "Phones & Internet",
+    "keywords": [
+      "battery drain",
+      "background apps",
+      "power consumption"
+    ],
+    "status": "draft",
+    "reason": "too long: 2123 words (max 2100); unsourced statistic/quote pattern: \"10%\"; remove the unprovable superlative \"100%\""
+  },
+  {
+    "at": "2026-11-13T06:48:52.737Z",
+    "title": "How can I activate an eSIM on an Indian network without visiting a store?",
+    "slug": "how-can-i-activate-an-esim-on-an-indian-network-without-visiting-a-store",
+    "category": "Phones & Internet",
+    "keywords": [
+      "eSIM activation",
+      "Indian telecom",
+      "QR code",
+      "digital SIM"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-13T18:40:12.194Z",
+    "title": "How can I calculate the monthly savings from switching to LED lighting?",
+    "slug": "how-can-i-calculate-the-monthly-savings-from-switching-to-led-lighting",
+    "category": "Electricity & Power",
+    "keywords": [
+      "LED",
+      "wattage",
+      "electricity bill",
+      "savings"
+    ],
+    "status": "draft",
+    "reason": "1 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences; remove the unprovable superlative \"the best\""
+  },
+  {
+    "at": "2026-11-13T22:08:02.233Z",
+    "title": "Which electrical appliances should be unplugged during a monsoon to prevent surge damage?",
+    "slug": "which-electrical-appliances-should-be-unplugged-during-a-monsoon-to",
+    "category": "Electricity & Power",
+    "keywords": [
+      "power surge",
+      "monsoon safety",
+      "appliance protection"
+    ],
+    "status": "draft",
+    "reason": "fact-check: \"You might consider learning how to install an RCCB in your home distribution board to prevent shocks.\" — Installing an RCCB involves working with live high-voltage electrical panels, which is dangerous for untrained individuals and violates electrical safety standards in India. (fix: Consult a licensed electrician to ensure your home distribution board is equipped with an RCCB to prevent shocks.); fact-check: \"These devices help manage power flow and protect your family from acciden"
+  },
+  {
+    "at": "2026-11-14T15:27:50.810Z",
+    "title": "What are the hidden power-draining appliances in my home that increase bills?",
+    "slug": "what-are-the-hidden-power-draining-appliances-in-my-home-that-increase",
+    "category": "Electricity & Power",
+    "keywords": [
+      "phantom load",
+      "standby power",
+      "electricity bill"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-14T18:27:44.944Z",
+    "title": "How can I safely recover my funds if I accidentally pay a wrong UPI ID?",
+    "slug": "how-can-i-safely-recover-my-funds-if-i-accidentally-pay-a-wrong-upi-id",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI recovery",
+      "wrong payment",
+      "bank dispute"
+    ],
+    "status": "draft",
+    "reason": "FAQ missing or has < 3 questions (0)"
+  },
+  {
+    "at": "2026-11-14T21:43:16.970Z",
+    "title": "How can I verify if a UPI payment request is sent by a legitimate merchant?",
+    "slug": "how-can-i-verify-if-a-upi-payment-request-is-sent-by-a-legitimate",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI",
+      "merchant verification",
+      "payment safety",
+      "fraud prevention"
+    ],
+    "status": "draft",
+    "reason": "sentences are all a similar length (sd 4.0 words) — mix short punchy lines with longer ones"
+  },
+  {
+    "at": "2026-11-15T00:47:21.045Z",
+    "title": "How can I set up a separate UPI profile for my small business transactions?",
+    "slug": "how-can-i-set-up-a-separate-upi-profile-for-my-small-business",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI",
+      "business",
+      "accounting",
+      "finance"
+    ],
+    "status": "draft",
+    "reason": "only 0 main \"## \" sections besides FAQ/Summary (need 4-7); only 1 paragraphs — it reads like a wall of text; use more, shorter paragraphs; 1 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; 1 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences; no numbered step list; only 0 bullet list(s) (need >= 2: comparisons, signs, checklist); add the section \"## Simple details\" (3-6 key-fact bullets right after the quick answer); add the section \"## Re"
+  },
+  {
+    "at": "2026-11-15T06:58:37.514Z",
+    "title": "How do I set up a separate UPI ID for my business and personal use?",
+    "slug": "how-do-i-set-up-a-separate-upi-id-for-my-business-and-personal-use",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI ID",
+      "business account",
+      "personal finance",
+      "account separation"
+    ],
+    "status": "draft",
+    "reason": "editorial quality 3.8/10: Article is incomplete and does not meet the 1200‑word length requirement"
+  },
+  {
+    "at": "2026-11-15T09:28:26.789Z",
+    "title": "How can I check if my UPI app has a 'request money' feature enabled for strangers?",
+    "slug": "how-can-i-check-if-my-upi-app-has-a-request-money-feature-enabled-for",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI security",
+      "request money",
+      "scam protection"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-15T21:24:05.397Z",
+    "title": "How can I verify if a website is a genuine government portal or a phishing trap?",
+    "slug": "how-can-i-verify-if-a-website-is-a-genuine-government-portal-or-a",
+    "category": "Cyber Safety",
+    "keywords": [
+      "phishing",
+      "government",
+      "URL",
+      "verification"
+    ],
+    "status": "draft",
+    "reason": "too short: 1058 words (min 1200) — add depth: explanation, examples, steps"
+  },
+  {
+    "at": "2026-11-16T15:31:45.068Z",
+    "title": "How can I secure my smartphone against unauthorized remote access apps?",
+    "slug": "how-can-i-secure-my-smartphone-against-unauthorized-remote-access-apps",
+    "category": "Cyber Safety",
+    "keywords": [
+      "remote desktop",
+      "screen sharing",
+      "malware",
+      "cyber safety"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-17T13:06:59.929Z",
+    "title": "How can I set up a professional business email address using my own domain name?",
+    "slug": "how-can-i-set-up-a-professional-business-email-address-using-my-own",
+    "category": "Small Business Digital",
+    "keywords": [
+      "business email",
+      "domain name",
+      "professional branding"
+    ],
+    "status": "draft",
+    "reason": "sentences are all a similar length (sd 3.8 words) — mix short punchy lines with longer ones"
+  },
+  {
+    "at": "2026-11-17T18:42:21.642Z",
+    "title": "How can I sort my shop inventory using a simple barcode scanner app?",
+    "slug": "how-can-i-sort-my-shop-inventory-using-a-simple-barcode-scanner-app",
+    "category": "Small Business Digital",
+    "keywords": [
+      "inventory management",
+      "barcode scanner",
+      "small business"
+    ],
+    "status": "draft",
+    "reason": "too short: 933 words (min 1200) — add depth: explanation, examples, steps; only 0 contractions — write naturally (it's, don't, you'll, isn't); intro before first H2 is missing or too short; remove the unprovable superlative \"The best\""
+  },
+  {
+    "at": "2026-11-18T00:23:26.415Z",
+    "title": "How can I set up a professional business profile on WhatsApp to build trust?",
+    "slug": "how-can-i-set-up-a-professional-business-profile-on-whatsapp-to-build",
+    "category": "Small Business Digital",
+    "keywords": [
+      "WhatsApp Business",
+      "Business Profile",
+      "Customer Trust"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-18T06:35:27.910Z",
+    "title": "How can I stop AI chatbots from saving my personal details?",
+    "slug": "how-can-i-stop-ai-chatbots-from-saving-my-personal-details",
+    "category": "AI Tools",
+    "keywords": [
+      "AI privacy",
+      "data deletion",
+      "chatbot settings",
+      "personal data"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-18T10:10:08.159Z",
+    "title": "How can I check if my smartphone has been compromised by remote access software?",
+    "slug": "how-can-i-check-if-my-smartphone-has-been-compromised-by-remote-access",
+    "category": "Phones & Internet",
+    "keywords": [
+      "remote access",
+      "malware",
+      "security",
+      "privacy"
+    ],
+    "status": "draft",
+    "reason": "2 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; no numbered step list; placeholder or AI-chatter text \"I cannot\" — use a concrete illustrative value instead of brackets/placeholders"
+  },
+  {
+    "at": "2026-11-18T12:30:35.117Z",
+    "title": "How can I safely transfer my contacts and files to a new phone via Wi-Fi?",
+    "slug": "how-can-i-safely-transfer-my-contacts-and-files-to-a-new-phone-via-wi-fi",
+    "category": "Phones & Internet",
+    "keywords": [
+      "data migration",
+      "phone switch",
+      "wireless transfer"
+    ],
+    "status": "draft",
+    "reason": "no numbered step list; sentences are all a similar length (sd 3.7 words) — mix short punchy lines with longer ones"
+  },
+  {
+    "at": "2026-11-18T15:29:21.624Z",
+    "title": "How can I block spam calls and messages on my phone without using third-party apps?",
+    "slug": "how-can-i-block-spam-calls-and-messages-on-my-phone-without-using-third",
+    "category": "Phones & Internet",
+    "keywords": [
+      "spam filtering",
+      "DND registry",
+      "phone settings"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-18T21:39:40.343Z",
+    "title": "How can I identify which home appliances are causing my electricity bill to spike?",
+    "slug": "how-can-i-identify-which-home-appliances-are-causing-my-electricity",
+    "category": "Electricity & Power",
+    "keywords": [
+      "energy audit",
+      "power consumption",
+      "appliance wattage"
+    ],
+    "status": "draft",
+    "reason": "too short: 1066 words (min 1200) — add depth: explanation, examples, steps"
+  },
+  {
+    "at": "2026-11-19T00:28:57.329Z",
+    "title": "How can I safely connect a portable generator to my home electrical panel?",
+    "slug": "how-can-i-safely-connect-a-portable-generator-to-my-home-electrical",
+    "category": "Electricity & Power",
+    "keywords": [
+      "generator",
+      "transfer switch",
+      "electrical panel"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-19T03:27:33.455Z",
+    "title": "How can I verify if a UPI payment alert on my phone is actually from my bank?",
+    "slug": "how-can-i-verify-if-a-upi-payment-alert-on-my-phone-is-actually-from-my",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI notification",
+      "bank alert",
+      "fake payment"
+    ],
+    "status": "draft",
+    "reason": "remove this price/rupee amount (only explicit \"Suppose…\" calculations may use one): \"For example, suppose you are a shop owner and you receive an SMS saying a customer has pai\""
+  },
+  {
+    "at": "2026-11-19T07:12:27.122Z",
+    "title": "How can I check if my UPI app has permissions that allow background data access?",
+    "slug": "how-can-i-check-if-my-upi-app-has-permissions-that-allow-background",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI app",
+      "privacy settings",
+      "data permissions",
+      "background usage"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-19T09:24:07.437Z",
+    "title": "How can I check if my smartphone is being monitored by hidden stalkerware?",
+    "slug": "how-can-i-check-if-my-smartphone-is-being-monitored-by-hidden",
+    "category": "Cyber Safety",
+    "keywords": [
+      "stalkerware",
+      "privacy",
+      "mobile security",
+      "Android"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-19T15:32:08.786Z",
+    "title": "How can I set up a simple online booking form for my local service shop?",
+    "slug": "how-can-i-set-up-a-simple-online-booking-form-for-my-local-service-shop",
+    "category": "Small Business Digital",
+    "keywords": [
+      "online booking",
+      "service shop",
+      "customer appointments",
+      "digital forms"
+    ],
+    "status": "draft",
+    "reason": "fact review unavailable — saved as draft"
+  },
+  {
+    "at": "2026-11-19T18:43:54.910Z",
+    "title": "How can I set up a low-cost email newsletter to keep my local customers updated?",
+    "slug": "how-can-i-set-up-a-low-cost-email-newsletter-to-keep-my-local-customers",
+    "category": "Small Business Digital",
+    "keywords": [
+      "email marketing",
+      "customer engagement",
+      "small business",
+      "newsletter"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-19T22:01:57.352Z",
+    "title": "How can I use AI to draft personalized responses to customer reviews?",
+    "slug": "how-can-i-use-ai-to-draft-personalized-responses-to-customer-reviews",
+    "category": "AI Tools",
+    "keywords": [
+      "AI chat",
+      "customer service",
+      "online reputation",
+      "small business"
+    ],
+    "status": "draft",
+    "reason": "only 0 main \"## \" sections besides FAQ/Summary (need 4-7); only 1 paragraphs — it reads like a wall of text; use more, shorter paragraphs; 1 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; 1 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences; no numbered step list; only 0 bullet list(s) (need >= 2: comparisons, signs, checklist); add the section \"## Simple details\" (3-6 key-fact bullets right after the quick answer); add the section \"## Re"
+  },
+  {
+    "at": "2026-11-20T00:32:17.814Z",
+    "title": "How can I use AI to generate a daily cleaning schedule for my shop?",
+    "slug": "how-can-i-use-ai-to-generate-a-daily-cleaning-schedule-for-my-shop",
+    "category": "AI Tools",
+    "keywords": [
+      "AI scheduling",
+      "small business",
+      "productivity"
+    ],
+    "status": "draft",
+    "reason": "same link used twice"
+  },
+  {
+    "at": "2026-11-20T04:06:18.767Z",
+    "title": "How can I use AI to create a simple inventory forecast for my small shop?",
+    "slug": "how-can-i-use-ai-to-create-a-simple-inventory-forecast-for-my-small-shop",
+    "category": "AI Tools",
+    "keywords": [
+      "AI inventory",
+      "small business",
+      "stock management",
+      "demand forecasting"
+    ],
+    "status": "draft",
+    "reason": "6 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; 6 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences; placeholder or AI-chatter text \"I cannot\" — use a concrete illustrative value instead of brackets/placeholders"
+  },
+  {
+    "at": "2026-11-20T06:48:11.728Z",
+    "title": "How can I use AI to translate my shop's voice notes into Hindi text?",
+    "slug": "how-can-i-use-ai-to-translate-my-shops-voice-notes-into-hindi-text",
+    "category": "AI Tools",
+    "keywords": [
+      "voice-to-text",
+      "Hindi translation",
+      "shop notes",
+      "AI transcription",
+      "regional language"
+    ],
+    "status": "draft",
+    "reason": "fact-check: \"Converts a 1-minute voice note into text in a few seconds.\" — Unverifiable claim about conversion speed (fix: Conversion speed may vary depending on the tool and device used.); fact-check: \"Speaking too fast: The AI may miss words or merge them. Speak at a normal pace. Pause between sentences.\" — Unclear definition of \"normal pace\" (fix: Speak clearly and at a pace that feels comfortable for you.); fact-check: \"Use a microphone with good quality. The built-in phone mic is usually en"
+  },
+  {
+    "at": "2026-11-20T09:37:28.826Z",
+    "title": "How can I use AI to write professional replies to negative online reviews?",
+    "slug": "how-can-i-use-ai-to-write-professional-replies-to-negative-online",
+    "category": "AI Tools",
+    "keywords": [
+      "AI writing",
+      "customer service",
+      "reputation management"
+    ],
+    "status": "draft",
+    "reason": "placeholder or AI-chatter text \"I cannot\" — use a concrete illustrative value instead of brackets/placeholders"
+  },
+  {
+    "at": "2026-11-20T12:43:12.369Z",
+    "title": "How can I use my phone as a portable Wi-Fi hotspot without draining the battery?",
+    "slug": "how-can-i-use-my-phone-as-a-portable-wi-fi-hotspot-without-draining-the",
+    "category": "Phones & Internet",
+    "keywords": [
+      "hotspot",
+      "tethering",
+      "battery management",
+      "mobile data"
+    ],
+    "status": "draft",
+    "reason": "fact-check: \"Using the 2.4GHz frequency band is generally more power-efficient than the 5GHz band.\" — This is a generalization that may not be true for all smartphone hardware, as power consumption depends on the specific Wi-Fi chipset implementation. (fix: Some devices may consume less power on the 2.4GHz band compared to the 5GHz band.); fact-check: \"Setting a data limit prevents background updates from consuming extra power and data while tethering.\" — A data limit on a hotspot setting typica"
+  },
+  {
+    "at": "2026-11-20T15:51:45.656Z",
+    "title": "How can I use AI voice notes to draft replies for my shop's WhatsApp customers?",
+    "slug": "how-can-i-use-ai-voice-notes-to-draft-replies-for-my-shops-whatsapp",
+    "category": "AI Tools",
+    "keywords": [
+      "AI voice-to-text",
+      "WhatsApp Business",
+      "customer service",
+      "small business"
+    ],
+    "status": "draft",
+    "reason": "too long: 2140 words (max 2100); add the section \"## Verdict\" (clear 2-4 sentence recommendation before the FAQ)"
+  },
+  {
+    "at": "2026-11-20T18:26:38.474Z",
+    "title": "How can I use AI to create a simple weekly meal plan using only ingredients I have at home?",
+    "slug": "how-can-i-use-ai-to-create-a-simple-weekly-meal-plan-using-only",
+    "category": "AI Tools",
+    "keywords": [
+      "AI meal planner",
+      "kitchen inventory",
+      "cooking efficiency"
+    ],
+    "status": "draft",
+    "reason": "placeholder or AI-chatter text \"I cannot\" — use a concrete illustrative value instead of brackets/placeholders"
+  },
+  {
+    "at": "2026-11-20T21:36:07.184Z",
+    "title": "How can I use AI to generate a list of local festivals for my shop sales?",
+    "slug": "how-can-i-use-ai-to-generate-a-list-of-local-festivals-for-my-shop-sales",
+    "category": "AI Tools",
+    "keywords": [
+      "AI marketing",
+      "local events",
+      "retail calendar",
+      "customer engagement"
+    ],
+    "status": "draft",
+    "reason": "too long: 2271 words (max 2100)"
+  },
+  {
+    "at": "2026-11-21T00:46:26.386Z",
+    "title": "How can I use AI to explain complex medical reports in simple Hindi?",
+    "slug": "how-can-i-use-ai-to-explain-complex-medical-reports-in-simple-hindi",
+    "category": "AI Tools",
+    "keywords": [
+      "AI translation",
+      "health literacy",
+      "medical reports",
+      "Hindi"
+    ],
+    "status": "draft",
+    "reason": "placeholder or AI-chatter text \"I cannot\" — use a concrete illustrative value instead of brackets/placeholders"
+  },
+  {
+    "at": "2026-11-21T15:37:54.461Z",
+    "title": "How can I check if an AI tool is leaking my private business data?",
+    "slug": "how-can-i-check-if-an-ai-tool-is-leaking-my-private-business-data",
+    "category": "AI Tools",
+    "keywords": [
+      "data privacy",
+      "AI safety",
+      "business security",
+      "settings"
+    ],
+    "status": "draft",
+    "reason": "remove the unprovable superlative \"the best\""
+  },
+  {
+    "at": "2026-11-22T01:16:19.767Z",
+    "title": "How can I check if an AI tool is safe to use for my small business data?",
+    "slug": "how-can-i-check-if-an-ai-tool-is-safe-to-use-for-my-small-business-data",
+    "category": "AI Tools",
+    "keywords": [
+      "data privacy",
+      "AI security",
+      "business protection",
+      "online safety"
+    ],
+    "status": "draft",
+    "reason": "unsourced statistic/quote pattern: \"100%\"; remove the unprovable superlative \"the best\""
+  },
+  {
+    "at": "2026-11-22T21:38:10.433Z",
+    "title": "How can I check if my smartphone is silently recording audio or video?",
+    "slug": "how-can-i-check-if-my-smartphone-is-silently-recording-audio-or-video",
+    "category": "Phones & Internet",
+    "keywords": [
+      "privacy",
+      "permissions",
+      "microphone",
+      "camera",
+      "security"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-23T03:45:02.754Z",
+    "title": "How can I check if an AI-generated image is realistic or fake?",
+    "slug": "how-can-i-check-if-an-ai-generated-image-is-realistic-or-fake",
+    "category": "AI Tools",
+    "keywords": [
+      "AI detection",
+      "image verification",
+      "digital literacy",
+      "scam prevention"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-23T07:11:25.247Z",
+    "title": "How can I calculate the payback period for a rooftop solar system?",
+    "slug": "how-can-i-calculate-the-payback-period-for-a-rooftop-solar-system",
+    "category": "Electricity & Power",
+    "keywords": [
+      "solar panel",
+      "ROI",
+      "electricity savings",
+      "grid-tie"
+    ],
+    "status": "draft",
+    "reason": "1 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences"
+  },
+  {
+    "at": "2026-11-23T09:36:42.666Z",
+    "title": "How can I test my home's electrical load before installing a new EV charger?",
+    "slug": "how-can-i-test-my-homes-electrical-load-before-installing-a-new-ev",
+    "category": "Electricity & Power",
+    "keywords": [
+      "EV charger",
+      "electrical load",
+      "home wiring"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-24T04:05:05.670Z",
+    "title": "How do I verify a UPI payment soundbox alert is genuine?",
+    "slug": "how-do-i-verify-a-upi-payment-soundbox-alert-is-genuine",
+    "category": "Digital Payments",
+    "keywords": [
+      "soundbox",
+      "payment verification",
+      "UPI",
+      "shopkeeper"
+    ],
+    "status": "draft",
+    "reason": "9 main sections — merge into 4-7 clear sections; remove this price/rupee amount (only explicit \"Suppose…\" calculations may use one): \"You check your app and see a credit of ₹120.\""
+  },
+  {
+    "at": "2026-11-24T15:39:35.075Z",
+    "title": "How can I stop a shop from charging me twice with a fake soundbox beep?",
+    "slug": "how-can-i-stop-a-shop-from-charging-me-twice-with-a-fake-soundbox-beep",
+    "category": "Digital Payments",
+    "keywords": [
+      "soundbox fraud",
+      "double billing",
+      "payment verification",
+      "shopkeeper scam"
+    ],
+    "status": "draft",
+    "reason": "add the section \"## Reality check\" (honest downsides and limits)"
+  },
+  {
+    "at": "2026-11-24T21:49:43.590Z",
+    "title": "How can I set up a secondary bank account specifically for UPI transactions?",
+    "slug": "how-can-i-set-up-a-secondary-bank-account-specifically-for-upi",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI security",
+      "bank account",
+      "digital safety"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-25T00:44:38.529Z",
+    "title": "How can I disable cloud backups for my sensitive documents to prevent unauthorized access?",
+    "slug": "how-can-i-disable-cloud-backups-for-my-sensitive-documents-to-prevent",
+    "category": "Cyber Safety",
+    "keywords": [
+      "cloud security",
+      "data privacy",
+      "backup settings"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-25T03:39:10.452Z",
+    "title": "How can I integrate a simple payment link into my WhatsApp business messages?",
+    "slug": "how-can-i-integrate-a-simple-payment-link-into-my-whatsapp-business",
+    "category": "Small Business Digital",
+    "keywords": [
+      "WhatsApp Business",
+      "UPI payments",
+      "payment links",
+      "digital transactions"
+    ],
+    "status": "draft",
+    "reason": "only 3 contractions — write naturally (it's, don't, you'll, isn't)"
+  },
+  {
+    "at": "2026-11-25T06:38:09.549Z",
+    "title": "Which is better for my shop: a dedicated website or only social media?",
+    "slug": "which-is-better-for-my-shop-a-dedicated-website-or-only-social-media",
+    "category": "Small Business Digital",
+    "keywords": [
+      "website vs social media",
+      "digital presence",
+      "small business strategy",
+      "online visibility"
+    ],
+    "status": "draft",
+    "reason": "only 3 main \"## \" sections besides FAQ/Summary (need 4-7)"
+  },
+  {
+    "at": "2026-11-25T09:32:09.667Z",
+    "title": "How can I use a free cloud tool to share large shop documents with suppliers?",
+    "slug": "how-can-i-use-a-free-cloud-tool-to-share-large-shop-documents-with",
+    "category": "Small Business Digital",
+    "keywords": [
+      "cloud storage",
+      "file sharing",
+      "business tools",
+      "collaboration"
+    ],
+    "status": "draft",
+    "reason": "3 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; 11 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences"
+  },
+  {
+    "at": "2026-11-25T12:55:04.647Z",
+    "title": "How can I organize my shop's customer list using free spreadsheet software?",
+    "slug": "how-can-i-organize-my-shops-customer-list-using-free-spreadsheet",
+    "category": "Small Business Digital",
+    "keywords": [
+      "customer database",
+      "spreadsheet",
+      "contact management",
+      "small business"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-25T15:27:53.318Z",
+    "title": "How can I check if my phone is secretly using mobile data in the background?",
+    "slug": "how-can-i-check-if-my-phone-is-secretly-using-mobile-data-in-the",
+    "category": "Phones & Internet",
+    "keywords": [
+      "background data",
+      "mobile data usage",
+      "hidden data drain",
+      "Android settings"
+    ],
+    "status": "draft",
+    "reason": "too short: 765 words (min 1200) — add depth: explanation, examples, steps; only 11 paragraphs — it reads like a wall of text; use more, shorter paragraphs; add the section \"## Verdict\" (clear 2-4 sentence recommendation before the FAQ); remove AI-sounding phrases: \"dive into\" — say it in plain words; keyword stuffing: \"data\" is 8.8% of words"
+  },
+  {
+    "at": "2026-11-25T21:31:43.116Z",
+    "title": "How can I safely transfer my phone data to a new device without using public cloud storage?",
+    "slug": "how-can-i-safely-transfer-my-phone-data-to-a-new-device-without-using",
+    "category": "Phones & Internet",
+    "keywords": [
+      "data transfer",
+      "offline backup",
+      "privacy"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-26T00:33:58.151Z",
+    "title": "Which settings should I change to prevent AI apps from using my photos for training?",
+    "slug": "which-settings-should-i-change-to-prevent-ai-apps-from-using-my-photos",
+    "category": "AI Tools",
+    "keywords": [
+      "AI privacy",
+      "data security",
+      "privacy settings"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-26T03:30:45.136Z",
+    "title": "How can I calculate the potential savings of switching to a solar water heater?",
+    "slug": "how-can-i-calculate-the-potential-savings-of-switching-to-a-solar-water",
+    "category": "Electricity & Power",
+    "keywords": [
+      "solar water heater",
+      "electricity savings",
+      "thermal energy"
+    ],
+    "status": "draft",
+    "reason": "only 1 main \"## \" sections besides FAQ/Summary (need 4-7); 1 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences"
+  },
+  {
+    "at": "2026-11-26T06:31:34.128Z",
+    "title": "How can I check if my home electrical wiring is causing power wastage?",
+    "slug": "how-can-i-check-if-my-home-electrical-wiring-is-causing-power-wastage",
+    "category": "Electricity & Power",
+    "keywords": [
+      "wiring loss",
+      "electrical efficiency",
+      "power leakage"
+    ],
+    "status": "draft",
+    "reason": "1 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; 1 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences; FAQ has 7 questions (keep 4-5); 2 repeated/near-identical paragraphs; 2 sentences repeated"
+  },
+  {
+    "at": "2026-11-26T09:42:33.416Z",
+    "title": "How can I calculate if my household needs a 1kW or 2kW rooftop solar system?",
+    "slug": "how-can-i-calculate-if-my-household-needs-a-1kw-or-2kw-rooftop-solar",
+    "category": "Electricity & Power",
+    "keywords": [
+      "solar capacity",
+      "power consumption",
+      "rooftop solar"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-26T12:24:08.094Z",
+    "title": "How do I stop fake payment soundbox alerts at my shop?",
+    "slug": "how-do-i-stop-fake-payment-soundbox-alerts-at-my-shop",
+    "category": "Digital Payments",
+    "keywords": [
+      "payment soundbox",
+      "fake alerts",
+      "shop security",
+      "UPI verification"
+    ],
+    "status": "draft",
+    "reason": "1 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; 2 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences; no numbered step list; remove this price/rupee amount (only explicit \"Suppose…\" calculations may use one): \"In a crowded shop, two people paying ₹50 at the same time can cause one beep to cover the \"; remove the unprovable superlative \"the best\""
+  },
+  {
+    "at": "2026-11-26T15:22:44.436Z",
+    "title": "How can I set up a UPI 'safety lock' for large transactions?",
+    "slug": "how-can-i-set-up-a-upi-safety-lock-for-large-transactions",
+    "category": "Digital Payments",
+    "keywords": [
+      "UPI security",
+      "transaction limit",
+      "payment safety"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-26T19:07:48.587Z",
+    "title": "How can I check if my smartphone is being accessed by a remote-control app?",
+    "slug": "how-can-i-check-if-my-smartphone-is-being-accessed-by-a-remote-control",
+    "category": "Cyber Safety",
+    "keywords": [
+      "screen sharing",
+      "remote access",
+      "cybersecurity",
+      "android privacy"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-26T21:42:30.785Z",
+    "title": "How can I use a simple digital ledger to track daily shop expenses?",
+    "slug": "how-can-i-use-a-simple-digital-ledger-to-track-daily-shop-expenses",
+    "category": "Small Business Digital",
+    "keywords": [
+      "bookkeeping",
+      "small business",
+      "finance"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-27T00:27:19.461Z",
+    "title": "How can I check if my smartphone is connected to a secure Wi-Fi network?",
+    "slug": "how-can-i-check-if-my-smartphone-is-connected-to-a-secure-wi-fi-network",
+    "category": "Phones & Internet",
+    "keywords": [
+      "Wi-Fi security",
+      "public networks",
+      "encryption",
+      "network safety"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-27T03:27:55.536Z",
+    "title": "How do I know if an AI voice call is a scam or a real customer?",
+    "slug": "how-do-i-know-if-an-ai-voice-call-is-a-scam-or-a-real-customer",
+    "category": "AI Tools",
+    "keywords": [
+      "AI voice scams",
+      "deepfake calls",
+      "phone fraud",
+      "audio verification"
+    ],
+    "status": "draft",
+    "reason": "duplicate H2 headings"
+  },
+  {
+    "at": "2026-11-27T06:25:49.136Z",
+    "title": "How can I use AI to create a multilingual product catalog for my shop?",
+    "slug": "how-can-i-use-ai-to-create-a-multilingual-product-catalog-for-my-shop",
+    "category": "AI Tools",
+    "keywords": [
+      "multilingual catalog",
+      "product descriptions",
+      "AI translation",
+      "small business"
+    ],
+    "status": "draft",
+    "reason": "only 3 contractions — write naturally (it's, don't, you'll, isn't); remove the unprovable superlative \"the best\""
+  },
+  {
+    "at": "2026-11-27T09:55:27.326Z",
+    "title": "What should I look for to confirm a merchant's UPI QR code is physically genuine?",
+    "slug": "what-should-i-look-for-to-confirm-a-merchants-upi-qr-code-is-physically",
+    "category": "Digital Payments",
+    "keywords": [
+      "QR code",
+      "fraud prevention",
+      "shop safety",
+      "UPI"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-27T13:01:46.264Z",
+    "title": "How can I use AI to create a realistic virtual avatar for my shop's social media?",
+    "slug": "how-can-i-use-ai-to-create-a-realistic-virtual-avatar-for-my-shops",
+    "category": "AI Tools",
+    "keywords": [
+      "AI avatars",
+      "social media",
+      "small business",
+      "digital marketing"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-27T16:10:00.254Z",
+    "title": "How can I identify if a UPI QR code at a shop has been tampered with?",
+    "slug": "how-can-i-identify-if-a-upi-qr-code-at-a-shop-has-been-tampered-with",
+    "category": "Cyber Safety",
+    "keywords": [
+      "UPI",
+      "QR code",
+      "fraud",
+      "payment safety"
+    ],
+    "status": "draft",
+    "reason": "sentences are all a similar length (sd 4.0 words) — mix short punchy lines with longer ones"
+  },
+  {
+    "at": "2026-11-27T18:23:41.495Z",
+    "title": "How can I calculate the right inverter capacity for my shop's essential appliances?",
+    "slug": "how-can-i-calculate-the-right-inverter-capacity-for-my-shops-essential",
+    "category": "Electricity & Power",
+    "keywords": [
+      "inverter sizing",
+      "shop power",
+      "wattage calculation"
+    ],
+    "status": "draft",
+    "reason": "1 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences; unsourced statistic/quote pattern: \"25%\""
+  },
+  {
+    "at": "2026-11-27T21:33:08.432Z",
+    "title": "Should I choose a lithium-ion or lead-acid battery for my home inverter setup?",
+    "slug": "should-i-choose-a-lithium-ion-or-lead-acid-battery-for-my-home-inverter",
+    "category": "Electricity & Power",
+    "keywords": [
+      "inverter battery",
+      "lithium-ion",
+      "lead-acid",
+      "power backup"
+    ],
+    "status": "draft",
+    "reason": "1 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences; 2 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences; no numbered step list; remove the unprovable superlative \"the best\""
+  },
+  {
+    "at": "2026-11-28T00:23:42.920Z",
+    "title": "How can I safely identify if my home electrical wiring is overloaded?",
+    "slug": "how-can-i-safely-identify-if-my-home-electrical-wiring-is-overloaded",
+    "category": "Electricity & Power",
+    "keywords": [
+      "electrical safety",
+      "wiring load",
+      "circuit breaker",
+      "home maintenance"
+    ],
+    "status": "draft",
+    "reason": "only 1 contractions — write naturally (it's, don't, you'll, isn't)"
+  },
+  {
+    "at": "2026-11-28T03:49:19.784Z",
+    "title": "How can I safely manage the electrical load for multiple high-wattage kitchen appliances?",
+    "slug": "how-can-i-safely-manage-the-electrical-load-for-multiple-high-wattage",
+    "category": "Electricity & Power",
+    "keywords": [
+      "kitchen wiring",
+      "load balancing",
+      "appliance safety"
+    ],
+    "status": "draft",
+    "reason": "3 paragraph(s) with more than 5 sentences — split into paragraphs of 2-4 sentences; sentences are all a similar length (sd 4.0 words) — mix short punchy lines with longer ones; 2 sentences repeated; fluff phrases (1); too many Ebenezer page links (5); same link used twice"
+  },
+  {
+    "at": "2026-11-28T06:22:48.632Z",
+    "title": "What are the essential steps to maintain my home inverter battery during long monsoon seasons?",
+    "slug": "what-are-the-essential-steps-to-maintain-my-home-inverter-battery",
+    "category": "Electricity & Power",
+    "keywords": [
+      "inverter battery",
+      "monsoon maintenance",
+      "battery health"
+    ],
+    "status": "draft",
+    "reason": "only 1 contractions — write naturally (it's, don't, you'll, isn't); FAQ missing or has < 3 questions (0)"
+  },
+  {
+    "at": "2026-11-28T09:22:54.053Z",
+    "title": "How can I safely run my essential shop appliances during a power outage?",
+    "slug": "how-can-i-safely-run-my-essential-shop-appliances-during-a-power-outage",
+    "category": "Electricity & Power",
+    "keywords": [
+      "shop power",
+      "inverter capacity",
+      "backup planning"
+    ],
+    "status": "published"
+  },
+  {
+    "at": "2026-11-28T12:31:57.208Z",
+    "title": "How can I check if my smartphone camera or microphone is being used secretly?",
+    "slug": "how-can-i-check-if-my-smartphone-camera-or-microphone-is-being-used",
+    "category": "Cyber Safety",
+    "keywords": [
+      "privacy indicators",
+      "app permissions",
+      "Android security"
+    ],
+    "status": "draft",
+    "reason": "1 paragraph(s) over 80 words — split into short paragraphs of 2-4 sentences"
+  }
+]

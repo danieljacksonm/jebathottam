@@ -1,6 +1,7 @@
 "use client";
 
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { usePathname } from "next/navigation";
 
 export type StoreLocale =
   | "en"
@@ -63,6 +64,15 @@ const dictionaries: Record<string, Dict> = {
     getFree: "Get free access",
     getStartedFree: "Get started free",
     addToCart: "Add to cart",
+    heroTitle: "Website templates and business tools, ready to use today.",
+    heroLead: "Complete multi-page HTML templates with real photos, working forms and mobile menus, plus free invoice, quotation and billing tools that run in your browser. Every listing shows real screenshots and the exact files you get.",
+    browseTemplates: "Browse templates",
+    tryFreeTools: "Try the free tools",
+    websiteTemplates: "Website templates",
+    browserTools: "Browser tools",
+    freeToUse: "Free to use",
+    completeSites: "Complete sites, written for the trade",
+    templatesNote: "Each template is a finished multi-page website with demo copy for its niche, licensed photos and a validated contact form. Open the live preview before you download.",
   },
   hi: {
     products: "प्रोडक्ट्स",
@@ -89,6 +99,15 @@ const dictionaries: Record<string, Dict> = {
     getFree: "फ्री एक्सेस",
     getStartedFree: "फ्री शुरू करें",
     addToCart: "कार्ट में जोड़ें",
+    heroTitle: "वेबसाइट टेम्प्लेट और बिज़नेस टूल — आज ही इस्तेमाल के लिए तैयार।",
+    heroLead: "असली फ़ोटो, काम करते फ़ॉर्म और मोबाइल मेनू वाले पूरे मल्टी-पेज HTML टेम्प्लेट, साथ मुफ़्त इनवॉइस, कोट और बिलिंग टूल जो ब्राउज़र में चलते हैं। हर लिस्टिंग में असली स्क्रीनशॉट और वही फ़ाइलें दिखती हैं जो मिलेंगी।",
+    browseTemplates: "टेम्प्लेट देखें",
+    tryFreeTools: "मुफ़्त टूल आज़माएँ",
+    websiteTemplates: "वेबसाइट टेम्प्लेट",
+    browserTools: "ब्राउज़र टूल",
+    freeToUse: "मुफ़्त इस्तेमाल",
+    completeSites: "व्यापार के लिए लिखी पूरी साइटें",
+    templatesNote: "हर टेम्प्लेट अपने निशे के डेमो कॉपी, लाइसेंस्ड फ़ोटो और जाँचा हुआ संपर्क फ़ॉर्म वाला पूरा मल्टी-पेज वेबसाइट है। डाउनलोड से पहले लाइव प्रीव्यू खोलें।",
   },
   ta: {
     products: "தயாரிப்புகள்",
@@ -115,6 +134,15 @@ const dictionaries: Record<string, Dict> = {
     getFree: "இலவச அணுகல்",
     getStartedFree: "இலவசமாக தொடங்கு",
     addToCart: "கார்டில் சேர்",
+    heroTitle: "இணையதள வார்ப்புருக்கள் மற்றும் வணிகக் கருவிகள் — இன்றே பயன்படுத்த தயார்.",
+    heroLead: "உண்மையான புகைப்படங்கள், வேலை செய்யும் படிவங்கள், மொபைல் மெனுக்களுடன் முழு பல-பக்க HTML வார்ப்புருக்கள்; உலாவியில் இயங்கும் இலவச இன்வாய்ஸ், மேற்கோள், பில்லிங் கருவிகள். ஒவ்வொரு பட்டியலும் உண்மையான திரைக்காட்சிகளையும் நீங்கள் பெறும் கோப்புகளையும் காட்டும்.",
+    browseTemplates: "வார்ப்புருக்களைப் பாருங்கள்",
+    tryFreeTools: "இலவச கருவிகளை முயலுங்கள்",
+    websiteTemplates: "இணையதள வார்ப்புருக்கள்",
+    browserTools: "உலாவிக் கருவிகள்",
+    freeToUse: "இலவச பயன்பாடு",
+    completeSites: "தொழிலுக்கு எழுதப்பட்ட முழு தளங்கள்",
+    templatesNote: "ஒவ்வொரு வார்ப்புருவும் அதன் இடத்திற்கான டெமோ நகல், உரிமப் புகைப்படங்கள், சரிபார்க்கப்பட்ட தொடர்புப் படிவத்துடன் முடிந்த பல-பக்க இணையதளம். பதிவிறக்குவதற்கு முன் நேரடி முன்னோட்டத்தைத் திறக்கவும்.",
   },
   es: {
     products: "Productos",
@@ -638,7 +666,10 @@ function localePath(locale: StoreLocale, path: string) {
 }
 
 export function StoreI18nProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocaleState] = useState<StoreLocale>("en");
+  const pathname = usePathname() || "/";
+  const urlLoc = pathname.match(/^\/([a-z]{2})(\/|$)/i)?.[1]?.toLowerCase();
+  const initial: StoreLocale = hasLocale(urlLoc) ? urlLoc : "en";
+  const [locale, setLocaleState] = useState<StoreLocale>(initial);
 
   useEffect(() => {
     const path = window.location.pathname;

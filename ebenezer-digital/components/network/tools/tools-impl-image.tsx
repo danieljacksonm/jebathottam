@@ -2,445 +2,438 @@
 
 import { useState } from "react";
 import { trackNetworkEvent } from "@/lib/network/analytics";
+import { tx } from "@/lib/network/i18n";
+import qrcode from "./vendor/qrcode";
 import {
+  Check,
   CopyButton,
   ErrorMsg,
   Field,
   GhostBtn,
   ImagePicker,
+  Options,
   Panel,
   PrimaryBtn,
-  Result,
+  Stats,
   Toolbar,
   downloadDataUrl,
+  downloadText,
+  parseNum,
   useImageFile,
+  useNxT,
 } from "./tool-ui";
 
-/**
- * Compact QR Code generator (byte mode, ECC-M, versions 1–6).
- * Adapted from Kazuhiko Arase's MIT-licensed qrcode-generator (simplified).
- */
-function generateQrMatrix(text: string): boolean[][] {
-  const QR = (() => {
-    const PAD0 = 0xec;
-    const PAD1 = 0x11;
-    const EXP: number[] = [];
-    const LOG: number[] = [];
-    (() => {
-      for (let i = 0; i < 256; i++) {
-        EXP[i] = i < 8 ? 1 << i : EXP[i - 4] ^ EXP[i - 5] ^ EXP[i - 6] ^ EXP[i - 8];
-        LOG[EXP[i]] = i;
-      }
-      for (let i = 256; i < 512; i++) EXP[i] = EXP[i - 255];
-    })();
-    const gmul = (a: number, b: number) => (a === 0 || b === 0 ? 0 : EXP[LOG[a] + LOG[b]]);
+type QrLevel = "L" | "M" | "Q" | "H";
 
-    // [version][eccM] = [totalDataCodewords, ecPerBlock, blocks]
-    const RS: Record<number, [number, number, number]> = {
-      1: [16, 10, 1],
-      2: [28, 16, 1],
-      3: [44, 26, 1],
-      4: [64, 36, 2],
-      5: [86, 48, 2],
-      6: [108, 64, 4],
-    };
-
-    function rsPoly(n: number) {
-      let p = [1];
-      for (let i = 0; i < n; i++) {
-        const next = new Array(p.length + 1).fill(0);
-        for (let j = 0; j < p.length; j++) {
-          next[j] ^= p[j];
-          next[j + 1] ^= gmul(p[j], EXP[i]);
-        }
-        p = next;
-      }
-      return p;
-    }
-
-    function rsEncode(data: number[], ecLen: number) {
-      const gen = rsPoly(ecLen);
-      const msg = data.concat(new Array(ecLen).fill(0));
-      for (let i = 0; i < data.length; i++) {
-        const coef = msg[i];
-        if (!coef) continue;
-        for (let j = 0; j < gen.length; j++) msg[i + j] ^= gmul(gen[j], coef);
-      }
-      return msg.slice(data.length);
-    }
-
-    function chooseVersion(byteLen: number) {
-      for (let v = 1; v <= 6; v++) {
-        const [dataCW] = RS[v];
-        // mode(4) + len(8) + data + pad
-        const need = Math.ceil((4 + 8 + byteLen * 8) / 8);
-        if (need <= dataCW) return v;
-      }
-      throw new Error("That text is too long for this QR tool. Try a shorter URL or message (about 100 characters).");
-    }
-
-    function make(v: number, bytes: number[]) {
-      const size = v * 4 + 17;
-      const [dataCW, ecLen, blocks] = RS[v];
-      const bits: number[] = [];
-      const put = (val: number, len: number) => {
-        for (let i = len - 1; i >= 0; i--) bits.push((val >>> i) & 1);
-      };
-      put(0b0100, 4);
-      put(bytes.length, 8);
-      bytes.forEach((b) => put(b, 8));
-      const maxBits = dataCW * 8;
-      const term = Math.min(4, maxBits - bits.length);
-      for (let i = 0; i < term; i++) bits.push(0);
-      while (bits.length % 8) bits.push(0);
-      let p = 0;
-      while (bits.length < maxBits) {
-        put(p % 2 === 0 ? PAD0 : PAD1, 8);
-        p++;
-      }
-      const data: number[] = [];
-      for (let i = 0; i < bits.length; i += 8) {
-        let b = 0;
-        for (let j = 0; j < 8; j++) b = (b << 1) | bits[i + j];
-        data.push(b);
-      }
-
-      // split into blocks (equal size approx)
-      const blockDataLen = Math.floor(dataCW / blocks);
-      const shortBlocks = blocks - (dataCW % blocks);
-      const dcBlocks: number[][] = [];
-      let offset = 0;
-      for (let i = 0; i < blocks; i++) {
-        const len = blockDataLen + (i < shortBlocks ? 0 : 1);
-        // for M level versions 1-3 shortBlocks handling: dataCW % blocks often 0
-        const actual = i < dataCW % blocks ? blockDataLen + 1 : blockDataLen;
-        const slice = data.slice(offset, offset + (dataCW % blocks === 0 ? blockDataLen : actual));
-        // simplify: equal split when divisible
-        void len;
-        offset += slice.length;
-        dcBlocks.push(slice.length ? slice : data.slice(0, 0));
-      }
-      // rebuild cleaner equal split
-      dcBlocks.length = 0;
-      offset = 0;
-      const base = Math.floor(dataCW / blocks);
-      const extra = dataCW % blocks;
-      for (let i = 0; i < blocks; i++) {
-        const len = base + (i >= blocks - extra ? 1 : 0);
-        dcBlocks.push(data.slice(offset, offset + len));
-        offset += len;
-      }
-      const ecBlocks = dcBlocks.map((b) => rsEncode(b, ecLen));
-
-      // interleave
-      const maxDC = Math.max(...dcBlocks.map((b) => b.length));
-      const interleaved: number[] = [];
-      for (let i = 0; i < maxDC; i++) {
-        for (const b of dcBlocks) if (i < b.length) interleaved.push(b[i]);
-      }
-      for (let i = 0; i < ecLen; i++) {
-        for (const b of ecBlocks) interleaved.push(b[i]);
-      }
-
-      const mod: (0 | 1 | null)[][] = Array.from({ length: size }, () => Array(size).fill(null));
-      const isEmpty = (r: number, c: number) => mod[r]?.[c] === null;
-      const set = (r: number, c: number, v: 0 | 1) => {
-        if (r >= 0 && c >= 0 && r < size && c < size) mod[r][c] = v;
-      };
-
-      const finder = (r0: number, c0: number) => {
-        for (let r = -1; r <= 7; r++) {
-          for (let c = -1; c <= 7; c++) {
-            const rr = r0 + r;
-            const cc = c0 + c;
-            if (rr < 0 || cc < 0 || rr >= size || cc >= size) continue;
-            const inFinder = r >= 0 && r <= 6 && c >= 0 && c <= 6;
-            const on =
-              inFinder &&
-              (r === 0 || r === 6 || c === 0 || c === 6 || (r >= 2 && r <= 4 && c >= 2 && c <= 4));
-            set(rr, cc, on ? 1 : 0);
-          }
-        }
-      };
-      finder(0, 0);
-      finder(0, size - 7);
-      finder(size - 7, 0);
-
-      for (let i = 8; i < size - 8; i++) {
-        if (isEmpty(6, i)) set(6, i, i % 2 === 0 ? 1 : 0);
-        if (isEmpty(i, 6)) set(i, 6, i % 2 === 0 ? 1 : 0);
-      }
-      set(size - 8, 8, 1);
-
-      // alignment patterns (versions 2+)
-      if (v >= 2) {
-        const pos = v === 2 ? [6, 18] : v === 3 ? [6, 22] : v === 4 ? [6, 26] : v === 5 ? [6, 30] : [6, 34];
-        for (const r of pos) {
-          for (const c of pos) {
-            if ((r < 9 && c < 9) || (r < 9 && c > size - 10) || (r > size - 10 && c < 9)) continue;
-            for (let dr = -2; dr <= 2; dr++) {
-              for (let dc = -2; dc <= 2; dc++) {
-                const dist = Math.max(Math.abs(dr), Math.abs(dc));
-                set(r + dr, c + dc, dist === 0 || dist === 2 ? 1 : 0);
-              }
-            }
-          }
-        }
-      }
-
-      // reserve format
-      for (let i = 0; i < 9; i++) {
-        if (isEmpty(8, i)) set(8, i, 0);
-        if (isEmpty(i, 8)) set(i, 8, 0);
-      }
-      for (let i = 0; i < 8; i++) {
-        if (isEmpty(8, size - 1 - i)) set(8, size - 1 - i, 0);
-        if (isEmpty(size - 1 - i, 8)) set(size - 1 - i, 8, 0);
-      }
-
-      // data placement mask 0: (r+c)%2==0
-      const totalBits = interleaved.length * 8;
-      let bi = 0;
-      for (let right = size - 1; right > 0; right -= 2) {
-        if (right === 6) right = 5;
-        for (let vert = 0; vert < size; vert++) {
-          for (let j = 0; j < 2; j++) {
-            const c = right - j;
-            const upward = Math.floor(right / 2) % 2 === 0;
-            const r = upward ? size - 1 - vert : vert;
-            if (!isEmpty(r, c)) continue;
-            let bit = 0;
-            if (bi < totalBits) {
-              bit = (interleaved[bi >> 3] >>> (7 - (bi & 7))) & 1;
-              bi++;
-            }
-            const mask = (r + c) % 2 === 0;
-            set(r, c, (bit ^ (mask ? 1 : 0)) as 0 | 1);
-          }
-        }
-      }
-
-      // Format info: ECC M (01) + mask 0 (000) → BCH encoded
-      // Precomputed format bits for mask0 / M: 0x5412
-      const fmt = 0x5412;
-      const coordsA: [number, number][] = [
-        [8, 0],
-        [8, 1],
-        [8, 2],
-        [8, 3],
-        [8, 4],
-        [8, 5],
-        [8, 7],
-        [8, 8],
-        [7, 8],
-        [5, 8],
-        [4, 8],
-        [3, 8],
-        [2, 8],
-        [1, 8],
-        [0, 8],
-      ];
-      const coordsB: [number, number][] = [
-        [size - 1, 8],
-        [size - 2, 8],
-        [size - 3, 8],
-        [size - 4, 8],
-        [size - 5, 8],
-        [size - 6, 8],
-        [size - 7, 8],
-        [8, size - 8],
-        [8, size - 7],
-        [8, size - 6],
-        [8, size - 5],
-        [8, size - 4],
-        [8, size - 3],
-        [8, size - 2],
-        [8, size - 1],
-      ];
-      for (let i = 0; i < 15; i++) {
-        const bit = ((fmt >> (14 - i)) & 1) as 0 | 1;
-        set(coordsA[i][0], coordsA[i][1], bit);
-        set(coordsB[i][0], coordsB[i][1], bit);
-      }
-
-      return mod.map((row) => row.map((c) => c === 1));
-    }
-
-    return { chooseVersion, make };
-  })();
-
-  const bytes = Array.from(new TextEncoder().encode(text));
-  const v = QR.chooseVersion(bytes.length);
-  return QR.make(v, bytes);
+/** QR matrix via the vendored, spec-complete qrcode-generator (versions 1–40, UTF-8). */
+function generateQrMatrix(text: string, level: QrLevel): boolean[][] {
+  const qr = qrcode(0, level);
+  qr.addData(text, "Byte");
+  qr.make();
+  const n = qr.getModuleCount();
+  return Array.from({ length: n }, (_, r) => Array.from({ length: n }, (_, c) => qr.isDark(r, c)));
 }
 
-function matrixToDataUrl(matrix: boolean[][], scale = 6, margin = 2): string {
+function matrixToCanvas(matrix: boolean[][], size: number, fg: string, bg: string, margin = 4): HTMLCanvasElement {
   const n = matrix.length;
+  const scale = Math.max(1, Math.floor(size / (n + margin * 2)));
   const dim = (n + margin * 2) * scale;
-  const canvas = typeof document !== "undefined" ? document.createElement("canvas") : null;
-  if (canvas) {
-    canvas.width = dim;
-    canvas.height = dim;
-    const ctx = canvas.getContext("2d");
-    if (ctx) {
-      ctx.fillStyle = "#ffffff";
-      ctx.fillRect(0, 0, dim, dim);
-      ctx.fillStyle = "#0b1220";
-      for (let r = 0; r < n; r++) {
-        for (let c = 0; c < n; c++) {
-          if (matrix[r][c]) ctx.fillRect((c + margin) * scale, (r + margin) * scale, scale, scale);
-        }
-      }
-      return canvas.toDataURL("image/png");
-    }
-  }
-  let rects = "";
+  const canvas = document.createElement("canvas");
+  canvas.width = dim;
+  canvas.height = dim;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) throw new Error("Canvas unsupported");
+  ctx.fillStyle = bg;
+  ctx.fillRect(0, 0, dim, dim);
+  ctx.fillStyle = fg;
   for (let r = 0; r < n; r++) {
     for (let c = 0; c < n; c++) {
-      if (matrix[r][c]) {
-        rects += `<rect x="${(c + margin) * scale}" y="${(r + margin) * scale}" width="${scale}" height="${scale}" fill="#0b1220"/>`;
-      }
+      if (matrix[r][c]) ctx.fillRect((c + margin) * scale, (r + margin) * scale, scale, scale);
     }
   }
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${dim}" height="${dim}" viewBox="0 0 ${dim} ${dim}" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="#fff"/>${rects}</svg>`;
-  return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+  return canvas;
+}
+
+function matrixToSvg(matrix: boolean[][], fg: string, bg: string, margin = 4): string {
+  const n = matrix.length;
+  const dim = n + margin * 2;
+  let path = "";
+  for (let r = 0; r < n; r++) {
+    for (let c = 0; c < n; c++) if (matrix[r][c]) path += `M${c + margin} ${r + margin}h1v1h-1z`;
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${dim} ${dim}" width="1024" height="1024" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="${bg}"/><path fill="${fg}" d="${path}"/></svg>`;
+}
+
+/** WCAG relative luminance contrast — QR scanners need strong dark-on-light contrast. */
+function contrastRatio(a: string, b: string): number {
+  const lum = (hex: string) => {
+    const h = hex.replace("#", "");
+    const v = [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16) / 255);
+    const [r, g, bl] = v.map((c) => (c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4)));
+    return 0.2126 * r + 0.7152 * g + 0.0722 * bl;
+  };
+  const [l1, l2] = [lum(a), lum(b)].sort((x, y) => y - x);
+  return (l1 + 0.05) / (l2 + 0.05);
+}
+
+const QR_PRESETS = [
+  { value: "text", label: tx("Text or link") },
+  { value: "wifi", label: tx("Wi-Fi network") },
+  { value: "phone", label: tx("Phone number") },
+  { value: "email", label: tx("Email") },
+  { value: "upi", label: tx("UPI payment (India)") },
+] as const;
+
+function escWifi(s: string) {
+  return s.replace(/([\\;,:"])/g, "\\$1");
 }
 
 export function QrCodeGenerator({ slug }: { slug: string }) {
+  const t = useNxT();
+  const [kind, setKind] = useState<(typeof QR_PRESETS)[number]["value"]>("text");
   const [text, setText] = useState("https://ebenezerdigital.com");
+  const [ssid, setSsid] = useState("");
+  const [pass, setPass] = useState("");
+  const [sec, setSec] = useState("WPA");
+  const [phone, setPhone] = useState("");
+  const [email, setEmail] = useState("");
+  const [subject, setSubject] = useState("");
+  const [upiId, setUpiId] = useState("");
+  const [upiName, setUpiName] = useState("");
+  const [upiAmount, setUpiAmount] = useState("");
+  const [level, setLevel] = useState<QrLevel>("M");
+  const [size, setSize] = useState(512);
+  const [fg, setFg] = useState("#0b1220");
+  const [bg, setBg] = useState("#ffffff");
   const [dataUrl, setDataUrl] = useState("");
+  const [svg, setSvg] = useState("");
+  const [payload, setPayload] = useState("");
   const [error, setError] = useState("");
 
+  const fail = (msg: string): null => {
+    setError(msg);
+    return null;
+  };
+
+  const buildPayload = (): string | null => {
+    if (kind === "text") {
+      if (!text.trim()) return fail("Enter text or a URL.");
+      return text.trim();
+    }
+    if (kind === "wifi") {
+      if (!ssid.trim()) return fail("Enter the Wi-Fi network name (SSID).");
+      if (sec !== "nopass" && !pass) return fail("Enter the Wi-Fi password, or choose “No password”.");
+      return `WIFI:T:${sec === "nopass" ? "nopass" : sec};S:${escWifi(ssid.trim())};${sec === "nopass" ? "" : `P:${escWifi(pass)};`};`;
+    }
+    if (kind === "phone") {
+      const p = phone.replace(/[^\d+]/g, "");
+      if (p.replace(/\D/g, "").length < 6) return fail("Enter a valid phone number.");
+      return `tel:${p}`;
+    }
+    if (kind === "email") {
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) return fail("Enter a valid email address.");
+      return `mailto:${email.trim()}${subject.trim() ? `?subject=${encodeURIComponent(subject.trim())}` : ""}`;
+    }
+    if (!/^[\w.\-]{2,}@[a-zA-Z]{2,}$/.test(upiId.trim())) return fail("Enter a valid UPI ID (for example name@okbank).");
+    const amt = parseNum(upiAmount);
+    if (upiAmount.trim() && (amt == null || amt <= 0)) return fail("Amount must be a positive number.");
+    const params = new URLSearchParams({ pa: upiId.trim(), cu: "INR" });
+    if (upiName.trim()) params.set("pn", upiName.trim());
+    if (amt) params.set("am", amt.toFixed(2));
+    return `upi://pay?${params.toString()}`;
+  };
+
   const generate = () => {
-    if (!text.trim()) {
-      setError("Enter text or a URL.");
+    const value = buildPayload();
+    if (!value) {
       setDataUrl("");
+      setSvg("");
+      return;
+    }
+    if (contrastRatio(fg, bg) < 3) {
+      setError("Colours are too similar to scan reliably. Use a dark code on a light background.");
+      setDataUrl("");
+      setSvg("");
       return;
     }
     try {
-      const matrix = generateQrMatrix(text.trim());
-      setDataUrl(matrixToDataUrl(matrix));
+      const matrix = generateQrMatrix(value, level);
+      setDataUrl(matrixToCanvas(matrix, size, fg, bg).toDataURL("image/png"));
+      setSvg(matrixToSvg(matrix, fg, bg));
+      setPayload(value);
       setError("");
-      trackNetworkEvent("tool_complete", { tool: slug, action: "generate" });
-    } catch (e) {
+      trackNetworkEvent("tool_complete", { tool: slug, action: "generate", kind });
+    } catch {
       setDataUrl("");
-      setError(e instanceof Error ? e.message : "QR generation failed");
+      setSvg("");
+      setError("That content is too long for a QR code. Shorten it or use a lower error-correction level.");
     }
   };
 
   return (
     <Panel>
-      <Field label="Text / URL">
-        <textarea className="nx-textarea" style={{ minHeight: 100 }} value={text} onChange={(e) => setText(e.target.value)} />
+      <Field label="QR code type">
+        <select className="nx-select" value={kind} onChange={(e) => setKind(e.target.value as typeof kind)}>
+          <Options items={QR_PRESETS} />
+        </select>
       </Field>
+      {kind === "text" ? (
+        <Field label="Text / URL">
+          <textarea className="nx-textarea" style={{ minHeight: 100 }} value={text} onChange={(e) => setText(e.target.value)} />
+        </Field>
+      ) : null}
+      {kind === "wifi" ? (
+        <>
+          <Field label="Network name (SSID)">
+            <input className="nx-input" value={ssid} onChange={(e) => setSsid(e.target.value)} autoComplete="off" />
+          </Field>
+          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0.75rem" }}>
+            <Field label="Password">
+              <input className="nx-input" value={pass} onChange={(e) => setPass(e.target.value)} autoComplete="off" disabled={sec === "nopass"} />
+            </Field>
+            <Field label="Security">
+              <select className="nx-select" value={sec} onChange={(e) => setSec(e.target.value)}>
+                <Options items={[{ value: "WPA", label: "WPA/WPA2/WPA3" }, { value: "WEP", label: "WEP" }, { value: "nopass", label: tx("No password") }]} />
+              </select>
+            </Field>
+          </div>
+        </>
+      ) : null}
+      {kind === "phone" ? (
+        <Field label="Phone number (with country code)">
+          <input className="nx-input" inputMode="tel" placeholder="+91 98765 43210" value={phone} onChange={(e) => setPhone(e.target.value)} />
+        </Field>
+      ) : null}
+      {kind === "email" ? (
+        <>
+          <Field label="Email address">
+            <input className="nx-input" type="email" value={email} onChange={(e) => setEmail(e.target.value)} />
+          </Field>
+          <Field label="Subject (optional)">
+            <input className="nx-input" value={subject} onChange={(e) => setSubject(e.target.value)} />
+          </Field>
+        </>
+      ) : null}
+      {kind === "upi" ? (
+        <>
+          <Field label="UPI ID">
+            <input className="nx-input" placeholder="name@okbank" value={upiId} onChange={(e) => setUpiId(e.target.value)} />
+          </Field>
+          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0.75rem" }}>
+            <Field label="Payee name (optional)">
+              <input className="nx-input" value={upiName} onChange={(e) => setUpiName(e.target.value)} />
+            </Field>
+            <Field label="Amount ₹ (optional)">
+              <input className="nx-input" inputMode="decimal" value={upiAmount} onChange={(e) => setUpiAmount(e.target.value)} />
+            </Field>
+          </div>
+        </>
+      ) : null}
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(140px, 1fr))", gap: "0.75rem" }}>
+        <Field label="Error correction">
+          <select className="nx-select" value={level} onChange={(e) => setLevel(e.target.value as QrLevel)}>
+            <Options
+              items={[
+                { value: "L", label: tx("Low (7%) — most capacity") },
+                { value: "M", label: tx("Medium (15%) — recommended") },
+                { value: "Q", label: tx("High (25%)") },
+                { value: "H", label: tx("Highest (30%) — for print/logos") },
+              ]}
+            />
+          </select>
+        </Field>
+        <Field label="Size">
+          <select className="nx-select" value={size} onChange={(e) => setSize(Number(e.target.value))}>
+            {[256, 512, 1024].map((v) => (
+              <option key={v} value={v}>
+                {v} px
+              </option>
+            ))}
+          </select>
+        </Field>
+        <Field label="Code colour">
+          <input className="nx-input" type="color" value={fg} onChange={(e) => setFg(e.target.value)} style={{ height: 44, padding: 4 }} />
+        </Field>
+        <Field label="Background">
+          <input className="nx-input" type="color" value={bg} onChange={(e) => setBg(e.target.value)} style={{ height: 44, padding: 4 }} />
+        </Field>
+      </div>
       <Toolbar>
         <PrimaryBtn onClick={generate}>Generate</PrimaryBtn>
         <GhostBtn
           disabled={!dataUrl}
           onClick={() => {
             downloadDataUrl("qrcode.png", dataUrl);
-            trackNetworkEvent("download", { tool: slug });
+            trackNetworkEvent("download", { tool: slug, format: "png" });
           }}
         >
-          Download
+          Download PNG
         </GhostBtn>
-        <CopyButton text={text} slug={slug} label="Copy text" />
+        <GhostBtn
+          disabled={!svg}
+          onClick={() => {
+            downloadText("qrcode.svg", svg, "image/svg+xml");
+            trackNetworkEvent("download", { tool: slug, format: "svg" });
+          }}
+        >
+          Download SVG
+        </GhostBtn>
+        <CopyButton text={payload} slug={slug} label="Copy encoded text" />
       </Toolbar>
       <ErrorMsg>{error}</ErrorMsg>
       {dataUrl ? (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={dataUrl} alt="QR code" style={{ marginTop: 12, maxWidth: 280, borderRadius: 8, background: "#fff" }} />
+        <div style={{ marginTop: 12 }}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={dataUrl} alt={t("QR code")} style={{ width: 280, maxWidth: "100%", borderRadius: 8, background: bg }} />
+          <p className="nx-hint">{t("Test the code with your phone camera before printing it.")}</p>
+        </div>
       ) : null}
     </Panel>
   );
 }
 
-function loadToCanvas(
+type OutMime = "image/jpeg" | "image/png" | "image/webp";
+
+const EXT: Record<OutMime, string> = { "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp" };
+
+function kb(bytes: number): string {
+  return bytes >= 1024 * 1024 ? `${(bytes / 1024 / 1024).toFixed(2)} MB` : `${Math.max(1, Math.round(bytes / 1024))} KB`;
+}
+
+/** Draw → encode. JPEG has no alpha, so transparent pixels get a white backdrop instead of black. */
+function encodeImage(
   img: HTMLImageElement,
-  opts: { maxW?: number; maxH?: number; width?: number; height?: number; quality?: number; mime?: string }
-): string {
-  const canvas = document.createElement("canvas");
+  opts: { width?: number; height?: number; maxSide?: number; mime: OutMime; quality?: number }
+): Promise<Blob> {
   let w = img.naturalWidth || img.width;
   let h = img.naturalHeight || img.height;
   if (opts.width && opts.height) {
     w = opts.width;
     h = opts.height;
-  } else if (opts.maxW || opts.maxH) {
-    const mw = opts.maxW || w;
-    const mh = opts.maxH || h;
-    const scale = Math.min(1, mw / w, mh / h);
+  } else if (opts.maxSide && Math.max(w, h) > opts.maxSide) {
+    const scale = opts.maxSide / Math.max(w, h);
     w = Math.max(1, Math.round(w * scale));
     h = Math.max(1, Math.round(h * scale));
   }
+  const canvas = document.createElement("canvas");
   canvas.width = w;
   canvas.height = h;
   const ctx = canvas.getContext("2d");
-  if (!ctx) throw new Error("Canvas unsupported");
+  if (!ctx) return Promise.reject(new Error("canvas"));
+  if (opts.mime === "image/jpeg") {
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(0, 0, w, h);
+  }
+  ctx.imageSmoothingEnabled = true;
+  ctx.imageSmoothingQuality = "high";
   ctx.drawImage(img, 0, 0, w, h);
-  const mime = opts.mime || "image/jpeg";
-  return canvas.toDataURL(mime, opts.quality ?? 0.8);
+  return new Promise((resolve, reject) => {
+    canvas.toBlob(
+      (blob) => {
+        if (!blob) return reject(new Error("encode"));
+        // Browsers without WebP encoding silently fall back to PNG — report that honestly.
+        if (blob.type !== opts.mime) return reject(new Error("unsupported"));
+        resolve(blob);
+      },
+      opts.mime,
+      opts.quality
+    );
+  });
+}
+
+function useBlobUrl() {
+  const [url, setUrl] = useState("");
+  const set = (blob: Blob | null) => {
+    setUrl((old) => {
+      if (old) URL.revokeObjectURL(old);
+      return blob ? URL.createObjectURL(blob) : "";
+    });
+  };
+  return [url, set] as const;
+}
+
+function baseName(file: File | null): string {
+  return (file?.name || "image").replace(/\.[^.]+$/, "").replace(/[^\w\-]+/g, "-").slice(0, 60) || "image";
 }
 
 export function ImageCompressor({ slug }: { slug: string }) {
+  const t = useNxT();
   const { preview, error, img, file, onFile } = useImageFile(slug);
   const [quality, setQuality] = useState(0.75);
-  const [out, setOut] = useState("");
-  const [meta, setMeta] = useState<{
-    originalKb: number;
-    compressedKb: number;
-    savings: number;
-    width: number;
-    height: number;
-    format: string;
-  } | null>(null);
+  const [format, setFormat] = useState<"auto" | OutMime>("auto");
+  const [maxSide, setMaxSide] = useState("2560");
+  const [busy, setBusy] = useState(false);
+  const [outUrl, setOutUrl] = useBlobUrl();
+  const [out, setOut] = useState<{ size: number; mime: OutMime; w: number; h: number } | null>(null);
   const [runError, setRunError] = useState("");
 
-  const run = () => {
+  const run = async () => {
     if (!img || !file) return;
     trackNetworkEvent("tool_started", { tool: slug });
+    setBusy(true);
+    setRunError("");
+    const mime: OutMime =
+      format !== "auto" ? format : file.type === "image/png" ? "image/webp" : (file.type as OutMime) || "image/jpeg";
+    const side = parseNum(maxSide);
     try {
-      const mime = file.type === "image/png" && quality > 0.9 ? "image/png" : "image/jpeg";
-      const data = loadToCanvas(img, {
-        quality,
-        mime,
-        maxW: 2560,
-        maxH: 2560,
+      let blob: Blob;
+      try {
+        blob = await encodeImage(img, { mime, quality, maxSide: side && side > 0 ? side : undefined });
+      } catch (e) {
+        if (e instanceof Error && e.message === "unsupported" && mime === "image/webp") {
+          blob = await encodeImage(img, { mime: "image/jpeg", quality, maxSide: side && side > 0 ? side : undefined });
+        } else throw e;
+      }
+      const scale = side && Math.max(img.naturalWidth, img.naturalHeight) > side ? side / Math.max(img.naturalWidth, img.naturalHeight) : 1;
+      setOut({
+        size: blob.size,
+        mime: blob.type as OutMime,
+        w: Math.round(img.naturalWidth * scale),
+        h: Math.round(img.naturalHeight * scale),
       });
-      setOut(data);
-      const compressedBytes = Math.round((data.length * 3) / 4);
-      const originalKb = Math.round(file.size / 1024);
-      const compressedKb = Math.max(1, Math.round(compressedBytes / 1024));
-      const savings = Math.max(0, Math.round((1 - compressedBytes / file.size) * 100));
-      setMeta({
-        originalKb,
-        compressedKb,
-        savings,
-        width: img.naturalWidth,
-        height: img.naturalHeight,
-        format: file.type.replace("image/", "").toUpperCase(),
-      });
-      setRunError("");
+      setOutUrl(blob);
       trackNetworkEvent("tool_complete", { tool: slug, action: "compress" });
     } catch {
       setRunError("We couldn't process this image. Please make sure it is a valid JPG, PNG or WebP and try again.");
-      setOut("");
-      setMeta(null);
+      setOut(null);
+      setOutUrl(null);
+    } finally {
+      setBusy(false);
     }
   };
 
-  const recommended = file && file.size > 1_500_000 ? 0.65 : 0.75;
+  const saved = out && file ? Math.round((1 - out.size / file.size) * 100) : 0;
 
   return (
     <Panel>
       <ImagePicker onFile={onFile} error={error} preview={preview} />
       {img && file ? (
-        <Result>
-          Detected: {file.type.replace("image/", "").toUpperCase()} · {img.naturalWidth}×{img.naturalHeight}px ·{" "}
-          {Math.round(file.size / 1024)} KB
-          {file.size > 800_000 ? ` · Suggested quality ~${Math.round(recommended * 100)}%` : ""}
-        </Result>
+        <Stats
+          items={[
+            { label: "Format", value: file.type.replace("image/", "").toUpperCase() },
+            { label: "Dimensions", value: `${img.naturalWidth}×${img.naturalHeight}px` },
+            { label: "File size", value: kb(file.size) },
+          ]}
+        />
       ) : null}
-      <Field label={`Compression quality (${Math.round(quality * 100)}%)`}>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(170px, 1fr))", gap: "0.75rem", marginTop: "0.75rem" }}>
+        <Field label="Output format">
+          <select className="nx-select" value={format} onChange={(e) => setFormat(e.target.value as typeof format)}>
+            <Options
+              items={[
+                { value: "auto", label: tx("Automatic (best for this file)") },
+                { value: "image/jpeg", label: "JPEG" },
+                { value: "image/webp", label: "WebP" },
+                { value: "image/png", label: tx("PNG (lossless)") },
+              ]}
+            />
+          </select>
+        </Field>
+        <Field label="Longest side (px)" hint="Large photos are scaled down to this size. Leave empty to keep the original size.">
+          <input className="nx-input" inputMode="numeric" value={maxSide} onChange={(e) => setMaxSide(e.target.value)} />
+        </Field>
+      </div>
+      <Field label={t("Compression quality ({q}%)", { q: Math.round(quality * 100) })}>
         <input
           className="nx-input"
           type="range"
@@ -448,20 +441,19 @@ export function ImageCompressor({ slug }: { slug: string }) {
           max={0.95}
           step={0.05}
           value={quality}
+          disabled={format === "image/png"}
           onChange={(e) => setQuality(Number(e.target.value))}
-          aria-valuemin={10}
-          aria-valuemax={95}
-          aria-valuenow={Math.round(quality * 100)}
         />
       </Field>
       <Toolbar>
-        <PrimaryBtn onClick={run} disabled={!img}>
-          Compress
+        <PrimaryBtn onClick={run} disabled={!img || busy}>
+          {busy ? t("Compressing…") : t("Compress")}
         </PrimaryBtn>
         <GhostBtn
-          disabled={!out}
+          disabled={!outUrl || !out}
           onClick={() => {
-            downloadDataUrl("compressed.jpg", out);
+            if (!out) return;
+            downloadDataUrl(`${baseName(file)}-compressed.${EXT[out.mime]}`, outUrl);
             trackNetworkEvent("download", { tool: slug });
           }}
         >
@@ -469,76 +461,108 @@ export function ImageCompressor({ slug }: { slug: string }) {
         </GhostBtn>
       </Toolbar>
       <ErrorMsg>{runError}</ErrorMsg>
-      {meta ? (
-        <Result>
-          Original {meta.originalKb} KB → Compressed {meta.compressedKb} KB
-          {meta.savings > 0 ? ` · Saved ${meta.savings}%` : " · Similar size (try lower quality)"} · {meta.width}×
-          {meta.height}px
-        </Result>
-      ) : null}
-      {out ? (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={out} alt="Compressed preview" style={{ maxWidth: "100%", marginTop: 12, borderRadius: 12 }} />
+      {out && file ? (
+        <>
+          <Stats
+            items={[
+              { label: "Before", value: kb(file.size) },
+              { label: "After", value: `${kb(out.size)} · ${EXT[out.mime].toUpperCase()}` },
+              { label: "Saved", value: saved > 0 ? `${saved}%` : "0%" },
+              { label: "Dimensions", value: `${out.w}×${out.h}px` },
+            ]}
+          />
+          {saved <= 0 ? (
+            <p className="nx-hint">{t("This file is already well optimised — keep the original, or lower the quality and try again.")}</p>
+          ) : null}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={outUrl} alt={t("Compressed preview")} style={{ maxWidth: "100%", marginTop: 12, borderRadius: 12 }} />
+        </>
       ) : null}
     </Panel>
   );
 }
 
 export function ImageResizer({ slug }: { slug: string }) {
-  const { preview, error, img, onFile } = useImageFile(slug);
+  const t = useNxT();
+  const { preview, error, img, file, onFile } = useImageFile(slug);
   const [w, setW] = useState("800");
   const [h, setH] = useState("600");
   const [keep, setKeep] = useState(true);
-  const [out, setOut] = useState("");
+  const [outUrl, setOutUrl] = useBlobUrl();
+  const [out, setOut] = useState<{ size: number; mime: OutMime; w: number; h: number } | null>(null);
   const [err, setErr] = useState("");
 
-  const run = () => {
-    if (!img) return;
-    let width = Number(w);
-    let height = Number(h);
-    if (!Number.isFinite(width) || width < 1) {
-      setErr("Invalid width.");
+  const ratio = img ? img.naturalHeight / img.naturalWidth : 0;
+  const onWidth = (v: string) => {
+    setW(v);
+    const n = parseNum(v);
+    if (keep && img && n && n > 0) setH(String(Math.max(1, Math.round(n * ratio))));
+  };
+  const onHeight = (v: string) => {
+    setH(v);
+    const n = parseNum(v);
+    if (keep && img && n && n > 0) setW(String(Math.max(1, Math.round(n / ratio))));
+  };
+
+  const run = async () => {
+    if (!img || !file) return;
+    const width = parseNum(w);
+    const height = parseNum(h);
+    if (width == null || width < 1 || width > 10000 || !Number.isInteger(width)) {
+      setErr("Width must be a whole number between 1 and 10000.");
       return;
     }
-    if (keep) {
-      height = Math.max(1, Math.round((img.naturalHeight / img.naturalWidth) * width));
-      setH(String(height));
-    } else if (!Number.isFinite(height) || height < 1) {
-      setErr("Invalid height.");
+    if (height == null || height < 1 || height > 10000 || !Number.isInteger(height)) {
+      setErr("Height must be a whole number between 1 and 10000.");
       return;
     }
+    const mime = (["image/jpeg", "image/png", "image/webp"].includes(file.type) ? file.type : "image/png") as OutMime;
     try {
-      setOut(loadToCanvas(img, { width, height, mime: "image/png", quality: 0.92 }));
+      const blob = await encodeImage(img, { width, height, mime, quality: 0.92 });
+      setOut({ size: blob.size, mime, w: width, h: height });
+      setOutUrl(blob);
       setErr("");
       trackNetworkEvent("tool_complete", { tool: slug, action: "resize" });
-    } catch (e) {
-      setErr(e instanceof Error ? e.message : "Resize failed");
+    } catch {
+      setErr("Resize failed. Try a smaller size or another image.");
     }
   };
+
+  const upscale = img && (parseNum(w) || 0) > img.naturalWidth;
 
   return (
     <Panel>
       <ImagePicker onFile={onFile} error={error} preview={preview} />
-      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8 }}>
+      {img ? (
+        <p className="nx-hint">{t("Original size: {w}×{h}px", { w: img.naturalWidth, h: img.naturalHeight })}</p>
+      ) : null}
+      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, marginTop: 8 }}>
         <Field label="Width (px)">
-          <input className="nx-input" value={w} onChange={(e) => setW(e.target.value)} />
+          <input className="nx-input" inputMode="numeric" value={w} onChange={(e) => onWidth(e.target.value)} />
         </Field>
         <Field label="Height (px)">
-          <input className="nx-input" value={h} onChange={(e) => setH(e.target.value)} disabled={keep} />
+          <input className="nx-input" inputMode="numeric" value={h} onChange={(e) => onHeight(e.target.value)} />
         </Field>
       </div>
-      <label style={{ display: "flex", gap: 8, alignItems: "center", marginBottom: 12, fontSize: "0.9rem" }}>
-        <input type="checkbox" checked={keep} onChange={(e) => setKeep(e.target.checked)} />
-        Keep aspect ratio
-      </label>
+      <Check
+        checked={keep}
+        onChange={(v) => {
+          setKeep(v);
+          const n = parseNum(w);
+          if (v && img && n) setH(String(Math.max(1, Math.round(n * ratio))));
+        }}
+        label="Keep aspect ratio"
+      />
+      {upscale ? <p className="nx-hint">{t("Making an image larger than its original size can look blurry.")}</p> : null}
       <Toolbar>
         <PrimaryBtn onClick={run} disabled={!img}>
           Resize
         </PrimaryBtn>
         <GhostBtn
-          disabled={!out}
+          disabled={!outUrl || !out}
           onClick={() => {
-            downloadDataUrl("resized.png", out);
+            if (!out) return;
+            downloadDataUrl(`${baseName(file)}-${out.w}x${out.h}.${EXT[out.mime]}`, outUrl);
             trackNetworkEvent("download", { tool: slug });
           }}
         >
@@ -547,52 +571,90 @@ export function ImageResizer({ slug }: { slug: string }) {
       </Toolbar>
       <ErrorMsg>{err}</ErrorMsg>
       {out ? (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={out} alt="Resized" style={{ maxWidth: "100%", marginTop: 12, borderRadius: 12 }} />
+        <>
+          <Stats
+            items={[
+              { label: "New size", value: `${out.w}×${out.h}px` },
+              { label: "File size", value: kb(out.size) },
+              { label: "Format", value: EXT[out.mime].toUpperCase() },
+            ]}
+          />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={outUrl} alt={t("Resized image")} style={{ maxWidth: "100%", marginTop: 12, borderRadius: 12 }} />
+        </>
       ) : null}
     </Panel>
   );
 }
 
 export function ImageConverter({ slug }: { slug: string }) {
-  const { preview, error, img, onFile } = useImageFile(slug);
-  const [fmt, setFmt] = useState<"image/png" | "image/jpeg" | "image/webp">("image/png");
-  const [out, setOut] = useState("");
+  const t = useNxT();
+  const { preview, error, img, file, onFile } = useImageFile(slug);
+  const [fmt, setFmt] = useState<OutMime>("image/webp");
+  const [quality, setQuality] = useState(0.9);
+  const [outUrl, setOutUrl] = useBlobUrl();
+  const [out, setOut] = useState<{ size: number; mime: OutMime } | null>(null);
   const [err, setErr] = useState("");
 
-  const run = () => {
+  const run = async () => {
     if (!img) return;
     try {
-      const data = loadToCanvas(img, { mime: fmt, quality: 0.92 });
-      setOut(data);
+      const blob = await encodeImage(img, { mime: fmt, quality });
+      setOut({ size: blob.size, mime: fmt });
+      setOutUrl(blob);
       setErr("");
       trackNetworkEvent("tool_complete", { tool: slug, action: "convert", format: fmt });
     } catch (e) {
-      setErr(e instanceof Error ? e.message : "Conversion failed (format may be unsupported).");
-      setOut("");
+      setErr(
+        e instanceof Error && e.message === "unsupported"
+          ? "Your browser can't create this format. Try Chrome or Edge, or pick another format."
+          : "Conversion failed. Try another image."
+      );
+      setOut(null);
+      setOutUrl(null);
     }
   };
-
-  const ext = fmt === "image/png" ? "png" : fmt === "image/webp" ? "webp" : "jpg";
 
   return (
     <Panel>
       <ImagePicker onFile={onFile} error={error} preview={preview} />
-      <Field label="Output format">
-        <select className="nx-select" value={fmt} onChange={(e) => setFmt(e.target.value as typeof fmt)}>
-          <option value="image/png">PNG</option>
-          <option value="image/jpeg">JPEG</option>
-          <option value="image/webp">WebP</option>
-        </select>
-      </Field>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(170px, 1fr))", gap: "0.75rem", marginTop: "0.75rem" }}>
+        <Field label="Output format">
+          <select className="nx-select" value={fmt} onChange={(e) => setFmt(e.target.value as OutMime)}>
+            <Options
+              items={[
+                { value: "image/webp", label: tx("WebP (smallest for the web)") },
+                { value: "image/jpeg", label: tx("JPEG (photos, works everywhere)") },
+                { value: "image/png", label: tx("PNG (lossless, keeps transparency)") },
+              ]}
+            />
+          </select>
+        </Field>
+        <Field label={t("Quality ({q}%)", { q: Math.round(quality * 100) })}>
+          <input
+            className="nx-input"
+            type="range"
+            min={0.5}
+            max={1}
+            step={0.05}
+            value={quality}
+            disabled={fmt === "image/png"}
+            onChange={(e) => setQuality(Number(e.target.value))}
+          />
+        </Field>
+      </div>
+      {fmt === "image/jpeg" && file?.type === "image/png" ? (
+        <p className="nx-hint">{t("JPEG has no transparency — transparent areas become white.")}</p>
+      ) : null}
       <Toolbar>
         <PrimaryBtn onClick={run} disabled={!img}>
           Convert
         </PrimaryBtn>
         <GhostBtn
-          disabled={!out}
+          disabled={!outUrl || !out}
           onClick={() => {
-            downloadDataUrl(`converted.${ext}`, out);
+            if (!out) return;
+            downloadDataUrl(`${baseName(file)}.${EXT[out.mime]}`, outUrl);
             trackNetworkEvent("download", { tool: slug });
           }}
         >
@@ -600,9 +662,17 @@ export function ImageConverter({ slug }: { slug: string }) {
         </GhostBtn>
       </Toolbar>
       <ErrorMsg>{err}</ErrorMsg>
-      {out ? (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={out} alt="Converted" style={{ maxWidth: "100%", marginTop: 12, borderRadius: 12 }} />
+      {out && file ? (
+        <>
+          <Stats
+            items={[
+              { label: "Before", value: `${kb(file.size)} · ${file.type.replace("image/", "").toUpperCase()}` },
+              { label: "After", value: `${kb(out.size)} · ${EXT[out.mime].toUpperCase()}` },
+            ]}
+          />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={outUrl} alt={t("Converted image")} style={{ maxWidth: "100%", marginTop: 12, borderRadius: 12 }} />
+        </>
       ) : null}
     </Panel>
   );

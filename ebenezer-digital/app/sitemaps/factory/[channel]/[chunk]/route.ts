@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { serveCachedSitemap } from "@/lib/sitemap-disk-cache";
 import { buildUrlsetXml, EMPTY_URLSET_XML, xmlSitemapHeaders } from "@/lib/sitemap-xml";
 import { siteKindFromRequestHeaders } from "@/lib/site-url";
 import {
@@ -18,7 +19,7 @@ const RETRY = { ...xmlSitemapHeaders("no-store"), "Retry-After": "60" };
  * Factory sitemap chunks (opt-in via EBEN_FACTORY_SITEMAPS=1).
  * Wrong channel / OOR chunk → 404. Empty or failed build → 503 (not empty 200).
  */
-export async function GET(
+async function buildSitemap(
   request: NextRequest,
   { params }: { params: { channel: string; chunk: string } }
 ) {
@@ -54,4 +55,9 @@ export async function GET(
       headers: RETRY,
     });
   }
+}
+
+/** Disk-cached, stale-while-revalidate wrapper (see lib/sitemap-disk-cache.ts). */
+export async function GET(request: NextRequest, ctx: { params: { channel: string; chunk: string } }) {
+  return serveCachedSitemap(request, 6 * 60 * 60 * 1000, () => buildSitemap(request, ctx));
 }

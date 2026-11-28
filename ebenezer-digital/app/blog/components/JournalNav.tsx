@@ -10,6 +10,8 @@ import { SITE_NAV, journalCategoryHref } from "@/lib/site-nav";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { siteChrome } from "@/lib/i18n/site-chrome";
 import { useRequestLocale } from "@/lib/i18n/use-shell-messages";
+import { EcosystemNav } from "@/components/EcosystemNav";
+import { outboundAnchorProps } from "@/lib/outbound-link";
 
 export function JournalNav({
   categories,
@@ -57,21 +59,21 @@ export function JournalNav({
       <header
         className={cn(
           "journal-nav journal-nav-v2 fixed inset-x-0 top-0 z-[70] border-b transition-colors duration-300",
-          solid
-            ? "border-[var(--j-line)] bg-[rgba(6,10,14,0.94)] backdrop-blur-xl"
-            : "border-transparent bg-gradient-to-b from-[rgba(6,10,14,0.92)] to-transparent"
+          solid ? "is-solid" : ""
         )}
       >
+        <div className="eco-nav-bar"><EcosystemNav active="journal" variant="light" /></div>
         <div className="mx-auto flex h-[4.25rem] max-w-[1440px] items-center gap-4 px-4 sm:px-6 lg:px-10">
-          <Link href="/blog" className="flex shrink-0 items-center gap-3" data-cursor="HOME">
+          <Link href="/blog" className="flex shrink-0 items-center gap-2.5" data-cursor="HOME">
             <Image
-              src="/brand/journal-logo.svg"
-              alt="Ebenezer Journal"
-              width={180}
-              height={40}
-              className="h-9 w-auto"
+              src="/brand/eben-mark.svg"
+              alt="Ebenezer"
+              width={32}
+              height={32}
+              className="h-8 w-8 rounded-lg"
               priority
             />
+            <span className="text-sm font-semibold tracking-wide text-[var(--j-paper)]">Ebenezer Journal</span>
           </Link>
 
           <nav className="hidden min-w-0 flex-1 items-center gap-1 overflow-x-auto lg:flex" aria-label="Topics">
@@ -91,7 +93,7 @@ export function JournalNav({
             <Link
               href={SITE_NAV.news}
               className="hidden rounded-full border border-[var(--j-brand)]/40 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[var(--j-brand)] transition hover:bg-[var(--j-brand)] hover:text-[#04110c] md:inline-flex"
-            >
+             {...outboundAnchorProps(SITE_NAV.news, "journal")}>
               {t.news}
             </Link>
             <LanguageSwitcher compact variant="dark" />
@@ -133,7 +135,7 @@ export function JournalNav({
             <Link
               href={SITE_NAV.news}
               className="block border-b border-[var(--j-line)] py-4 font-serif text-2xl text-[var(--j-brand)]"
-            >
+             {...outboundAnchorProps(SITE_NAV.news, "journal")}>
               {t.news}
             </Link>
             {topics.map((cat) => (

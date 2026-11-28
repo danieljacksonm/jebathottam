@@ -94,7 +94,7 @@ export function QrMenuClient() {
             </div>
           ))}
         </div>
-        <Link href="/tools/qr-menu-generator" className="mt-8 inline-block text-sm text-amber-800 hover:underline">
+        <Link href="/tools/qr-menu-generator" className="mt-8 inline-block text-sm text-emerald-800 hover:underline">
           Create your own menu →
         </Link>
       </div>
@@ -141,11 +141,11 @@ ${cats
     <div className="mx-auto max-w-5xl px-4 py-10">
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <div>
-          <p className="text-sm font-semibold text-amber-700">Free tool · Ebenezer Store</p>
+          <p className="text-sm font-semibold text-emerald-700">Free tool · Ebenezer Store</p>
           <h1 className="text-3xl font-bold text-slate-900">QR Menu Generator</h1>
           <p className="mt-1 text-slate-600">Build a digital menu, print it, and show a QR guests can scan.</p>
         </div>
-        <Link href="/products/qr-menu-generator" className="text-sm font-medium text-amber-800 hover:underline">
+        <Link href="/products/qr-menu-generator" className="text-sm font-medium text-emerald-800 hover:underline">
           ← Product page
         </Link>
       </div>
@@ -235,7 +235,7 @@ ${cats
               </div>
               <button
                 type="button"
-                className="mt-3 text-sm font-medium text-amber-800"
+                className="mt-3 text-sm font-medium text-emerald-800"
                 onClick={() => {
                   const next = [...cats];
                   next[ci] = {
@@ -257,7 +257,7 @@ ${cats
             <button
               type="button"
               onClick={printMenu}
-              className="rounded-lg bg-amber-700 px-4 py-2 text-sm font-semibold text-white"
+              className="rounded-lg bg-emerald-700 px-4 py-2 text-sm font-semibold text-white"
             >
               Print / Save PDF
             </button>
@@ -276,7 +276,7 @@ ${cats
           <p className="mt-3 break-all text-xs text-slate-500">{shareUrl || "Generating…"}</p>
           <button
             type="button"
-            className="mt-3 text-sm font-medium text-amber-800"
+            className="mt-3 text-sm font-medium text-emerald-800"
             onClick={() => shareUrl && navigator.clipboard?.writeText(shareUrl)}
           >
             Copy menu link

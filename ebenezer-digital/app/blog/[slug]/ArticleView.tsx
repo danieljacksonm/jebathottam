@@ -1,8 +1,6 @@
 "use client";
 
 import { useEffect, useMemo, useState, type ReactNode } from "react";
-import { usePathname } from "next/navigation";
-import { localeFromPathname } from "@/lib/i18n/locale-utils";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, useScroll, useTransform } from "framer-motion";
@@ -10,6 +8,7 @@ import { ArrowUpRight, Share2 } from "lucide-react";
 import { JournalNav } from "../components/JournalNav";
 import { JournalProgress } from "../components/JournalProgress";
 import { JournalTableOfContents, extractHeadings } from "../components/JournalTableOfContents";
+import { CANONICAL_URLS } from "@/lib/ecosystem-urls";
 import { journalHeroFallback } from "@/lib/journal-images";
 import { formatDate, readingTime, type JournalPost } from "../lib";
 import { STORE_PRODUCTS } from "@/app/products/data";
@@ -21,13 +20,44 @@ import "../journal.css";
 
 type RelatedLite = Pick<JournalPost, "id" | "title" | "slug" | "excerpt" | "coverImage" | "category" | "author" | "publishedAt">;
 
+// Keep letters/marks of every script (Tamil, Hindi…) so localized headings get usable ids.
+const HEADING_STRIP_RE = new RegExp("[^\\p{L}\\p{M}\\p{N}\\s-]", "gu");
+
 function slugifyHeading(text: string): string {
   return text
     .toLowerCase()
-    .replace(/[^a-z0-9\s-]/g, "")
+    .replace(HEADING_STRIP_RE, "")
     .trim()
     .replace(/\s+/g, "-")
     .slice(0, 60);
+}
+
+/** Inline markdown: [label](https://…) links and **bold**. Everything else stays plain text. */
+function renderInline(text: string, keyBase: string): ReactNode[] {
+  const out: ReactNode[] = [];
+  const re = /\[([^\]\n]{1,200})\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)|\*\*([^*\n]{1,200})\*\*/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+  let n = 0;
+  while ((m = re.exec(text))) {
+    if (m.index > last) out.push(text.slice(last, m.index));
+    if (m[1] && m[2]) {
+      out.push(
+        <a key={`${keyBase}-a${n++}`} href={m[2]} className="text-[var(--j-brand)] underline underline-offset-4 hover:opacity-80">
+          {m[1]}
+        </a>
+      );
+    } else if (m[3]) {
+      out.push(
+        <strong key={`${keyBase}-b${n++}`} className="font-semibold text-[var(--j-paper)]">
+          {m[3]}
+        </strong>
+      );
+    }
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) out.push(text.slice(last));
+  return out;
 }
 
 function renderBlocks(content: string, images: string[], title: string) {
@@ -95,9 +125,19 @@ function renderBlocks(content: string, images: string[], title: string) {
       nodes.push(
         <ol key={`ol-${i}`} className="my-4 list-decimal space-y-2 pl-5 text-[var(--j-muted)]">
           {lines.map((line, li) => (
-            <li key={li}>{line.replace(/^\d+\.\s*/, "")}</li>
+            <li key={li}>{renderInline(line.replace(/^\d+\.\s*/, ""), `ol-${i}-${li}`)}</li>
           ))}
         </ol>
+      );
+    } else if (/^[-*]\s/.test(para) && para.split("\n").every((l) => /^[-*]\s/.test(l.trim()) || !l.trim())) {
+      // Markdown bullet list
+      const lines = para.split("\n").filter((l) => l.trim());
+      nodes.push(
+        <ul key={`ul-${i}`} className="my-4 list-disc space-y-2 pl-5 text-[var(--j-muted)]">
+          {lines.map((line, li) => (
+            <li key={li}>{renderInline(line.trim().replace(/^[-*]\s+/, ""), `ul-${i}-${li}`)}</li>
+          ))}
+        </ul>
       );
     } else if (para.startsWith("•") || para.startsWith("1.") && !para.includes("\n")) {
       nodes.push(
@@ -115,7 +155,7 @@ function renderBlocks(content: string, images: string[], title: string) {
           transition={{ duration: 0.45 }}
           className="whitespace-pre-line"
         >
-          {para}
+          {renderInline(para, `p-${i}`)}
         </motion.p>
       );
     }
@@ -148,22 +188,44 @@ function renderBlocks(content: string, images: string[], title: string) {
   return nodes;
 }
 
-export function ArticleView({ slug }: { slug: string }) {
-  const [post, setPost] = useState<JournalPost | null>(null);
-  const [related, setRelated] = useState<RelatedLite[]>([]);
+export function ArticleView({
+  slug,
+  initialPost,
+  initialRelated,
+}: {
+  slug: string;
+  /** Server-rendered post (already localized) — lets crawlers see the full article in HTML. */
+  initialPost?: JournalPost;
+  initialRelated?: RelatedLite[];
+}) {
+  const [post, setPost] = useState<JournalPost | null>(initialPost ?? null);
+  const [related, setRelated] = useState<RelatedLite[]>(initialRelated ?? []);
   const [categories, setCategories] = useState<string[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(!initialPost);
   const [stickyTitle, setStickyTitle] = useState(false);
   const { scrollYProgress } = useScroll();
   const heroScale = useTransform(scrollYProgress, [0, 0.2], [1, 1.08]);
 
-  const pathname = usePathname() || "/";
-  const locale = localeFromPathname(pathname);
-
   useEffect(() => {
     let alive = true;
+    if (initialPost) {
+      // Post came from the server; only the nav categories are fetched client-side.
+      fetch("/api/content")
+        .then((r) => r.json())
+        .then((content) => {
+          if (!alive) return;
+          const list = (Array.isArray(content?.blogPosts) ? content.blogPosts : []) as JournalPost[];
+          setCategories(
+            Array.from(new Set(list.map((x) => x.category).filter((c): c is string => Boolean(c))))
+          );
+        })
+        .catch(() => undefined);
+      return () => {
+        alive = false;
+      };
+    }
     Promise.all([
-      fetch(`/api/blog/${encodeURIComponent(slug)}?locale=${locale}`).then((r) => (r.ok ? r.json() : null)),
+      fetch(`/api/blog/${encodeURIComponent(slug)}`).then((r) => (r.ok ? r.json() : null)),
       fetch("/api/content").then((r) => r.json()).catch(() => ({ blogPosts: [] })),
     ])
       .then(([detail, content]) => {
@@ -198,7 +260,8 @@ export function ArticleView({ slug }: { slug: string }) {
     return () => {
       alive = false;
     };
-  }, [slug, locale]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [slug]);
 
   useEffect(() => {
     const onScroll = () => setStickyTitle(window.scrollY > 420);
@@ -271,7 +334,7 @@ export function ArticleView({ slug }: { slug: string }) {
       <JournalNav categories={categories} />
 
       <div
-        className={`fixed left-0 right-0 top-16 z-[65] border-b border-[var(--j-line)] bg-[rgba(7,11,16,0.85)] px-4 py-3 backdrop-blur-md transition sm:px-8 ${
+        className={`fixed left-0 right-0 top-[calc(4.25rem+2.6rem)] z-[65] border-b border-[var(--j-line)] bg-[rgba(7,11,16,0.85)] px-4 py-3 backdrop-blur-md transition sm:px-8 ${
           stickyTitle ? "translate-y-0 opacity-100" : "pointer-events-none -translate-y-2 opacity-0"
         }`}
       >
@@ -279,7 +342,7 @@ export function ArticleView({ slug }: { slug: string }) {
       </div>
 
       <article>
-        <header className="px-4 pb-10 pt-28 sm:px-8 lg:px-12">
+        <header className="px-4 pb-10 pt-[calc(7rem+2.6rem)] sm:px-8 lg:px-12">
           <nav aria-label="Breadcrumb" className="mb-6 text-[11px] uppercase tracking-[0.2em] text-[var(--j-muted)]">
             <Link href="/blog" className="hover:text-[var(--j-brand)]">
               Journal
@@ -309,13 +372,16 @@ export function ArticleView({ slug }: { slug: string }) {
         <motion.div style={{ scale: heroScale }} className="relative mx-4 aspect-[21/9] overflow-hidden bg-[#111] sm:mx-8 lg:mx-12">
           <Image
             src={journalHeroFallback(post.coverImage)}
-            alt={post.title}
+            alt={post.coverImage?.includes("/api/ai-images/") ? `${post.title} (AI illustration)` : post.title}
             fill
             priority
             className="object-cover object-center"
             sizes="100vw"
             quality={92}
           />
+          {post.coverImage?.includes("/api/ai-images/") ? (
+            <span className="absolute bottom-2 right-3 rounded bg-black/50 px-2 py-0.5 text-[10px] uppercase tracking-wide text-white/80">AI illustration</span>
+          ) : null}
         </motion.div>
 
         <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6">
@@ -382,20 +448,20 @@ export function ArticleView({ slug }: { slug: string }) {
                 {products.map((p) =>
                   p ? (
                     <li key={p.slug}>
-                      <Link href={`/products/${p.slug}`} className="group flex items-start justify-between gap-4" data-cursor="SHOP">
+                      <a href={CANONICAL_URLS.store} className="group flex items-start justify-between gap-4" data-cursor="SHOP">
                         <div>
                           <p className="font-serif text-xl text-[var(--j-paper)] group-hover:text-[var(--j-brand)]">{p.name}</p>
                           <p className="mt-1 text-sm text-[var(--j-muted)]">{p.tagline}</p>
                         </div>
                         <ArrowUpRight className="mt-1 h-4 w-4 shrink-0 text-[var(--j-brand)]" />
-                      </Link>
+                      </a>
                     </li>
                   ) : null
                 )}
               </ul>
-              <Link href="/products" className="mt-6 inline-block text-[11px] uppercase tracking-[0.22em] text-[var(--j-brand)]">
+              <a href={CANONICAL_URLS.store} className="mt-6 inline-block text-[11px] uppercase tracking-[0.22em] text-[var(--j-brand)]">
                 Browse all products →
-              </Link>
+              </a>
             </aside>
           )}
 
@@ -468,12 +534,12 @@ export function ArticleView({ slug }: { slug: string }) {
           <Link href="/blog" className="hover:text-[var(--j-brand)]">
             All stories
           </Link>
-          <Link href="/ai" className="hover:text-[var(--j-brand)]">
+          <a href={CANONICAL_URLS.ai} className="hover:text-[var(--j-brand)]">
             Eben AI
-          </Link>
-          <Link href="/products" className="hover:text-[var(--j-brand)]">
+          </a>
+          <a href={CANONICAL_URLS.store} className="hover:text-[var(--j-brand)]">
             Store
-          </Link>
+          </a>
           <a href="/api/blog/rss" className="hover:text-[var(--j-brand)]">
             RSS feed
           </a>

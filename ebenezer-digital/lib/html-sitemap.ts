@@ -56,7 +56,7 @@ export function staticHtmlSitemapSections(kind: SiteKind): HtmlSitemapSection[] 
   const ecosystem: HtmlSitemapLink[] = [
     { label: "Ebenezer Digital (studio)", href: CANONICAL_URLS.studio, external: true },
     { label: "Ebenezer Store", href: CANONICAL_URLS.store, external: true },
-    { label: "Ebenezer SaaS / Yegova", href: CANONICAL_URLS.saas, external: true },
+    { label: "Ebenezer SaaS", href: CANONICAL_URLS.saas, external: true },
     { label: "Ebenezer Network (free tools)", href: CANONICAL_URLS.network, external: true },
     { label: "Ebenezer AI", href: CANONICAL_URLS.ai, external: true },
     { label: "Ebenezer Journal", href: CANONICAL_URLS.journal, external: true },
@@ -160,7 +160,7 @@ export function staticHtmlSitemapSections(kind: SiteKind): HtmlSitemapSection[] 
     ],
     saas: [
       {
-        title: "Yegova billing",
+        title: "Eben billing",
         links: [
           { label: "Marketing home", href: "/" },
           { label: "Sign in", href: BILLING_LOGIN_PATH },

@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   SITE_EMAIL,
@@ -9,18 +9,22 @@ import {
   SITE_WHATSAPP_URL,
 } from "@/lib/site-contact";
 import { useStudioSiteCopy } from "@/lib/i18n/use-shell-messages";
+import { FormHoneypot, useFormStartedAt } from "@/components/FormHoneypot";
+import { FORM_STARTED_FIELD, HONEYPOT_FIELD } from "@/lib/form-guard-fields";
 
 function StudioChoices({
+  label,
   value,
   onChange,
   options,
 }: {
+  label: string;
   value: string;
   onChange: (next: string) => void;
   options: { value: string; label: string }[];
 }) {
   return (
-    <div className="studio-choices" role="listbox">
+    <div className="studio-choices" role="listbox" aria-label={label}>
       {options.map((opt) => (
         <button
           key={opt.value}
@@ -86,6 +90,8 @@ export default function Contact() {
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<"idle" | "success" | "error">("idle");
+  const honeypotRef = useRef<HTMLInputElement>(null);
+  const formStarted = useFormStartedAt();
 
   const handleSubmit = async () => {
     setIsSubmitting(true);
@@ -94,12 +100,17 @@ export default function Contact() {
       const response = await fetch("/api/inquiries", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({
+          ...formData,
+          [HONEYPOT_FIELD]: honeypotRef.current?.value || "",
+          [FORM_STARTED_FIELD]: formStarted.get(),
+        }),
       });
       if (!response.ok) throw new Error("Failed to submit");
       setSubmitStatus("success");
       setFormData({ name: "", email: "", service: "", budget: "", message: "" });
       setStep(0);
+      formStarted.reset();
     } catch {
       setSubmitStatus("error");
     } finally {
@@ -140,6 +151,7 @@ export default function Contact() {
         </div>
 
         <div className="relative z-10 border border-[var(--st-line)] bg-black/40 p-5 sm:p-8">
+          <FormHoneypot ref={honeypotRef} />
           {submitStatus === "success" ? (
             <div>
               <p className="studio-kicker">{c.receivedKicker}</p>
@@ -162,6 +174,7 @@ export default function Contact() {
                 >
                   {step === 0 && (
                     <StudioChoices
+                      label={steps[0].label}
                       value={formData.service}
                       onChange={(service) => setFormData({ ...formData, service })}
                       options={serviceOptions}
@@ -169,6 +182,7 @@ export default function Contact() {
                   )}
                   {step === 1 && (
                     <StudioChoices
+                      label={steps[1].label}
                       value={formData.budget}
                       onChange={(budget) => setFormData({ ...formData, budget })}
                       options={budgetOptions}

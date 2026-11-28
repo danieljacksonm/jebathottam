@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { X_HANDLE } from "@/lib/social-profiles";
 import { CANONICAL_URLS, resolveEcosystemUrl } from "./ecosystem-urls";
-import { getPublishedLocales } from "./i18n/published-locales";
+import { getPublishedLocales, isPublishedLocale } from "./i18n/published-locales";
 import { SEO_LOCALES, type SeoLocale } from "./i18n/seo-locales";
 
 export { SEO_LOCALES, type SeoLocale } from "./i18n/seo-locales";
@@ -62,7 +63,7 @@ export function articleLanguageAlternates(path: string, kind?: SiteKind): Record
 }
 
 export const OG_IMAGE = {
-  url: "/og-image.png",
+  url: "/og-image.jpg",
   width: 1200,
   height: 630,
   alt: "Ebenezer Digital Services",
@@ -83,7 +84,7 @@ const OG_JOURNAL = {
 };
 
 const OG_STORE = {
-  url: "/og-store.png",
+  url: "/og-store.jpg",
   width: 1200,
   height: 630,
   alt: "Ebenezer Store",
@@ -342,11 +343,11 @@ export function publishedLanguageAlternates(
 /** Icons shared across every host/page. */
 export const SITE_ICONS: NonNullable<Metadata["icons"]> = {
   icon: [
-    { url: "/icon", type: "image/png", sizes: "32x32" },
+    { url: "/brand/eben-icon-32.png", type: "image/png", sizes: "32x32" },
     { url: "/brand/eben-mark.svg", type: "image/svg+xml" },
   ],
-  apple: [{ url: "/apple-icon", sizes: "180x180", type: "image/png" }],
-  shortcut: ["/icon"],
+  apple: [{ url: "/brand/eben-apple-180.png", sizes: "180x180", type: "image/png" }],
+  shortcut: ["/favicon.ico"],
 };
 
 export function pageMetadata({
@@ -354,7 +355,7 @@ export function pageMetadata({
   description,
   path,
   index = true,
-  locale = "en",
+  locale,
 }: {
   title: string;
   description: string;
@@ -363,6 +364,14 @@ export function pageMetadata({
   /** Self-canonical locale — never point /ta/… at English. */
   locale?: SeoLocale;
 }): Metadata {
+  // Pages that do not pass `locale` render English metadata and canonicalise to the
+  // English URL even when served under /{locale}/…, so advertising a full hreflang
+  // cluster for them points Google at non-canonical URLs. Only locale-aware pages
+  // (those passing `locale`) get the published hreflang cluster.
+  const localeAware = locale !== undefined;
+  locale = locale ?? "en";
+  const unpublished = localeAware && !isPublishedLocale(locale);
+  const shouldIndex = index && !unpublished;
   const url = canonicalFor(path, locale);
   const image = ogImageForPath(path);
   const origin = originForPath(path);
@@ -375,7 +384,12 @@ export function pageMetadata({
     title,
     description,
     icons: SITE_ICONS,
-    alternates: { canonical: url, languages: publishedLanguageAlternates(path, origin, kind) },
+    alternates: {
+      canonical: url,
+      languages: localeAware
+        ? publishedLanguageAlternates(path, origin, kind)
+        : { en: canonicalFor(path, "en"), "x-default": canonicalFor(path, "en") },
+    },
     ...(google ? { verification: { google } } : {}),
     openGraph: {
       title,
@@ -387,14 +401,25 @@ export function pageMetadata({
     },
     twitter: {
       card: "summary_large_image",
+      site: X_HANDLE,
       title,
       description,
       images: [image.url],
     },
-    robots: index
-      ? { index: true, follow: true }
-      : { index: false, follow: false },
+    // Match middleware X-Robots-Tag for unpublished locales: noindex, follow.
+    robots: shouldIndex
+      ? { index: true, follow: true, googleBot: { index: true, follow: true } }
+      : { index: false, follow: true, googleBot: { index: false, follow: true } },
   };
+}
+
+/**
+ * Only the studio home localises its root metadata per locale (see app/layout.tsx).
+ * Other hosts render English root metadata with an English canonical, so their
+ * root hreflang must not advertise locale URLs.
+ */
+function rootLocaleAware(kind: SiteKind): boolean {
+  return kind === "studio";
 }
 
 /** Fallback root metadata per host — child layouts override title/description. */
@@ -456,9 +481,9 @@ export function rootMetadataForKind(kind: SiteKind): Metadata {
       image: OG_IMAGE,
     },
     saas: {
-      title: "Yegova | Cloud billing for shops",
+      title: "Eben | Cloud billing for shops",
       description: "Free cloud billing software — invoices, stock, customers.",
-      siteName: "Yegova",
+      siteName: "Eben",
       image: OG_STORE,
     },
     discover: {
@@ -484,7 +509,8 @@ export function rootMetadataForKind(kind: SiteKind): Metadata {
     manifest: "/manifest.webmanifest",
     alternates: {
       canonical: origin,
-      languages: publishedLanguageAlternates(
+      languages: rootLocaleAware(kind)
+        ? publishedLanguageAlternates(
         kind === "info"
           ? "/info"
           : kind === "journal"
@@ -508,7 +534,8 @@ export function rootMetadataForKind(kind: SiteKind): Metadata {
                             : "/",
         origin,
         kind
-      ),
+      )
+        : { en: origin, "x-default": origin },
     },
     ...(google ? { verification: { google } } : {}),
     openGraph: {
@@ -522,6 +549,7 @@ export function rootMetadataForKind(kind: SiteKind): Metadata {
     },
     twitter: {
       card: "summary_large_image",
+      site: X_HANDLE,
       title: d.title,
       description: d.description,
       images: [d.image.url],

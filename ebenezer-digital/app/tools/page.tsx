@@ -1,336 +1,194 @@
-"use client";
-
-import { useMemo, useState } from "react";
 import Link from "next/link";
-import {
-  ArrowRight,
-  CheckCircle,
-  ExternalLink,
-  Star,
-} from "lucide-react";
-import {
-  TOOLS,
-  TOOL_CATEGORY_GROUPS,
-  getHighlightedTools,
-  getAllCategories,
-  type Tool,
-  type ToolCategory,
-} from "./data";
+import { ArrowUpRight, Bot, Briefcase, Code, Megaphone, Palette, Search } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
+import { getHighlightedTools, TOOLS } from "./data";
 import { resolveToolImage } from "@/lib/affiliate/images";
 import { AffiliateMedia } from "@/components/AffiliateMedia";
 import { ToolsHeader } from "./ToolsHeader";
 import { SiteLegalLinks } from "@/components/SiteLegalLinks";
-import { AI_URL } from "@/lib/site-url";
+import { NETWORK_URL, TOOLS_URL } from "@/lib/site-url";
+import { resolveRequestLocale } from "@/lib/i18n/request-locale";
+import { toolsShellCopy, toolsShellFmt } from "@/lib/i18n/tools-shell";
+import { SoftwareDirectory, domainFromUrl } from "./SoftwareDirectory";
+import { SOFTWARE_GROUP_META, TOOL_CATEGORY_GROUPS, toolsInGroup } from "./software-groups";
+import { AMAZON_TAG, VISIT_REL } from "./affiliate-links";
+import "./_free/free-tools.css";
 
-const EXAMPLES = [
-  "Best AI video generator",
-  "CRM for a small business",
-  "Best coding AI",
-  "Email marketing tool",
-  "SEO tool for my website",
-  "Project management software",
+const GROUP_ICON: Record<string, LucideIcon> = { ai: Bot, business: Briefcase, development: Code, design: Palette, marketing: Megaphone };
+
+const COMPARISONS = [
+  { slug: "chatgpt-vs-claude", label: "ChatGPT vs Claude" },
+  { slug: "cursor-vs-github-copilot", label: "Cursor vs GitHub Copilot" },
+  { slug: "canva-vs-adobe-express", label: "Canva vs Adobe Express" },
+  { slug: "zoho-invoice-vs-quickbooks", label: "Zoho Invoice vs QuickBooks" },
+  { slug: "notion-vs-asana", label: "Notion vs Asana" },
 ];
 
-function Stars({ rating }: { rating: number }) {
+export default function SoftwarePicksHome() {
+  const locale = resolveRequestLocale();
+  const copy = toolsShellCopy(locale);
+  const catMeta: Record<string, { h1: string; blurb: string }> = {
+    ai: { h1: (copy as any).catAiH1 || "AI tools", blurb: (copy as any).catAiBlurb || "" },
+    business: { h1: (copy as any).catBizH1 || "Business software", blurb: (copy as any).catBizBlurb || "" },
+    development: { h1: (copy as any).catDevH1 || "Hosting and developer tools", blurb: (copy as any).catDevBlurb || "" },
+    design: { h1: (copy as any).catDesignH1 || "Design and website tools", blurb: (copy as any).catDesignBlurb || "" },
+    marketing: { h1: (copy as any).catMktH1 || "Marketing tools", blurb: (copy as any).catMktBlurb || "" },
+  };
+  const prefix = locale && locale !== "en" ? `/${locale}` : "";
+
+  const highlighted = getHighlightedTools().slice(0, 6);
+  const ld = [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      name: "Ebenezer Software Picks",
+      url: `${TOOLS_URL}/`,
+      publisher: { "@type": "Organization", name: "Ebenezer Digital", url: "https://ebenezerdigital.com" },
+      potentialAction: { "@type": "SearchAction", target: `${TOOLS_URL}/?q={search_term_string}`, "query-input": "required name=search_term_string" },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      name: "Software picks and reviews",
+      url: `${TOOLS_URL}/`,
+      hasPart: TOOL_CATEGORY_GROUPS.map((g) => ({ "@type": "CollectionPage", name: SOFTWARE_GROUP_META[g.id].h1, url: `${TOOLS_URL}/category/${g.id}` })),
+    },
+  ];
   return (
-    <div className="flex items-center gap-0.5" aria-label={`${rating} out of 5`}>
-      {[1, 2, 3, 4, 5].map((n) => (
-        <Star
-          key={n}
-          className={`h-3.5 w-3.5 ${n <= rating ? "fill-amber-400 text-amber-400" : "text-slate-200"}`}
-        />
-      ))}
-    </div>
-  );
-}
-
-function domainFromUrl(url: string): string | undefined {
-  try {
-    if (!url.startsWith("http")) return undefined;
-    return new URL(url).hostname.replace(/^www\./, "");
-  } catch {
-    return undefined;
-  }
-}
-
-function ToolCard({ tool, compact = false }: { tool: Tool; compact?: boolean }) {
-  const image = resolveToolImage({
-    name: tool.name,
-    logoImg: tool.logoImg,
-    logo: tool.logo,
-    domain: tool.domain || domainFromUrl(tool.url),
-  });
-  const features = tool.features?.length ? tool.features : tool.pros.slice(0, 3);
-
-  if (compact) {
-    return (
-      <article className="aff-card tools-list-row">
-        <AffiliateMedia image={image} size="thumb" />
-        <div className="min-w-0">
-          <div className="flex flex-wrap items-center gap-2">
-            <Link href={`/tools/${tool.id}`} className="font-semibold text-[var(--aff-ink)] hover:text-[var(--aff-brand)]">
-              {tool.name}
-            </Link>
-            {tool.badge ? <span className="aff-badge">{tool.badge}</span> : null}
-          </div>
-          <p className="mt-0.5 text-sm text-[var(--aff-muted)] line-clamp-1">{tool.tagline}</p>
-          <p className="mt-1 text-xs text-[var(--aff-muted)]">
-            {tool.category} · {tool.pricing.free ? "Free tier" : tool.pricing.paidLabel || tool.pricing.paid || "Paid"}
-          </p>
-        </div>
-        <div className="flex flex-wrap gap-2 sm:justify-end">
-          <Link href={`/tools/${tool.id}`} className="aff-btn aff-btn-ghost !py-2 !px-3 !text-xs">
-            Details
-          </Link>
-          <a
-            href={tool.url}
-            target={tool.url.startsWith("http") ? "_blank" : undefined}
-            rel={tool.url.startsWith("http") ? "sponsored noopener noreferrer" : undefined}
-            className="aff-btn aff-btn-primary !py-2 !px-3 !text-xs"
-          >
-            Visit <ExternalLink className="h-3 w-3" />
-          </a>
-        </div>
-      </article>
-    );
-  }
-
-  return (
-    <article className="aff-card flex flex-col">
-      <div className="p-5 flex items-start gap-3">
-        <AffiliateMedia image={image} size="thumb" />
-        <div className="min-w-0 flex-1">
-          <div className="flex flex-wrap items-center gap-2">
-            <Link href={`/tools/${tool.id}`} className="font-semibold text-[var(--aff-ink)] hover:text-[var(--aff-brand-dk)]">
-              {tool.name}
-            </Link>
-            {tool.badge ? <span className="aff-badge">{tool.badge}</span> : null}
-          </div>
-          <p className="mt-0.5 text-sm text-[var(--aff-muted)]">{tool.tagline}</p>
-          <div className="mt-2">
-            <Stars rating={tool.rating} />
-          </div>
-        </div>
-      </div>
-
-      <div className="px-5 pb-5 flex-1 flex flex-col">
-        <p className="text-xs text-[var(--aff-muted)]">
-          <span className="font-semibold text-[var(--aff-ink-2)]">Best for:</span> {tool.bestFor}
-        </p>
-        <p className="mt-2 text-xs text-[var(--aff-muted)]">
-          Pricing:{" "}
-          {tool.pricing.free
-            ? tool.pricing.freeLabel || "Free plan available"
-            : tool.pricing.paidLabel || tool.pricing.paid || "Paid"}
-        </p>
-        <ul className="mt-3 space-y-1.5 text-sm text-[var(--aff-ink-2)]">
-          {features.map((f) => (
-            <li key={f} className="flex gap-2">
-              <CheckCircle className="h-3.5 w-3.5 shrink-0 text-teal-600 mt-0.5" />
-              {f}
-            </li>
-          ))}
-        </ul>
-        <div className="mt-auto pt-4 flex flex-wrap gap-2">
-          <Link href={`/tools/compare?ids=${tool.id}`} className="aff-btn aff-btn-ghost !py-2 !px-3 !text-xs">
-            Compare
-          </Link>
-          <a
-            href={tool.url}
-            target={tool.url.startsWith("http") ? "_blank" : undefined}
-            rel={tool.url.startsWith("http") ? "sponsored noopener noreferrer" : undefined}
-            className="aff-btn aff-btn-primary !py-2 !px-3 !text-xs"
-          >
-            Visit tool <ExternalLink className="h-3 w-3" />
-          </a>
-        </div>
-        <p className="aff-disclosure mt-3">Affiliate link where applicable</p>
-      </div>
-    </article>
-  );
-}
-
-export default function ToolsPage() {
-  const [activeCategory, setActiveCategory] = useState<ToolCategory | "All">("All");
-  const [activeGroup, setActiveGroup] = useState<string>("All");
-  const [query, setQuery] = useState("");
-  const highlighted = getHighlightedTools();
-  const categories = getAllCategories();
-
-  const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    const groupCats =
-      activeGroup === "All"
-        ? null
-        : TOOL_CATEGORY_GROUPS.find((g) => g.id === activeGroup)?.categories || [];
-    return TOOLS.filter((t) => {
-      const groupOk = !groupCats || groupCats.includes(t.category);
-      const catOk = activeCategory === "All" || t.category === activeCategory;
-      if (!groupOk || !catOk) return false;
-      if (!q) return true;
-      return (
-        t.name.toLowerCase().includes(q) ||
-        t.tagline.toLowerCase().includes(q) ||
-        t.category.toLowerCase().includes(q) ||
-        t.bestFor.toLowerCase().includes(q) ||
-        t.pros.some((p) => p.toLowerCase().includes(q))
-      );
-    });
-  }, [activeCategory, activeGroup, query]);
-
-  return (
-    <>
+    <div className="ft th" data-theme="light" lang={locale}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <ToolsHeader />
 
-      <section className="aff-hero">
-        <div className="aff-page py-16 sm:py-20">
-          <p className="aff-badge mb-4">Software discovery · Compare with confidence</p>
-          <h1>
-            The right tool,
-            <span className="block text-[var(--aff-brand)]">without the noise.</span>
-          </h1>
-          <p className="mt-4 max-w-2xl text-lg text-[var(--aff-muted)]">
-            Curated AI, SaaS, and business software — honest comparisons, clear pricing notes, and editor picks.
+      <section className="th-hero">
+        <div className="ft-wrap">
+          <h1>{copy.heroH1}</h1>
+          <p className="th-lead">
+            {toolsShellFmt(copy.heroLead, { n: TOOLS.length })}
           </p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <Link href="/tools/blog" className="aff-btn aff-btn-primary">
-              100,000+ tool guides
-            </Link>
-            <Link href="/tools/guides" className="aff-btn aff-btn-ghost">
-              Comparison guides
-            </Link>
-          </div>
-          <form
-            className="aff-search mt-8"
-            onSubmit={(e) => {
-              e.preventDefault();
-            }}
-          >
-            <input
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="What are you looking for?"
-              aria-label="Search tools"
-            />
-            <button type="submit" className="aff-btn aff-btn-primary shrink-0">
-              Search
-            </button>
+          <form className="th-search" action="/" method="get" role="search">
+            <Search width={20} height={20} strokeWidth={1.75} aria-hidden="true" />
+            <input type="search" name="q" placeholder={copy.searchPh} aria-label={copy.searchAria} autoComplete="off" />
+            <button type="submit" className="ft-btn primary">{copy.searchBtn}</button>
           </form>
-          <div className="mt-4 flex flex-wrap gap-2">
-            {EXAMPLES.map((ex) => (
-              <button key={ex} type="button" className="aff-chip" onClick={() => setQuery(ex)}>
-                {ex}
-              </button>
-            ))}
-          </div>
+          <p className="th-quick">
+            <span>{copy.popular}</span>
+            <Link href="/chatgpt">ChatGPT</Link>
+            <Link href="/canva">Canva</Link>
+            <Link href="/zoho-invoice">Zoho Invoice</Link>
+            <Link href="/hostinger">Hostinger</Link>
+            <Link href="/wati">WATI</Link>
+          </p>
         </div>
       </section>
 
-      <section className="tools-featured-strip">
-        <div className="aff-page py-10">
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <h2 className="text-xl font-semibold tracking-tight">Editor picks</h2>
-              <p className="mt-1 text-sm text-[var(--aff-muted)]">Start here — vetted tools our team recommends first.</p>
-            </div>
-            <Link href="/tools/compare" className="aff-btn aff-btn-ghost !text-xs">
-              Open comparison <ArrowRight className="h-3.5 w-3.5" />
-            </Link>
+      <main className="ft-wrap th-main">
+        <section className="ft-sec" aria-labelledby="cats-h" id="categories">
+          <div className="ft-sechead"><h2 id="cats-h">{copy.browseCats}</h2><Link href="#all">{toolsShellFmt(copy.allProducts, { n: TOOLS.length })}</Link></div>
+          <div className="th-cats">
+            {TOOL_CATEGORY_GROUPS.map((g) => {
+              const I = GROUP_ICON[g.id] || Briefcase;
+              return (
+                <Link key={g.id} href={`/category/${g.id}`} className="th-cat">
+                  <span className="ic"><I width={20} height={20} strokeWidth={1.75} aria-hidden="true" /></span>
+                  <span className="tx">
+                    <b>{(catMeta[g.id]?.h1) || SOFTWARE_GROUP_META[g.id].h1}</b>
+                    <span>{(catMeta[g.id]?.blurb) || SOFTWARE_GROUP_META[g.id].blurb}</span>
+                  </span>
+                  <small>{toolsInGroup(g.id).length}</small>
+                </Link>
+              );
+            })}
           </div>
-          <div className="mt-6 grid gap-3 lg:grid-cols-3">
-            {highlighted.slice(0, 3).map((t) => (
-              <Link
-                key={t.id}
-                href={`/tools/${t.id}`}
-                className="aff-card p-5 hover:border-emerald-400/40"
-              >
-                <div className="flex items-start gap-3">
-                  <AffiliateMedia
-                    image={resolveToolImage({
-                      name: t.name,
-                      logoImg: t.logoImg,
-                      domain: t.domain || domainFromUrl(t.url),
-                    })}
-                    size="thumb"
-                  />
-                  <div className="min-w-0">
-                    <p className="font-semibold">{t.name}</p>
-                    <p className="mt-1 text-xs text-[var(--aff-muted)] line-clamp-2">{t.tagline}</p>
-                    {t.badge ? <span className="aff-badge mt-2">{t.badge}</span> : null}
-                  </div>
-                </div>
+        </section>
+
+        <section className="ft-sec th-software" aria-labelledby="pick-h">
+          <div className="ft-sechead">
+            <div>
+              <h2 id="pick-h">{copy.editorsPicks}</h2>
+              <p className="ft-muted">{copy.editorsNote} <Link href={`${prefix}/methodology`}>{copy.howWeReview}</Link></p>
+            </div>
+          </div>
+          <div className="th-picks">
+            {highlighted.map((t) => (
+              <Link key={t.id} href={`/${t.id}`} className="th-pick">
+                <AffiliateMedia image={resolveToolImage({ name: t.name, logoImg: t.logoImg, domain: t.domain || domainFromUrl(t.url) })} size="thumb" />
+                <span className="tx">
+                  <small>{t.badge || "Editor pick"}</small>
+                  <b>{t.name}</b>
+                  <span>{t.tagline}</span>
+                </span>
               </Link>
             ))}
           </div>
-        </div>
-      </section>
+        </section>
 
-      <div className="sticky top-14 z-30 border-b border-[var(--aff-line)] bg-[var(--aff-bg)]/95 backdrop-blur">
-        <div className="aff-page space-y-2 py-3">
-          <div className="flex gap-2 overflow-x-auto">
-            {(["All", ...TOOL_CATEGORY_GROUPS.map((g) => g.id)] as string[]).map((g) => (
-              <button
-                key={g}
-                type="button"
-                className={`aff-chip shrink-0 ${activeGroup === g ? "is-active" : ""}`}
-                onClick={() => {
-                  setActiveGroup(g);
-                  setActiveCategory("All");
-                }}
-              >
-                {g === "All" ? "All groups" : TOOL_CATEGORY_GROUPS.find((x) => x.id === g)?.label || g}
-              </button>
+        <section className="ft-sec" aria-labelledby="cmp-h">
+          <div className="ft-sechead"><h2 id="cmp-h">{copy.headToHead}</h2><Link href="/compare">{copy.compareAny}</Link></div>
+          <ul className="sw-cmp">
+            {COMPARISONS.map((c) => (
+              <li key={c.slug}><Link href={`/compare/${c.slug}`}>{c.label}</Link></li>
             ))}
-          </div>
-          <div className="flex gap-2 overflow-x-auto">
-            {(["All", ...categories] as (ToolCategory | "All")[]).map((cat) => (
-              <button
-                key={cat}
-                type="button"
-                className={`aff-chip shrink-0 ${activeCategory === cat ? "is-active" : ""}`}
-                onClick={() => setActiveCategory(cat)}
-              >
-                {cat}
-              </button>
-            ))}
-          </div>
-        </div>
-      </div>
+            <li><Link href="/guides">{copy.buyingGuides}</Link></li>
+          </ul>
+        </section>
 
-      <main className="aff-page py-10">
-        <p className="text-sm text-[var(--aff-muted)] mb-5">
-          {filtered.length} tool{filtered.length === 1 ? "" : "s"}
-        </p>
-        <div className="grid gap-3">
-          {filtered.map((tool) => (
-            <ToolCard key={tool.id} tool={tool} compact />
-          ))}
-        </div>
-        {filtered.length === 0 ? (
-          <p className="py-16 text-center text-[var(--aff-muted)]">No tools match. Try another keyword.</p>
-        ) : null}
-      </main>
+        <section className="ft-sec th-software" aria-labelledby="sw-h" id="all">
+          <div className="ft-sechead">
+            <div>
+              <h2 id="sw-h">{copy.allSoftwareH2}</h2>
+              <p className="ft-muted">Filter by group or search. &ldquo;Visit&rdquo; opens the official site; some are affiliate links.</p>
+            </div>
+          </div>
+          <SoftwareDirectory />
+        </section>
 
-      <section className="border-t border-[var(--aff-line)]">
-        <div className="aff-page py-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <section className="ft-sec th-partners" aria-labelledby="partner-tools-heading">
           <div>
-            <h2 className="text-lg font-bold">Need a recommendation?</h2>
-            <p className="text-sm text-[var(--aff-muted)] mt-1">
-              Ask Ebenezer AI — grounded answers, no invented tools or prices.
-            </p>
+            <h2 id="partner-tools-heading">{copy.partnerLinks}</h2>
+            <p className="ft-muted">{copy.partnerNote}</p>
+            <div className="th-partner-grid">
+              <article className="th-partner">
+                <p className="th-partner-k">WATI</p>
+                <p className="th-partner-n">WhatsApp Business API platform</p>
+                <a href="https://affiliates.wati.io/9fv871plw9du" target="_blank" rel={VISIT_REL} className="ft-btn sm">Try WATI</a>
+              </article>
+              <article className="th-partner">
+                <p className="th-partner-k">Amazon.in</p>
+                <p className="th-partner-n">Laptops, software and accessories</p>
+                <a href={`https://www.amazon.in/?tag=${AMAZON_TAG}`} target="_blank" rel={VISIT_REL} className="ft-btn sm">Shop on Amazon.in</a>
+              </article>
+              <article className="th-partner">
+                <p className="th-partner-k">Razorpay</p>
+                <p className="th-partner-n">Accept UPI, card and net-banking payments online</p>
+                <a href="https://rzp.io/rzp/xXtjt4M" target="_blank" rel={VISIT_REL} className="ft-btn sm">Sign up for Razorpay</a>
+              </article>
+              <article className="th-partner">
+                <p className="th-partner-k">RazorpayX</p>
+                <p className="th-partner-n">Business banking, payouts and payroll</p>
+                <a href="https://rzp.io/rzp/0LNulPQ" target="_blank" rel={VISIT_REL} className="ft-btn sm">Sign up for RazorpayX</a>
+              </article>
+            </div>
           </div>
-          <Link href={`${AI_URL}?mode=tools`} className="aff-btn aff-btn-primary">
-            Ask Ebenezer AI <ArrowRight className="h-4 w-4" />
-          </Link>
-        </div>
-        <div className="aff-page pb-10">
-          <p className="aff-disclosure">
-            We may earn a commission when you purchase through links on Ebenezer Tools. This does not affect our
-            comparisons. Ratings are editorial signals — not fake reviews.
+        </section>
+
+        <section className="ft-sec">
+          <div className="ft-band">
+            <div>
+              <h2>{copy.lookingFree}</h2>
+              <p className="ft-muted">{copy.lookingFreeNote}</p>
+            </div>
+            <a href={NETWORK_URL} className="ft-btn">{copy.openFree} <ArrowUpRight width={16} height={16} aria-hidden="true" /></a>
+          </div>
+        </section>
+
+        <footer className="th-disclosure">
+          <p>
+            Some links on Ebenezer Software Picks are affiliate links: if you buy, we may earn a commission at no extra cost
+            to you. It does not change our reviews. Ratings are editorial, not user reviews. <Link href="/affiliate-disclosure">Affiliate disclosure</Link>.
           </p>
-          <SiteLegalLinks className="mt-4 text-xs text-[var(--aff-muted)]" linkClassName="hover:text-[var(--aff-text)]" />
-        </div>
-      </section>
-    </>
+          <SiteLegalLinks className="th-legal" linkClassName="" />
+        </footer>
+      </main>
+    </div>
   );
 }

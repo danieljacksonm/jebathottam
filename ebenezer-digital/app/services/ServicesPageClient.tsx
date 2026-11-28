@@ -4,6 +4,9 @@ import Link from "next/link";
 import type { ServiceLanding } from "@/lib/services-catalog";
 import type { LocaleMessages } from "@/lib/i18n/load-messages";
 import { useLocalePath, useShellMessages } from "@/lib/i18n/use-shell-messages";
+import { FEATURED_SERVICES, REAL_WORK, SERVICE_SHORT } from "@/lib/services-pro";
+import { WorkGrid } from "@/components/studio-services/WorkGrid";
+import { CtaBand, StepsList } from "@/components/studio-services/CtaBand";
 
 type Props = {
   services: ServiceLanding[];
@@ -14,33 +17,106 @@ type Props = {
 export default function ServicesPageClient({ services, sections, studio }: Props) {
   const t = useShellMessages();
   const lp = useLocalePath();
+  const featured = FEATURED_SERVICES.map((s) => services.find((x) => x.slug === s)).filter(Boolean) as ServiceLanding[];
+  const more = services.filter((s) => !FEATURED_SERVICES.includes(s.slug));
+  const work = ["krishna", "canaan", "traders"].map((k) => REAL_WORK.find((w) => w.key === k)!);
 
   return (
     <main className="bg-[#070708] px-4 pb-24 pt-28 sm:px-8 lg:px-10">
-      <p className="studio-kicker">{sections.services}</p>
-      <h1 className="studio-display mt-4 text-6xl sm:text-8xl">{studio.whatWeDo}</h1>
-      <p className="mt-6 max-w-2xl text-[var(--st-muted)]">{studio.servicesIntro}</p>
+      <header className="grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:items-end">
+        <div>
+          <p className="studio-kicker">{sections.services}</p>
+          <h1 className="studio-display mt-4 text-6xl sm:text-8xl">{studio.whatWeDo}</h1>
+          <p className="mt-6 max-w-2xl text-lg text-[var(--st-muted)]">
+            From websites and billing software to ads and automation, we handle all your digital work. Websites, online stores, ads, custom software and AI tools for businesses in Madurai, across Tamil
+            Nadu and beyond — designed and built by one accountable team.
+          </p>
+        </div>
+        <div className="flex flex-wrap gap-3 lg:justify-end">
+          <Link href={lp("/quote")} className="studio-btn" data-cursor="START">
+            Get a free quote →
+          </Link>
+          <Link href={lp("/work")} className="studio-btn studio-btn-ghost">
+            See our work
+          </Link>
+        </div>
+      </header>
 
-      <ul className="mt-14 grid gap-6 md:grid-cols-2">
-        {services.map((service) => (
-          <li
-            key={service.slug}
-            className="border border-[var(--st-line)] p-6 transition hover:border-emerald-400/40"
-          >
-            <Link href={lp(`/services/${service.slug}`)} className="block" data-cursor="EXPLORE">
-              <h2 className="text-xl text-white">{service.title}</h2>
-              <p className="mt-3 text-sm leading-relaxed text-[var(--st-muted)]">{service.value}</p>
-              <span className="mt-4 inline-block text-xs uppercase tracking-[0.14em] text-emerald-400">
-                {t.readMore} →
-              </span>
+      <ul className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-[var(--st-line)] bg-[var(--st-line)] md:grid-cols-2 xl:grid-cols-3">
+        {featured.map((s, i) => (
+          <li key={s.slug} className="bg-[#070708]">
+            <Link
+              href={lp(`/services/${s.slug}`)}
+              className="group flex h-full flex-col p-7 transition hover:bg-white/[0.025] sm:p-8"
+              data-cursor="EXPLORE"
+            >
+              <div className="flex items-center justify-between">
+                <span className="text-[10px] uppercase tracking-[0.22em] text-emerald-400">{String(i + 1).padStart(2, "0")}</span>
+                <span className="text-white/30 transition group-hover:translate-x-1 group-hover:text-emerald-400">→</span>
+              </div>
+              <h2 className="studio-display mt-6 text-3xl">{SERVICE_SHORT[s.slug] || s.title}</h2>
+              <p className="mt-3 text-sm leading-relaxed text-[var(--st-muted)]">{s.value}</p>
+              <ul className="mt-6 space-y-2 border-t border-[var(--st-line)] pt-5 text-sm text-white/70">
+                {s.capabilities.slice(0, 3).map((c) => (
+                  <li key={c} className="flex gap-2">
+                    <span className="text-emerald-400">—</span>
+                    <span>{c}</span>
+                  </li>
+                ))}
+              </ul>
+              <span className="mt-auto pt-6 text-xs uppercase tracking-[0.14em] text-white/60 group-hover:text-white">{t.readMore}</span>
             </Link>
           </li>
         ))}
       </ul>
 
-      <Link href={lp("/contact")} className="mt-16 inline-flex studio-btn" data-cursor="START">
-        {studio.startProject}
-      </Link>
+      {more.length > 0 && (
+        <section className="mt-14">
+          <p className="studio-kicker">Also available</p>
+          <ul className="mt-5 flex flex-wrap gap-2">
+            {more.map((s) => (
+              <li key={s.slug}>
+                <Link
+                  href={lp(`/services/${s.slug}`)}
+                  className="inline-flex min-h-[44px] items-center rounded-full border border-[var(--st-line)] px-4 text-sm text-white/75 transition hover:border-emerald-400/50 hover:text-white"
+                >
+                  {s.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <section className="mt-24">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="studio-kicker">Selected work</p>
+            <h2 className="studio-display mt-4 text-4xl sm:text-6xl">Real projects, live today.</h2>
+          </div>
+          <Link href={lp("/work")} className="text-xs uppercase tracking-[0.14em] text-emerald-400">
+            All work →
+          </Link>
+        </div>
+        <div className="mt-10">
+          <WorkGrid items={work} />
+        </div>
+      </section>
+
+      <section className="mt-24">
+        <p className="studio-kicker">How we work</p>
+        <h2 className="studio-display mt-4 text-4xl sm:text-6xl">Clear steps. No surprises.</h2>
+        <div className="mt-10">
+          <StepsList />
+        </div>
+        <div className="mt-6 flex flex-wrap gap-6 text-xs uppercase tracking-[0.14em]">
+          <Link href={lp("/process")} className="text-white/70 hover:text-white">Our process →</Link>
+          <Link href={lp("/pricing")} className="text-white/70 hover:text-white">Packages & pricing →</Link>
+          <Link href={lp("/faq")} className="text-white/70 hover:text-white">FAQ →</Link>
+        </div>
+      </section>
+
+      <CtaBand />
     </main>
   );
 }

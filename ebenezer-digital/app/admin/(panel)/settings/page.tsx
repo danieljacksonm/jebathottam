@@ -13,6 +13,9 @@ import {
   RefreshCw,
   Shield,
   Key,
+  Youtube,
+  Link2,
+  Unplug,
 } from "lucide-react";
 
 const TwitterXIcon = () => (<svg viewBox="0 0 24 24" className="w-4 h-4" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.259 5.63zm-1.161 17.52h1.833L7.084 4.126H5.117z" /></svg>);
@@ -48,7 +51,7 @@ const initialSettings: Settings = {
   contactPhone: "+91 98944 96560",
   address: "Remote / Worldwide",
   socialLinks: {
-    twitter: "https://twitter.com/ebenezar",
+    twitter: "https://x.com/ebenezerdigi",
     linkedin: "https://linkedin.com/company/ebenezar",
     github: "https://github.com/ebenezar",
     instagram: "",
@@ -67,6 +70,57 @@ export default function SettingsPage() {
   const [isSaving, setIsSaving] = useState(false);
   const [saveStatus, setSaveStatus] = useState<"idle" | "success" | "error">("idle");
   const [activeTab, setActiveTab] = useState<"general" | "social" | "email">("general");
+  const [ytStatus, setYtStatus] = useState<{
+    connected: boolean;
+    channelId: string | null;
+    channelTitle: string | null;
+    connectedAt: string | null;
+    clientConfigured: boolean;
+  } | null>(null);
+  const [ytBusy, setYtBusy] = useState(false);
+  const [ytBanner, setYtBanner] = useState<{ kind: "ok" | "err"; text: string } | null>(null);
+
+  const loadYtStatus = () => {
+    fetch("/api/admin/youtube/status")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (data) setYtStatus(data);
+      })
+      .catch(() => {});
+  };
+
+  useEffect(() => {
+    loadYtStatus();
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const yt = params.get("yt");
+    if (yt === "connected") {
+      setYtBanner({ kind: "ok", text: "YouTube connected. Auto-post can use this channel." });
+      setActiveTab("social");
+      window.history.replaceState({}, "", "/admin/settings");
+    } else if (yt === "error") {
+      const msg = params.get("msg") || "YouTube connection failed.";
+      setYtBanner({ kind: "err", text: msg });
+      setActiveTab("social");
+      window.history.replaceState({}, "", "/admin/settings");
+    }
+  }, []);
+
+  const handleYtDisconnect = async () => {
+    if (!confirm("Disconnect YouTube? Auto-posting to YouTube will stop until you connect again.")) return;
+    setYtBusy(true);
+    try {
+      const res = await fetch("/api/admin/youtube/disconnect", { method: "POST" });
+      if (!res.ok) throw new Error("disconnect failed");
+      const data = await res.json();
+      setYtStatus(data);
+      setYtBanner({ kind: "ok", text: "YouTube disconnected." });
+    } catch {
+      setYtBanner({ kind: "err", text: "Could not disconnect YouTube." });
+    } finally {
+      setYtBusy(false);
+    }
+  };
 
   useEffect(() => {
     fetch("/api/admin/settings")
@@ -159,6 +213,86 @@ export default function SettingsPage() {
           )}
           {isSaving ? "Saving..." : saveStatus === "success" ? "Saved!" : "Save Changes"}
         </button>
+      </div>
+
+      {/* YouTube OAuth banner */}
+      {ytBanner && (
+        <div
+          className={`p-4 rounded-lg border flex items-center gap-2 ${
+            ytBanner.kind === "ok"
+              ? "bg-emerald-500/10 border-emerald-500/20 text-emerald-400"
+              : "bg-red-500/10 border-red-500/20 text-red-400"
+          }`}
+        >
+          {ytBanner.kind === "ok" ? <Check className="w-5 h-5" /> : <AlertCircle className="w-5 h-5" />}
+          {ytBanner.text}
+        </div>
+      )}
+
+      {/* Social connections */}
+      <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
+        <div className="flex items-center gap-3 mb-4">
+          <Link2 className="w-5 h-5 text-brand-400" />
+          <div>
+            <h2 className="text-lg font-semibold text-white">Social connections</h2>
+            <p className="text-slate-400 text-sm">Connect accounts so the site can post for you.</p>
+          </div>
+        </div>
+
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 bg-slate-950 border border-slate-800 rounded-lg">
+          <div className="flex items-start gap-3">
+            <div className="mt-0.5 p-2 rounded-lg bg-red-500/10 text-red-400">
+              <Youtube className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="text-white font-medium">YouTube</p>
+              {ytStatus === null ? (
+                <p className="text-slate-500 text-sm">Checking…</p>
+              ) : ytStatus.connected ? (
+                <p className="text-emerald-400 text-sm">
+                  Connected
+                  {ytStatus.channelTitle ? ` — ${ytStatus.channelTitle}` : ""}
+                </p>
+              ) : (
+                <p className="text-slate-400 text-sm">
+                  {ytStatus.clientConfigured
+                    ? "Not connected"
+                    : "Server is missing YouTube client id/secret"}
+                </p>
+              )}
+            </div>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {ytStatus?.connected ? (
+              <button
+                type="button"
+                disabled={ytBusy}
+                onClick={handleYtDisconnect}
+                className="flex items-center gap-2 px-4 py-2 bg-slate-800 text-white text-sm font-medium rounded-lg hover:bg-slate-700 transition-colors disabled:opacity-50"
+              >
+                <Unplug className="w-4 h-4" />
+                Disconnect
+              </button>
+            ) : null}
+            <a
+              href="/api/admin/youtube/connect"
+              className={`flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg transition-colors ${
+                ytStatus?.clientConfigured === false
+                  ? "bg-slate-800 text-slate-500 pointer-events-none"
+                  : "bg-brand-500 text-slate-950 hover:bg-brand-400"
+              }`}
+            >
+              <Youtube className="w-4 h-4" />
+              {ytStatus?.connected ? "Reconnect YouTube" : "Connect YouTube"}
+            </a>
+          </div>
+        </div>
+        <p className="text-slate-500 text-xs mt-3">
+          Before the first connect, add this exact redirect URI in Google Cloud Console → OAuth client → Authorized redirect URIs:
+          {" "}
+          <code className="text-slate-400">https://ebenezerdigital.com/api/admin/youtube/callback</code>
+          . If the consent screen is in Testing mode, add your Gmail as a test user.
+        </p>
       </div>
 
       {/* Status Message */}

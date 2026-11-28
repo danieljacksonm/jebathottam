@@ -33,7 +33,7 @@ export function CatalogAskAi() {
           top
             .map(
               (s: { product: { name: string; slug: string }; bestOffer?: { price: number }; reasons: string[] }, i: number) =>
-                `${i + 1}. ${s.product.name}${s.bestOffer ? ` — ₹${s.bestOffer.price}` : ""}\n${s.reasons.join("; ")}\nLink: /catalog/p/${s.product.slug}`
+                `${i + 1}. ${s.product.name}\n${s.reasons.join("; ")}\nLink: /p/${s.product.slug}`
             )
             .join("\n\n") +
             "\n\n(AI explanation unavailable right now — showing scored catalog results only.)"
@@ -58,7 +58,7 @@ export function CatalogAskAi() {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 rounded-full bg-[var(--c-brand)] px-4 py-3 text-sm font-semibold text-white shadow-lg hover:bg-[var(--c-brand-dk)]"
+        className="fixed bottom-24 right-4 lg:bottom-5 lg:right-5 z-50 inline-flex items-center gap-2 rounded-full bg-[var(--c-btn-bg)] px-4 py-3 text-sm font-semibold text-white shadow-lg hover:bg-[var(--c-btn-bg-dk)]"
       >
         <Sparkles className="h-4 w-4" />
         Ask Ebenezer AI
@@ -110,7 +110,7 @@ export function CatalogAskAi() {
                   {answer}
                 </div>
               ) : null}
-              <Link href="/catalog/recommend" className="text-xs font-semibold text-[var(--c-brand-dk)] hover:underline">
+              <Link href="/recommend" className="text-xs font-semibold text-[var(--c-brand-dk)] hover:underline">
                 Open full recommender →
               </Link>
             </div>

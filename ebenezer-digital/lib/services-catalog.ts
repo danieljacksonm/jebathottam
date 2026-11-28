@@ -188,6 +188,31 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
     tech: ["Next.js", "WordPress", "Laravel", "VPS/PM2"],
     faq: [{ q: "Do you support sites you did not build?", a: "Yes — after a technical onboarding review." }],
   },
+  {
+    slug: "facebook-instagram-ads",
+    title: "Facebook & Instagram Ads",
+    forWho: "Businesses that want more leads and sales from Meta ads, without guessing at targeting.",
+    value:
+      "Facebook & Instagram ad campaigns: set-up, targeting, creatives and monthly reporting to bring you leads and sales.",
+    capabilities: [
+      "Campaign set-up in Meta Ads Manager",
+      "Audience targeting",
+      "Ad creatives and copy",
+      "Monthly performance reporting",
+    ],
+    process: ["Goals & offer", "Set-up & creatives", "Launch & monitor", "Monthly report & adjust"],
+    tech: ["Meta Ads Manager", "Facebook", "Instagram"],
+    faq: [
+      {
+        q: "Is this a new service from you?",
+        a: "Yes — alongside websites and software, we now set up and manage Facebook and Instagram ad campaigns.",
+      },
+      {
+        q: "Do you guarantee leads or sales?",
+        a: "No. We set up and manage campaigns carefully and report honestly; results depend on your offer, budget and market.",
+      },
+    ],
+  },
 ];
 
 export function getServiceLanding(slug: string): ServiceLanding | undefined {

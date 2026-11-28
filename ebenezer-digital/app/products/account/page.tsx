@@ -1,12 +1,12 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { Download, FileText, Package } from "lucide-react";
 import { StoreNav } from "../components/StoreNav";
 import { StoreCursor } from "../components/StoreCursor";
 import { StoreCart } from "../components/StoreCart";
+import { StoreFooter } from "../components/StoreFooter";
 import { STORE_PRODUCTS, formatINR, type StoreProduct } from "../data";
 import { useStoreI18n } from "../i18n";
 import { localizeProduct } from "../product-i18n";
@@ -68,9 +68,7 @@ export default function StoreAccountPage() {
                 key={`${item.productId}-${item.purchasedAt}`}
                 className="flex flex-col gap-4 border border-[var(--s-line)] p-4 sm:flex-row sm:items-center"
               >
-                <div className="relative h-24 w-20 shrink-0 overflow-hidden">
-                  <Image src={live.image} alt={live.name} fill className="object-cover" sizes="80px" />
-                </div>
+                <img src="/brand/eben-mark.svg" alt="" width={40} height={40} className="rounded-lg" />
                 <div className="min-w-0 flex-1">
                   <p className="text-[10px] uppercase tracking-[0.25em] text-[var(--s-muted)]">{live.category}</p>
                   <h2 className="font-serif text-2xl">{live.name}</h2>
@@ -111,6 +109,7 @@ export default function StoreAccountPage() {
           linkClassName="hover:text-[var(--s-brand)]"
         />
       </main>
+      <StoreFooter />
     </div>
   );
 }

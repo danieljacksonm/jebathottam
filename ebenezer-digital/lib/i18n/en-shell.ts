@@ -16,6 +16,16 @@ export type ShellMessages = {
   subscribe: string;
   readMore: string;
   language: string;
+  productsGroup: string;
+  ecoAria: string;
+  oneNetwork: string;
+  freeToolsLabel: string;
+  softwarePicks: string;
+  aiBlog: string;
+  insights: string;
+  content: string;
+  workNav: string;
+  studio: string;
 };
 
 export const EN_SHELL: ShellMessages = {
@@ -24,8 +34,8 @@ export const EN_SHELL: ShellMessages = {
   journal: "Journal",
   news: "News",
   store: "Store",
-  tools: "Tools",
-  network: "Network",
+  tools: "Software picks",
+  network: "Free tools",
   saas: "SaaS",
   ai: "AI",
   hardware: "Hardware",
@@ -36,4 +46,14 @@ export const EN_SHELL: ShellMessages = {
   subscribe: "Subscribe",
   readMore: "Read more",
   language: "Language",
+  productsGroup: "Products",
+  ecoAria: "Ebenezer ecosystem",
+  oneNetwork: "one network",
+  freeToolsLabel: "Free tools",
+  softwarePicks: "Software picks & deals",
+  aiBlog: "AI blog",
+  insights: "Insights",
+  content: "Content",
+  workNav: "Work",
+  studio: "Studio",
 };

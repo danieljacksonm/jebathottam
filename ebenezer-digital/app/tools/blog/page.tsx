@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/site-url";
 
 export const metadata: Metadata = pageMetadata({
   title: "Tool guides library | Ebenezer Tools",
-  description: "100,000+ indexed guides explaining affiliate tools, SaaS, pricing, and alternatives for every audience.",
+  description: "Plain-language guides to AI tools, SaaS and business software: what they do, pricing notes and alternatives.",
   path: "/tools/blog",
 });
 

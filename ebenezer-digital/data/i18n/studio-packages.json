@@ -1,0 +1,178 @@
+{
+  "en": {
+    "popular": "Popular",
+    "learnMore": "Learn more",
+    "items": {
+      "Business Website": {
+        "name": "Business Website",
+        "for": "Shops, clinics, schools, churches and service businesses that need a professional place online.",
+        "includes": [
+          "Mobile-friendly site",
+          "Contact / WhatsApp enquiry",
+          "Basic SEO",
+          "Domain & hosting setup help"
+        ],
+        "priceSuffix": "",
+        "detailLabel": ""
+      },
+      "Online Store": {
+        "name": "Online Store",
+        "for": "Businesses that want to take product orders online or over WhatsApp.",
+        "includes": [
+          "Product catalogue",
+          "Cart/checkout or WhatsApp ordering",
+          "Payment gateway setup"
+        ]
+      },
+      "Billing Software (Ebenezer billing)": {
+        "name": "Billing Software (Ebenezer billing)",
+        "for": "Shops and wholesalers that need billing, invoices and stock in one place.",
+        "includes": [
+          "Billing and invoices",
+          "Stock tracking",
+          "Setup from ₹4,999 + monthly plan"
+        ],
+        "priceSuffix": " setup + monthly plan",
+        "detailLabel": "Open Ebenezer billing"
+      },
+      "Facebook & Instagram Ads": {
+        "name": "Facebook & Instagram Ads",
+        "for": "Businesses ready to run paid ads that bring enquiries and sales.",
+        "includes": [
+          "Campaign set-up and targeting",
+          "Creatives support",
+          "Monthly reporting",
+          "Ad budget paid separately"
+        ],
+        "priceSuffix": "/month",
+        "detailLabel": "Ads service details"
+      },
+      "Website Maintenance": {
+        "name": "Website Maintenance",
+        "for": "Sites that need steady updates, backups, security and small changes.",
+        "includes": [
+          "Updates and security checks",
+          "Backups",
+          "Small content or design changes"
+        ],
+        "priceSuffix": "/month"
+      }
+    }
+  },
+  "ta": {
+    "popular": "பிரபலம்",
+    "learnMore": "மேலும் அறிய",
+    "items": {
+      "Business Website": {
+        "name": "வணிக இணையதளம்",
+        "for": "கடைகள், கிளினிக்குகள், பள்ளிகள், ஆலயங்கள் மற்றும் சேவை வணிகங்களுக்கு தொழில்முறை ஆன்லைன் இடம் தேவைப்பட்டால்.",
+        "includes": [
+          "மொபைல் ஏற்ற தளம்",
+          "தொடர்பு / WhatsApp விசாரணை",
+          "அடிப்படை SEO",
+          "டொமைன் & ஹோஸ்டிங் அமைப்பு உதவி"
+        ]
+      },
+      "Online Store": {
+        "name": "ஆன்லைன் ஸ்டோர்",
+        "for": "ஆன்லைனில் அல்லது WhatsApp மூலம் ஆர்டர் வாங்க விரும்பும் வணிகங்கள்.",
+        "includes": [
+          "பொருள் பட்டியல்",
+          "கார்ட்/செக்அவுட் அல்லது WhatsApp ஆர்டர்",
+          "பேமென்ட் கேட்வே அமைப்பு"
+        ]
+      },
+      "Billing Software (Ebenezer billing)": {
+        "name": "பில்லிங் மென்பொருள் (Ebenezer billing)",
+        "for": "பில்லிங், இன்வாய்ஸ் மற்றும் ஸ்டாக் ஒரே இடத்தில் வேண்டும் என்ற கடைகள் மற்றும் மொத்த வியாபாரிகள்.",
+        "includes": [
+          "பில்லிங் மற்றும் இன்வாய்ஸ்",
+          "ஸ்டாக் கண்காணிப்பு",
+          "அமைப்பு ₹4,999 முதல் + மாதாந்திர திட்டம்"
+        ],
+        "priceSuffix": " அமைப்பு + மாதாந்திர திட்டம்",
+        "detailLabel": "Ebenezer billing திறக்க"
+      },
+      "Facebook & Instagram Ads": {
+        "name": "Facebook & Instagram விளம்பரங்கள்",
+        "for": "விசாரணைகளையும் விற்பனையையும் கொண்டுவரும் பணம் செலுத்தும் விளம்பரங்களை இயக்கத் தயாரான வணிகங்கள்.",
+        "includes": [
+          "கேம்பைன் அமைப்பு மற்றும் இலக்கு",
+          "கிரியேட்டிவ்ஸ் ஆதரவு",
+          "மாதாந்திர அறிக்கை",
+          "விளம்பர பட்ஜெட் தனியாக"
+        ],
+        "priceSuffix": "/மாதம்",
+        "detailLabel": "விளம்பர சேவை விவரங்கள்"
+      },
+      "Website Maintenance": {
+        "name": "இணையதள பராமரிப்பு",
+        "for": "தொடர் புதுப்பிப்புகள், காப்பு, பாதுகாப்பு மற்றும் சிறிய மாற்றங்கள் தேவைப்படும் தளங்கள்.",
+        "includes": [
+          "புதுப்பிப்புகள் மற்றும் பாதுகாப்பு சரிபார்ப்பு",
+          "காப்புப் பிரதிகள்",
+          "சிறிய உள்ளடக்கம் அல்லது வடிவமைப்பு மாற்றங்கள்"
+        ],
+        "priceSuffix": "/மாதம்"
+      }
+    }
+  },
+  "hi": {
+    "popular": "लोकप्रिय",
+    "learnMore": "और जानें",
+    "items": {
+      "Business Website": {
+        "name": "बिज़नेस वेबसाइट",
+        "for": "दुकानें, क्लिनिक, स्कूल, चर्च और सेवा व्यवसाय जिन्हें प्रोफेशनल ऑनलाइन जगह चाहिए।",
+        "includes": [
+          "मोबाइल-फ़्रेंडली साइट",
+          "संपर्क / WhatsApp पूछताछ",
+          "बेसिक SEO",
+          "डोमेन और होस्टिंग सेटअप मदद"
+        ]
+      },
+      "Online Store": {
+        "name": "ऑनलाइन स्टोर",
+        "for": "व्यवसाय जो ऑनलाइन या WhatsApp पर प्रोडक्ट ऑर्डर लेना चाहते हैं।",
+        "includes": [
+          "प्रोडक्ट कैटलॉग",
+          "कार्ट/चेकआउट या WhatsApp ऑर्डरिंग",
+          "पेमेंट गेटवे सेटअप"
+        ]
+      },
+      "Billing Software (Ebenezer billing)": {
+        "name": "बिलिंग सॉफ़्टवेयर (Ebenezer billing)",
+        "for": "दुकानें और थोक व्यापारी जिन्हें बिलिंग, इनवॉइस और स्टॉक एक जगह चाहिए।",
+        "includes": [
+          "बिलिंग और इनवॉइस",
+          "स्टॉक ट्रैकिंग",
+          "सेटअप ₹4,999 से + मासिक प्लान"
+        ],
+        "priceSuffix": " सेटअप + मासिक प्लान",
+        "detailLabel": "Ebenezer billing खोलें"
+      },
+      "Facebook & Instagram Ads": {
+        "name": "Facebook और Instagram विज्ञापन",
+        "for": "व्यवसाय जो पूछताछ और बिक्री लाने वाले पेड ऐड चलाने को तैयार हैं।",
+        "includes": [
+          "कैम्पेन सेट-अप और टारगेटिंग",
+          "क्रिएटिव्स सपोर्ट",
+          "मासिक रिपोर्टिंग",
+          "ऐड बजट अलग"
+        ],
+        "priceSuffix": "/महीना",
+        "detailLabel": "ऐड सेवा विवरण"
+      },
+      "Website Maintenance": {
+        "name": "वेबसाइट मेंटेनेंस",
+        "for": "साइटें जिन्हें नियमित अपडेट, बैकअप, सुरक्षा और छोटे बदलाव चाहिए।",
+        "includes": [
+          "अपडेट और सुरक्षा जाँच",
+          "बैकअप",
+          "छोटे कंटेंट या डिज़ाइन बदलाव"
+        ],
+        "priceSuffix": "/महीना"
+      }
+    }
+  }
+}

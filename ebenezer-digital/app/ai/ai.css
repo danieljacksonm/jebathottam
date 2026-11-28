@@ -1052,3 +1052,128 @@ html[data-ai-accent="pearl"] .ai-os {
   clip: rect(0, 0, 0, 0);
   border: 0;
 }
+
+/* ---- 2026-10 polish: fixed-height chat with docked composer, suggestion cards, user bubbles ---- */
+.ai-os.is-chat { overflow: clip; }
+.ai-os.is-chat .ai-thread { overflow: visible; padding-top: 28px; }
+.ai-os.is-chat .ai-chat > .ai-composer {
+  flex: none;
+  position: sticky;
+  bottom: max(12px, env(safe-area-inset-bottom));
+  z-index: 6;
+  margin-bottom: max(12px, env(safe-area-inset-bottom));
+  box-shadow: 0 -18px 30px -6px #0b0b0c;
+  background: color-mix(in srgb, #121212 92%, transparent);
+}
+.ai-land h1 {
+  font-size: clamp(2.1rem, 5vw, 3.4rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  max-width: 16ch;
+}
+.ai-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  width: min(720px, 100%);
+  margin-top: 6px;
+  text-align: left;
+}
+.ai-cards button {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--bg-2) 75%, transparent);
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+  min-height: 44px;
+}
+.ai-cards button:hover {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+  background: color-mix(in srgb, var(--accent) 6%, var(--bg-2));
+  transform: translateY(-1px);
+}
+.ai-cards strong { font-size: 14px; font-weight: 600; color: var(--fg); }
+.ai-cards span { font-size: 12.5px; line-height: 1.45; color: var(--muted); }
+.ai-disclaimer { font-size: 11.5px; color: var(--muted); opacity: 0.8; margin-top: 4px; }
+.ai-line.user { padding-left: 0; display: flex; flex-direction: column; align-items: flex-end; }
+.ai-line.user .ai-line-meta { display: none; }
+.ai-line.user .ai-line-body {
+  max-width: 85%;
+  padding: 10px 16px;
+  border-radius: 18px 18px 4px 18px;
+  background: color-mix(in srgb, var(--fg) 8%, var(--bg-2));
+  border: 1px solid var(--line);
+  white-space: pre-wrap;
+}
+.ai-msg-tools { display: flex; gap: 6px; margin-top: 10px; }
+.ai-msg-tools button {
+  font-size: 11.5px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  color: var(--muted);
+  border: 1px solid transparent;
+}
+.ai-msg-tools button:hover { color: var(--fg); border-color: var(--line); }
+.ai-prose table { display: block; overflow-x: auto; border-collapse: collapse; }
+.ai-prose th, .ai-prose td { border: 1px solid var(--line); padding: 6px 10px; text-align: left; }
+.ai-prose ul, .ai-prose ol { padding-left: 1.3em; }
+.ai-prose ul { list-style: disc; }
+.ai-prose ol { list-style: decimal; }
+.ai-prose li { margin: 0.25em 0; }
+.ai-prose strong { font-weight: 600; }
+.ai-prose h2 { font-size: 1.25rem; }
+.ai-prose h3 { font-size: 1.08rem; }
+@media (max-width: 760px) {
+  .ai-cards { grid-template-columns: 1fr 1fr; }
+  .ai-cards button:nth-child(n + 5) { display: none; }
+  .ai-line-body { font-size: 16px; }
+  .ai-thread { padding-left: 16px; padding-right: 16px; }
+}
+
+
+/* Blog strip under the chat — helps Google find /blog from the AI home. */
+.ai-blog-strip {
+  border-top: 1px solid rgba(15, 23, 42, 0.08);
+  background: #f8fafc;
+  color: #0f172a;
+  padding: 2.5rem 1.25rem 3rem;
+}
+.ai-blog-strip-inner { max-width: 720px; margin: 0 auto; }
+.ai-blog-kicker {
+  margin: 0 0 0.35rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+.ai-blog-strip h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+.ai-blog-dek { margin: 0 0 1rem; color: #475569; line-height: 1.5; }
+.ai-blog-topics {
+  display: flex; flex-wrap: wrap; gap: 0.5rem;
+  list-style: none; padding: 0; margin: 0 0 1.25rem;
+}
+.ai-blog-topics a {
+  display: inline-block; padding: 0.25rem 0.65rem;
+  border-radius: 999px; background: #e2e8f0; color: #0f172a;
+  text-decoration: none; font-size: 0.85rem;
+}
+.ai-blog-topics a:hover { background: #cbd5e1; }
+.ai-blog-list { list-style: none; padding: 0; margin: 0; }
+.ai-blog-list li + li { border-top: 1px solid #e2e8f0; }
+.ai-blog-list a {
+  display: grid; gap: 0.15rem;
+  padding: 0.85rem 0; text-decoration: none; color: inherit;
+}
+.ai-blog-cat { font-size: 0.75rem; color: #64748b; }
+.ai-blog-title { font-weight: 600; color: #0f172a; }
+.ai-blog-meta { font-size: 0.8rem; color: #64748b; }
+.ai-blog-more { margin: 1.25rem 0 0; }
+.ai-blog-more a { color: #4f46e5; font-weight: 600; text-decoration: none; }
+.ai-blog-more a:hover { text-decoration: underline; }

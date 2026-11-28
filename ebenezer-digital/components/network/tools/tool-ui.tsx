@@ -9,6 +9,25 @@ import {
   type ReactNode,
 } from "react";
 import { trackNetworkEvent } from "@/lib/network/analytics";
+import { useNxT } from "@/components/network/NxI18n";
+
+/** Translate a child when it is a plain string (labels/buttons/errors are keyed by English). */
+function useTr() {
+  const t = useNxT();
+  return (node: ReactNode): ReactNode => (typeof node === "string" ? t(node) : node);
+}
+
+/**
+ * Parse a number typed by a person: trims, accepts Indian/Western thousands separators
+ * ("1,00,000" / "1,000.5"), and treats an empty box as "no value" (never as 0).
+ */
+export function parseNum(v: string | number | null | undefined): number | null {
+  if (v == null) return null;
+  const raw = String(v).trim().replace(/[,\s_]/g, "").replace(/^₹/, "");
+  if (!raw) return null;
+  const n = Number(raw);
+  return Number.isFinite(n) ? n : null;
+}
 
 export function nx(...parts: Array<string | false | null | undefined>) {
   return parts.filter(Boolean).join(" ");
@@ -22,7 +41,7 @@ export function safeStr(v: unknown): string {
 
 export function fmtNum(n: number, digits = 2): string {
   if (!Number.isFinite(n)) return "—";
-  return n.toLocaleString(undefined, {
+  return n.toLocaleString("en-IN", {
     maximumFractionDigits: digits,
     minimumFractionDigits: 0,
   });
@@ -56,24 +75,32 @@ export function Panel({
 }
 
 export function Label({ children, htmlFor }: { children: ReactNode; htmlFor?: string }) {
+  const tr = useTr();
   return (
     <label className="nx-label" htmlFor={htmlFor}>
-      {children}
+      {tr(children)}
     </label>
   );
 }
 
+/** Label + control. The label is wired to the first form control so screen readers announce it. */
 export function Field({
   label,
   children,
+  hint,
 }: {
   label: string;
   children: ReactNode;
+  hint?: ReactNode;
 }) {
+  const tr = useTr();
   return (
     <div style={{ marginBottom: "0.75rem" }}>
-      <Label>{label}</Label>
-      {children}
+      <label className="nx-label nx-field-label">
+        <span>{tr(label)}</span>
+        {children}
+      </label>
+      {hint ? <p className="nx-hint">{tr(hint)}</p> : null}
     </div>
   );
 }
@@ -89,8 +116,13 @@ export function Result({ children }: { children: ReactNode }) {
 }
 
 export function ErrorMsg({ children }: { children?: ReactNode }) {
+  const tr = useTr();
   if (!children) return null;
-  return <p className="nx-error">{children}</p>;
+  return (
+    <p className="nx-error" role="alert">
+      {tr(children)}
+    </p>
+  );
 }
 
 export function CopyButton({
@@ -102,6 +134,7 @@ export function CopyButton({
   slug: string;
   label?: string;
 }) {
+  const t = useNxT();
   const [copied, setCopied] = useState(false);
   const [failed, setFailed] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -131,7 +164,7 @@ export function CopyButton({
 
   return (
     <button type="button" className="nx-btn nx-btn-ghost" onClick={onCopy} disabled={!text}>
-      {failed ? "Copy failed" : copied ? "Copied!" : label}
+      {failed ? t("Copy failed") : copied ? t("Copied!") : t(label)}
     </button>
   );
 }
@@ -147,9 +180,10 @@ export function PrimaryBtn({
   disabled?: boolean;
   type?: "button" | "submit";
 }) {
+  const tr = useTr();
   return (
     <button type={type} className="nx-btn nx-btn-primary" onClick={onClick} disabled={disabled}>
-      {children}
+      {tr(children)}
     </button>
   );
 }
@@ -163,9 +197,10 @@ export function GhostBtn({
   onClick?: () => void;
   disabled?: boolean;
 }) {
+  const tr = useTr();
   return (
     <button type="button" className="nx-btn nx-btn-ghost" onClick={onClick} disabled={disabled}>
-      {children}
+      {tr(children)}
     </button>
   );
 }
@@ -178,12 +213,15 @@ export function useImageFile(slug: string) {
   const [error, setError] = useState("");
   const [img, setImg] = useState<HTMLImageElement | null>(null);
 
-  const clear = useCallback(() => {
+  const reset = useCallback(() => {
     setFile(null);
     setPreview("");
-    setError("");
     setImg(null);
   }, []);
+  const clear = useCallback(() => {
+    reset();
+    setError("");
+  }, [reset]);
 
   const onFile = useCallback(
     (e: ChangeEvent<HTMLInputElement>) => {
@@ -192,13 +230,13 @@ export function useImageFile(slug: string) {
       if (!f) return;
       const okMime = ["image/jpeg", "image/png", "image/webp"].includes(f.type);
       if (!okMime) {
+        reset();
         setError("Please upload a JPG, PNG or WebP image.");
-        clear();
         return;
       }
       if (f.size > MAX_IMAGE_BYTES) {
+        reset();
         setError("This file is larger than the allowed size (8 MB).");
-        clear();
         return;
       }
       setError("");
@@ -208,13 +246,13 @@ export function useImageFile(slug: string) {
       const image = new Image();
       image.onload = () => setImg(image);
       image.onerror = () => {
-        setError("Could not load image.");
-        clear();
+        reset();
+        setError("Could not read this image. It may be damaged — try another file.");
       };
       image.src = url;
       trackNetworkEvent("tool_use", { tool: slug, action: "file_select" });
     },
-    [clear, slug]
+    [reset, slug]
   );
 
   useEffect(() => {
@@ -235,16 +273,19 @@ export function ImagePicker({
   error?: string;
   preview?: string;
 }) {
+  const t = useNxT();
   return (
     <div>
-      <Label>Upload image (JPG, PNG or WebP · max 8 MB)</Label>
-      <input className="nx-input" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" onChange={onFile} />
+      <label className="nx-label nx-field-label">
+        <span>{t("Upload image (JPG, PNG or WebP · max 8 MB)")}</span>
+        <input className="nx-input" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" onChange={onFile} />
+      </label>
       <ErrorMsg>{error}</ErrorMsg>
       {preview ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img
           src={preview}
-          alt="Selected"
+          alt={t("Selected image")}
           style={{ maxWidth: "100%", maxHeight: 220, marginTop: "0.75rem", borderRadius: 12 }}
         />
       ) : null}
@@ -268,3 +309,57 @@ export function TwoCol({ left, right }: { left: ReactNode; right: ReactNode }) {
     </div>
   );
 }
+
+/** Labelled result tiles (labels are English keys, translated here). */
+export function Stats({ items }: { items: { label: string; value: ReactNode }[] }) {
+  const t = useNxT();
+  return (
+    <div className="nx-result-grid" aria-live="polite">
+      {items.map((it) => (
+        <div key={it.label} className="nx-stat">
+          <span>{t(it.label)}</span>
+          <strong>{it.value}</strong>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+/** Checkbox with a translated label. */
+export function Check({
+  checked,
+  onChange,
+  label,
+}: {
+  checked: boolean;
+  onChange: (v: boolean) => void;
+  label: string;
+}) {
+  const t = useNxT();
+  return (
+    <label className="nx-check">
+      <input type="checkbox" checked={checked} onChange={(e) => onChange(e.target.checked)} />
+      {t(label)}
+    </label>
+  );
+}
+
+/** <option> list whose visible text is translated; values stay stable. */
+export function Options({ items }: { items: readonly (string | { value: string; label: string })[] }) {
+  const t = useNxT();
+  return (
+    <>
+      {items.map((it) => {
+        const value = typeof it === "string" ? it : it.value;
+        const label = typeof it === "string" ? it : it.label;
+        return (
+          <option key={value} value={value}>
+            {t(label)}
+          </option>
+        );
+      })}
+    </>
+  );
+}
+
+export { useNxT };

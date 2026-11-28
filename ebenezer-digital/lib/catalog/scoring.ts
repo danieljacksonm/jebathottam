@@ -165,25 +165,8 @@ function scoreProduct(
   else if (offer?.availability === "out_of_stock") availability = 10;
   else if (offer?.availability === "unknown") availability = 40;
 
-  let priceValue = 55;
-  if (offer && req.budget) {
-    const ratio = offer.price / req.budget;
-    if (ratio <= 0.85) {
-      priceValue = 95;
-      reasons.push(`Well under your budget (${Math.round(ratio * 100)}% of budget)`);
-    } else if (ratio <= 1.0) {
-      priceValue = 85;
-      reasons.push("Fits within your stated budget");
-    } else if (ratio <= 1.15) {
-      priceValue = 55;
-      reasons.push("Slightly above budget — only consider if features matter more");
-    } else {
-      priceValue = 20;
-      reasons.push("Above your budget");
-    }
-  } else if (offer) {
-    priceValue = 70;
-  }
+  // Stored catalog prices are not verified. Do not explain or rank from them.
+  let priceValue = offer ? 70 : 55;
 
   breakdown.cpu = cpu;
   breakdown.gpu = gpu;
@@ -221,7 +204,15 @@ function matchesFilters(product: CatalogProduct, offer: Offer | null, req: Recom
     const ok = req.preferredBrands.some((b) => product.brand.toLowerCase() === b.toLowerCase());
     if (!ok) return false;
   }
-  if (req.budget && offer && offer.price > req.budget * 1.2) return false;
+  if (
+    req.budget &&
+    offer &&
+    typeof offer.price === "number" &&
+    Number.isFinite(offer.price) &&
+    offer.price > req.budget * 1.2
+  ) {
+    return false;
+  }
   if (req.minSpecs) {
     for (const [k, v] of Object.entries(req.minSpecs)) {
       if (typeof v === "number") {
@@ -266,21 +257,31 @@ export function recommend(req: RecommendationRequest): RecommendationResult {
 
   const notes: string[] = [
     "Rankings are generated from structured product data and your requirements.",
-    "Prices are sample/demo values until live affiliate feeds are connected — verify on the merchant site before buying.",
+    "Product prices and star ratings are not listed until they are checked on the merchant page.",
   ];
   if (!scored.length) {
     notes.push("No products matched your filters. Try a higher budget or broader category.");
   }
 
   const underBudget = req.budget
-    ? scored.filter((s) => s.bestOffer && s.bestOffer.price <= req.budget!)
+    ? scored.filter((s) => {
+        const price = s.bestOffer?.price;
+        if (typeof price !== "number" || !Number.isFinite(price)) return true;
+        return price <= req.budget!;
+      })
     : scored;
 
   const buckets: RecommendationResult["buckets"] = {};
   if (scored[0]) buckets.best_overall = scored[0];
   if (underBudget[0]) buckets.best_budget = underBudget[underBudget.length - 1] && underBudget.length > 1
     ? underBudget.reduce((best, cur) =>
-        cur.bestOffer && best.bestOffer && cur.bestOffer.price < best.bestOffer.price ? cur : best
+        cur.bestOffer &&
+        best.bestOffer &&
+        typeof cur.bestOffer.price === "number" &&
+        typeof best.bestOffer.price === "number" &&
+        cur.bestOffer.price < best.bestOffer.price
+          ? cur
+          : best
       )
     : underBudget[0];
   const byPerf = [...scored].sort(

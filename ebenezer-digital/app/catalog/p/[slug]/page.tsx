@@ -2,57 +2,143 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { CatalogNav } from "../../components/CatalogNav";
-import { CatalogAskAi } from "../../components/CatalogAskAi";
 import { TrackView } from "../../components/TrackView";
+import { ProductCard } from "../../components/ProductCard";
+import { ProductVisual, keySpecChips, hasAmazonImage } from "../../components/ProductVisual";
+import { buildAffiliateRedirectPath } from "@/lib/catalog/affiliate";
+import { listActiveProducts } from "@/lib/catalog/query";
+import { BuyButton } from "../../components/BuyButton";
+import { ProductGuideLinks } from "../../components/ProductGuideLinks";
 import {
-  formatINR,
   getBestOffer,
   getCategory,
   getMerchant,
-  getOffersForProduct,
   getProductBySlug,
   getProductsByCategory,
-  isOfferStale,
 } from "@/lib/catalog/query";
-import {
-  buildAffiliateRedirectPath,
-  discloseAffiliate,
-} from "@/lib/catalog/affiliate";
-import { freshnessLabel, resolveProductImage } from "@/lib/affiliate/images";
-import { AffiliateMedia } from "@/components/AffiliateMedia";
-import { pageMetadata } from "@/lib/site-url";
+import { bandLabel, bandMax } from "@/lib/catalog/bands";
+import { canonicalFor, pageMetadata } from "@/lib/site-url";
+import { resolveRequestLocale } from "@/lib/i18n/request-locale";
+import { buyerUi, productTa, specLabelLocalized } from "@/lib/catalog/buyer-i18n";
 
 type Props = { params: { slug: string } };
+
+export const revalidate = 3600;
+export const dynamicParams = true;
+export function generateStaticParams() {
+  return listActiveProducts().map((p) => ({ slug: p.slug }));
+}
+
+const SITE = "https://products.ebenezerdigital.com";
+
+const SPEC_UNITS: Record<string, string> = {
+  ram_gb: " GB",
+  storage_gb: " GB",
+  refresh_hz: " Hz",
+  battery_mah: " mAh",
+  charging_w: " W",
+  main_camera_mp: " MP",
+  capacity_mah: " mAh",
+  output_w: " W",
+  playback_hours: " hours",
+  latency_ms: " ms",
+  capacity_gb: " GB",
+  vram_gb: " GB",
+  display_inches: '"',
+  weight_kg: " kg",
+  battery_wh: " Wh",
+};
+
+function specValue(k: string, v: unknown, yes: string, no: string) {
+  if (v === null || v === undefined || v === "") return "—";
+  if (typeof v === "boolean") return v ? yes : no;
+  return `${v}${SPEC_UNITS[k] || ""}`;
+}
+
+function buildFaq(
+  p: NonNullable<ReturnType<typeof getProductBySlug>>,
+  band: string | null,
+  loc: string,
+  short: string,
+  verdict: string | undefined,
+  bestFor: string[],
+  notIdealFor: string[]
+) {
+  const s = p.specs;
+  if (loc === "ta") {
+    const faq: { q: string; a: string }[] = [
+      {
+        q: `${p.name} Amazon.in-ல் எவ்வளவு விலை?`,
+        a: `Amazon விலையும் வங்கி சலுகைகளும் தினம் மாறும், எனவே இங்கே நிலையான விலை காட்டவில்லை.${band ? ` பொதுவாக ${band} வரம்பில் வரும்.` : ""} “Amazon-ல் விலையைப் பாருங்கள்” என்பதைத் தட்டி இன்றைய விலை, சலுகை, உங்கள் பின்கோடுக்கு டெலிவரி தேதியைப் பாருங்கள்.`,
+      },
+    ];
+    if (s.network)
+      faq.push({
+        q: `${p.name}-ல் 5G இருக்கா?`,
+        a: s.network === "5G" ? `ஆம். இந்தியாவில் 5G நெட்வொர்க்குகளை ஆதரிக்கும் (Jio, Airtel 5G).` : `இல்லை, இது ${s.network} சாதனம்.`,
+      });
+    if (s.battery_mah)
+      faq.push({
+        q: `பேட்டரி எப்படி இருக்கும்?`,
+        a: `${s.battery_mah} mAh பேட்டரி${s.charging_w ? `, ${s.charging_w}W வயர் சார்ஜிங்` : ""} உள்ளது. ${Number(s.battery_mah) >= 6000 ? "இது சராசரியை விட அதிகம் — பெரும்பாலோருக்கு ஒரு நாளுக்கு மேல் போதும்." : "பெரும்பாலோருக்கு ஒரு நாளுக்கு போதும்."}`,
+      });
+    faq.push({
+      q: `${p.name} யாருக்கு ஏற்றது?`,
+      a: `${bestFor.length ? `நல்லது: ${bestFor.join(", ")}.` : ""} ${notIdealFor.length ? `தேவைப்பட்டால் தவிர்க்கவும்: ${notIdealFor.join(", ")}.` : ""}`.trim(),
+    });
+    if (verdict) faq.push({ q: `${p.name} வாங்கலாமா?`, a: verdict });
+    return faq;
+  }
+  const faq: { q: string; a: string }[] = [
+    {
+      q: `What is the price of the ${p.name} on Amazon.in?`,
+      a: `Amazon prices and bank offers change daily, so we don't show a fixed price.${band ? ` It usually sits in the ${band.toLowerCase()} budget band.` : ""} Tap “Buy on Amazon” to see today's price, offers and delivery date for your pincode.`,
+    },
+  ];
+  if (s.network) faq.push({ q: `Does the ${p.name} support 5G?`, a: s.network === "5G" ? `Yes. It supports 5G networks in India (Jio and Airtel 5G).` : `No, it is a ${s.network} device.` });
+  if (s.battery_mah) faq.push({ q: `How good is the battery?`, a: `It has a ${s.battery_mah} mAh battery${s.charging_w ? ` with ${s.charging_w}W wired charging` : ""}. ${Number(s.battery_mah) >= 6000 ? "That is above average — most users get well over a day." : "That is enough for a full day for most users."}` });
+  faq.push({ q: `Who should buy the ${p.name}?`, a: `${bestFor.length ? `Best for: ${bestFor.join(", ")}.` : ""} ${notIdealFor.length ? `Skip it if you need: ${notIdealFor.join(", ").toLowerCase()}.` : ""}`.trim() });
+  if (verdict) faq.push({ q: `Is the ${p.name} worth buying?`, a: verdict });
+  return faq;
+}
 
 export function generateMetadata({ params }: Props): Metadata {
   const product = getProductBySlug(params.slug);
   if (!product) return { title: "Product | Ebenezer Products", robots: { index: false, follow: false } };
-  const title = product.seoTitle || `${product.name} — Compare Prices & Specs`;
-  const description =
-    product.seoDescription ||
-    `${product.shortDescription} Compare offers, specs and buying guides on Ebenezer Products.`;
-  const base = pageMetadata({
-    title,
-    description,
-    path: `/catalog/p/${params.slug}`,
-  });
-  const image = resolveProductImage({
-    name: product.name,
-    image: product.image,
-    brand: product.brand,
-    brandDomain: product.brandDomain,
-  });
+  const locale = resolveRequestLocale();
+  const ov = locale === "en" ? null : productTa(product, locale);
+  const band = bandLabel(product.budgetBand);
+  const short = ov?.shortDescription || product.shortDescription;
+  const titleEn =
+    product.seoTitle ||
+    (product.categoryId === "smartphones"
+      ? `${product.name} — Specs, Pros & Cons, Price on Amazon`
+      : `${product.name} — Specs, Review & Price on Amazon`);
+  const title = ov
+    ? `${product.name} — விவரங்கள், நன்மைகள், Amazon விலை`
+    : titleEn;
+  const description = ov
+    ? `${short}${band ? ` ${band}.` : ""} முழு விவரங்கள், நன்மைகள்/குறைகள் — பிறகு Amazon.in-ல் இன்றைய விலையைப் பாருங்கள்.`.slice(0, 300)
+    : (
+        product.seoDescription ||
+        `${product.shortDescription}${band ? ` ${band}.` : ""} Full specs, pros & cons, who should buy — then check today's price on Amazon.in.`
+      ).slice(0, 300);
+  const ip = `/catalog/p/${params.slug}`;
+  const en = canonicalFor(ip);
+  const canonical = ov ? canonicalFor(ip, "ta") : en;
+  const languages: Record<string, string> = { en, "x-default": en };
+  if (productTa(product, "ta")) languages.ta = canonicalFor(ip, "ta");
+  if (productTa(product, "hi")) languages.hi = canonicalFor(ip, "hi");
+  const base = pageMetadata({ title, description, path: ip });
   return {
     ...base,
+    alternates: { canonical, languages },
     openGraph: {
       ...base.openGraph,
       title: product.name,
-      description: product.shortDescription,
-      images: image?.url ? [{ url: image.url, alt: product.name }] : base.openGraph?.images,
-    },
-    twitter: {
-      ...base.twitter,
-      images: image?.url ? [image.url] : base.twitter?.images,
+      description: short,
+      url: canonical,
+      locale: ov ? (locale === "hi" ? "hi_IN" : "ta_IN") : "en_IN",
     },
   };
 }
@@ -61,79 +147,72 @@ export default function ProductDetailPage({ params }: Props) {
   const product = getProductBySlug(params.slug);
   if (!product) notFound();
 
-  const category = getCategory(product.categoryId);
-  const offers = getOffersForProduct(product.id);
-  const best = getBestOffer(product.id);
-  const alternatives = getProductsByCategory(product.categoryId)
-    .filter((p) => p.id !== product.id)
-    .slice(0, 3);
-  const resolvedImage = resolveProductImage({
-    name: product.name,
-    brand: product.brand,
-    image: product.image,
-    imageSourceType: product.imageSourceType,
-    brandDomain: product.brandDomain,
-  });
+  const locale = resolveRequestLocale();
+  const ov = locale === "en" ? null : productTa(product, locale);
+  const u = buyerUi(ov ? "ta" : "en");
+  const L = (h: string) => (ov ? `/${locale}${h}` : h);
+  const loc = ov ? "ta" : "en";
 
+  const short = ov?.shortDescription || product.shortDescription;
+  const verdict = ov?.verdict || product.verdict;
+  const pros = ov?.pros?.length ? ov.pros : product.pros;
+  const cons = ov?.cons?.length ? ov.cons : product.cons;
+  const bestFor = ov?.bestFor?.length ? ov.bestFor : product.bestFor;
+  const notIdealFor = ov?.notIdealFor?.length ? ov.notIdealFor : product.notIdealFor;
+
+  const category = getCategory(product.categoryId);
+  const best = getBestOffer(product.id);
+  const merchantName = best ? getMerchant(best.merchantId)?.name ?? "Amazon.in" : null;
+  const band = bandLabel(product.budgetBand);
+  const chips = keySpecChips(product);
+  const myMax = bandMax(product.budgetBand);
+  const similar = getProductsByCategory(product.categoryId)
+    .filter((p) => p.id !== product.id)
+    .sort((a, b) => Math.abs(bandMax(a.budgetBand) - myMax) - Math.abs(bandMax(b.budgetBand) - myMax))
+    .slice(0, 8);
   const specEntries = Object.entries(product.specs).filter(([k]) => !k.endsWith("_score"));
+  const faq = buildFaq(product, band, loc, short, verdict, bestFor, notIdealFor);
+  const url = `${SITE}${ov ? `/${locale}` : ""}/p/${product.slug}`;
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
     name: product.name,
-    brand: product.brand,
-    description: product.shortDescription,
-    image: resolvedImage.sourceType === "branded_placeholder" ? undefined : resolvedImage.url,
+    brand: { "@type": "Brand", name: product.brand },
+    model: product.model,
+    description: short,
+    image: hasAmazonImage(product) ? product.image : undefined,
     sku: product.sku || product.id,
     mpn: product.mpn,
     gtin: product.gtin,
-    ...(best
-      ? {
-          offers: {
-            "@type": "AggregateOffer",
-            priceCurrency: best.currency,
-            lowPrice: best.price,
-            offerCount: offers.length,
-            availability:
-              best.availability === "in_stock"
-                ? "https://schema.org/InStock"
-                : "https://schema.org/LimitedAvailability",
-          },
-        }
-      : {}),
-    ...(product.rating
-      ? {
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: product.rating,
-            reviewCount: product.reviewCount || 1,
-          },
-        }
-      : {}),
+    url,
+    inLanguage: loc === "ta" ? "ta" : "en",
+    category: category?.name,
+    additionalProperty: specEntries.slice(0, 12).map(([k, v]) => ({
+      "@type": "PropertyValue",
+      name: specLabelLocalized(k, loc),
+      value: specValue(k, v, u.pdYes, u.pdNo),
+    })),
+    positiveNotes: pros.length
+      ? { "@type": "ItemList", itemListElement: pros.map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t })) }
+      : undefined,
+    negativeNotes: cons.length
+      ? { "@type": "ItemList", itemListElement: cons.map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t })) }
+      : undefined,
   };
-
   const breadcrumbLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Products", item: "https://products.ebenezerdigital.com/catalog" },
-      ...(category
-        ? [
-            {
-              "@type": "ListItem",
-              position: 2,
-              name: category.name,
-              item: `https://products.ebenezerdigital.com/catalog/${category.slug}`,
-            },
-          ]
-        : []),
-      {
-        "@type": "ListItem",
-        position: category ? 3 : 2,
-        name: product.name,
-        item: `https://products.ebenezerdigital.com/catalog/p/${product.slug}`,
-      },
+      { "@type": "ListItem", position: 1, name: u.products, item: ov ? `${SITE}/${locale}` : SITE },
+      ...(category ? [{ "@type": "ListItem", position: 2, name: category.name, item: `${SITE}${ov ? `/${locale}` : ""}/${category.slug}` }] : []),
+      { "@type": "ListItem", position: category ? 3 : 2, name: product.name, item: url },
     ],
+  };
+  const faqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
   };
 
   return (
@@ -141,224 +220,175 @@ export default function ProductDetailPage({ params }: Props) {
       <TrackView productId={product.id} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <CatalogNav />
-      <div className="c-page py-8">
-        <p className="text-sm text-[var(--c-muted)]">
-          <Link href="/catalog" className="hover:text-[var(--c-brand)]">
-            Products
-          </Link>
+      <div className="c-page pd-page" lang={loc}>
+        <nav aria-label="Breadcrumb" className="pd-crumbs">
+          <Link href={L("/")}>{u.products}</Link>
           {category ? (
             <>
-              {" / "}
-              <Link href={`/catalog/${category.slug}`} className="hover:text-[var(--c-brand)]">
-                {category.name}
-              </Link>
+              <span aria-hidden="true">›</span>
+              <Link href={L(`/${category.slug}`)}>{category.name}</Link>
             </>
           ) : null}
-          {" / "}
-          {product.name}
-        </p>
+          <span aria-hidden="true">›</span>
+          <span aria-current="page">{product.name}</span>
+        </nav>
 
-        <div className="mt-6 grid gap-8 lg:grid-cols-2">
-          <div className="aff-card overflow-hidden p-2">
-            <AffiliateMedia image={resolvedImage} size="hero" showSource />
-          </div>
-
-          <div>
-            <p className="text-sm font-medium text-[var(--aff-muted)]">{product.brand}</p>
-            <h1 className="mt-1 text-3xl font-bold tracking-tight">{product.name}</h1>
-            <p className="mt-3 text-[var(--aff-ink-2)]">{product.shortDescription}</p>
-
-            <div className="mt-5 rounded-xl border border-[var(--aff-line)] bg-white p-4">
-              {best ? (
-                <>
-                  <p className="text-sm text-[var(--aff-muted)]">Best listed sample price</p>
-                  <p className="text-3xl font-extrabold mt-1">{formatINR(best.price)}</p>
-                  <p className="text-sm text-[var(--aff-muted)] mt-1">
-                    at {getMerchant(best.merchantId)?.name ?? "merchant"}
-                    {isOfferStale(best) ? <span className="aff-stale"> · Check latest price</span> : null}
-                  </p>
-                  <p className="aff-fresh mt-2">{freshnessLabel(best.lastCheckedAt)}</p>
-                </>
-              ) : (
-                <p className="text-[var(--aff-muted)]">Check latest price</p>
-              )}
-            </div>
-
-            <div className="mt-4 flex flex-wrap gap-2">
-              {best ? (
-                <a
-                  href={buildAffiliateRedirectPath(best.id)}
-                  className="aff-btn aff-btn-primary"
-                  rel="sponsored noopener noreferrer"
-                >
-                  Check best price
+        <div className="pd-layout">
+          <div className="pd-main">
+            <header className="pd-hero">
+              {best && hasAmazonImage(product) ? (
+                <a href={buildAffiliateRedirectPath(best.id)} rel="sponsored nofollow noopener" target="_blank" className="pd-hero-img" aria-label={`${product.name} on Amazon`}>
+                  <ProductVisual product={product} size="hero" priority />
                 </a>
-              ) : null}
-              <Link href={`/catalog/compare?ids=${product.slug}`} className="aff-btn aff-btn-ghost">
-                Compare
-              </Link>
-              <Link
-                href={`/catalog/recommend?q=${encodeURIComponent(
-                  `${product.categoryId} like ${product.name}`
-                )}`}
-                className="aff-btn aff-btn-ghost"
-              >
-                AI recommendation
-              </Link>
-            </div>
+              ) : (
+                <div className="pd-hero-img"><ProductVisual product={product} size="hero" priority /></div>
+              )}
+              <div className="pd-hero-text">
+                <p className="pd-eyebrow">{product.brand}{category ? ` · ${category.name}` : ""}</p>
+                <h1 className="pd-title">{product.name}</h1>
+                <p className="pd-lede">{short}</p>
+                {ov ? <p className="pd-fine">{u.tamilNote}</p> : null}
+                <div className="pd-tags">
+                  {band ? <span className="pd-badge pd-badge-band">{band}</span> : null}
+                  {product.specs.network === "5G" ? <span className="pd-badge">5G</span> : null}
+                  {best?.availability === "in_stock" ? <span className="pd-badge pd-badge-ok">{u.pdInStock}</span> : null}
+                </div>
+                {chips.length ? (
+                  <ul className="pd-chips pd-chips-lg">
+                    {chips.map((c) => (
+                      <li key={c} className="pd-chip">{c}</li>
+                    ))}
+                  </ul>
+                ) : null}
+                {best ? (
+                  <div className="pd-hero-cta">
+                    <BuyButton offerId={best.id} size="lg" label={u.checkPrice} className="w-full justify-center" />
+                    <p className="pd-fine mt-1">{u.pdAffiliateFine}</p>
+                  </div>
+                ) : null}
+              </div>
+            </header>
 
-            <p className="aff-disclosure mt-4">{discloseAffiliate()}</p>
+            {verdict ? (
+              <section className="pd-verdict" aria-labelledby="verdict-h">
+                <p id="verdict-h" className="pd-verdict-k">{u.pdVerdict}</p>
+                <p className="pd-verdict-t">{verdict}</p>
+              </section>
+            ) : null}
+
+            <section className="pd-section" aria-labelledby="pc-h">
+              <h2 id="pc-h" className="pd-h2">{u.pdProsCons}</h2>
+              <div className="pd-proscons">
+                <div className="pd-pros">
+                  <p className="pd-pc-k">{u.pdLike}</p>
+                  <ul>{pros.map((p) => <li key={p}>{p}</li>)}</ul>
+                </div>
+                <div className="pd-cons">
+                  <p className="pd-pc-k">{u.pdWatch}</p>
+                  <ul>{cons.map((c) => <li key={c}>{c}</li>)}</ul>
+                </div>
+              </div>
+            </section>
+
+            <section className="pd-section" aria-labelledby="who-h">
+              <h2 id="who-h" className="pd-h2">{u.pdWho}</h2>
+              <div className="pd-who">
+                <div>
+                  <p className="pd-pc-k">{u.pdGreat}</p>
+                  <ul>{bestFor.map((t) => <li key={t}>✓ {t}</li>)}</ul>
+                </div>
+                <div>
+                  <p className="pd-pc-k">{u.pdNotIdeal}</p>
+                  <ul>{notIdealFor.map((t) => <li key={t}>✕ {t}</li>)}</ul>
+                </div>
+              </div>
+            </section>
+
+            <section className="pd-section" aria-labelledby="spec-h">
+              <h2 id="spec-h" className="pd-h2">{u.pdSpecs}</h2>
+              <div className="pd-spec">
+                <table>
+                  <tbody>
+                    {specEntries.map(([k, v]) => (
+                      <tr key={k}>
+                        <th scope="row">{specLabelLocalized(k, loc)}</th>
+                        <td>{specValue(k, v, u.pdYes, u.pdNo)}</td>
+                      </tr>
+                    ))}
+                    <tr><th scope="row">{u.pdBrand}</th><td>{product.brand}</td></tr>
+                    <tr><th scope="row">{u.pdModel}</th><td>{product.model}</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p className="pd-fine">{u.pdSpecsFine}</p>
+            </section>
+
+            <section className="pd-section" aria-labelledby="faq-h">
+              <h2 id="faq-h" className="pd-h2">{u.pdFaq}</h2>
+              <div className="pd-faq">
+                {faq.map((f) => (
+                  <details key={f.q}>
+                    <summary>{f.q}</summary>
+                    <p>{f.a}</p>
+                  </details>
+                ))}
+              </div>
+            </section>
           </div>
+
+          <aside className="pd-aside" aria-label={u.buy}>
+            <div className="pd-buybox">
+              <p className="pd-buybox-k">{u.pdPrice}</p>
+              <p className="pd-buybox-price">{u.checkPrice}</p>
+              {band ? <p className="pd-buybox-band">{u.pdBand} {band}</p> : null}
+              {best ? (
+                <BuyButton offerId={best.id} size="lg" label={u.checkPrice} className="w-full justify-center" />
+              ) : (
+                <p className="pd-fine">{u.pdNoMerchant}</p>
+              )}
+              <ul className="pd-buybox-list">
+                <li>{u.pdSoldVia} {merchantName || "Amazon.in"}</li>
+                <li>{u.pdSeeOffers}</li>
+                <li>{product.specs.os_updates ? String(product.specs.os_updates) : u.pdWarrantyFallback}</li>
+              </ul>
+              <p className="pd-disclosure">{u.pdDisc}</p>
+            </div>
+          </aside>
         </div>
 
-        <section className="mt-12">
-          <h2 className="text-xl font-bold">Price comparison</h2>
-          <p className="text-sm text-[var(--c-muted)] mt-1">
-            Verify live price on the merchant site before buying.
-          </p>
-          <div className="mt-4 overflow-x-auto c-card">
-            <table className="c-table">
-              <thead>
-                <tr>
-                  <th>Merchant</th>
-                  <th>Price</th>
-                  <th>Availability</th>
-                  <th>Shipping</th>
-                  <th>Action</th>
-                </tr>
-              </thead>
-              <tbody>
-                {offers.length === 0 ? (
-                  <tr>
-                    <td colSpan={5}>Information unavailable</td>
-                  </tr>
-                ) : (
-                  offers.map((o) => (
-                    <tr key={o.id}>
-                      <td className="font-medium">{getMerchant(o.merchantId)?.name ?? o.merchantId}</td>
-                      <td>
-                        {formatINR(o.price)}
-                        {best?.id === o.id ? <span className="c-badge ml-2">Best price</span> : null}
-                        {isOfferStale(o) ? <div className="c-stale">Price may have changed</div> : null}
-                      </td>
-                      <td className="capitalize">{o.availability.replace("_", " ")}</td>
-                      <td>{o.shippingNote || "Information unavailable"}</td>
-                      <td>
-                        <a
-                          href={buildAffiliateRedirectPath(o.id)}
-                          className="font-semibold text-[var(--c-brand-dk)] hover:underline"
-                          rel="sponsored noopener noreferrer"
-                        >
-                          View →
-                        </a>
-                      </td>
-                    </tr>
-                  ))
-                )}
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <section className="mt-12 grid gap-8 lg:grid-cols-2">
-          <div>
-            <h2 className="text-xl font-bold">Specifications</h2>
-            <div className="mt-4 c-card overflow-hidden">
-              <table className="c-table">
-                <tbody>
-                  {specEntries.map(([k, v]) => (
-                    <tr key={k}>
-                      <th className="w-1/2 !normal-case !tracking-normal !text-left !bg-transparent !text-[var(--c-muted)]">
-                        {k.replace(/_/g, " ")}
-                      </th>
-                      <td className="font-medium">{v === null || v === undefined ? "Information unavailable" : String(v)}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
+        {similar.length ? (
+          <section className="pd-section pd-similar" aria-labelledby="sim-h">
+            <div className="pd-row-head">
+              <h2 id="sim-h" className="pd-h2">{u.pdSimilar} {category?.name.toLowerCase() || (loc === "ta" ? "பொருட்கள்" : "products")}</h2>
+              {category ? <Link href={L(`/${category.slug}`)} className="pd-link">{u.pdSeeAll}</Link> : null}
             </div>
-          </div>
-          <div className="space-y-6">
-            <div>
-              <h2 className="text-xl font-bold">Pros</h2>
-              <ul className="mt-3 space-y-2 text-sm">
-                {product.pros.map((p) => (
-                  <li key={p} className="flex gap-2">
-                    <span className="text-teal-600">+</span>
-                    {p}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div>
-              <h2 className="text-xl font-bold">Cons</h2>
-              <ul className="mt-3 space-y-2 text-sm">
-                {product.cons.map((c) => (
-                  <li key={c} className="flex gap-2">
-                    <span className="text-red-500">−</span>
-                    {c}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div>
-              <h2 className="text-xl font-bold">Best for</h2>
-              <p className="mt-2 text-sm text-[var(--c-ink-2)]">{product.bestFor.join(" · ") || "Information unavailable"}</p>
-              <h3 className="mt-4 font-semibold">Not ideal for</h3>
-              <p className="mt-1 text-sm text-[var(--c-muted)]">{product.notIdealFor.join(" · ") || "Information unavailable"}</p>
-            </div>
-          </div>
-        </section>
-
-        <section className="mt-12">
-          <h2 className="text-xl font-bold">Expert analysis</h2>
-          <p className="mt-3 text-[var(--aff-ink-2)] leading-relaxed max-w-3xl">{product.description}</p>
-          <p className="text-xs text-[var(--aff-muted)] mt-3">
-            Last updated: {new Date(product.updatedAt).toLocaleDateString("en-IN")}
-          </p>
-          {(product.mpn || product.sku || product.gtin) && (
-            <p className="text-xs text-[var(--aff-muted)] mt-2">
-              Identifiers:{" "}
-              {[
-                product.brand ? `Brand ${product.brand}` : null,
-                product.model ? `Model ${product.model}` : null,
-                product.mpn ? `MPN ${product.mpn}` : null,
-                product.sku ? `SKU ${product.sku}` : null,
-                product.gtin ? `GTIN ${product.gtin}` : null,
-              ]
-                .filter(Boolean)
-                .join(" · ")}
-            </p>
-          )}
-        </section>
-
-        <section className="mt-10 aff-card p-5 bg-[var(--aff-brand-soft)] border-teal-200">
-          <p className="text-xs font-bold uppercase tracking-wide text-[var(--aff-brand-dk)]">
-            Ebenezer recommendation
-          </p>
-          <p className="mt-2 text-[var(--aff-ink-2)]">
-            {product.name} suits {product.bestFor.slice(0, 2).join(" and ") || "careful buyers who match the specs"}.
-            Compare merchants above, confirm the live price, and skip it if you need{" "}
-            {product.notIdealFor[0]?.toLowerCase() || "capabilities this model does not offer"}.
-          </p>
-        </section>
-
-        {alternatives.length > 0 ? (
-          <section className="mt-12 pb-8">
-            <h2 className="text-xl font-bold">Alternatives</h2>
-            <div className="mt-4 grid gap-4 sm:grid-cols-3">
-              {alternatives.map((p) => (
-                <Link key={p.id} href={`/catalog/p/${p.slug}`} className="aff-card p-4 hover:border-teal-300">
-                  <p className="text-xs text-[var(--aff-muted)]">{p.brand}</p>
-                  <p className="font-semibold mt-1">{p.name}</p>
-                </Link>
+            <div className="pd-carousel">
+              {similar.map((p) => (
+                <div key={p.id} className="pd-carousel-item">
+                  <ProductCard product={p} />
+                </div>
               ))}
             </div>
           </section>
         ) : null}
+        <ProductGuideLinks product={product} />
+        <p className="pd-fine pb-28 lg:pb-10">{u.pdLastReviewed} {new Date(product.updatedAt).toLocaleDateString(loc === "ta" ? "ta-IN" : "en-IN", { day: "numeric", month: "short", year: "numeric" })}.</p>
       </div>
-      <CatalogAskAi />
+
+      {best ? (
+        <div className="pd-sticky" role="region" aria-label={u.checkPrice}>
+          <div className="pd-sticky-inner">
+            <div className="pd-sticky-text">
+              <p className="pd-sticky-name">{product.name}</p>
+              <p className="pd-sticky-sub">{band ? `${band} · ` : ""}{u.pdStickySub}</p>
+            </div>
+            <BuyButton offerId={best.id} size="md" label={u.checkPrice} />
+          </div>
+          <p className="pd-sticky-disc">{u.pdStickyDisc}</p>
+        </div>
+      ) : null}
     </>
   );
 }

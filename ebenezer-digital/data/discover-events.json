@@ -1,0 +1,233 @@
+[
+  {
+    "id": "d_1791902844694_z9q8q",
+    "type": "search",
+    "query": "laptop under 60000",
+    "createdAt": "2026-10-13T14:47:24.694Z"
+  },
+  {
+    "id": "d_1791902844694_leaw5",
+    "type": "intent_detected",
+    "query": "laptop under 60000",
+    "intent": "PHYSICAL_PRODUCT",
+    "createdAt": "2026-10-13T14:47:24.694Z"
+  },
+  {
+    "id": "d_1791902844694_ng7ik",
+    "type": "recommendation_shown",
+    "query": "laptop under 60000",
+    "intent": "PHYSICAL_PRODUCT",
+    "destination": "products,info,ai",
+    "createdAt": "2026-10-13T14:47:24.694Z"
+  },
+  {
+    "id": "d_1791902847336_0dw95",
+    "type": "search",
+    "query": "laptop under 60000",
+    "createdAt": "2026-10-13T14:47:27.336Z"
+  },
+  {
+    "id": "d_1791902847336_6w6co",
+    "type": "intent_detected",
+    "query": "laptop under 60000",
+    "intent": "PHYSICAL_PRODUCT",
+    "createdAt": "2026-10-13T14:47:27.336Z"
+  },
+  {
+    "id": "d_1791902847337_s25xk",
+    "type": "recommendation_shown",
+    "query": "laptop under 60000",
+    "intent": "PHYSICAL_PRODUCT",
+    "destination": "products,info,ai",
+    "createdAt": "2026-10-13T14:47:27.337Z"
+  },
+  {
+    "id": "d_1791904876447_u4p1s",
+    "type": "search",
+    "query": "I need a website for my business",
+    "createdAt": "2026-10-13T15:21:16.447Z"
+  },
+  {
+    "id": "d_1791904876448_bg3j0",
+    "type": "intent_detected",
+    "query": "I need a website for my business",
+    "intent": "SERVICE",
+    "createdAt": "2026-10-13T15:21:16.448Z"
+  },
+  {
+    "id": "d_1791904876448_x2yxr",
+    "type": "recommendation_shown",
+    "query": "I need a website for my business",
+    "intent": "SERVICE",
+    "destination": "services,store,tools,info,ai",
+    "createdAt": "2026-10-13T15:21:16.448Z"
+  },
+  {
+    "id": "d_1791904876673_71ejw",
+    "type": "search",
+    "query": "laptop under 60000",
+    "createdAt": "2026-10-13T15:21:16.673Z"
+  },
+  {
+    "id": "d_1791904876674_2h7t6",
+    "type": "intent_detected",
+    "query": "laptop under 60000",
+    "intent": "PHYSICAL_PRODUCT",
+    "createdAt": "2026-10-13T15:21:16.674Z"
+  },
+  {
+    "id": "d_1791904876674_5yz01",
+    "type": "recommendation_shown",
+    "query": "laptop under 60000",
+    "intent": "PHYSICAL_PRODUCT",
+    "destination": "products,info,ai",
+    "createdAt": "2026-10-13T15:21:16.674Z"
+  },
+  {
+    "id": "d_1791904876904_hqp2n",
+    "type": "search",
+    "query": "Compare AI writing tools",
+    "createdAt": "2026-10-13T15:21:16.904Z"
+  },
+  {
+    "id": "d_1791904876904_glap4",
+    "type": "intent_detected",
+    "query": "Compare AI writing tools",
+    "intent": "COMPARISON",
+    "createdAt": "2026-10-13T15:21:16.904Z"
+  },
+  {
+    "id": "d_1791904876904_fv8i3",
+    "type": "recommendation_shown",
+    "query": "Compare AI writing tools",
+    "intent": "COMPARISON",
+    "destination": "tools,store,info,ai",
+    "createdAt": "2026-10-13T15:21:16.904Z"
+  },
+  {
+    "id": "d_1791904877134_eunv0",
+    "type": "search",
+    "query": "I need an invoice system",
+    "createdAt": "2026-10-13T15:21:17.134Z"
+  },
+  {
+    "id": "d_1791904877134_n5j15",
+    "type": "intent_detected",
+    "query": "I need an invoice system",
+    "intent": "BUSINESS_SOFTWARE",
+    "createdAt": "2026-10-13T15:21:17.134Z"
+  },
+  {
+    "id": "d_1791904877134_krjs6",
+    "type": "recommendation_shown",
+    "query": "I need an invoice system",
+    "intent": "BUSINESS_SOFTWARE",
+    "destination": "saas,tools,services,store",
+    "createdAt": "2026-10-13T15:21:17.134Z"
+  },
+  {
+    "id": "d_1791904877520_oyzhs",
+    "type": "search",
+    "query": "Show me website templates",
+    "createdAt": "2026-10-13T15:21:17.520Z"
+  },
+  {
+    "id": "d_1791904877521_94pxk",
+    "type": "intent_detected",
+    "query": "Show me website templates",
+    "intent": "DIGITAL_PRODUCT",
+    "createdAt": "2026-10-13T15:21:17.521Z"
+  },
+  {
+    "id": "d_1791904877521_8ioa8",
+    "type": "recommendation_shown",
+    "query": "Show me website templates",
+    "intent": "DIGITAL_PRODUCT",
+    "destination": "store,services,tools,ai,info",
+    "createdAt": "2026-10-13T15:21:17.521Z"
+  },
+  {
+    "id": "d_1791904877795_bl04s",
+    "type": "search",
+    "query": "Free GST calculator",
+    "createdAt": "2026-10-13T15:21:17.795Z"
+  },
+  {
+    "id": "d_1791904877795_h5mvt",
+    "type": "intent_detected",
+    "query": "Free GST calculator",
+    "intent": "FREE_TOOL",
+    "createdAt": "2026-10-13T15:21:17.795Z"
+  },
+  {
+    "id": "d_1791904877795_xddz9",
+    "type": "recommendation_shown",
+    "query": "Free GST calculator",
+    "intent": "FREE_TOOL",
+    "destination": "freetools,tools,info,saas,store",
+    "createdAt": "2026-10-13T15:21:17.795Z"
+  },
+  {
+    "id": "d_1791904878079_75l79",
+    "type": "search",
+    "query": "How do I avoid UPI payment scams?",
+    "createdAt": "2026-10-13T15:21:18.079Z"
+  },
+  {
+    "id": "d_1791904878079_w3fhk",
+    "type": "intent_detected",
+    "query": "How do I avoid UPI payment scams?",
+    "intent": "EDUCATION",
+    "createdAt": "2026-10-13T15:21:18.079Z"
+  },
+  {
+    "id": "d_1791904878079_083r7",
+    "type": "recommendation_shown",
+    "query": "How do I avoid UPI payment scams?",
+    "intent": "EDUCATION",
+    "destination": "info,ai,store,services",
+    "createdAt": "2026-10-13T15:21:18.079Z"
+  },
+  {
+    "id": "d_1791904878368_7r6b8",
+    "type": "search",
+    "query": "xyz random",
+    "createdAt": "2026-10-13T15:21:18.368Z"
+  },
+  {
+    "id": "d_1791904878368_tz4br",
+    "type": "intent_detected",
+    "query": "xyz random",
+    "intent": "AI_ASSISTANCE",
+    "createdAt": "2026-10-13T15:21:18.368Z"
+  },
+  {
+    "id": "d_1791904878369_41vl8",
+    "type": "recommendation_shown",
+    "query": "xyz random",
+    "intent": "AI_ASSISTANCE",
+    "destination": "ai,services,store,products,tools",
+    "createdAt": "2026-10-13T15:21:18.369Z"
+  },
+  {
+    "id": "d_1791904878631_zfqlf",
+    "type": "search",
+    "query": "support refund",
+    "createdAt": "2026-10-13T15:21:18.631Z"
+  },
+  {
+    "id": "d_1791904878632_1zuk7",
+    "type": "intent_detected",
+    "query": "support refund",
+    "intent": "SUPPORT",
+    "createdAt": "2026-10-13T15:21:18.632Z"
+  },
+  {
+    "id": "d_1791904878632_cayg7",
+    "type": "recommendation_shown",
+    "query": "support refund",
+    "intent": "SUPPORT",
+    "destination": "services,ai,info",
+    "createdAt": "2026-10-13T15:21:18.632Z"
+  }
+]

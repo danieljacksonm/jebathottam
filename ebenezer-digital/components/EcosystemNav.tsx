@@ -12,23 +12,56 @@ import {
   SITE_URL,
   STORE_URL,
   TOOLS_URL,
+  type SiteKind,
 } from "@/lib/site-url";
 import { useShellMessages } from "@/lib/i18n/use-shell-messages";
+import { useSiteKind } from "@/components/SiteKindProvider";
+
+type ActiveId =
+  | "services"
+  | "store"
+  | "tools"
+  | "products"
+  | "info"
+  | "ai"
+  | "discover"
+  | "journal"
+  | "news"
+  | "network"
+  | "saas";
+
+const ACTIVE_KIND: Record<ActiveId, SiteKind> = {
+  services: "studio",
+  store: "store",
+  tools: "tools",
+  products: "products",
+  journal: "journal",
+  news: "news",
+  network: "network",
+  ai: "ai",
+  saas: "saas",
+  discover: "discover",
+  info: "info",
+};
+
+const KIND_ACTIVE: Record<SiteKind, ActiveId> = {
+  studio: "services",
+  store: "store",
+  tools: "tools",
+  products: "products",
+  info: "info",
+  ai: "ai",
+  discover: "discover",
+  journal: "journal",
+  news: "news",
+  network: "network",
+  saas: "saas",
+};
 
 type Props = {
   variant?: "dark" | "light";
-  active?:
-    | "services"
-    | "store"
-    | "tools"
-    | "products"
-    | "info"
-    | "ai"
-    | "discover"
-    | "journal"
-    | "news"
-    | "network"
-    | "saas";
+  active?: ActiveId;
+  className?: string;
 };
 
 const LINKS = [
@@ -45,22 +78,32 @@ const LINKS = [
   { id: "info" as const, labelKey: "info" as const, href: INFO_URL },
 ] as const;
 
-export function EcosystemNav({ variant = "dark", active }: Props) {
+export function EcosystemNav({ variant = "light", active, className }: Props) {
   const t = useShellMessages();
+  const kind = useSiteKind();
+  const current = active ?? KIND_ACTIVE[kind];
+  const here = ACTIVE_KIND[current];
 
   return (
-    <nav className={`eco-nav ${variant === "light" ? "eco-nav-light" : ""}`} aria-label="Ebenezer ecosystem">
-      <span className="font-semibold tracking-[0.08em] text-[0.68rem] opacity-70 mr-1">Ebenezer</span>
-      {LINKS.map((l) => (
-        <a
-          key={l.id}
-          href={l.href}
-          className={active === l.id ? "is-active" : undefined}
-          rel={l.href.startsWith("http") ? "noopener noreferrer" : undefined}
-        >
-          {t[l.labelKey]}
-        </a>
-      ))}
+    <nav
+      className={["eco-nav", variant === "dark" ? "eco-nav-light" : "eco-nav-light", className].filter(Boolean).join(" ")}
+      aria-label="Ebenezer ecosystem"
+    >
+      <span className="font-semibold tracking-[0.08em] text-[0.68rem] mr-1">Ebenezer</span>
+      {LINKS.map((l) => {
+        const leaves = ACTIVE_KIND[l.id] !== here;
+        return (
+          <a
+            key={l.id}
+            href={l.href}
+            className={current === l.id ? "is-active" : undefined}
+            rel="noopener noreferrer"
+            {...(leaves ? { target: "_blank" as const } : {})}
+          >
+            {t[l.labelKey]}
+          </a>
+        );
+      })}
     </nav>
   );
 }

@@ -1,0 +1,14 @@
+.tn-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 700px) { .tn-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 980px) { .tn-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .tn-grid-lead .tn-item-lead { grid-column: span 2; grid-row: span 2; } }
+.tn-item { display: flex; min-width: 0; }
+.tn-card { box-sizing: border-box; display: flex; flex-direction: column; width: 100%; background: var(--info-card, #fff); border: 1px solid var(--info-line, #e3e7e5); border-radius: var(--info-radius, 12px); overflow: hidden; color: inherit; text-decoration: none; }
+.tn-card:hover .tn-title, .tn-card:focus-visible .tn-title { text-decoration: underline; text-underline-offset: 3px; }
+.tn-media { position: relative; aspect-ratio: 16 / 9; background: var(--info-accent-soft, #eef3f1); overflow: hidden; }
+.tn-item-lead .tn-media { flex: 1; min-height: 14rem; }
+.tn-body { padding: 0.9rem 1rem 1.05rem; display: flex; flex-direction: column; gap: 0.4rem; }
+.tn-meta { display: flex; align-items: center; gap: 0.6rem; margin: 0; font-size: 0.75rem; color: var(--info-muted, #5b6662); }
+.tn-tag { font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: #047857; }
+.tn-title { font-family: var(--info-serif, Georgia, serif); font-size: 1.05rem; line-height: 1.32; margin: 0; }
+@media (min-width: 980px) { .tn-item-lead .tn-title { font-size: 1.45rem; } }
+.tn-src { font-size: 0.75rem; color: var(--info-muted, #5b6662); margin-top: auto; }

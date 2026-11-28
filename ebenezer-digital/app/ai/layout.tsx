@@ -1,39 +1,35 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { Cormorant_Garamond, Outfit } from "next/font/google";
 import { pageMetadata } from "@/lib/site-url";
 import { EcosystemNav } from "@/components/EcosystemNav";
 import { EcosystemFooter } from "@/components/EcosystemFooter";
 import { HostWebSiteJsonLd } from "@/components/HostWebSiteJsonLd";
 import "./ai.css";
 
-const display = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-ai-display",
-  display: "swap",
-});
 
-const ui = Outfit({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  variable: "--font-ai-ui",
-  display: "swap",
-});
-
-export const metadata: Metadata = pageMetadata({
-  title: "Eben AI | Ask anything",
-  description:
-    "Eben AI — an intelligent space for thinking, creating and discovering. Private, calm AI by Ebenezer Digital.",
-  path: "/ai",
-});
+export async function generateMetadata(): Promise<Metadata> {
+  // /ta and /hi bodies are still English here: canonicalise to English and do not
+  // advertise ta/hi hreflang (GSC: duplicate / crawled-not-indexed on the host home).
+  return pageMetadata({
+    title: "Eben AI — Free AI chat in English, Tamil & Hindi",
+    description:
+      "Eben AI by Ebenezer Digital, Madurai: write, plan and research in English, Tamil or Hindi. Free to use, no sign-up needed to start.",
+    path: "/ai",
+  });
+}
 
 export default function AiLayout({ children }: { children: ReactNode }) {
   return (
-    <div className={`${display.variable} ${ui.variable}`} data-ai-root>
+    <div
+      data-ai-root
+      style={{
+        ["--font-ai-display" as string]: 'Georgia, "Times New Roman", serif',
+        ["--font-ai-ui" as string]: '"Segoe UI", system-ui, -apple-system, sans-serif',
+      }}
+    >
       <HostWebSiteJsonLd kind="ai" />
-      <EcosystemNav active="ai" />
-      {children}
+      <EcosystemNav active="ai" variant="light" />
+      <main>{children}</main>
       <EcosystemFooter />
     </div>
   );

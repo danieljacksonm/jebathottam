@@ -5,8 +5,8 @@
     "journal": "Journal",
     "news": "News",
     "store": "Store",
-    "tools": "Tools",
-    "network": "Network",
+    "tools": "Software picks",
+    "network": "Free tools",
     "saas": "SaaS",
     "ai": "AI",
     "hardware": "Hardware",
@@ -16,7 +16,17 @@
     "search": "Search",
     "subscribe": "Subscribe",
     "readMore": "Read more",
-    "language": "Language"
+    "language": "Language",
+    "studio": "Studio",
+    "workNav": "Work",
+    "content": "Content",
+    "insights": "Insights",
+    "aiBlog": "AI blog",
+    "softwarePicks": "Software picks & deals",
+    "freeToolsLabel": "Free tools",
+    "oneNetwork": "one network",
+    "ecoAria": "Ebenezer ecosystem",
+    "productsGroup": "Products"
   },
   "sections": {
     "services": "Services",
@@ -28,7 +38,8 @@
     "contactUs": "Contact us",
     "allServices": "All services",
     "whoItIsFor": "Who it is for",
-    "serviceNotFound": "Service not found."
+    "serviceNotFound": "Service not found.",
+    "packages": "Packages"
   },
   "home": {
     "metaTitle": "Ebenezer Digital Services | Reliable Digital & Web Services for Your Business",
@@ -43,14 +54,52 @@
     "subtextSuffix": "Web development, e-commerce, automation, and ongoing support for teams worldwide.",
     "ctaStart": "Start a project →",
     "ctaWork": "View our work",
-    "ctaServices": "Our services"
+    "ctaServices": "Our services",
+    "packagesTitle": "Clear starting prices.",
+    "packagesIntro": "Pick the package closest to what you need. Final price depends on your requirements — message us for a free quote. Prices are in INR; international clients get a quote in their currency.",
+    "packagesStartingFrom": "Starting from",
+    "packagesGetQuote": "Get a quote",
+    "packagesWhatsapp": "WhatsApp",
+    "packagesNote": "Final price depends on your requirements. Message us for a free quote. Prices are in INR; international clients get a quote in their currency.",
+    "packagesViewAll": "All packages & pricing",
+    "ourProducts": {
+      "kicker": "Our Products",
+      "title": "Products we build & run",
+      "intro": "Live platforms designed, built and operated by Ebenezer Digital Services, Madurai.",
+      "liveProducts": "Live products",
+      "technologies": "Technologies & capabilities",
+      "categories": "Categories",
+      "seeAll": "See all products",
+      "visit": "Visit",
+      "chips": {
+        "All": "All",
+        "AI": "AI",
+        "SaaS": "SaaS",
+        "Marketplace": "Marketplace",
+        "Tools": "Tools",
+        "Discovery": "Discovery",
+        "Media": "Media"
+      },
+      "lines": {
+        "eben-ai": "Our AI assistant studio — chat, writing and research. Read the Eben AI blog for plain how-tos.",
+        "ebenezer-saas": "Free GST billing software for shops — bills, items and customers in the browser.",
+        "products": "Buying guides and product finder for laptops, phones and software.",
+        "ebenezer-store": "Ready-to-use website templates and business tools, with live demos.",
+        "ebenezer-tools": "Software picks and deals: honest short reviews of AI, business, hosting and marketing software.",
+        "ebenezer-net": "96 free online tools: image and PDF tools, GST, EMI and tax calculators, invoices, QR codes, developer and SEO tools.",
+        "discover": "Tell us what you need and get pointed to the right service, product, tool, guide or AI.",
+        "ebenezer-info": "Original articles, guides and news on the digital world — explained simply for everyone.",
+        "ebenezer-news": "Technology, AI and world news, updated continuously — fast for breaking news, clear enough to trust.",
+        "ebenezer-journal": "Deep guides, technology analysis and practical tutorials written for professionals."
+      }
+    }
   },
   "studio": {
     "work": "Work",
     "process": "Process",
     "about": "About",
     "whatWeDo": "WHAT WE DO.",
-    "servicesIntro": "From admin tasks to web development and travel support — a range of digital services tailored to your needs.",
+    "servicesIntro": "From websites and billing software to ads and automation, we handle all your digital work.",
     "startProject": "Start a project →"
   },
   "pages": {
@@ -81,10 +130,22 @@
       "rights": "All rights reserved."
     },
     "stats": [
-      { "value": "Build", "label": "Software & web products" },
-      { "value": "Ship", "label": "Store, Tools, SaaS & AI" },
-      { "value": "Publish", "label": "News & Journal" },
-      { "value": "Support", "label": "Clear project communication" }
+      {
+        "value": "Build",
+        "label": "Software & web products"
+      },
+      {
+        "value": "Ship",
+        "label": "Store, Tools, SaaS & AI"
+      },
+      {
+        "value": "Publish",
+        "label": "News & Journal"
+      },
+      {
+        "value": "Support",
+        "label": "Clear project communication"
+      }
     ],
     "contact": {
       "kicker": "Begin",
@@ -157,7 +218,8 @@
       "caseStudy": "Case study →",
       "viewLive": "View live site →",
       "loading": "Loading projects…",
-      "emptyFilter": "No projects in this filter."
+      "emptyFilter": "No projects in this filter.",
+      "screenshotAlt": "{title} — screenshot of the live website"
     },
     "process": {
       "kicker": "Process",
@@ -165,11 +227,26 @@
       "titleLine2": "WORK WITH YOU.",
       "intro": "A simple, transparent process from first message to final delivery.",
       "steps": [
-        { "title": "You contact us", "body": "Reach out by email or WhatsApp with a short description of what you need." },
-        { "title": "Requirement discussion", "body": "We ask questions to understand your goals and preferences." },
-        { "title": "Clear quote & timeline", "body": "You receive a clear quote and delivery timeline before work starts." },
-        { "title": "Work execution", "body": "We do the work and keep you updated throughout." },
-        { "title": "Delivery & support", "body": "We deliver as agreed and support you after launch." }
+        {
+          "title": "You contact us",
+          "body": "Reach out by email or WhatsApp with a short description of what you need."
+        },
+        {
+          "title": "Requirement discussion",
+          "body": "We ask questions to understand your goals and preferences."
+        },
+        {
+          "title": "Clear quote & timeline",
+          "body": "You receive a clear quote and delivery timeline before work starts."
+        },
+        {
+          "title": "Work execution",
+          "body": "We do the work and keep you updated throughout."
+        },
+        {
+          "title": "Delivery & support",
+          "body": "We deliver as agreed and support you after launch."
+        }
       ]
     },
     "why": {
@@ -178,10 +255,22 @@
       "titleLine2": "WHAT MATTERS.",
       "intro": "Getting the job done well, on time, and at a fair price.",
       "pillars": [
-        { "title": "Communication you can count on", "body": "We reply quickly and in plain language. You will always know where your project stands." },
-        { "title": "Quality without the jargon", "body": "We deliver work that meets your standards — results that fit your business." },
-        { "title": "Affordable pricing", "body": "Transparent quotes so you can plan with confidence." },
-        { "title": "Long-term support", "body": "We are here for follow-up work and ongoing support." }
+        {
+          "title": "Communication you can count on",
+          "body": "We reply quickly and in plain language. You will always know where your project stands."
+        },
+        {
+          "title": "Quality without the jargon",
+          "body": "We deliver work that meets your standards — results that fit your business."
+        },
+        {
+          "title": "Affordable pricing",
+          "body": "Transparent quotes so you can plan with confidence."
+        },
+        {
+          "title": "Long-term support",
+          "body": "We are here for follow-up work and ongoing support."
+        }
       ]
     }
   },
@@ -463,6 +552,33 @@
         {
           "q": "Do you support sites you did not build?",
           "a": "Yes — after a technical onboarding review."
+        }
+      ]
+    },
+    "facebook-instagram-ads": {
+      "title": "Facebook & Instagram Ads",
+      "forWho": "Businesses that want more leads and sales from Meta ads, without guessing at targeting.",
+      "value": "Facebook & Instagram ad campaigns: set-up, targeting, creatives and monthly reporting to bring you leads and sales.",
+      "capabilities": [
+        "Campaign set-up in Meta Ads Manager",
+        "Audience targeting",
+        "Ad creatives and copy",
+        "Monthly performance reporting"
+      ],
+      "process": [
+        "Goals & offer",
+        "Set-up & creatives",
+        "Launch & monitor",
+        "Monthly report & adjust"
+      ],
+      "faq": [
+        {
+          "q": "Is this a new service from you?",
+          "a": "Yes — alongside websites and software, we now set up and manage Facebook and Instagram ad campaigns."
+        },
+        {
+          "q": "Do you guarantee leads or sales?",
+          "a": "No. We set up and manage campaigns carefully and report honestly; results depend on your offer, budget and market."
         }
       ]
     }

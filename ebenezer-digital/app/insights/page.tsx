@@ -5,14 +5,22 @@ import { loadArticles } from "@/lib/content-engine";
 import { pageMetadata } from "@/lib/site-url";
 import { SERVICE_LANDINGS } from "@/lib/services-catalog";
 
+export const dynamic = "force-dynamic";
+
 export const metadata: Metadata = pageMetadata({
   title: "Insights | Ebenezer Digital Services",
   description: "Professional articles on web development, e-commerce, and business automation.",
   path: "/insights",
 });
 
+function publishedInsights() {
+  return loadArticles("studio-insights").filter(
+    (p) => p.status === "published" && p.indexable !== false
+  );
+}
+
 export default function InsightsHubPage() {
-  const posts = loadArticles("studio-insights");
+  const posts = publishedInsights();
 
   return (
     <StudioPageShell

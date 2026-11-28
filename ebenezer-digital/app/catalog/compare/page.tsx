@@ -1,14 +1,23 @@
 import Link from "next/link";
+import type { Metadata } from "next";
+import { canonicalFor } from "@/lib/site-url";
 import { CatalogNav } from "../components/CatalogNav";
 import { CatalogAskAi } from "../components/CatalogAskAi";
 import { TrackView } from "../components/TrackView";
-import { formatINR, getBestOffer, getProductBySlug } from "@/lib/catalog/query";
+import { getProductBySlug } from "@/lib/catalog/query";
 import { getCompareRows } from "@/lib/catalog/scoring";
 import { discloseAffiliate } from "@/lib/catalog/affiliate";
 import { resolveProductImage } from "@/lib/affiliate/images";
 import { AffiliateMedia } from "@/components/AffiliateMedia";
 
 type Props = { searchParams: { ids?: string } };
+
+export const metadata: Metadata = {
+  title: "Compare products",
+  description: "Compare specs and sample offers side by side.",
+  alternates: { canonical: canonicalFor("/catalog/compare") },
+  robots: { index: false, follow: true },
+};
 
 export default function ComparePage({ searchParams }: Props) {
   const slugs = (searchParams.ids || "")
@@ -22,10 +31,6 @@ export default function ComparePage({ searchParams }: Props) {
     .filter(Boolean) as NonNullable<ReturnType<typeof getProductBySlug>>[];
 
   const { specKeys } = getCompareRows(products.map((p) => p.id));
-
-  const bestOverall = products
-    .map((p) => ({ p, offer: getBestOffer(p.id) }))
-    .sort((a, b) => (a.offer?.price ?? Infinity) - (b.offer?.price ?? Infinity))[0];
 
   return (
     <>
@@ -42,13 +47,13 @@ export default function ComparePage({ searchParams }: Props) {
             <p className="text-[var(--aff-ink-2)]">Select at least two products to compare. Try a popular pair:</p>
             <div className="mt-4 flex flex-wrap gap-3">
               <Link
-                href="/catalog/compare?ids=acer-aspire-5-ryzen-5-16gb,lenovo-ideapad-slim-3-i5-16gb"
+                href="/compare?ids=acer-aspire-5-ryzen-5-16gb,lenovo-ideapad-slim-3-i5-16gb"
                 className="aff-btn aff-btn-primary"
               >
                 Aspire 5 vs IdeaPad
               </Link>
               <Link
-                href="/catalog/compare?ids=lenovo-loq-15-rtx-4050,hp-victus-15-rtx-3050"
+                href="/compare?ids=lenovo-loq-15-rtx-4050,hp-victus-15-rtx-3050"
                 className="aff-btn aff-btn-ghost"
               >
                 LOQ vs Victus
@@ -57,20 +62,17 @@ export default function ComparePage({ searchParams }: Props) {
           </div>
         ) : (
           <>
-            {bestOverall ? (
-              <div className="mt-6 rounded-xl border border-teal-200 bg-[var(--aff-brand-soft)] p-5">
-                <p className="text-xs font-bold uppercase tracking-wide text-[var(--aff-brand-dk)]">
-                  Ebenezer note
-                </p>
-                <p className="mt-2 font-semibold text-lg">
-                  {bestOverall.p.name} currently shows the lowest sample price in this set
-                  {bestOverall.offer ? ` (${formatINR(bestOverall.offer.price)})` : ""}.
-                </p>
-                <p className="mt-2 text-sm text-[var(--aff-muted)]">
-                  Lowest price is not always the best fit. Check CPU, RAM, GPU and your use case below.
-                </p>
-              </div>
-            ) : null}
+            <div className="mt-6 rounded-xl border border-teal-200 bg-[var(--aff-brand-soft)] p-5">
+              <p className="text-xs font-bold uppercase tracking-wide text-[var(--aff-brand-dk)]">
+                Ebenezer note
+              </p>
+              <p className="mt-2 font-semibold text-lg">
+                Compare specs below. We do not list a stored price or star rating.
+              </p>
+              <p className="mt-2 text-sm text-[var(--aff-muted)]">
+                Check the live price on the merchant site. CPU, RAM, GPU, and your use case matter more than a stale figure.
+              </p>
+            </div>
 
             <div className="mt-6 overflow-x-auto aff-card">
               <table className="aff-table min-w-[640px]">
@@ -91,7 +93,7 @@ export default function ComparePage({ searchParams }: Props) {
                             <AffiliateMedia image={image} size="thumb" />
                           </div>
                           <Link
-                            href={`/catalog/p/${p.slug}`}
+                            href={`/p/${p.slug}`}
                             className="!normal-case !tracking-normal text-sm font-semibold text-[var(--aff-ink)] hover:text-[var(--aff-brand)]"
                           >
                             {p.name}
@@ -104,10 +106,9 @@ export default function ComparePage({ searchParams }: Props) {
                 <tbody>
                   <tr>
                     <th>Price</th>
-                    {products.map((p) => {
-                      const o = getBestOffer(p.id);
-                      return <td key={p.id}>{o ? formatINR(o.price) : "Check latest price"}</td>;
-                    })}
+                    {products.map((p) => (
+                      <td key={p.id}>Check latest price</td>
+                    ))}
                   </tr>
                   {specKeys.map((key) => (
                     <tr key={key}>
@@ -131,9 +132,7 @@ export default function ComparePage({ searchParams }: Props) {
                     <th>Rating</th>
                     {products.map((p) => (
                       <td key={p.id}>
-                        {p.rating != null
-                          ? `${p.rating} (${p.reviewCount ?? 0} reviews)`
-                          : "Information unavailable"}
+                        Information unavailable
                       </td>
                     ))}
                   </tr>

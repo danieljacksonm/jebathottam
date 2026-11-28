@@ -1,92 +1,60 @@
-"use client";
-
+import Image from "next/image";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { useState } from "react";
-import { Menu, X } from "lucide-react";
-import { SITE_NAV } from "@/lib/site-nav";
-import { LanguageSwitcher } from "@/components/LanguageSwitcher";
-import { ChannelLogo } from "@/components/ChannelLogo";
-import { EcosystemNav } from "@/components/EcosystemNav";
+import { resolveRequestLocale } from "@/lib/i18n/request-locale";
+import { catalogHomeUi } from "@/lib/catalog/buyer-i18n";
 
+const CATS = [
+  { href: "/prices", key: "Price compare" },
+  { href: "/smartphones", key: "Mobiles" },
+  { href: "/smartphones?band=under-15k", key: "Under ₹15k" },
+  { href: "/headphones", key: "Earbuds" },
+  { href: "/smartwatches", key: "Smartwatches" },
+  { href: "/laptops", key: "Laptops" },
+  { href: "/tablets", key: "Tablets" },
+  { href: "/power-banks", key: "Power banks" },
+  { href: "/chargers", key: "Chargers" },
+  { href: "/streaming", key: "Fire TV" },
+  { href: "/ereaders", key: "Kindle" },
+  { href: "/guides", key: "Buying guides" },
+] as const;
+
+/** Server-rendered header: no client JS. */
 export function CatalogNav() {
-  const pathname = usePathname();
-  const [open, setOpen] = useState(false);
-  const links = [
-    { href: "/catalog", label: "Home" },
-    { href: "/catalog/laptops", label: "Laptops" },
-    { href: "/catalog/ssd", label: "SSD" },
-    { href: "/catalog/compare", label: "Compare" },
-    { href: "/catalog/guides", label: "Guides" },
-  ];
-
+  const locale = resolveRequestLocale();
+  const h = catalogHomeUi(locale);
+  const prefix = locale === "en" ? "" : `/${locale}`;
+  const L = (path: string) => {
+    if (!prefix) return path;
+    if (path.startsWith("http")) return path;
+    const [p, q] = path.split("?");
+    return `${prefix}${p}${q ? `?${q}` : ""}`;
+  };
   return (
-    <>
-      <EcosystemNav active="products" variant="light" />
-      <header className="c-nav">
-        <div className="c-page flex h-14 items-center justify-between gap-4">
-          <ChannelLogo channel="catalog" href="/catalog" variant="light" />
-          <nav className="hidden items-center gap-1 text-sm text-[var(--c-muted)] md:flex">
-            {links.map((l) => (
-              <Link
-                key={l.href}
-                href={l.href}
-                className={`rounded-lg px-2.5 py-1.5 hover:text-[var(--c-brand-dk)] ${
-                  pathname === l.href || (l.href !== "/catalog" && pathname.startsWith(l.href))
-                    ? "bg-slate-100 font-semibold text-[var(--c-ink)]"
-                    : ""
-                }`}
-              >
-                {l.label}
-              </Link>
-            ))}
-          </nav>
-          <div className="flex items-center gap-2 text-sm">
-            <LanguageSwitcher compact variant="light" />
-            <Link href={SITE_NAV.tools} className="hidden text-[var(--c-muted)] hover:text-[var(--c-brand)] sm:inline">
-              Tools
-            </Link>
-            <Link href={SITE_NAV.store} className="hidden text-[var(--c-muted)] hover:text-[var(--c-brand)] sm:inline">
-              Store
-            </Link>
-            <Link href="/catalog#ask-ai" className="c-btn c-btn-primary !rounded-lg !px-3 !py-1.5 !text-xs hidden sm:inline-flex">
-              Ask AI
-            </Link>
-            <button
-              type="button"
-              className="c-menu-btn md:hidden"
-              aria-label={open ? "Close menu" : "Open menu"}
-              aria-expanded={open}
-              onClick={() => setOpen((v) => !v)}
-            >
-              {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-            </button>
-          </div>
+    <header className="ph" lang={locale}>
+      <div className="c-page ph-top">
+        <Link href={L("/")} className="ph-logo">
+          <Image src="/brand/eben-mark.svg" alt="" width={32} height={32} className="ph-logo-mark" priority />
+          <span>
+            <span className="ph-name">Ebenezer Products</span>
+            <span className="ph-tag">{h.tag}</span>
+          </span>
+        </Link>
+        <form action={L("/q")} method="get" className="ph-search" role="search">
+          <label htmlFor="ph-q" className="sr-only">{h.searchLabel}</label>
+          <input id="ph-q" name="q" type="search" placeholder={h.searchPh} autoComplete="off" />
+          <button type="submit" aria-label={h.searchBtn}>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" strokeLinecap="round" /></svg>
+          </button>
+        </form>
+        <Link href={L("/compare")} className="ph-compare">{h.compare}</Link>
+      </div>
+      <nav className="ph-cats" aria-label="Categories">
+        <div className="c-page ph-cats-row">
+          {CATS.map((c) => (
+            <Link key={c.href} href={L(c.href)}>{h.nav[c.key] || c.key}</Link>
+          ))}
         </div>
-        {open && (
-          <nav className="c-nav-mobile border-t border-[var(--c-line)] bg-white px-4 py-3 md:hidden">
-            {links.map((l) => (
-              <Link
-                key={l.href}
-                href={l.href}
-                className="block py-2.5 text-sm font-medium text-[var(--c-ink)]"
-                onClick={() => setOpen(false)}
-              >
-                {l.label}
-              </Link>
-            ))}
-            <Link href={SITE_NAV.tools} className="block py-2.5 text-sm text-[var(--c-muted)]" onClick={() => setOpen(false)}>
-              Tools
-            </Link>
-            <Link href={SITE_NAV.store} className="block py-2.5 text-sm text-[var(--c-muted)]" onClick={() => setOpen(false)}>
-              Store
-            </Link>
-            <Link href="/catalog#ask-ai" className="c-btn c-btn-primary mt-2 !inline-flex" onClick={() => setOpen(false)}>
-              Ask AI
-            </Link>
-          </nav>
-        )}
-      </header>
-    </>
+      </nav>
+    </header>
   );
 }

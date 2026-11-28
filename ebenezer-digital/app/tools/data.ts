@@ -5,6 +5,7 @@ import { TOOL_CATEGORIES, type ToolCategory } from "./taxonomy";
 export type { ToolCategory } from "./taxonomy";
 export { TOOL_CATEGORIES, TOOL_CATEGORY_GROUPS, groupForCategory } from "./taxonomy";
 import { DISCOVERY_TOOLS } from "./discovery-tools";
+import { PARTNER_TOOLS } from "./partner-tools";
 
 /**
  * Ebenezer Tools — Affiliate comparison data
@@ -82,7 +83,7 @@ const LEGACY_TOOLS: Tool[] = [
       "Zoho Invoice is a popular free invoicing tool with templates, automated reminders, and client portals. Part of the Zoho suite — integrates with Zoho CRM and Books.",
     category: "Billing & Invoicing",
     logo: "🔵",
-    logoImg: "https://www.zohowebstatic.com/sites/zweb/images/zoho_general_pages/zoho-logo-web.svg",
+    logoImg: "/logos/tools/zoho.com.png",
     domain: "zoho.com",
     url: "https://www.zoho.com/invoice/",
     affiliateNote: "APPLY NOW — https://www.zoho.com/affiliate/signup.html — 15% for 12 months, 90-day cookie, instant approval",
@@ -101,7 +102,7 @@ const LEGACY_TOOLS: Tool[] = [
       "The world's most used small business accounting software. Powerful features including GST reports, payroll, and multi-currency. Better for businesses that need full accounting.",
     category: "Accounting",
     logo: "🟩",
-    logoImg: "https://quickbooks.intuit.com/content/dam/intuit/quickbooks/logos/qb-logo-2022.svg",
+    logoImg: "/logos/tools/quickbooks.png",
     domain: "quickbooks.intuit.com",
     url: "https://quickbooks.intuit.com/",
     affiliateNote: "APPLY — https://quickbooks.intuit.com/partners/affiliates/ — up to $50 per referral",
@@ -119,7 +120,7 @@ const LEGACY_TOOLS: Tool[] = [
       "Wave is a free accounting, invoicing, and receipt scanning tool. Genuinely free with no hidden limits — makes money through payment processing fees.",
     category: "Accounting",
     logo: "🌊",
-    logoImg: "https://www.waveapps.com/wp-content/themes/waveapps/dist/images/wave-logo.svg",
+    logoImg: "/logos/tools/waveapps.com.png",
     domain: "waveapps.com",
     url: "https://www.waveapps.com/",
     affiliateNote: "Wave affiliate: https://www.waveapps.com/partners",
@@ -159,7 +160,7 @@ const LEGACY_TOOLS: Tool[] = [
       "WATI gives you access to the official WhatsApp Business API — bulk messages, chatbots, shared team inbox, and CRM integration. Good for businesses that outgrow the free app.",
     category: "WhatsApp & Messaging",
     logo: "📲",
-    logoImg: "https://www.wati.io/wp-content/uploads/2021/09/wati-logo.svg",
+    logoImg: "/logos/tools/wati.io.png",
     domain: "wati.io",
     url: "https://www.wati.io/",
     affiliateNote: "WATI affiliate: https://www.wati.io/partners/",
@@ -180,7 +181,7 @@ const LEGACY_TOOLS: Tool[] = [
       "The world's most popular design tool for non-designers. Thousands of templates for social media, presentations, flyers, and more. The free plan is very generous.",
     category: "Design & Branding",
     logo: "🎨",
-    logoImg: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Canva_Logo.svg",
+    logoImg: "/logos/tools/canva.com.jpg",
     domain: "canva.com",
     url: "https://www.canva.com/",
     affiliateNote: "APPLY via Canvassador program — https://public.canva.site/canvassadors — takes 1-2 weeks, then get Impact tracking link",
@@ -218,7 +219,7 @@ const LEGACY_TOOLS: Tool[] = [
       "Later is the best tool for visually planning your Instagram grid. See exactly how posts will look before they go live. Also supports Facebook, TikTok, and Pinterest.",
     category: "Social Media",
     logo: "🗓️",
-    logoImg: "https://later.com/wp-content/uploads/2023/01/later-logo.svg",
+    logoImg: "/logos/tools/later.com.png",
     domain: "later.com",
     url: "https://later.com/",
     affiliateNote: "Later affiliate: https://later.com/affiliate-program/",
@@ -238,7 +239,7 @@ const LEGACY_TOOLS: Tool[] = [
       "Adobe Express (formerly Adobe Spark) is Adobe's beginner-friendly design tool. Less powerful than Canva Pro but integrates with Adobe Creative Cloud. Good if you already use Adobe tools.",
     category: "Design & Branding",
     logo: "🅰️",
-    logoImg: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Adobe_Express_logo.svg",
+    logoImg: "/logos/tools/adobe.com.png",
     domain: "adobe.com",
     url: "https://www.adobe.com/express/",
     affiliateNote: "Adobe affiliate: https://www.adobe.com/affiliates.html — up to 85% first month commission",
@@ -297,7 +298,7 @@ const LEGACY_TOOLS: Tool[] = [
       "Google Workspace gives your business professional email (yourname@yourbusiness.com), 30GB storage, Google Meet video calls, and all Google apps with your brand domain.",
     category: "Productivity",
     logo: "🔵",
-    logoImg: "https://lh3.googleusercontent.com/oWxaRbF8Yyv0BNQaeMp1jZKC8U9CfIfkmU2J8Vk9ZhgJUXmxvT2zSmz1V4LU2f0IQXqpg=w16383",
+    logoImg: "/logos/tools/google-workspace.png",
     domain: "workspace.google.com",
     url: "https://workspace.google.com/",
     affiliateNote: "Google Workspace affiliate: https://workspace.google.com/partners/",
@@ -442,7 +443,7 @@ const LEGACY_TOOLS: Tool[] = [
   },
 ];
 
-export const TOOLS: Tool[] = [...DISCOVERY_TOOLS, ...LEGACY_TOOLS];
+export const TOOLS: Tool[] = [...DISCOVERY_TOOLS, ...LEGACY_TOOLS, ...PARTNER_TOOLS];
 
 export function getToolsByCategory(category: ToolCategory): Tool[] {
   return TOOLS.filter((t) => t.category === category);

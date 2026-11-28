@@ -1,6 +1,7 @@
 "use client";
 
-import Image from "next/image";
+import { productCardImage } from "../previews";
+
 import Link from "next/link";
 import { Minus, Plus, ShoppingBag, X } from "lucide-react";
 import { formatINR } from "../data";
@@ -56,13 +57,13 @@ export function StoreCart() {
               <div className="flex flex-col items-center justify-center py-12 text-center">
                 <ShoppingBag className="mb-3 h-10 w-10 text-[var(--s-line)]" />
                 <p className="font-medium text-[var(--s-ink)]">Your cart is empty</p>
-                <p className="mt-1 text-sm text-[var(--s-muted)]">Browse products and add something!</p>
+                <p className="mt-1 text-sm text-[var(--s-muted)]">Add a product from the catalog to see it here.</p>
                 <Link
                   href="/products"
                   onClick={() => setCartOpen(false)}
                   className="mt-4 text-sm font-semibold text-[var(--s-brand)] hover:underline"
                 >
-                  Explore products →
+                  Browse the catalog
                 </Link>
               </div>
             ) : (
@@ -71,15 +72,7 @@ export function StoreCart() {
                   key={product.id}
                   className="flex gap-3 rounded-xl border border-[var(--s-line)] p-3"
                 >
-                  <div className="relative h-18 w-14 shrink-0 overflow-hidden rounded-lg bg-[var(--s-line-soft)]">
-                    <Image
-                      src={product.image}
-                      alt={product.name}
-                      fill
-                      className="object-cover"
-                      sizes="56px"
-                    />
-                  </div>
+                  <span className="block h-11 w-16 shrink-0 overflow-hidden rounded-md border border-[var(--s-line)] bg-[var(--s-paper)]">{productCardImage(product) ? <img src={productCardImage(product)!.src} alt="" width={64} height={40} className="h-full w-full object-cover object-top" /> : <img src="/brand/eben-mark.svg" alt="" width={24} height={24} className="m-2.5 h-6 w-6" />}</span>
                   <div className="min-w-0 flex-1">
                     <Link
                       href={`/products/${product.slug}`}
@@ -88,7 +81,7 @@ export function StoreCart() {
                     >
                       {product.name}
                     </Link>
-                    <p className="mt-0.5 text-sm font-bold text-[var(--s-brand)]">
+                    <p className="mt-0.5 text-sm font-semibold text-[var(--s-ink)]">
                       {formatINR(product.price)}
                     </p>
                     <div className="mt-2 flex items-center gap-2">

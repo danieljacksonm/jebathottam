@@ -29,10 +29,11 @@ function renderMarkdownish(content: string) {
         </ul>
       );
     }
-    const withLinks = block.replace(
-      /\[([^\]]+)\]\(([^)]+)\)/g,
-      '<a href="$2" class="text-emerald-400 underline">$1</a>'
-    );
+    const withLinks = block.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_m, label, href) => {
+      const abs = /^https?:\/\//i.test(href);
+      const extra = abs ? ' target="_blank" rel="noopener noreferrer"' : "";
+      return `<a href="${href}"${extra} class="text-emerald-400 underline">${label}</a>`;
+    });
     return (
       <p
         key={i}

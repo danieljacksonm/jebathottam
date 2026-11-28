@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { AI_URL, pageMetadata } from "@/lib/site-url";
 import { SiteLegalLinks } from "@/components/SiteLegalLinks";
 import { TOOLS_GUIDES } from "./data";
+import { outboundAnchorProps } from "@/lib/outbound-link";
 
 export const metadata: Metadata = pageMetadata({
   title: "Buying guides — Ebenezer Tools",
@@ -34,7 +35,7 @@ export default function ToolsGuidesPage() {
       </div>
       <p className="mt-8 text-sm text-[var(--aff-muted)]">
         Prefer a conversation?{" "}
-        <Link href={`${AI_URL}?mode=tools`} className="text-[var(--aff-brand-dk)] font-semibold hover:underline">
+        <Link href={`${AI_URL}?mode=tools`} className="text-[var(--aff-brand-dk)] font-semibold hover:underline" {...outboundAnchorProps(`${AI_URL}?mode=tools`, "tools")}>
           Ask Ebenezer AI
         </Link>
         .

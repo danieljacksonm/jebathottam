@@ -1,13 +1,15 @@
 import { NextRequest, NextResponse } from "next/server";
+import { serveCachedSitemap } from "@/lib/sitemap-disk-cache";
 import {
   buildNewsSitemapXml,
-  listPublicNewsForSitemap,
+  listPublicNewsForGoogleNewsSitemap,
   newsSitemapChunkCount,
   resolveSiteOrigin,
 } from "@/lib/news-service";
 import { NEWS_GOOGLE_NEWS_MAX_URLS } from "@/lib/news-sitemap-archive";
 import { EMPTY_URLSET_XML, xmlSitemapHeaders } from "@/lib/sitemap-xml";
 import { requestHostFromHeaders } from "@/lib/site-url";
+import { newsGoogleNewsRows } from "@/lib/news-locale-index";
 
 export const dynamic = "force-dynamic";
 
@@ -17,14 +19,14 @@ const RETRY = { ...xmlSitemapHeaders("no-store"), "Retry-After": "60" };
 type Props = { params: { id: string } };
 
 /** One Google News urlset chunk (≤1000 URLs). Linked from /api/news/sitemap index. */
-export async function GET(request: NextRequest, { params }: Props) {
+async function buildSitemap(request: NextRequest, { params }: Props) {
   try {
     const id = Number.parseInt(params.id, 10);
     if (!Number.isFinite(id) || id < 0) {
       return new NextResponse("Not found", { status: 404 });
     }
 
-    const items = await listPublicNewsForSitemap();
+    const items = newsGoogleNewsRows(await listPublicNewsForGoogleNewsSitemap());
     const chunks = newsSitemapChunkCount(items.length);
     if (id >= chunks) {
       return new NextResponse("Not found", { status: 404 });
@@ -48,4 +50,9 @@ export async function GET(request: NextRequest, { params }: Props) {
       headers: RETRY,
     });
   }
+}
+
+/** Disk-cached, stale-while-revalidate wrapper (see lib/sitemap-disk-cache.ts). */
+export async function GET(request: NextRequest, ctx: Props) {
+  return serveCachedSitemap(request, 30 * 60 * 1000, () => buildSitemap(request, ctx));
 }

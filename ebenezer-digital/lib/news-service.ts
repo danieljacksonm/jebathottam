@@ -6,7 +6,8 @@ import {
   type NewsRegion,
 } from "@/app/blog/news/data";
 import { getLiveNewsBySlug, peekLiveNewsCache } from "@/lib/live-news";
-import { storyFingerprint, photoForStory, safeNewsCover } from "@/lib/news-photos";
+import { storyFingerprint, photoForStory, safeNewsCover, isWeakImage } from "@/lib/news-photos";
+import { findAiImage } from "@/lib/ai-image";
 import { originForKind, siteKindFromHost, NEWS_URL } from "@/lib/site-url";
 import { inferNewsSourceType, newsPublicUrl, legacySlugFromSourceUrl, isLegacySourceDomainSlug } from "@/lib/news-url";
 import {
@@ -19,15 +20,58 @@ import {
   listArchivedNewsAll,
 } from "@/lib/news-sitemap-archive";
 import { getNewsLibraryBySlug, searchNewsLibrary } from "@/lib/news-library";
-import { localizeNewsFields } from "@/lib/i18n/localize-news";
-import { headers } from "next/headers";
+import {
+  EXPLAINER_DESK,
+  EXPLAINER_ROLE,
+  getExplainerBySlug,
+  listPublishedExplainers,
+  type NewsExplainer,
+} from "@/lib/news-explainers";
 
 export type PublicNewsItem = NewsArticle & {
   origin: "seed" | "cms" | "live";
   originalUrl?: string;
   byline?: string;
   updatedAt?: string;
+  /** Set on original explainers only. */
+  explainer?: {
+    summarySlug: string;
+    summaryRegion: string;
+    summaryTitle: string;
+    sourceUrl?: string;
+    sourceLabel?: string;
+    imageCredit?: NewsExplainer["imageCredit"];
+  };
 };
+
+export function explainerToPublic(e: NewsExplainer): PublicNewsItem {
+  return {
+    id: e.id,
+    slug: e.slug,
+    title: e.title,
+    dek: e.dek,
+    body: e.body,
+    region: (e.region || "World") as NewsRegion,
+    topic: e.topic || "Explainer",
+    location: e.location || "Global",
+    sourceLabel: EXPLAINER_DESK,
+    publishedAt: e.publishedAt,
+    updatedAt: e.updatedAt || e.publishedAt,
+    coverImage: e.coverImage,
+    origin: "cms",
+    byline: EXPLAINER_DESK,
+    authorRole: EXPLAINER_ROLE,
+    sourceType: "EXPLAINER",
+    explainer: {
+      summarySlug: e.summarySlug,
+      summaryRegion: e.summaryRegion,
+      summaryTitle: e.summaryTitle,
+      sourceUrl: e.sourceUrl,
+      sourceLabel: e.sourceLabel,
+      imageCredit: e.imageCredit,
+    },
+  };
+}
 
 function recordToPublic(n: NewsArticleRecord): PublicNewsItem {
   const fallback = photoForStory(n.region || "World", n.title, n.topic || "General");
@@ -44,7 +88,8 @@ function recordToPublic(n: NewsArticleRecord): PublicNewsItem {
     sourceLabel: n.sourceLabel || "Ebenezer News Desk",
     publishedAt: (n.publishedAt || n.createdAt).toISOString(),
     updatedAt: (n.updatedAt || n.publishedAt || n.createdAt).toISOString(),
-    coverImage: safeNewsCover(n.coverImage, fallback, n.title, n.dek, n.topic || ""),
+    // No real photo → prefer a pre-generated AI illustration (scripts/ai-images-backfill.ts), else the stock desk photo.
+    coverImage: safeNewsCover(n.coverImage, (isWeakImage(n.coverImage) && findAiImage(`news:${n.slug}`)?.url) || fallback, n.title, n.dek, n.topic || ""),
     breaking: Boolean(n.breaking),
     featured: Boolean(n.featured),
     pinned: Boolean(n.pinned),
@@ -163,6 +208,7 @@ export async function listPublicNews(): Promise<PublicNewsItem[]> {
     if (hasRealNews && seedSlugs.has(c.slug)) continue;
     put(recordToPublic(c), true);
   }
+  for (const e of listPublishedExplainers()) put(explainerToPublic(e), true);
 
   // Seed is demo/fallback only — never dominate a desk that has real CMS/wire/archive.
   if (byKey.size === 0) {
@@ -235,33 +281,45 @@ export async function listPublicNewsForSitemap(): Promise<PublicNewsItem[]> {
   return listNewsForSitemap(current) as PublicNewsItem[];
 }
 
-function localizePublicNews(item: PublicNewsItem): PublicNewsItem {
-  const locale = headers().get("x-eben-locale") || "en";
-  return localizeNewsFields(item, locale);
+/** Google News XML only. Regular page sitemaps stay on the 7-day list. */
+export const GOOGLE_NEWS_SITEMAP_WINDOW_MS = 48 * 60 * 60 * 1000;
+
+export async function listPublicNewsForGoogleNewsSitemap(): Promise<PublicNewsItem[]> {
+  const items = await listPublicNewsForSitemap();
+  const now = Date.now();
+  return items.filter((n) => {
+    const t = new Date(n.publishedAt).getTime();
+    if (!Number.isFinite(t)) return false;
+    const age = now - t;
+    // publication_date in the news sitemap is publishedAt. Last 48 hours only.
+    return age >= -60_000 && age <= GOOGLE_NEWS_SITEMAP_WINDOW_MS;
+  });
 }
 
 /** Request-scoped dedupe for generateMetadata + page (avoids double DB/archive work). */
 export const getPublicNewsBySlug = cache(async (slug: string): Promise<PublicNewsItem | undefined> => {
+  const ex = getExplainerBySlug(slug);
+  if (ex) return explainerToPublic(ex);
   const cms = await db.getNewsArticleBySlug(slug);
-  if (cms) return localizePublicNews(recordToPublic(cms));
+  if (cms) return recordToPublic(cms);
   const live = await getLiveNewsBySlug(slug);
-  if (live) return localizePublicNews(live);
+  if (live) return live;
   const archived = getArchivedNewsBySlug(slug);
-  if (archived) return localizePublicNews(archived as PublicNewsItem);
+  if (archived) return archived as PublicNewsItem;
   const saved = await getNewsLibraryBySlug(slug);
-  if (saved) return localizePublicNews(archiveToPublic(saved));
+  if (saved) return archiveToPublic(saved);
   const seed = WORLD_NEWS.find((n) => n.slug === slug);
-  if (seed) return localizePublicNews(seedToPublic(seed));
+  if (seed) return seedToPublic(seed);
 
   // Legacy www-source-domain slugs → archive/CMS only (never re-fetch RSS feeds)
   if (isLegacySourceDomainSlug(slug)) {
     const fromArchive = findArchivedNewsByLegacySlug(slug);
-    if (fromArchive) return localizePublicNews(fromArchive as PublicNewsItem);
+    if (fromArchive) return fromArchive as PublicNewsItem;
     const cmsAll = await db.getNewsArticles(true);
     const cmsMatch = cmsAll.find(
       (n) => n.originalUrl && legacySlugFromSourceUrl(n.originalUrl) === slug
     );
-    if (cmsMatch) return localizePublicNews(recordToPublic(cmsMatch));
+    if (cmsMatch) return recordToPublic(cmsMatch);
   }
   return undefined;
 });
@@ -428,25 +486,25 @@ ${entries}
 }
 
 export function buildNewsSitemapXml(
-  items: PublicNewsItem[],
+  rows: Array<{ loc: string; lang: string; title: string; publishedAt: string }>,
   siteOrigin: string,
   opts?: { offset?: number; limit?: number }
 ): string {
   // Google News XML: max 1000 URLs/file — use offset/limit for multi-file indexes.
+  // Rows = English + quality-gated translated URLs (lib/news-locale-index.ts newsGoogleNewsRows).
   const offset = Math.max(0, opts?.offset ?? 0);
   const limit = Math.min(
     NEWS_GOOGLE_NEWS_MAX_URLS,
     Math.max(1, opts?.limit ?? NEWS_GOOGLE_NEWS_MAX_URLS)
   );
-  const urls = items.slice(offset, offset + limit).map((n) => {
-    const loc = newsPublicUrl(n.region, n.slug);
+  const urls = rows.slice(offset, offset + limit).map((n) => {
     const publicationDate = new Date(n.publishedAt).toISOString();
     return `<url>
-  <loc>${escapeXml(loc)}</loc>
+  <loc>${escapeXml(n.loc)}</loc>
   <news:news>
     <news:publication>
       <news:name>Ebenezer World News</news:name>
-      <news:language>en</news:language>
+      <news:language>${escapeXml(n.lang)}</news:language>
     </news:publication>
     <news:publication_date>${publicationDate}</news:publication_date>
     <news:title>${escapeXml(n.title)}</news:title>

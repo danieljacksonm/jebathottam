@@ -265,8 +265,9 @@ export const mockUsers: User[] = [
   {
     id: "1",
     email: "admin@ebenezar.com",
-    // bcrypt hash for: admin123
-    password: "$2a$10$/MN/PDE1BQOvX0kq92d8COroVHvT.esnhYM7fM0oVFtxHQGKzYs0C",
+    // No built-in default password. On an empty store, ensureAdminPassword() hashes
+    // ADMIN_DEFAULT_PASSWORD (required in production); until then admin login is impossible.
+    password: "PLACEHOLDER-no-default-password",
     name: "Admin User",
     role: "admin",
     createdAt: new Date("2024-01-01"),

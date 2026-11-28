@@ -1,0 +1,33 @@
+{
+  "slugs": [
+    "best-laptop",
+    "kindle-ebooks",
+    "pc-software-download",
+    "antivirus-software-download",
+    "photo-video-editing-software"
+  ],
+  "locales": [
+    "hi",
+    "ta",
+    "te",
+    "ml",
+    "kn",
+    "bn",
+    "mr",
+    "gu",
+    "pa",
+    "ur",
+    "es",
+    "fr",
+    "ar",
+    "de",
+    "pt",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "tr",
+    "id"
+  ],
+  "updatedAt": "2026-10-05T06:45:29.000Z"
+}

@@ -22,7 +22,8 @@ export type ResolvedImage = {
 /** Official / widely used brand logo CDNs (Clearbit) — fallback to placeholder. */
 export function brandLogoUrl(domain: string): string {
   const host = domain.replace(/^https?:\/\//, "").replace(/\/$/, "").replace(/^www\./, "");
-  return `https://logo.clearbit.com/${host}?size=128`;
+  // Clearbit's logo API was retired (connections are refused); Google's favicon service still answers.
+  return `https://www.google.com/s2/favicons?domain=${host}&sz=128`;
 }
 
 export function brandedPlaceholder(label: string, kind: "tool" | "product" = "product"): string {

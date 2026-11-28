@@ -147,10 +147,10 @@ export function notFoundSurfaceForKind(kind: SiteKind): NotFoundSurface {
 
   if (kind === "saas") {
     return {
-      brand: "Yegova",
+      brand: "Eben",
       headline: "That page couldn't be found.",
       hint: "Return to the SaaS landing or contact us.",
-      home: { href: SAAS_URL, label: "Yegova home" },
+      home: { href: SAAS_URL, label: "Eben home" },
       links: [
         { href: `${STORE_URL}/products/ebenezer-saas`, label: "Product page", external: true },
         { href: SITE_URL, label: "Ebenezer Digital", external: true },

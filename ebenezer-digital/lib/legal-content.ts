@@ -13,7 +13,7 @@ export function legalTitle(kind: SiteKind, page: LegalPage): string {
     products: "Ebenezer Products",
     tools: "Ebenezer Tools",
     ai: "Ebenezer AI",
-    saas: "Yegova",
+    saas: "Eben",
     discover: "Ebenezer Discover",
     network: "Ebenezer Digital Network",
   };
@@ -26,7 +26,7 @@ export function legalTitle(kind: SiteKind, page: LegalPage): string {
 export function legalBody(kind: SiteKind, page: LegalPage): string[] {
   const site =
     kind === "saas"
-      ? "Yegova Billing"
+      ? "Eben Billing"
       : kind === "network"
         ? "Ebenezer Digital Network"
         : "Ebenezer Digital";

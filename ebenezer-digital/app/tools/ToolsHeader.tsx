@@ -3,38 +3,43 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
-import { DISCOVER_URL } from "@/lib/site-url";
-import { SITE_NAV } from "@/lib/site-nav";
+import { NETWORK_URL } from "@/lib/site-url";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { ChannelLogo } from "@/components/ChannelLogo";
-import { EcosystemNav } from "@/components/EcosystemNav";
+import { useRequestLocale } from "@/lib/i18n/use-shell-messages";
+import { toolsShellCopy } from "@/lib/i18n/tools-shell";
 
 const NAV = [
-  { href: "/tools/blog", label: "Blog" },
-  { href: "/tools/compare", label: "Compare" },
-  { href: DISCOVER_URL, label: "Discover", external: true },
-  { href: SITE_NAV.products, label: "Hardware", external: true },
-  { href: SITE_NAV.ai, label: "AI", external: true },
-];
+  { href: "/category/ai", key: "AI" },
+  { href: "/category/business", key: "Business" },
+  { href: "/category/development", key: "Hosting & dev" },
+  { href: "/category/design", key: "Design" },
+  { href: "/category/marketing", key: "Marketing" },
+  { href: "/compare", key: "Compare" },
+  { href: NETWORK_URL, key: "Free tools", external: true },
+] as const;
 
 export function ToolsHeader() {
+  const locale = useRequestLocale();
+  const copy = toolsShellCopy(locale);
+  const prefix = locale && locale !== "en" ? `/${locale}` : "";
+  const L = (path: string) => (path.startsWith("http") ? path : `${prefix}${path}`);
   const [open, setOpen] = useState(false);
 
   return (
     <>
-      <EcosystemNav active="tools" variant="light" />
-      <header className="sticky top-0 z-40 border-b border-[var(--aff-line)] bg-white/95 backdrop-blur">
+      <header className="sticky top-0 z-40 border-b border-[var(--aff-line)] bg-white/95 backdrop-blur" lang={locale}>
         <div className="aff-page flex h-14 items-center justify-between gap-3">
-          <ChannelLogo channel="tools" href="/tools" variant="light" />
+          <ChannelLogo channel="tools" href={prefix || "/"} variant="light" />
           <nav className="tools-nav-desktop hidden items-center gap-3 text-sm text-[var(--aff-muted)] md:flex">
             {NAV.map((item) =>
-              item.external ? (
-                <a key={item.label} href={item.href} className="hover:text-[var(--aff-brand)]">
-                  {item.label}
+              "external" in item && item.external ? (
+                <a key={item.key} href={item.href} className="hover:text-[var(--aff-brand)]">
+                  {copy.nav[item.key] || item.key}
                 </a>
               ) : (
-                <Link key={item.label} href={item.href} className="hover:text-[var(--aff-brand)]">
-                  {item.label}
+                <Link key={item.key} href={L(item.href)} className="hover:text-[var(--aff-brand)]">
+                  {copy.nav[item.key] || item.key}
                 </Link>
               ),
             )}
@@ -44,7 +49,7 @@ export function ToolsHeader() {
             <button
               type="button"
               className="tools-menu-btn md:hidden"
-              aria-label={open ? "Close menu" : "Open menu"}
+              aria-label={open ? copy.closeMenu : copy.openMenu}
               aria-expanded={open}
               onClick={() => setOpen((v) => !v)}
             >
@@ -53,25 +58,15 @@ export function ToolsHeader() {
           </div>
         </div>
         {open && (
-          <nav className="tools-nav-mobile border-t border-[var(--aff-line)] bg-white px-4 py-3 md:hidden">
+          <nav className="tools-nav-mobile border-t border-[var(--aff-line)] bg-white px-4 py-3 md:hidden" aria-label="Tools menu">
             {NAV.map((item) =>
-              item.external ? (
-                <a
-                  key={item.label}
-                  href={item.href}
-                  className="block py-2.5 text-sm font-medium text-[var(--aff-ink)]"
-                  onClick={() => setOpen(false)}
-                >
-                  {item.label}
+              "external" in item && item.external ? (
+                <a key={item.key} href={item.href} className="block py-2 text-sm" onClick={() => setOpen(false)}>
+                  {copy.nav[item.key] || item.key}
                 </a>
               ) : (
-                <Link
-                  key={item.label}
-                  href={item.href}
-                  className="block py-2.5 text-sm font-medium text-[var(--aff-ink)]"
-                  onClick={() => setOpen(false)}
-                >
-                  {item.label}
+                <Link key={item.key} href={L(item.href)} className="block py-2 text-sm" onClick={() => setOpen(false)}>
+                  {copy.nav[item.key] || item.key}
                 </Link>
               ),
             )}

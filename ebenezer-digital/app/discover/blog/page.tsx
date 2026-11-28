@@ -15,7 +15,7 @@ export default function DiscoverBlogHub({ searchParams }: Props) {
   const page = Number.parseInt(searchParams.page || "1", 10) || 1;
   return (
     <div className="discover-root min-h-screen">
-      <EcosystemNav active="discover" />
+      <EcosystemNav active="discover" variant="light" />
       <FactoryHubPage channel="discover" page={page} />
     </div>
   );

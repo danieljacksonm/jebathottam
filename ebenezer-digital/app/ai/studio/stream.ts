@@ -1,10 +1,44 @@
+import { loadSettings } from "./storage";
+
+async function newsHeadlineContext(signal?: AbortSignal): Promise<string> {
+  try {
+    const res = await fetch("/api/news?limit=12", { cache: "no-store", signal });
+    if (!res.ok) return "";
+    const data = (await res.json()) as {
+      items?: { region?: string; title?: string; dek?: string; sourceLabel?: string }[];
+    };
+    const lines = (data.items || []).slice(0, 12).map((s, i) => {
+      const title = (s.title || "").trim();
+      if (!title) return "";
+      const region = (s.region || "World").trim();
+      const dek = (s.dek || "").trim();
+      const source = (s.sourceLabel || "desk").trim();
+      return `${i + 1}. [${region}] ${title}${dek ? ` — ${dek}` : ""} (source: ${source})`;
+    }).filter(Boolean);
+    if (!lines.length) return "";
+    return `Today's headlines (use only these):\n${lines.join("\n")}`;
+  } catch (err) {
+    if (err instanceof Error && err.name === "AbortError") throw err;
+    return "";
+  }
+}
+
 export async function streamChat(opts: {
   messages: { role: string; content: string }[];
   mode?: string;
   context?: string;
+  fast?: boolean;
   signal?: AbortSignal;
   onToken: (full: string) => void;
 }): Promise<string> {
+  const settings = loadSettings();
+  const bits = [opts.context || ""];
+  if ((opts.mode || "general") === "news") {
+    const headlines = await newsHeadlineContext(opts.signal);
+    if (headlines) bits.unshift(headlines);
+  }
+  const context = bits.map((b) => b.trim()).filter(Boolean).join("\n\n");
+
   const res = await fetch("/api/ai/chat", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -12,7 +46,10 @@ export async function streamChat(opts: {
       messages: opts.messages,
       stream: true,
       mode: opts.mode || "general",
-      context: opts.context || undefined,
+      context: context || undefined,
+      style: settings.style,
+      language: settings.language,
+      fast: opts.fast === true ? true : undefined,
     }),
     signal: opts.signal,
   });

@@ -1,5 +1,6 @@
 "use client";
 
+import { RelTime } from "@/app/blog/news/components/RelTime";
 import { useEffect, useState } from "react";
 import { NewsImage } from "../components/NewsImage";
 import Link from "next/link";
@@ -8,23 +9,84 @@ import { ArrowUpRight } from "lucide-react";
 import {
   formatNewsTime,
   readingMinutes,
-  relativeNewsTime,
   splitNewsHeadline,
   type NewsArticle,
 } from "../data";
 import { AskAiPanel } from "@/components/AskAiPanel";
 import { SiteContactLinks } from "@/components/SiteContactLinks";
 import { SiteLegalLinks } from "@/components/SiteLegalLinks";
-import { newsPublicPath, sourceTypeLabel, inferNewsSourceType } from "@/lib/news-url";
+import { newsHref, newsHomeHref, NEWS_STORY_LINK_PROPS, sourceTypeLabel, inferNewsSourceType } from "@/lib/news-url";
+import { useRequestLocale } from "@/lib/i18n/use-shell-messages";
+
+type ExplainerMeta = {
+  summarySlug: string;
+  summaryRegion: string;
+  summaryTitle: string;
+  sourceUrl?: string;
+  sourceLabel?: string;
+  imageCredit?: { provider: string; creator?: string; pageUrl: string; license: string };
+};
+
+/** Explainer blocks: "## " heading, "- " bullet, "1. " numbered; consecutive items form one list. */
+function ExplainerBody({ body }: { body: string[] }) {
+  const out: JSX.Element[] = [];
+  let i = 0;
+  while (i < body.length) {
+    const b = body[i];
+    if (/^#{2,3}\s+/.test(b)) {
+      const h3 = b.startsWith("###");
+      const text = b.replace(/^#{2,3}\s+/, "");
+      out.push(
+        h3 ? (
+          <h3 key={i} className="mb-3 mt-8 font-serif text-xl font-semibold">{text}</h3>
+        ) : (
+          <h2 key={i} className="mb-4 mt-12 font-serif text-2xl font-semibold sm:text-3xl">{text}</h2>
+        )
+      );
+      i++;
+      continue;
+    }
+    const isBullet = (s: string) => /^[-*]\s+/.test(s);
+    const isNum = (s: string) => /^\d+\.\s+/.test(s);
+    if (isBullet(b) || isNum(b)) {
+      const test = isBullet(b) ? isBullet : isNum;
+      const items: string[] = [];
+      const start = i;
+      while (i < body.length && test(body[i])) items.push(body[i++].replace(/^([-*]|\d+\.)\s+/, ""));
+      const cls = "mb-6 space-y-2 pl-6 text-[1.075rem] leading-[1.7]";
+      out.push(
+        test === isBullet ? (
+          <ul key={start} className={`${cls} list-disc`}>{items.map((t, k) => <li key={k}>{t}</li>)}</ul>
+        ) : (
+          <ol key={start} className={`${cls} list-decimal`}>{items.map((t, k) => <li key={k}>{t}</li>)}</ol>
+        )
+      );
+      continue;
+    }
+    out.push(
+      i === 0 ? (
+        <p key={i} className="mb-8 border-l-4 border-[var(--n-live)] pl-5 text-[1.2rem] font-medium leading-[1.7]">{b}</p>
+      ) : (
+        <p key={i} className="mb-5 text-[1.125rem] leading-[1.75]">{b}</p>
+      )
+    );
+    i++;
+  }
+  return <>{out}</>;
+}
 
 export function NewsArticleView({
   article,
   related,
+  explainerLink,
 }: {
-  article: NewsArticle;
+  article: NewsArticle & { explainer?: ExplainerMeta };
   related: NewsArticle[];
+  explainerLink?: { region: string; slug: string; title: string };
 }) {
+  const ex = article.explainer;
   const [saved, setSaved] = useState(false);
+  const newsLocale = useRequestLocale();
   const mins = readingMinutes(article);
   const lines = splitNewsHeadline(article.title);
   const pull = article.body[1] || article.dek;
@@ -48,7 +110,7 @@ export function NewsArticleView({
     <>
       <article className="px-4 pb-8 pt-8 sm:px-8 lg:px-12">
         <nav className="text-[10px] uppercase tracking-[0.22em] text-[var(--n-muted)]" aria-label="Breadcrumb">
-          <Link href="/blog/news">News</Link>
+          <Link href={newsHomeHref(newsLocale)}>News</Link>
           <span className="mx-2">/</span>
           <span>{article.region}</span>
         </nav>
@@ -82,6 +144,40 @@ export function NewsArticleView({
           </p>
         ) : null}
 
+        {ex ? (
+          <p className="mt-4 max-w-2xl rounded border border-[var(--n-line)] bg-[var(--n-paper-2)] px-4 py-3 text-sm leading-relaxed text-[var(--n-muted)]">
+            <strong className="text-[var(--n-ink)]">Explainer</strong> by the {article.byline}. It explains our news report{" "}
+            <Link href={newsHref({ region: ex.summaryRegion, slug: ex.summarySlug }, newsLocale)} className="font-semibold text-[var(--n-ink)] underline">
+              {ex.summaryTitle}
+            </Link>
+            {ex.sourceUrl ? (
+              <>
+                {" "}and its source,{" "}
+                <a href={ex.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline">
+                  {ex.sourceLabel || "the original report"}
+                </a>
+              </>
+            ) : null}
+            . Facts come only from those reports. Published {formatNewsTime(article.publishedAt)}.{" "}
+            <Link href="/blog/newsroom/editorial-policy" className="underline hover:text-[var(--n-ink)]">
+              Editorial policy
+            </Link>
+            .
+          </p>
+        ) : null}
+
+        {explainerLink ? (
+          <Link
+            href={newsHref(explainerLink, newsLocale)}
+            className="mt-6 block max-w-2xl border-l-4 border-[var(--n-live)] bg-[var(--n-paper-2)] px-4 py-3 text-sm leading-relaxed"
+            data-cursor="READ"
+          >
+            <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--n-live)]">Explainer</span>
+            <span className="mt-1 block font-serif text-lg text-[var(--n-ink)]">{explainerLink.title} →</span>
+            <span className="text-[var(--n-muted)]">Why it matters, the background and what happens next.</span>
+          </Link>
+        ) : null}
+
         {article.originalUrl && (
           <a
             href={article.originalUrl}
@@ -99,7 +195,7 @@ export function NewsArticleView({
             <span>{article.byline || article.sourceLabel}</span>
             {article.authorRole ? <span>{article.authorRole}</span> : null}
             <span>{formatNewsTime(article.publishedAt)}</span>
-            <span>{relativeNewsTime(article.publishedAt)}</span>
+            <span><RelTime value={article.publishedAt} /></span>
             <span>{mins} min read</span>
             <span>{article.topic}</span>
             <span>{article.location}</span>
@@ -141,7 +237,19 @@ export function NewsArticleView({
           />
         </motion.div>
         <p className="mt-3 text-[11px] text-[var(--n-muted)]">
-          {article.location} — {article.byline || article.sourceLabel}
+          {ex?.imageCredit ? (
+            <>
+              Photo:{" "}
+              <a href={ex.imageCredit.pageUrl} target="_blank" rel="noopener noreferrer" className="underline">
+                {ex.imageCredit.creator || ex.imageCredit.provider}
+              </a>{" "}
+              ({ex.imageCredit.license}) · {article.byline}
+            </>
+          ) : (
+            <>
+              {article.location} — {article.byline || article.sourceLabel}
+            </>
+          )}
         </p>
       </article>
 
@@ -150,13 +258,37 @@ export function NewsArticleView({
       </div>
 
       <div className="mx-auto max-w-[42rem] px-4 py-12 sm:px-0">
-        {article.body.map((para, i) => (
-          <p key={`${i}-${para.slice(0, 24)}`} className="mb-6 text-[1.125rem] leading-[1.75]">
-            {para}
-          </p>
-        ))}
+        {ex ? (
+          <ExplainerBody body={article.body} />
+        ) : (
+          article.body.map((para, i) => (
+            <p key={`${i}-${para.slice(0, 24)}`} className="mb-6 text-[1.125rem] leading-[1.75]">
+              {para}
+            </p>
+          ))
+        )}
 
-        {article.body.length > 1 && (
+        {ex ? (
+          <p className="my-10 text-sm text-[var(--n-muted)]">
+            Read the news report this explainer is based on:{" "}
+            <Link href={newsHref({ region: ex.summaryRegion, slug: ex.summarySlug }, newsLocale)} className="underline">
+              {ex.summaryTitle}
+            </Link>
+            .
+          </p>
+        ) : null}
+
+        {!ex && explainerLink ? (
+          <p className="my-10 text-sm text-[var(--n-muted)]">
+            Want the bigger picture? Read our explainer:{" "}
+            <Link href={newsHref(explainerLink, newsLocale)} className="underline">
+              {explainerLink.title}
+            </Link>
+            .
+          </p>
+        ) : null}
+
+        {!ex && article.body.length > 1 && (
           <blockquote className="my-14 border-l-2 border-[var(--n-ink)] pl-6 font-serif text-3xl leading-snug">
             {pull}
           </blockquote>
@@ -182,14 +314,15 @@ export function NewsArticleView({
         {keep[0] && (
           <div className="mt-10 flex flex-wrap gap-3">
             <Link
-              href={newsPublicPath(keep[0].region, keep[0].slug)}
+              href={newsHref(keep[0], newsLocale)}
+              {...NEWS_STORY_LINK_PROPS}
               className="inline-flex min-h-[48px] items-center bg-[var(--n-ink)] px-5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--n-paper)]"
               data-cursor="READ"
             >
               Next news → {keep[0].title.slice(0, 42)}{keep[0].title.length > 42 ? "…" : ""}
             </Link>
             <Link
-              href="/blog/news"
+              href={newsHomeHref(newsLocale)}
               className="inline-flex min-h-[48px] items-center border border-[var(--n-ink)] px-5 text-[11px] font-semibold uppercase tracking-[0.18em]"
               data-cursor="OPEN"
             >
@@ -220,7 +353,7 @@ export function NewsArticleView({
           <div className="mt-12 grid gap-8 lg:grid-cols-3">
             {keep.map((n, i) => (
               <div key={n.id}>
-                <Link href={newsPublicPath(n.region, n.slug)} className="group block" data-cursor="READ">
+                <Link href={newsHref(n, newsLocale)} {...NEWS_STORY_LINK_PROPS} className="group block" data-cursor="READ">
                   <p className="text-[10px] uppercase tracking-[0.22em] text-[var(--n-muted)]">
                     {i === 0 ? "Most relevant" : i === 1 ? "Editor’s choice" : "Also developing"}
                   </p>
@@ -250,7 +383,7 @@ export function NewsArticleView({
               </div>
             ))}
           </div>
-          <Link href="/blog/news" className="mt-12 inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em]" data-cursor="OPEN">
+          <Link href={newsHomeHref(newsLocale)} className="mt-12 inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em]" data-cursor="OPEN">
             Back to the desk <ArrowUpRight className="h-4 w-4" />
           </Link>
         </section>

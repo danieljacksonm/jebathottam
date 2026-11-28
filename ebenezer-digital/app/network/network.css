@@ -1,5 +1,4 @@
 /* Ebenezer Digital Network — premium redesign */
-@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
 
 .nx-root {
   --nx-bg: #f7f8fa;
@@ -11,12 +10,16 @@
   --nx-brand: #0d9488;
   --nx-brand-2: #0f766e;
   --nx-brand-soft: #f0fdfa;
+  /* Solid button fill: white text needs >= 4.5:1 (WCAG AA). #0f766e = 5.47:1 */
+  --nx-btn-bg: #0f766e;
+  --nx-btn-bg-hover: #115e59;
+  --nx-on-btn: #ffffff;
   --nx-accent: #0284c7;
   --nx-warn: #b45309;
   --nx-shadow: 0 1px 0 rgba(15, 23, 42, 0.04), 0 12px 32px rgba(15, 23, 42, 0.05);
   --nx-radius: 14px;
-  --nx-font: "Outfit", ui-sans-serif, system-ui, sans-serif;
-  --nx-display: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --nx-font: var(--nx-outfit), "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --nx-display: var(--nx-serif4), "Source Serif 4", Georgia, "Times New Roman", serif;
   --nx-mono: ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace;
   color: var(--nx-ink);
   background: var(--nx-bg);
@@ -175,15 +178,23 @@
   outline: 2px solid var(--nx-brand);
   outline-offset: 2px;
 }
-.nx-btn-primary {
-  background: var(--nx-brand);
-  color: #fff;
-}
+.nx-btn-primary,
+.nx-btn-primary:visited,
+.nx-nav a.nx-btn-primary,
 .nx-root[data-theme="dark"] .nx-btn-primary {
-  color: #042f2e;
+  /* Higher specificity than ".nx-nav a" (muted) so header CTAs stay white. */
+  background: var(--nx-btn-bg);
+  color: var(--nx-on-btn);
 }
-.nx-btn-primary:hover {
-  background: var(--nx-brand-2);
+.nx-btn-primary:hover,
+.nx-nav a.nx-btn-primary:hover,
+.nx-root[data-theme="dark"] .nx-btn-primary:hover {
+  background: var(--nx-btn-bg-hover);
+  color: var(--nx-on-btn);
+}
+.nx-nav a.nx-btn-ghost,
+.nx-nav a.nx-btn-ghost:visited {
+  color: var(--nx-ink);
 }
 .nx-btn-ghost {
   background: transparent;
@@ -549,4 +560,113 @@
   .nx-stage-link {
     transition: none;
   }
+}
+
+/* Mobile/tablet header actions — shown exactly when the desktop nav is hidden (<900px). */
+.nx-header-mobile {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+@media (min-width: 900px) {
+  .nx-header-mobile {
+    display: none;
+  }
+}
+.nx-nav .lang-switcher-select,
+.nx-header-mobile .lang-switcher-select {
+  max-width: 8.5rem;
+  min-height: 34px;
+  font-size: 0.8rem;
+}
+@media (min-width: 900px) and (max-width: 1180px) {
+  .nx-nav {
+    gap: 0.85rem;
+  }
+}
+
+/* Tool fields: the visible label wraps its control (accessible name) — keep the control full-size. */
+.nx-field-label {
+  margin-bottom: 0;
+}
+.nx-field-label > span {
+  display: block;
+  margin-bottom: 0.35rem;
+}
+.nx-field-label > :not(span) {
+  font-weight: 400;
+  color: var(--nx-ink);
+}
+.nx-hint {
+  margin-top: 0.3rem;
+  font-size: 0.78rem;
+  color: var(--nx-muted);
+}
+.nx-result-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+.nx-stat {
+  border: 1px solid var(--nx-line);
+  background: var(--nx-bg);
+  border-radius: 11px;
+  padding: 0.6rem 0.75rem;
+}
+.nx-stat span {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 650;
+  color: var(--nx-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.nx-stat strong {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 1.05rem;
+  color: var(--nx-ink);
+  overflow-wrap: anywhere;
+}
+.nx-table-wrap {
+  overflow-x: auto;
+  margin-top: 0.75rem;
+}
+.nx-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+.nx-table th,
+.nx-table td {
+  border-bottom: 1px solid var(--nx-line);
+  padding: 0.4rem 0.5rem;
+  text-align: right;
+  white-space: nowrap;
+}
+.nx-table th:first-child,
+.nx-table td:first-child {
+  text-align: left;
+}
+.nx-check {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+}
+/* Single language switcher shared by desktop and mobile header. */
+.nx-header-lang {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+}
+.nx-header-lang .lang-switcher-select {
+  max-width: 8.5rem;
+  min-height: 34px;
+  font-size: 0.8rem;
+}
+@media (min-width: 900px) {
+  .nx-header-lang { margin-left: 0; order: 3; }
 }

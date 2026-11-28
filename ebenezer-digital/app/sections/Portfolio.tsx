@@ -3,7 +3,8 @@
 import { useEffect, useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { useLocalePath, useStudioSiteCopy } from "@/lib/i18n/use-shell-messages";
+import { useLocalePath, useRequestLocale, useStudioSiteCopy } from "@/lib/i18n/use-shell-messages";
+import portfolioItems from "@/data/i18n/portfolio-items.json";
 
 type Project = {
   id: string;
@@ -15,11 +16,52 @@ type Project = {
   liveUrl?: string;
   projectPhase?: "ongoing" | "completed";
   clientName?: string;
+  coverAlt?: string;
 };
 
-export default function Portfolio() {
+export type PortfolioSource = {
+  id: string;
+  title: string;
+  description: string;
+  category?: string[];
+  techStack?: string[];
+  coverImage?: string;
+  liveUrl?: string;
+  projectPhase?: "ongoing" | "completed";
+  clientName?: string;
+  coverAlt?: string;
+};
+
+function toProjects(list: PortfolioSource[]): Project[] {
+  return list.map((item) => ({
+    id: item.id,
+    title: item.title,
+    description: item.description,
+    category: (item.category && item.category[0]) || "web",
+    tags: item.techStack || [],
+    coverImage: item.coverImage || "/images/portfolio/canaan-cover.png",
+    liveUrl: item.liveUrl,
+    projectPhase: item.projectPhase || "completed",
+    clientName: item.clientName,
+    coverAlt: item.coverAlt,
+  }));
+}
+
+export default function Portfolio({ initialItems }: { initialItems?: PortfolioSource[] } = {}) {
   const copy = useStudioSiteCopy();
+  const locale = useRequestLocale();
   const p = copy.portfolio;
+  const packs = portfolioItems as Record<string, Record<string, { title?: string; description?: string; clientName?: string }>>;
+  const localize = (list: Project[]) =>
+    list.map((proj) => {
+      const o = (packs[locale] || {})[proj.id] || {};
+      return {
+        ...proj,
+        title: o.title || proj.title,
+        description: o.description || proj.description,
+        clientName: o.clientName || proj.clientName,
+      };
+    });
   const common = copy.common;
   const lp = useLocalePath();
 
@@ -35,9 +77,13 @@ export default function Portfolio() {
   );
 
   const [activeCategory, setActiveCategory] = useState("all");
-  const [projects, setProjects] = useState<Project[]>([]);
+  const [projects, setProjects] = useState<Project[]>(() => (initialItems ? localize(toProjects(initialItems)) : []));
 
   useEffect(() => {
+    if (initialItems) {
+      setProjects(localize(toProjects(initialItems)));
+      return;
+    }
     fetch("/api/content")
       .then((r) => r.json())
       .then((data) => {
@@ -51,6 +97,7 @@ export default function Portfolio() {
           liveUrl?: string;
           projectPhase?: "ongoing" | "completed";
           clientName?: string;
+          coverAlt?: string;
         }) => ({
           id: item.id,
           title: item.title,
@@ -61,11 +108,12 @@ export default function Portfolio() {
           liveUrl: item.liveUrl,
           projectPhase: item.projectPhase || "completed",
           clientName: item.clientName,
+          coverAlt: item.coverAlt,
         }));
-        setProjects(list);
+        setProjects(localize(list));
       })
       .catch(() => setProjects([]));
-  }, []);
+  }, [initialItems, locale]);
 
   const filteredProjects =
     activeCategory === "all"
@@ -119,10 +167,10 @@ export default function Portfolio() {
               >
                 <Image
                   src={project.coverImage}
-                  alt={project.title}
+                  alt={project.coverAlt || project.title}
                   fill
                   sizes="(max-width: 1024px) 100vw, 60vw"
-                  className="object-cover transition duration-700 group-hover:scale-[1.04]"
+                  className="object-cover object-top transition duration-700 group-hover:scale-[1.04]"
                 />
               </Link>
               <div>
@@ -136,7 +184,7 @@ export default function Portfolio() {
                 <p className="mt-4 text-[var(--st-muted)]">{project.description}</p>
                 <div className="mt-4 flex flex-wrap gap-2">
                   {project.tags.slice(0, 4).map((tag) => (
-                    <span key={tag} className="text-[10px] uppercase tracking-[0.16em] text-white/40">
+                    <span key={tag} className="text-[10px] uppercase tracking-[0.16em] text-white/70">
                       {tag}
                     </span>
                   ))}

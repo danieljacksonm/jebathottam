@@ -1,10 +1,13 @@
 "use client";
 
+import { RelTime } from "@/app/blog/news/components/RelTime";
 import Link from "next/link";
-import { relativeNewsTime, type NewsArticle } from "../data";
+import { type NewsArticle } from "../data";
 import { OriginalLink } from "./OriginalLink";
 import { AskAiPanel, NewsBriefButton } from "@/components/AskAiPanel";
-import { newsHref } from "@/lib/news-url";
+import { newsHref, NEWS_STORY_LINK_PROPS } from "@/lib/news-url";
+import { useRequestLocale } from "@/lib/i18n/use-shell-messages";
+import { useHostPages } from "@/lib/i18n/use-host-pages";
 
 export function WorldBriefing({
   stories,
@@ -13,6 +16,8 @@ export function WorldBriefing({
   stories: NewsArticle[];
   totalOnDesk?: number;
 }) {
+  const n = useHostPages().news;
+  const newsLocale = useRequestLocale();
   const wire = stories;
   if (!wire.length) return null;
 
@@ -27,8 +32,8 @@ export function WorldBriefing({
     <section className="border-b border-[var(--n-line)] bg-[#0f0f0f] px-4 py-8 text-[var(--n-paper)] sm:px-8 lg:px-12">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="news-kicker text-[var(--n-live)]">World at a glance</p>
-          <h2 className="news-display mt-2 text-4xl sm:text-6xl">Know the world in one scan.</h2>
+          <p className="news-kicker text-[var(--n-live)]">{n.glance}</p>
+          <h2 className="news-display mt-2 text-4xl sm:text-6xl">{n.oneScan}</h2>
         </div>
         <div className="text-right text-[11px] uppercase tracking-[0.2em] text-white/50">
           <p>{totalOnDesk || stories.length} stories on desk</p>
@@ -71,12 +76,12 @@ export function WorldBriefing({
             <p className="text-[10px] uppercase tracking-[0.18em] text-white/40">
               {String(i + 1).padStart(2, "0")} · {s.region} · {s.sourceLabel}
             </p>
-            <Link href={newsHref(s)} className="mt-1 block font-serif text-lg leading-snug text-white hover:text-white/80" data-cursor="READ">
+            <Link href={newsHref(s, newsLocale)} {...NEWS_STORY_LINK_PROPS} className="mt-1 block font-serif text-lg leading-snug text-white hover:text-white/80" data-cursor="READ">
               {s.title}
             </Link>
             <p className="mt-1 line-clamp-2 text-xs text-white/45">{s.dek}</p>
             <div className="mt-2 flex flex-wrap items-center gap-3">
-              <span className="text-[10px] text-white/35">{relativeNewsTime(s.publishedAt)}</span>
+              <span className="text-[10px] text-white/35"><RelTime value={s.publishedAt} /></span>
               <OriginalLink story={s} className="!text-white/80" />
             </div>
           </li>

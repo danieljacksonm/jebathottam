@@ -93,6 +93,7 @@ export function NewsletterSignup({
             placeholder={placeholder}
             value={email}
             onChange={(e) => setEmail(e.target.value)}
+            aria-label="Email address"
             className={inputClassName || defaultInput}
           />
         )}

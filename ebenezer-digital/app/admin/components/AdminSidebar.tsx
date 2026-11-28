@@ -20,6 +20,7 @@ import {
   Cpu,
   Radar,
   Wrench,
+  Share2,
 } from "lucide-react";
 import { useState } from "react";
 
@@ -41,6 +42,7 @@ const navItems = [
   { icon: FileText, label: "Blog Posts", href: "/admin/blog" },
   { icon: Radio, label: "World News", href: "/admin/news" },
   { icon: Wrench, label: "Network Tools", href: "/admin/network" },
+  { icon: Share2, label: "Social Media", href: "/admin/social" },
   { icon: MessageSquare, label: "Inquiries", href: "/admin/inquiries" },
   { icon: Star, label: "Testimonials", href: "/admin/testimonials" },
   { icon: Users, label: "Team", href: "/admin/team" },

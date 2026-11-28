@@ -28,7 +28,7 @@ function buildAiContext(req: RecommendationRequest) {
     if (!item) continue;
     lines.push(
       `${bucket}: ${item.product.name} | price=${
-        item.bestOffer ? formatINR(item.bestOffer.price) : "Information unavailable"
+        "not listed"
       } | score=${Math.round(item.score)} | reasons=${item.reasons.join("; ")} | bestFor=${item.product.bestFor.join(
         ", "
       )} | avoid=${item.product.notIdealFor.join(", ")} | slug=/catalog/p/${item.product.slug}`
@@ -38,7 +38,7 @@ function buildAiContext(req: RecommendationRequest) {
   result.ranked.slice(0, 8).forEach((s, i) => {
     lines.push(
       `${i + 1}. ${s.product.name} | ${
-        s.bestOffer ? formatINR(s.bestOffer.price) : "Information unavailable"
+        "not listed"
       } | score ${Math.round(s.score)} | /catalog/p/${s.product.slug}`
     );
   });

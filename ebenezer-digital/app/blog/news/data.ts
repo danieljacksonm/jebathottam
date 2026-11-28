@@ -74,7 +74,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Geneva",
     sourceLabel: "Ebenezer World Desk",
     publishedAt: "2026-08-12T06:30:00.000Z",
-    coverImage: "/images/journal/hero.jpg",
+    coverImage: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=2000&q=88&sat=-8",
     breaking: true,
     featured: true,
   },
@@ -93,7 +93,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Singapore",
     sourceLabel: "Ebenezer Asia Desk",
     publishedAt: "2026-08-12T05:10:00.000Z",
-    coverImage: "/images/portfolio/portfolio-screenshot-agency.png",
+    coverImage: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=2000&q=88&sat=-8",
     featured: true,
   },
   {
@@ -111,7 +111,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Brussels",
     sourceLabel: "Ebenezer Europe Desk",
     publishedAt: "2026-08-12T04:20:00.000Z",
-    coverImage: "/images/portfolio/canaan-cover.png",
+    coverImage: "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=2000&q=88&sat=-8",
   },
   {
     id: "n4",
@@ -128,7 +128,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Washington / São Paulo",
     sourceLabel: "Ebenezer Americas Desk",
     publishedAt: "2026-08-11T22:45:00.000Z",
-    coverImage: "/images/portfolio/krishna-cover.png",
+    coverImage: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2000&q=88&sat=-8",
     featured: true,
   },
   {
@@ -146,7 +146,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Nairobi",
     sourceLabel: "Ebenezer Africa Desk",
     publishedAt: "2026-08-11T19:00:00.000Z",
-    coverImage: "/images/portfolio/manavarkal-hero.jpg",
+    coverImage: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2000&q=88&sat=-8",
   },
   {
     id: "n6",
@@ -163,7 +163,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Dubai",
     sourceLabel: "Ebenezer MENA Desk",
     publishedAt: "2026-08-11T16:30:00.000Z",
-    coverImage: "/images/journal/hero.jpg",
+    coverImage: "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=2000&q=88&sat=-8",
   },
   {
     id: "n7",
@@ -180,7 +180,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "New Delhi",
     sourceLabel: "Ebenezer India Desk",
     publishedAt: "2026-08-11T14:15:00.000Z",
-    coverImage: "/images/portfolio/canaan-cover.png",
+    coverImage: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=2000&q=88&sat=-8",
     featured: true,
   },
   {
@@ -198,7 +198,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Global",
     sourceLabel: "Ebenezer Tech Desk",
     publishedAt: "2026-08-11T12:00:00.000Z",
-    coverImage: "/images/portfolio/portfolio-screenshot-agency.png",
+    coverImage: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=2000&q=88&sat=-8",
     breaking: true,
   },
   {
@@ -216,7 +216,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Shanghai / Rotterdam",
     sourceLabel: "Ebenezer Business Desk",
     publishedAt: "2026-08-11T09:40:00.000Z",
-    coverImage: "/images/portfolio/krishna-cover.png",
+    coverImage: "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=2000&q=88&sat=-8",
   },
   {
     id: "n10",
@@ -233,7 +233,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "International",
     sourceLabel: "Ebenezer Science Desk",
     publishedAt: "2026-08-10T21:00:00.000Z",
-    coverImage: "/images/journal/hero.jpg",
+    coverImage: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2000&q=88&sat=-8",
   },
   {
     id: "n11",
@@ -250,7 +250,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Multi-city",
     sourceLabel: "Ebenezer Climate Desk",
     publishedAt: "2026-08-10T18:20:00.000Z",
-    coverImage: "/images/portfolio/manavarkal-hero.jpg",
+    coverImage: "https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?auto=format&fit=crop&w=2000&q=88&sat=-8",
   },
   {
     id: "n12",
@@ -267,7 +267,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Global circuit",
     sourceLabel: "Ebenezer Sports Desk",
     publishedAt: "2026-08-10T15:00:00.000Z",
-    coverImage: "/images/portfolio/canaan-cover.png",
+    coverImage: "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=2000&q=88&sat=-8",
   },
   {
     id: "n13",
@@ -284,7 +284,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Multi-region",
     sourceLabel: "Ebenezer World Desk",
     publishedAt: "2026-08-10T11:30:00.000Z",
-    coverImage: "/images/portfolio/portfolio-screenshot-agency.png",
+    coverImage: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=2000&q=88&sat=-8",
     breaking: true,
   },
   {
@@ -302,7 +302,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Bangkok / Tokyo",
     sourceLabel: "Ebenezer Asia Desk",
     publishedAt: "2026-08-10T08:00:00.000Z",
-    coverImage: "/images/portfolio/canaan-cover.png",
+    coverImage: "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=2000&q=88&sat=-8",
   },
   {
     id: "n15",
@@ -319,7 +319,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Berlin / Lisbon",
     sourceLabel: "Ebenezer Europe Desk",
     publishedAt: "2026-08-09T20:10:00.000Z",
-    coverImage: "/images/journal/hero.jpg",
+    coverImage: "https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?auto=format&fit=crop&w=2000&q=88&sat=-8",
   },
   {
     id: "n16",
@@ -336,7 +336,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Western Americas",
     sourceLabel: "Ebenezer Americas Desk",
     publishedAt: "2026-08-09T17:45:00.000Z",
-    coverImage: "/images/portfolio/manavarkal-hero.jpg",
+    coverImage: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=2000&q=88&sat=-8",
   },
   {
     id: "n17",
@@ -353,7 +353,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Cape Town",
     sourceLabel: "Ebenezer Africa Desk",
     publishedAt: "2026-08-09T13:20:00.000Z",
-    coverImage: "/images/portfolio/krishna-cover.png",
+    coverImage: "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=2000&q=88&sat=-8",
   },
   {
     id: "n18",
@@ -370,7 +370,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Bengaluru / Mumbai",
     sourceLabel: "Ebenezer India Desk",
     publishedAt: "2026-08-09T10:00:00.000Z",
-    coverImage: "/images/portfolio/portfolio-screenshot-agency.png",
+    coverImage: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2000&q=88&sat=-8",
   },
   {
     id: "n19",
@@ -387,7 +387,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Global labs",
     sourceLabel: "Ebenezer Tech Desk",
     publishedAt: "2026-08-08T22:00:00.000Z",
-    coverImage: "/images/journal/hero.jpg",
+    coverImage: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=2000&q=88&sat=-8",
   },
   {
     id: "n20",
@@ -404,7 +404,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Hong Kong / Seoul",
     sourceLabel: "Ebenezer Business Desk",
     publishedAt: "2026-08-08T16:40:00.000Z",
-    coverImage: "/images/portfolio/canaan-cover.png",
+    coverImage: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2000&q=88&sat=-8",
   },
   {
     id: "n21",
@@ -421,7 +421,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Riyadh / Abu Dhabi",
     sourceLabel: "Ebenezer MENA Desk",
     publishedAt: "2026-08-08T12:15:00.000Z",
-    coverImage: "/images/portfolio/manavarkal-hero.jpg",
+    coverImage: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=2000&q=88&sat=-8",
   },
   {
     id: "n22",
@@ -438,7 +438,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Boston / London",
     sourceLabel: "Ebenezer Science Desk",
     publishedAt: "2026-08-08T09:00:00.000Z",
-    coverImage: "/images/portfolio/portfolio-screenshot-agency.png",
+    coverImage: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=2000&q=88&sat=-8",
   },
   {
     id: "n23",
@@ -455,7 +455,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Global",
     sourceLabel: "Ebenezer Sports Desk",
     publishedAt: "2026-08-07T19:30:00.000Z",
-    coverImage: "/images/portfolio/krishna-cover.png",
+    coverImage: "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=2000&q=88&sat=-8",
   },
   {
     id: "n24",
@@ -472,7 +472,7 @@ const WORLD_NEWS_SEED: NewsArticle[] = [
     location: "Pacific / Indian Ocean",
     sourceLabel: "Ebenezer Climate Desk",
     publishedAt: "2026-08-07T14:00:00.000Z",
-    coverImage: "/images/journal/hero.jpg",
+    coverImage: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=2000&q=88&sat=-8",
     featured: true,
   },
 ];

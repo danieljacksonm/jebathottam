@@ -30,6 +30,13 @@ export type BuyingGuide = {
   seoDescription?: string;
   status: "draft" | "published";
   updatedAt: string;
+  /** On-server image, or an Amazon image URL fetched from a real product page. */
+  image?: string;
+  imageAlt?: string;
+  /** Real Amazon.in search or product URL including the affiliate tag. */
+  affiliateUrl?: string;
+  /** eben-ai marks automatic shopper guides. */
+  source?: string;
 };
 
 export type CuratedComparison = {
@@ -92,7 +99,7 @@ Students and first-time buyers who need a reliable Windows laptop under ₹50,00
 We score CPU, RAM, storage, price fit, and ratings from structured catalog data — not invented claims.
 
 ## Next step
-Use [Find My Product](/catalog/recommend?q=laptop%20under%2050000%20for%20students) with your exact use case.`,
+Use [Find My Product](/recommend?q=laptop%20under%2050000%20for%20students) with your exact use case.`,
     categoryId: "laptops",
     relatedProductIds: ["lp-aspire5-ryzen5", "lp-ideapad-slim3"],
     seoTitle: "Best Laptop under ₹50,000 — Buying Guide",
@@ -118,7 +125,7 @@ For most gaming PCs in India, a **1TB PCIe Gen4 NVMe** (M.2 2280) is the sweet s
 - Buying SATA SSDs for a free M.2 Gen4 slot
 - Extremely cheap no-name drives with no warranty data
 
-Open the [SSD category](/catalog/ssd) and compare offers before you buy.`,
+Open the [SSD category](/ssd) and compare offers before you buy.`,
     categoryId: "ssd",
     relatedProductIds: ["ssd-wd-sn770-1tb"],
     status: "published",
@@ -178,9 +185,19 @@ function seedStore(): CatalogStore {
 }
 
 let memory: CatalogStore | null = null;
+let memoryMtime = 0;
 
 export function loadCatalogStore(): CatalogStore {
-  if (memory) return memory;
+  try {
+    if (fs.existsSync(CATALOG_FILE)) {
+      const mtime = fs.statSync(CATALOG_FILE).mtimeMs;
+      if (memory && mtime === memoryMtime) return memory;
+      memory = null;
+      memoryMtime = mtime;
+    }
+  } catch {
+    if (memory) return memory;
+  }
   try {
     if (fs.existsSync(CATALOG_FILE)) {
       const raw = fs.readFileSync(CATALOG_FILE, "utf-8");
@@ -240,6 +257,7 @@ export function saveCatalogStore(store: CatalogStore): void {
   try {
     if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true });
     fs.writeFileSync(CATALOG_FILE, JSON.stringify(store, null, 2), "utf-8");
+    memoryMtime = fs.statSync(CATALOG_FILE).mtimeMs;
   } catch (e) {
     console.error("Failed to save catalog.json", e);
   }

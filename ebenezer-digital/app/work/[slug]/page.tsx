@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { headers } from "next/headers";
+import { notFound, permanentRedirect } from "next/navigation";
 import { db } from "@/lib/db";
 import { pageMetadata, SITE_URL } from "@/lib/site-url";
 import { findPortfolioBySlug, portfolioSlug } from "@/lib/portfolio-slug";
@@ -12,11 +13,23 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const items = await db.getPortfolio(true);
   const project = findPortfolioBySlug(items, params.slug);
   if (!project) return { title: "Case study | Ebenezer Digital", robots: { index: false } };
-  return pageMetadata({
+  const meta = pageMetadata({
     title: `${project.title} | Case study`,
     description: project.description.slice(0, 160),
     path: `/work/${portfolioSlug(project)}`,
   });
+  // Share card = the project's real site screenshot (local /public path → absolute URL).
+  if (project.coverImage && project.coverImage.startsWith("/")) {
+    const ogUrl = `${SITE_URL}${project.coverImage}`;
+    const alt = coverAltFor(project);
+    meta.openGraph = { ...meta.openGraph, images: [{ url: ogUrl, width: 1600, height: 1000, alt }] };
+    meta.twitter = { ...meta.twitter, images: [ogUrl] };
+  }
+  return meta;
+}
+
+function coverAltFor(project: { title: string; coverAlt?: string }): string {
+  return project.coverAlt || `${project.title} — screenshot of the live website`;
 }
 
 export default async function WorkCaseStudyPage({ params }: Props) {
@@ -25,6 +38,18 @@ export default async function WorkCaseStudyPage({ params }: Props) {
   if (!project) notFound();
 
   const slug = portfolioSlug(project);
+  // Old ids / renamed slugs (e.g. /work/p-done-jebathottam-site) → one permanent hop to the canonical slug.
+  let requested = params.slug;
+  try {
+    requested = decodeURIComponent(params.slug);
+  } catch {
+    /* keep raw */
+  }
+  if (requested !== slug) {
+    const locale = (headers().get("x-eben-locale") || "en").toLowerCase();
+    const prefix = locale === "ta" || locale === "hi" ? `/${locale}` : "";
+    permanentRedirect(`${prefix}/work/${slug}`);
+  }
   const related = items.filter((p) => p.id !== project.id).slice(0, 3);
   const gallery = (project.galleryImages || []).filter(Boolean).slice(0, 6);
   const pageUrl = `${SITE_URL}/work/${slug}`;
@@ -89,10 +114,10 @@ export default async function WorkCaseStudyPage({ params }: Props) {
         <div className="relative mt-12 aspect-[16/9] max-w-5xl overflow-hidden bg-[#111]">
           <Image
             src={project.coverImage}
-            alt=""
+            alt={coverAltFor(project)}
             fill
             sizes="(max-width: 1024px) 100vw, 960px"
-            className="object-cover"
+            className="object-cover object-top"
             priority
           />
         </div>
@@ -139,9 +164,15 @@ export default async function WorkCaseStudyPage({ params }: Props) {
         <section className="mt-14">
           <h2 className="text-sm uppercase tracking-[0.18em] text-emerald-400">Screenshots</h2>
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
-            {gallery.map((src) => (
+            {gallery.map((src, i) => (
               <div key={src} className="relative aspect-[16/10] overflow-hidden bg-[#111]">
-                <Image src={src} alt="" fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
+                <Image
+                  src={src}
+                  alt={`${project.title} — screenshot ${i + 1}`}
+                  fill
+                  sizes="(max-width: 640px) 100vw, 50vw"
+                  className="object-cover object-top"
+                />
               </div>
             ))}
           </div>

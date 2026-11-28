@@ -1,44 +1,66 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { pageMetadata } from "@/lib/site-url";
+import { pageMetadata, canonicalFor } from "@/lib/site-url";
 import { SITE_NAV } from "@/lib/site-nav";
+import { outboundAnchorProps } from "@/lib/outbound-link";
+import { resolveRequestLocale } from "@/lib/i18n/request-locale";
+import { getHostPages } from "@/lib/i18n/host-pages";
 
-export const metadata: Metadata = pageMetadata({
-  title: "About | Ebenezer Digital Information",
-  description:
-    "What Ebenezer Digital Information is — a calm place for news, stories and useful ideas, explained simply.",
-  path: "/info/about",
-});
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = resolveRequestLocale();
+  const a = (getHostPages(locale).info as { about?: Record<string, string> }).about || {};
+  const path = "/info/about";
+  const en = canonicalFor(path, "en");
+  const title = a.metaTitle || "About | Ebenezer Digital Information";
+  const description = a.metaDescription || "What Ebenezer Digital Information is — a calm place for news, stories and useful ideas, explained simply.";
+  const canonical = locale === "en" ? en : canonicalFor(path, locale);
+  return {
+    ...pageMetadata({ title, description, path }),
+    title: { absolute: title },
+    description,
+    alternates: {
+      canonical,
+      languages: {
+        en,
+        ta: canonicalFor(path, "ta"),
+        hi: canonicalFor(path, "hi"),
+        "x-default": en,
+      },
+    },
+  };
+}
 
 export default function InfoAboutPage() {
+  const locale = resolveRequestLocale();
+  const a = (getHostPages(locale).info as { about?: Record<string, string> }).about || {};
   return (
-    <section className="info-section" style={{ paddingTop: "4rem" }}>
-      <p className="info-kicker">About</p>
-      <h1 className="info-h2">You are welcome here.</h1>
+    <section className="info-section" style={{ paddingTop: "4rem" }} lang={locale}>
+      <p className="info-kicker">{a.kicker || "About"}</p>
+      <h1 className="info-h2">{a.h1 || "You are welcome here."}</h1>
       <p className="info-lead">
-        Ebenezer Digital Information is a peaceful place to discover useful information about technology,
-        AI and digital life — without feeling confused or overwhelmed.
+        {a.lead ||
+          "Ebenezer Digital Information is a peaceful place to discover useful information about technology, AI and digital life — without feeling confused or overwhelmed."}
       </p>
       <div className="info-split">
         <div className="info-guide">
-          <h2>News</h2>
-          <p>What is happening now — technology, AI, business and the digital world — written clearly.</p>
-          <a className="info-btn info-btn-solid" href={SITE_NAV.news}>
-            Go to News
+          <h2>{a.newsH || "News"}</h2>
+          <p>{a.newsP || "What is happening now — technology, AI, business and the digital world — written clearly."}</p>
+          <a className="info-btn info-btn-solid" href={SITE_NAV.news} {...outboundAnchorProps(SITE_NAV.news, "info")}>
+            {a.newsCta || "Go to News"}
           </a>
         </div>
         <div className="info-guide">
-          <h2>Journal</h2>
-          <p>Stories, explanations and guides that help you understand ideas at your own pace.</p>
-          <a className="info-btn info-btn-outline" href={SITE_NAV.journal}>
-            Go to Journal
+          <h2>{a.journalH || "Journal"}</h2>
+          <p>{a.journalP || "Stories, explanations and guides that help you understand ideas at your own pace."}</p>
+          <a className="info-btn info-btn-outline" href={SITE_NAV.journal} {...outboundAnchorProps(SITE_NAV.journal, "info")}>
+            {a.journalCta || "Go to Journal"}
           </a>
         </div>
       </div>
       <p style={{ marginTop: "2rem", color: "var(--info-muted)" }}>
-        Questions?{" "}
-        <Link href="/contact" style={{ color: "var(--info-accent)", fontWeight: 600 }}>
-          Contact us
+        {a.questions || "Questions?"}{" "}
+        <Link href={locale === "en" ? "/contact" : `/${locale}/contact`} style={{ color: "var(--info-accent)", fontWeight: 600 }}>
+          {a.contact || "Contact us"}
         </Link>
         .
       </p>

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { pageMetadata, JOURNAL_URL, NEWS_URL } from "@/lib/site-url";
+import { outboundAnchorProps } from "@/lib/outbound-link";
 
 export const metadata = pageMetadata({
   title: "Media | Ebenezer Digital",
@@ -17,13 +18,13 @@ export default function MediaPage() {
         Two publications, two jobs. News covers current events. Journal covers evergreen learning.
       </p>
       <div className="mt-16 grid gap-8 sm:grid-cols-2">
-        <a href={NEWS_URL} className="border border-[var(--st-line)] p-8 hover:border-emerald-500/40">
+        <a href={NEWS_URL} className="border border-[var(--st-line)] p-8 hover:border-emerald-500/40" {...outboundAnchorProps(NEWS_URL, "studio")}>
           <h2 className="studio-display text-3xl">E&gt; News</h2>
           <p className="mt-4 text-[var(--st-muted)]">
             Current events with source-based reporting. Lives on news.ebenezerdigital.info.
           </p>
         </a>
-        <a href={JOURNAL_URL} className="border border-[var(--st-line)] p-8 hover:border-emerald-500/40">
+        <a href={JOURNAL_URL} className="border border-[var(--st-line)] p-8 hover:border-emerald-500/40" {...outboundAnchorProps(JOURNAL_URL, "studio")}>
           <h2 className="studio-display text-3xl">E&gt; Journal</h2>
           <p className="mt-4 text-[var(--st-muted)]">
             Guides, tutorials, and practical digital insights. Lives on journal.ebenezerdigital.info.

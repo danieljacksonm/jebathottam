@@ -1,12 +1,14 @@
 "use client";
 
+import { RelTime } from "@/app/blog/news/components/RelTime";
 import Link from "next/link";
 import { useNews } from "./NewsProvider";
-import { relativeNewsTime } from "../data";
 import { rotateList, useRotate } from "../../useRotate";
-import { newsHref } from "@/lib/news-url";
+import { newsHref, NEWS_STORY_LINK_PROPS } from "@/lib/news-url";
+import { useRequestLocale } from "@/lib/i18n/use-shell-messages";
 
 export function NewsTicker() {
+  const newsLocale = useRequestLocale();
   const { articles, updatedAt } = useNews();
   const rotate = useRotate(articles.length, 10000);
   const pool = rotateList(articles, rotate).slice(0, 14);
@@ -22,13 +24,13 @@ export function NewsTicker() {
       </span>
       <div className="news-ticker-track">
         {items.map((a, i) => (
-          <Link key={`${a.id}-${i}`} href={newsHref(a)} data-cursor="READ">
+          <Link key={`${a.id}-${i}`} href={newsHref(a, newsLocale)} {...NEWS_STORY_LINK_PROPS} data-cursor="READ">
             {a.breaking ? "Breaking" : a.region} · {a.title}
           </Link>
         ))}
       </div>
       {updatedAt && (
-        <span className="news-ticker-age">{relativeNewsTime(updatedAt).replace(/^Updated /, "latest ")}</span>
+        <span className="news-ticker-age"><RelTime value={updatedAt} from={/^Updated /} to="latest " /></span>
       )}
     </div>
   );

@@ -1,13 +1,18 @@
+import type { Metadata } from "next";
+import { CtaBand } from "@/components/studio-services/CtaBand";
 import { pageMetadata } from "@/lib/site-url";
 import { resolveRequestLocale } from "@/lib/i18n/request-locale";
 import { getStudioSiteCopy } from "@/lib/i18n/studio-site-copy";
 
-export const metadata = pageMetadata({
-  title: "Our Process | Ebenezer Digital Services",
-  description:
-    "How we work: contact, discuss requirements, share a clear quote, execute, and deliver with support.",
-  path: "/process",
-});
+export function generateMetadata(): Metadata {
+  return pageMetadata({
+    title: "Our Process | Ebenezer Digital Services",
+    description:
+      "How we work: contact, discuss requirements, share a clear quote, execute, and deliver with support.",
+    path: "/process",
+    locale: resolveRequestLocale(),
+  });
+}
 
 export default function ProcessPage() {
   const copy = getStudioSiteCopy(resolveRequestLocale());
@@ -38,6 +43,7 @@ export default function ProcessPage() {
           </article>
         ))}
       </div>
+    <CtaBand />
     </main>
   );
 }

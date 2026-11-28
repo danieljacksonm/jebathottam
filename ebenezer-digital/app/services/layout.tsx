@@ -1,11 +1,16 @@
+import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/site-url";
+import { resolveRequestLocale } from "@/lib/i18n/request-locale";
 
-export const metadata = pageMetadata({
-  title: "Services | Web, Data Entry, Travel & VA",
-  description:
-    "Web development, data entry, travel booking support, and virtual assistance from Ebenezer Digital. Clear quotes, on-time delivery.",
-  path: "/services",
-});
+export function generateMetadata(): Metadata {
+  return pageMetadata({
+    title: "Services | Websites, E-commerce, Software & AI — Madurai",
+    description:
+      "Website design, e-commerce, custom software and SaaS, AI assistants, SEO and automation from Ebenezer Digital, Madurai. Real work, written quotes.",
+    path: "/services",
+    locale: resolveRequestLocale(),
+  });
+}
 
 export default function ServicesLayout({ children }: { children: React.ReactNode }) {
   return children;

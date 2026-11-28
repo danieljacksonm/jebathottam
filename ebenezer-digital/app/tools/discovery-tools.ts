@@ -246,7 +246,7 @@ export const DISCOVERY_TOOLS: Tool[] = [
     category: "CRM",
     logo: "🔵",
     domain: "zoho.com",
-    logoImg: "https://www.zohowebstatic.com/sites/zweb/images/zoho_general_pages/zoho-logo-web.svg",
+    logoImg: "/logos/tools/zoho.com.png",
     url: "https://www.zoho.com/crm/",
     affiliateNote: "Zoho affiliate program — use approved Impact/Zoho tracking links",
     pricing: {

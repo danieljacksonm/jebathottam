@@ -1,13 +1,18 @@
 "use client";
 
+import { RelTime } from "@/app/blog/news/components/RelTime";
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { X } from "lucide-react";
-import { readingMinutes, relativeNewsTime } from "../data";
+import { readingMinutes } from "../data";
 import { useNews } from "./NewsProvider";
-import { newsHref } from "@/lib/news-url";
+import { useHostPages } from "@/lib/i18n/use-host-pages";
+import { newsHref, NEWS_STORY_LINK_PROPS } from "@/lib/news-url";
+import { useRequestLocale } from "@/lib/i18n/use-shell-messages";
 
 export function NewsSearch() {
+  const newsLocale = useRequestLocale();
+  const n = useHostPages().news;
   const { articles, searchOpen, setSearchOpen } = useNews();
   const [q, setQ] = useState("");
 
@@ -59,9 +64,9 @@ export function NewsSearch() {
       <div className="w-full max-w-3xl">
         <div className="mb-8 flex items-start justify-between gap-4">
           <h2 className="news-display text-4xl text-[var(--n-paper)] sm:text-6xl">
-            What are you
+            {n.search1}
             <br />
-            looking for?
+            {n.search2}
           </h2>
           <button type="button" onClick={() => setSearchOpen(false)} aria-label="Close search" className="text-[var(--n-paper)]">
             <X className="h-7 w-7" />
@@ -79,13 +84,14 @@ export function NewsSearch() {
           {results.map((a) => (
             <li key={a.id}>
               <Link
-                href={newsHref(a)}
+                href={newsHref(a, newsLocale)}
+                {...NEWS_STORY_LINK_PROPS}
                 onClick={() => setSearchOpen(false)}
                 className="block border-t border-white/15 pt-4 text-[var(--n-paper)]"
                 data-cursor="READ"
               >
                 <p className="text-[10px] uppercase tracking-[0.22em] text-white/50">
-                  {a.region} · {readingMinutes(a)} min · {relativeNewsTime(a.publishedAt)}
+                  {a.region} · {readingMinutes(a)} min · <RelTime value={a.publishedAt} />
                 </p>
                 <p className="mt-1 font-serif text-2xl leading-tight">{a.title}</p>
               </Link>

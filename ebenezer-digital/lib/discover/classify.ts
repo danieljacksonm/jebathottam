@@ -4,8 +4,11 @@
  */
 
 import {
+  AI_URL,
   JOURNAL_URL,
+  NETWORK_URL,
   PRODUCTS_URL,
+  SAAS_URL,
   SITE_URL,
   STORE_URL,
   TOOLS_URL,
@@ -15,6 +18,8 @@ export type DiscoverIntent =
   | "SERVICE"
   | "DIGITAL_PRODUCT"
   | "DIGITAL_TOOL"
+  | "FREE_TOOL"
+  | "BUSINESS_SOFTWARE"
   | "PHYSICAL_PRODUCT"
   | "EDUCATION"
   | "AI_ASSISTANCE"
@@ -28,6 +33,8 @@ export type DestinationId =
   | "tools"
   | "products"
   | "info"
+  | "freetools"
+  | "saas"
   | "ai";
 
 export type DiscoverOption = {
@@ -59,6 +66,21 @@ type Rule = {
 };
 
 const RULES: Rule[] = [
+  {
+    intent: "FREE_TOOL",
+    weight: 3.4,
+    patterns: [
+      /\b(free (online )?(tools?|seo tools?|calculators?)|calculator|compress (a |an |my )?(image|pdf|photo)|merge pdf|pdf (to|tools?)|qr code|word count|image resize|resize (an |my )?image|convert .* to (pdf|jpg|png|webp))\b/i,
+      /\b(gst calculator|emi calculator|income tax calculator|age calculator)\b/i,
+    ],
+  },
+  {
+    intent: "BUSINESS_SOFTWARE",
+    weight: 3.1,
+    patterns: [
+      /\b(billing (software|system|app)?|invoice (system|software|app)|invoicing|pos|point of sale|inventory|stock (management|register)|gst bill(s|ing)?|billing for my (shop|store|business))\b/i,
+    ],
+  },
   {
     intent: "SERVICE",
     weight: 3,
@@ -148,56 +170,74 @@ function extractUseCases(q: string): string[] {
 const DEST: Record<DestinationId, Omit<DiscoverOption, "why">> = {
   services: {
     id: "services",
-    title: "Build it for me",
-    subtitle: "Professional custom development",
+    title: "Have it built",
+    subtitle: "Custom websites, web apps and business software",
     platform: "Ebenezer Digital",
-    cta: "Get a Quote",
+    cta: "Request a quote",
     href: `${SITE_URL}/contact`,
     accent: "#10b981",
   },
   store: {
     id: "store",
     title: "Buy ready-made",
-    subtitle: "Templates, kits, software & bundles",
+    subtitle: "Website templates, business kits and bundles",
     platform: "Ebenezer Store",
-    cta: "Browse Products",
+    cta: "Browse the store",
     href: STORE_URL,
     accent: "#059669",
   },
   tools: {
     id: "tools",
-    title: "Compare tools",
-    subtitle: "AI, SaaS & software comparisons",
-    platform: "Ebenezer Tools",
-    cta: "Compare",
+    title: "Compare software",
+    subtitle: "AI, business, hosting and design software, reviewed",
+    platform: "Ebenezer Software Picks",
+    cta: "See software picks",
     href: TOOLS_URL,
     accent: "#0d9488",
   },
   products: {
     id: "products",
-    title: "Find a physical product",
-    subtitle: "Laptops, PCs, RAM, SSD & electronics",
+    title: "Choose hardware",
+    subtitle: "Phones, laptops, monitors and accessories by budget",
     platform: "Ebenezer Products",
-    cta: "Compare Products",
+    cta: "Compare hardware",
     href: PRODUCTS_URL,
     accent: "#0f766e",
   },
   info: {
     id: "info",
-    title: "Learn",
-    subtitle: "Guides, tutorials & research",
-    platform: "Ebenezer Info",
-    cta: "Explore Guides",
+    title: "Read a guide",
+    subtitle: "Plain-language guides on safety, money, AI and business",
+    platform: "Ebenezer Journal",
+    cta: "Open the Journal",
     href: JOURNAL_URL,
     accent: "#64748b",
   },
+  freetools: {
+    id: "freetools",
+    title: "Use a free tool",
+    subtitle: "Calculators, PDF, image and SEO tools in the browser",
+    platform: "Ebenezer Free Tools",
+    cta: "Open free tools",
+    href: NETWORK_URL,
+    accent: "#0e7490",
+  },
+  saas: {
+    id: "saas",
+    title: "Run billing for your shop",
+    subtitle: "GST billing, stock and reports — web app",
+    platform: "Ebenezer SaaS",
+    cta: "Open Ebenezer SaaS",
+    href: SAAS_URL,
+    accent: "#a16207",
+  },
   ai: {
     id: "ai",
-    title: "Ask AI",
-    subtitle: "Personalized assistance",
+    title: "Ask a question",
+    subtitle: "Ebenezer AI, in English, Tamil or Hindi",
     platform: "Ebenezer AI",
-    cta: "Ask Ebenezer",
-    href: `${SITE_URL}/ai`,
+    cta: "Ask Ebenezer AI",
+    href: AI_URL,
     accent: "#34d399",
   },
 };
@@ -237,36 +277,48 @@ function buildOptions(
 
   const physicalHref =
     budget != null
-      ? `${PRODUCTS_URL}/catalog/recommend?q=${encodeURIComponent(query)}`
-      : `${PRODUCTS_URL}/catalog`;
+      ? `${PRODUCTS_URL}/recommend?q=${encodeURIComponent(query)}`
+      : `${PRODUCTS_URL}/`;
 
-  const toolHref = `${TOOLS_URL}`;
+  const toolHref = `${TOOLS_URL}/`;
   const storeHref = STORE_URL;
   const learnHref = JOURNAL_URL;
-  const aiHref = `${SITE_URL}/ai?prompt=${encodeURIComponent(query)}`;
+  const aiHref = `${AI_URL}/?prompt=${encodeURIComponent(query)}`;
+  const freeHref = `${NETWORK_URL}/`;
+  const saasHref = `${SAAS_URL}/`;
 
-  // Always keep AI as a soft option later
   switch (primary) {
+    case "FREE_TOOL":
+      push(option("freetools", "Free browser tools — no sign-up needed.", freeHref));
+      push(option("tools", "If you need a paid tool, compare options here.", toolHref));
+      push(option("info", "Guides that explain the task step by step.", learnHref));
+      break;
+    case "BUSINESS_SOFTWARE":
+      push(option("saas", "Ebenezer's own billing and stock app for shops.", saasHref));
+      push(option("tools", "Compare other billing and invoicing software.", toolHref));
+      push(option("services", "Need a billing system built around your workflow?", `${SITE_URL}/contact`));
+      push(option("store", "Invoice templates and business kits.", storeHref));
+      break;
     case "PHYSICAL_PRODUCT":
     case "BUYING_GUIDE":
       push(
         option(
           "products",
           budget
-            ? `Matched physical shopping intent with budget around ₹${budget.toLocaleString("en-IN")}.`
-            : "You asked about hardware or electronics — Products is the right place.",
+            ? `Picks for a budget of about ₹${budget.toLocaleString("en-IN")}, sorted by price band.`
+            : "Phone, laptop and accessory picks, sorted by budget.",
           physicalHref
         )
       );
-      push(option("info", "Read buying guides and research before you spend.", `${JOURNAL_URL}/blog`));
-      push(option("ai", "Ask follow-up questions about budget, brand, and use case.", aiHref));
+      push(option("info", "Guides on buying safely online and avoiding payment scams.", learnHref));
+      push(option("ai", "Ask about brands, specs or what suits your use.", aiHref));
       break;
     case "DIGITAL_TOOL":
     case "COMPARISON":
-      push(option("tools", "Compare AI/SaaS tools with pros, cons, and pricing notes.", toolHref));
-      push(option("store", "Buy Ebenezer’s own digital kits or software products.", storeHref));
-      push(option("info", "Read deeper comparisons and educational write-ups.", learnHref));
-      push(option("ai", "Get a plain-language recommendation.", aiHref));
+      push(option("tools", "Short reviews with pros, cons and pricing notes.", toolHref));
+      push(option("store", "Ebenezer's own templates and business kits.", storeHref));
+      push(option("info", "Plain-language guides on AI and business software.", learnHref));
+      push(option("ai", "Describe your situation and get a suggestion.", aiHref));
       break;
     case "DIGITAL_PRODUCT":
       push(option("store", "Ready-made templates, kits, and digital products.", storeHref));
@@ -276,14 +328,14 @@ function buildOptions(
       break;
     case "SERVICE":
       push(option("services", "Custom websites, software, and AI systems built for you.", `${SITE_URL}/contact`));
-      push(option("store", "Faster/cheaper path: buy a ready-made template or kit.", storeHref));
+      push(option("store", "Quicker and cheaper: start from a ready-made template.", storeHref));
       push(option("tools", "Compare platforms if you want to build with tools yourself.", toolHref));
-      push(option("info", "Learn the process before you hire.", learnHref));
-      push(option("ai", "Clarify scope, budget, and next steps with AI.", aiHref));
+      push(option("info", "Guides on getting a small business online.", learnHref));
+      push(option("ai", "Work out scope and budget before you ask for a quote.", aiHref));
       break;
     case "EDUCATION":
-      push(option("info", "Tutorials, guides, and educational content.", learnHref));
-      push(option("ai", "Ask Eben AI to explain topics simply.", aiHref));
+      push(option("info", "Plain-language guides on safety, money, AI and business.", learnHref));
+      push(option("ai", "Ask Ebenezer AI to explain it simply.", aiHref));
       push(option("store", "Practice with templates and kits while you learn.", storeHref));
       push(option("services", "Or hire us if you need a finished project.", `${SITE_URL}/contact`));
       break;
@@ -296,8 +348,8 @@ function buildOptions(
       push(option("ai", "Start with AI when the need is unclear.", aiHref));
       push(option("services", "Custom work if you want us to build it.", `${SITE_URL}/contact`));
       push(option("store", "Browse ready-made digital products.", storeHref));
-      push(option("products", "Browse physical product comparisons.", physicalHref));
-      push(option("tools", "Compare digital tools.", toolHref));
+      push(option("products", "Compare phones, laptops and other hardware.", physicalHref));
+      push(option("tools", "Compare software.", toolHref));
       push(option("info", "Explore guides and learning content.", learnHref));
   }
 
@@ -310,9 +362,9 @@ function buildOptions(
   }
 
   if (useCases.includes("billing") || /invoice|billing/i.test(query)) {
-    push(option("tools", "Compare billing / invoicing software.", `${TOOLS_URL}`));
-    push(option("store", "Check invoice templates and business kits.", storeHref));
-    push(option("services", "Need a full billing system built?", `${SITE_URL}/saas`));
+    push(option("saas", "Ebenezer's own billing and stock app for shops.", saasHref));
+    push(option("tools", "Compare billing and invoicing software.", toolHref));
+    push(option("store", "Invoice templates and business kits.", storeHref));
   }
 
   // Cap to 5 cards for clarity
@@ -323,11 +375,15 @@ function summaryFor(primary: DiscoverIntent, query: string, budget?: number): st
   switch (primary) {
     case "PHYSICAL_PRODUCT":
       return budget
-        ? `This looks like a physical product search around ₹${budget.toLocaleString("en-IN")}.`
-        : "This looks like a physical product / electronics need.";
+        ? `This looks like a hardware purchase around ₹${budget.toLocaleString("en-IN")}.`
+        : "This looks like a hardware purchase.";
     case "DIGITAL_TOOL":
     case "COMPARISON":
-      return "This looks like a digital tool comparison or software choice.";
+      return "This looks like a software choice or comparison.";
+    case "FREE_TOOL":
+      return "This looks like a quick task a free browser tool can do.";
+    case "BUSINESS_SOFTWARE":
+      return "This looks like billing or stock software for a business.";
     case "DIGITAL_PRODUCT":
       return "This looks like you want a ready-made digital product.";
     case "SERVICE":
@@ -339,7 +395,7 @@ function summaryFor(primary: DiscoverIntent, query: string, budget?: number): st
     case "SUPPORT":
       return "This looks like support or contact help.";
     default:
-      return `We matched a few Ebenezer platforms for: “${query.slice(0, 80)}”.`;
+      return "We couldn't match this to one site, so here are the most likely places to start.";
   }
 }
 
@@ -391,6 +447,6 @@ export const DISCOVER_SUGGESTIONS = [
   "I need an invoice system",
   "Show me website templates",
   "Help me build an online store",
-  "I need social media templates",
-  "I want to learn Next.js",
+  "Free GST calculator",
+  "How do I avoid UPI payment scams?",
 ];

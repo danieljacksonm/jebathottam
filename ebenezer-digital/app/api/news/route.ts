@@ -1,11 +1,17 @@
 import { NextRequest, NextResponse } from "next/server";
 import { searchPublicNews } from "@/lib/news-service";
-import { localizeNewsFields } from "@/lib/i18n/localize-news";
+import { applyNewsLocaleList } from "@/lib/news-localize";
 
 export const dynamic = "force-dynamic";
 
 const MAX_LIMIT = 100;
 const DEFAULT_LIMIT = 120;
+
+function resolveLocale(request: NextRequest): string {
+  const q = request.nextUrl.searchParams.get("locale")?.toLowerCase();
+  if (q && /^[a-z]{2,3}$/.test(q)) return q;
+  return (request.headers.get("x-eben-locale") || "en").toLowerCase();
+}
 
 /** Public search API for E> World News */
 export async function GET(request: NextRequest) {
@@ -23,8 +29,8 @@ export async function GET(request: NextRequest) {
       ? Math.min(Math.max(1, Math.floor(rawLimit)), MAX_LIMIT)
       : DEFAULT_LIMIT;
     const offset = Number.isFinite(rawOffset) ? Math.max(0, Math.floor(rawOffset)) : 0;
+    const locale = resolveLocale(request);
 
-    const locale = (searchParams.get("locale") || request.headers.get("x-eben-locale") || "en").toLowerCase();
     const result = await searchPublicNews({
       q,
       region,
@@ -36,14 +42,15 @@ export async function GET(request: NextRequest) {
       since,
     });
 
+    const items = applyNewsLocaleList(result.items, locale, { schedule: false });
+
     return NextResponse.json(
       {
         ok: true,
         generatedAt: new Date().toISOString(),
+        locale,
         ...result,
-        items: Array.isArray(result.items)
-          ? result.items.map((item) => localizeNewsFields(item, locale))
-          : result.items,
+        items,
         feeds: {
           rss: "/api/news/rss",
           ical: "/api/news/ical",
@@ -53,6 +60,7 @@ export async function GET(request: NextRequest) {
       {
         headers: {
           "Cache-Control": "private, no-store",
+          "Content-Language": locale,
         },
       }
     );

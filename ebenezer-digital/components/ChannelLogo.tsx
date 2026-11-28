@@ -18,10 +18,10 @@ const LABELS: Record<Channel, { primary: string; accent?: string }> = {
   studio: { primary: "EBENEZER" },
   store: { primary: "Ebenezer", accent: "Store" },
   journal: { primary: "Ebenezer", accent: "Journal" },
-  tools: { primary: "Ebenezer", accent: "Tools" },
+  tools: { primary: "Ebenezer", accent: "Software Picks" },
   discover: { primary: "Ebenezer", accent: "Discover" },
   catalog: { primary: "Ebenezer", accent: "Products" },
-  network: { primary: "Ebenezer", accent: "Network" },
+  network: { primary: "Ebenezer", accent: "Free Tools" },
   ai: { primary: "Ebenezer", accent: "AI" },
   news: { primary: "Ebenezer", accent: "News" },
   info: { primary: "Ebenezer", accent: "Info" },
@@ -83,7 +83,7 @@ export function ChannelLogo({
 
   if (href) {
     return (
-      <Link href={href} className={cls} aria-label={`Ebenezer ${label.accent || label.primary} home`}>
+      <Link href={href} className={cls} {...(showWordmark ? {} : { "aria-label": `Ebenezer ${label.accent || label.primary} home` })}>
         {inner}
       </Link>
     );

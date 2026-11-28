@@ -1,4 +1,11 @@
+import { AMAZON_GUIDES } from "@/app/products/amazon/data";
+import { COMPARE_PAGES } from "@/lib/catalog/editorial";
+import { bestTa, compareTa, productTa } from "@/lib/catalog/buyer-i18n";
+import { listActiveProducts } from "@/lib/catalog/query";
+import { canonicalFor } from "@/lib/site-url";
 import type { MetadataRoute } from "next";
+import fs from "fs";
+import path from "path";
 import { STORE_PRODUCTS } from "@/app/products/data";
 import { STORE_CATEGORY_PAGES } from "@/app/products/taxonomy";
 import { getEduPosts } from "@/lib/edu-blog";
@@ -26,8 +33,13 @@ import { CATALOG_CATEGORIES, CATALOG_PRODUCTS } from "@/app/catalog/data";
 import { TOOLS } from "@/app/tools/data";
 import { TOOLS_GUIDES } from "@/app/tools/guides/data";
 import { getLiveTools } from "@/lib/network/registry";
+import { FREE_CATEGORY_SLUGS, FREE_TOOL_SLUGS, NET_ONLY_TOOL_SLUGS } from "@/lib/free-tools-routing";
+import { TOOL_CATEGORY_GROUPS } from "@/app/tools/taxonomy";
 import { NETWORK_GUIDES } from "@/lib/network/guides";
 import { newsPublicUrl } from "@/lib/news-url";
+import { newsHreflang, newsLocaleIndexable, newsLocaleUrl } from "@/lib/news-locale-index";
+import { isNewsIndexableLocale } from "@/lib/news-index-locales";
+import { listWriterJournalPosts } from "@/lib/journal-writer-posts";
 
 function kindFromOrigin(origin: string): SiteKind {
   if (origin === INFO_URL) return "info";
@@ -109,9 +121,17 @@ async function studioSitemap(): Promise<MetadataRoute.Sitemap> {
     "/services/business-automation",
     "/services/travel-booking",
     "/services/data-entry",
+    "/services/website-design",
+    "/services/ecommerce-development",
+    "/services/seo-services",
+    "/services/facebook-instagram-ads",
+    "/pricing",
+    "/quote",
+    "/web-design-madurai",
+    "/web-design-tamil-nadu",
     "/work",
+    "/portfolio",
     "/case-studies",
-    "/about",
     "/products-overview",
     "/media",
     "/faq",
@@ -143,6 +163,7 @@ async function studioSitemap(): Promise<MetadataRoute.Sitemap> {
     /* portfolio optional */
   }
   for (const post of loadArticles("studio-insights")) {
+    if (post.indexable === false || post.status === "draft") continue;
     pages.push(
       page(
         SITE_URL,
@@ -171,7 +192,6 @@ async function aiSitemap(): Promise<MetadataRoute.Sitemap> {
 async function saasSitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     page(SAAS_URL, "", "weekly", 1, undefined, true),
-    page(SAAS_URL, "/saas/login", "monthly", 0.4, undefined, false),
     page(SAAS_URL, "/privacy", "yearly", 0.2, undefined, true),
     page(SAAS_URL, "/terms", "yearly", 0.2, undefined, true),
     page(SAAS_URL, "/sitemap", "monthly", 0.3, undefined, true),
@@ -265,8 +285,23 @@ async function journalSitemap(): Promise<MetadataRoute.Sitemap> {
     /* CMS store can fail on VPS; still return edu journal URLs */
   }
 
-  // Learn-desk explainers — indexable; included in sitemap for crawl discovery.
+  // Quality-gated articles from scripts/journal-writer.ts (Prisma JournalPost, writer author only,
+  // status=published AND indexable=true). Older templated JournalPost rows are not listed.
+  try {
+    for (const p of await listWriterJournalPosts()) {
+      if (seen.has(p.slug)) continue;
+      seen.add(p.slug);
+      pages.push(
+        articlePage(JOURNAL_URL, `/blog/${p.slug}`, "journal", "weekly", 0.75, p.updatedAt || p.publishedAt)
+      );
+    }
+  } catch {
+    /* DB down → keep the rest of the sitemap */
+  }
+
+  // Thin learn-* explainers stay reachable but noindex, and out of the sitemap.
   for (const p of getEduPosts()) {
+    if (p.slug.startsWith("learn-")) continue;
     if (seen.has(p.slug)) continue;
     seen.add(p.slug);
     pages.push(
@@ -307,12 +342,7 @@ async function newsSitemap(): Promise<MetadataRoute.Sitemap> {
         lastModified: new Date(n.publishedAt),
         changeFrequency: "hourly",
         priority: 0.8,
-        alternates: {
-          languages: {
-            en: loc,
-            "x-default": loc,
-          },
-        },
+        alternates: { languages: newsHreflang(n) },
       });
     }
   } catch {
@@ -320,6 +350,27 @@ async function newsSitemap(): Promise<MetadataRoute.Sitemap> {
   }
 
   return pages;
+}
+
+/**
+ * /sitemaps/locale/{locale} on the News host: translated story URLs (last 7 days) that pass
+ * the per-story quality gate, each with the full reciprocal hreflang cluster.
+ */
+export async function newsLocaleSitemap(locale: string): Promise<MetadataRoute.Sitemap> {
+  if (!isNewsIndexableLocale(locale)) return [];
+  const news = await listPublicNewsForSitemap();
+  const out: MetadataRoute.Sitemap = [];
+  for (const n of news) {
+    if (!newsLocaleIndexable(n, locale)) continue;
+    out.push({
+      url: newsLocaleUrl(n.region, n.slug, locale),
+      lastModified: new Date(n.publishedAt),
+      changeFrequency: "hourly",
+      priority: 0.7,
+      alternates: { languages: newsHreflang(n) },
+    });
+  }
+  return out;
 }
 
 function storeSitemap(): MetadataRoute.Sitemap {
@@ -331,6 +382,10 @@ function storeSitemap(): MetadataRoute.Sitemap {
     page(STORE_URL, "/terms", "yearly", 0.2, undefined, true),
     page(STORE_URL, "/sitemap", "monthly", 0.3, undefined, true),
   ];
+  pages.push(page(STORE_URL, "/products/amazon", "weekly", 0.8, new Date("2026-10-09"), true));
+  for (const g of AMAZON_GUIDES) {
+    pages.push(page(STORE_URL, `/products/amazon/guides/${g.slug}`, "monthly", 0.7, new Date(g.updated), true));
+  }
   for (const c of STORE_CATEGORY_PAGES) {
     pages.push(page(STORE_URL, `/products/category/${c.slug}`, "weekly", 0.75, undefined, true));
   }
@@ -356,8 +411,64 @@ function productsCatalogSitemap(): MetadataRoute.Sitemap {
   for (const c of CATALOG_CATEGORIES) {
     pages.push(page(PRODUCTS_URL, `/catalog/${c.slug}`, "weekly", 0.8, undefined, true));
   }
-  for (const p of CATALOG_PRODUCTS.filter((x) => x.status === "active")) {
+  // Products added at runtime by scripts/product-autopilot.ts live in data/catalog.json (merged over the seed).
+  const liveProducts = new Map(CATALOG_PRODUCTS.map((p) => [p.slug, p as { slug: string; status: string; updatedAt: string }]));
+  try {
+    const live = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "catalog.json"), "utf8"));
+    for (const p of live.products || []) if (p?.slug) liveProducts.set(p.slug, p);
+  } catch {
+    /* seed only */
+  }
+  for (const p of [...liveProducts.values()].filter((x) => x.status === "active")) {
     pages.push(page(PRODUCTS_URL, `/catalog/p/${p.slug}`, "weekly", 0.85, new Date(p.updatedAt), true));
+  }
+  // Price comparison (data/price-compare/products.json, refreshed every ~6h).
+  pages.push(page(PRODUCTS_URL, "/catalog/prices", "daily", 0.85, undefined, true));
+  for (const c of ["smartphones", "laptops", "ssd", "ram", "monitors", "earbuds"]) pages.push(page(PRODUCTS_URL, `/catalog/prices/${c}`, "daily", 0.8, undefined, true));
+  try {
+    for (const p of JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "price-compare", "products.json"), "utf8"))) {
+      if (p?.slug) pages.push(page(PRODUCTS_URL, `/catalog/prices/p/${p.slug}`, "daily", 0.75, undefined, true));
+    }
+  } catch {
+    /* none yet */
+  }
+  pages.push(page(PRODUCTS_URL, "/catalog/best", "weekly", 0.8, undefined, true));
+  // Localized buyer pages (only while the overlay matches the current English): own <loc> + en/ta/hi alternates.
+  const withBuyerLocales = (ip: string, lm: Date, pr: number, locs: ("ta" | "hi")[]) => {
+    if (!locs.length) return;
+    const en = canonicalFor(ip);
+    const languages: Record<string, string> = { en, "x-default": en };
+    for (const loc of locs) languages[loc] = canonicalFor(ip, loc);
+    const enEntry = pages.find((p) => p.url === en);
+    if (enEntry) enEntry.alternates = { languages };
+    for (const loc of locs) {
+      pages.push({ url: languages[loc], lastModified: lm, changeFrequency: "weekly", priority: pr, alternates: { languages } });
+    }
+  };
+  for (const c of COMPARE_PAGES) {
+    pages.push(page(PRODUCTS_URL, `/catalog/compare/${c.slug}`, "weekly", 0.75, new Date(c.updatedAt), true));
+    const locs = (["ta", "hi"] as const).filter((loc) => !!compareTa(c, loc));
+    withBuyerLocales(`/catalog/compare/${c.slug}`, new Date(c.updatedAt), 0.7, [...locs]);
+  }
+  // Localized product detail pages (/ta/p/..., /hi/p/...) when buyer overlay matches.
+  try {
+    for (const prod of listActiveProducts()) {
+      const locs = (["ta", "hi"] as const).filter((loc) => !!productTa(prod, loc));
+      withBuyerLocales(`/catalog/p/${prod.slug}`, new Date(prod.updatedAt), 0.8, [...locs]);
+    }
+  } catch {
+    /* catalog optional at build */
+  }
+  try {
+    for (const b of JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "catalog-best-pages.json"), "utf8"))) {
+      if (b?.slug) pages.push(page(PRODUCTS_URL, `/catalog/best/${b.slug}`, "weekly", 0.8, new Date(b.updatedAt), true));
+      if (b?.slug) {
+        const locs = (["ta", "hi"] as const).filter((loc) => !!bestTa(b, loc));
+        withBuyerLocales(`/catalog/best/${b.slug}`, new Date(b.updatedAt), 0.75, [...locs]);
+      }
+    }
+  } catch {
+    /* none yet */
   }
   for (const slug of [
     "best-laptop-under-50000",
@@ -366,6 +477,24 @@ function productsCatalogSitemap(): MetadataRoute.Sitemap {
   ]) {
     pages.push(page(PRODUCTS_URL, `/catalog/guides/${slug}`, "monthly", 0.7, undefined, true));
   }
+  try {
+    const raw = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "catalog.json"), "utf8"));
+    const seen = new Set(pages.map((item) => item.url));
+    for (const guide of raw.guides || []) {
+      if (!guide || guide.status !== "published" || guide.source !== "eben-ai" || !guide.slug) continue;
+      const entry = page(
+        PRODUCTS_URL,
+        `/catalog/guides/${guide.slug}`,
+        "weekly",
+        0.72,
+        guide.updatedAt ? new Date(guide.updatedAt) : undefined,
+        true
+      );
+      if (!seen.has(entry.url)) pages.push(entry);
+    }
+  } catch {
+    /* catalog.json optional at build */
+  }
   for (const budget of ["50000", "60000", "70000", "80000", "100000"]) {
     pages.push(page(PRODUCTS_URL, `/catalog/laptops/under-${budget}`, "weekly", 0.7, undefined, true));
   }
@@ -373,6 +502,7 @@ function productsCatalogSitemap(): MetadataRoute.Sitemap {
 }
 
 function toolsSitemap(): MetadataRoute.Sitemap {
+  // tools.ebenezerdigital.com = software picks (affiliate showcase). Free tools live on .net.
   const pages: MetadataRoute.Sitemap = [
     page(TOOLS_URL, "", "weekly", 1, undefined, true),
     page(TOOLS_URL, "/privacy", "yearly", 0.2, undefined, true),
@@ -384,18 +514,12 @@ function toolsSitemap(): MetadataRoute.Sitemap {
     page(TOOLS_URL, "/tools/blog", "daily", 0.9, undefined, true, "tools", "/tools/blog"),
     page(TOOLS_URL, "/affiliate-disclosure", "yearly", 0.3, undefined, true),
   ];
-  const staticRoutes = [
-    "/tools/invoice-generator",
-    "/tools/quotation-generator",
-    "/tools/receipt-generator",
-    "/tools/proposal-generator",
-    "/tools/purchase-order-generator",
-    "/tools/qr-menu-generator",
-    "/tools/expense-tracker",
-    "/tools/task-tracker",
-  ];
-  for (const route of staticRoutes) {
-    pages.push(page(TOOLS_URL, route, "weekly", 0.8, undefined, true));
+  for (const g of TOOL_CATEGORY_GROUPS) {
+    pages.push(page(TOOLS_URL, `/tools/category/${g.id}`, "weekly", 0.85, undefined, false, "tools", `/tools/category/${g.id}`));
+  }
+  // Business mini-apps that stayed on the tools host (not part of the 82 moved free tools).
+  for (const route of ["/tools/proposal-generator", "/tools/qr-menu-generator", "/tools/expense-tracker", "/tools/task-tracker"]) {
+    pages.push(page(TOOLS_URL, route, "weekly", 0.6, undefined, true));
   }
   for (const tool of TOOLS) {
     pages.push(page(TOOLS_URL, `/tools/${tool.id}`, "weekly", 0.85, undefined, true, "tools", `/tools/${tool.id}`));
@@ -420,13 +544,26 @@ function toolsSitemap(): MetadataRoute.Sitemap {
 }
 
 function networkSitemap(): MetadataRoute.Sitemap {
+  // ebenezerdigital.net = home of every free tool: /, /tools, /{category}, /tools/{slug} (English only).
+  const net = (path: string, freq: MetadataRoute.Sitemap[number]["changeFrequency"], prio: number, lastModified?: Date) => ({
+    url: `${NETWORK_URL}${path}`,
+    lastModified: lastModified ?? new Date(),
+    changeFrequency: freq,
+    priority: prio,
+  });
   const pages: MetadataRoute.Sitemap = [
-    page(NETWORK_URL, "", "daily", 1, undefined, true),
-    page(NETWORK_URL, "/tools", "daily", 0.95, undefined, true),
-    page(NETWORK_URL, "/developers", "weekly", 0.8, undefined, true),
-    page(NETWORK_URL, "/resources", "weekly", 0.75, undefined, true),
-    page(NETWORK_URL, "/guides", "weekly", 0.8, undefined, true),
-    page(NETWORK_URL, "/finder", "weekly", 0.7, undefined, true),
+    net("", "daily", 1),
+    net("/tools", "daily", 0.95),
+    ...FREE_CATEGORY_SLUGS.map((c) => net(`/${c}`, "weekly", 0.9)),
+    ...FREE_TOOL_SLUGS.map((s) => net(`/tools/${s}`, "weekly", 0.85)),
+    ...NET_ONLY_TOOL_SLUGS.map((s) => {
+      const t = getLiveTools().find((x) => x.slug === s);
+      return net(`/tools/${s}`, "weekly", 0.8, t ? new Date(t.updatedAt) : undefined);
+    }),
+    page(NETWORK_URL, "/developers", "weekly", 0.6, undefined, true),
+    page(NETWORK_URL, "/resources", "weekly", 0.6, undefined, true),
+    page(NETWORK_URL, "/guides", "weekly", 0.7, undefined, true),
+    page(NETWORK_URL, "/finder", "weekly", 0.5, undefined, true),
     page(NETWORK_URL, "/about", "monthly", 0.4, undefined, true),
     page(NETWORK_URL, "/contact", "monthly", 0.4, undefined, true),
     page(NETWORK_URL, "/privacy", "yearly", 0.2, undefined, true),
@@ -434,25 +571,6 @@ function networkSitemap(): MetadataRoute.Sitemap {
     page(NETWORK_URL, "/affiliate-disclosure", "yearly", 0.2, undefined, true),
     page(NETWORK_URL, "/sitemap", "monthly", 0.3, undefined, true),
   ];
-  for (const t of getLiveTools()) {
-    pages.push(
-      page(
-        NETWORK_URL,
-        `/tools/${t.slug}`,
-        "weekly",
-        0.9,
-        new Date(t.updatedAt),
-        true,
-        "network",
-        `/network/tools/${t.slug}`
-      )
-    );
-  }
-  for (const cat of ["developer", "seo", "image", "text", "calculators", "business", "ai"]) {
-    pages.push(
-      page(NETWORK_URL, `/tools/${cat}`, "weekly", 0.85, undefined, true, "network", `/network/tools/c/${cat}`)
-    );
-  }
   for (const g of NETWORK_GUIDES) {
     pages.push(
       page(

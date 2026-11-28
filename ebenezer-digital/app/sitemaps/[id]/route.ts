@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { serveCachedSitemap } from "@/lib/sitemap-disk-cache";
 import { sitemapForKind } from "@/lib/site-sitemaps";
 import {
   SITEMAP_CHUNK_SIZE,
@@ -7,6 +8,7 @@ import {
   xmlSitemapHeaders,
 } from "@/lib/sitemap-xml";
 import { siteKindFromRequestHeaders } from "@/lib/site-url";
+import { filterSitemapEntries } from "@/lib/seo/sitemap-policy";
 
 export const dynamic = "force-dynamic";
 export const revalidate = 3600;
@@ -20,7 +22,7 @@ type Props = { params: { id: string } };
  * Chunked urlset. Out-of-range → 404 (do not return empty 200 — GSC recorded Success + 0 pages).
  * Transient build failure → 503 so Google retries instead of caching an empty urlset.
  */
-export async function GET(request: NextRequest, { params }: Props) {
+async function buildSitemap(request: NextRequest, { params }: Props) {
   try {
     const id = Number.parseInt(params.id, 10);
     if (!Number.isFinite(id) || id < 0) {
@@ -28,7 +30,7 @@ export async function GET(request: NextRequest, { params }: Props) {
     }
 
     const kind = siteKindFromRequestHeaders(request.headers);
-    const entries = await sitemapForKind(kind);
+    const entries = filterSitemapEntries(kind, await sitemapForKind(kind));
     const start = id * SITEMAP_CHUNK_SIZE;
     if (start >= entries.length) {
       return new NextResponse("Not found", { status: 404 });
@@ -53,4 +55,9 @@ export async function GET(request: NextRequest, { params }: Props) {
       headers: RETRY,
     });
   }
+}
+
+/** Disk-cached, stale-while-revalidate wrapper (see lib/sitemap-disk-cache.ts). */
+export async function GET(request: NextRequest, ctx: Props) {
+  return serveCachedSitemap(request, 3 * 60 * 60 * 1000, () => buildSitemap(request, ctx));
 }

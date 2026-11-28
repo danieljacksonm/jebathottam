@@ -14,6 +14,14 @@ export type HomeMessages = {
   ctaStart: string;
   ctaWork: string;
   ctaServices: string;
+
+  packagesTitle?: string;
+  packagesIntro?: string;
+  packagesStartingFrom?: string;
+  packagesGetQuote?: string;
+  packagesWhatsapp?: string;
+  packagesNote?: string;
+  packagesViewAll?: string;
 };
 
 export type StudioMessages = {
@@ -128,6 +136,8 @@ export type WorkCopy = {
   viewLive: string;
   loading: string;
   emptyFilter: string;
+  /** Alt text for project screenshots; {title} is replaced with the project title. */
+  screenshotAlt?: string;
 };
 
 export type ProcessCopy = {
@@ -166,12 +176,12 @@ export const EN_HOME: HomeMessages = {
   kicker: "Ebenezer Digital Services",
   we: "WE",
   build: "BUILD",
-  digital: "DIGITAL",
-  experiences: "EXPERIENCES.",
+  digital: "WEBSITES",
+  experiences: "THAT WORK.",
   sceneBuild: "Websites, systems, and operations that ship on time.",
   sceneDigital: "Clear code, reliable delivery, and interfaces people trust.",
-  sceneExperiences: "Digital work for businesses that need a dependable partner.",
-  subtextSuffix: "Web development, e-commerce, automation, and ongoing support for teams worldwide.",
+  sceneExperiences: "A Madurai studio building websites, online shops, GST billing and booking systems for Indian businesses.",
+  subtextSuffix: "We stay on after launch for fixes, updates and hosting.",
   ctaStart: "Start a project →",
   ctaWork: "View our work",
   ctaServices: "Our services",
@@ -182,8 +192,7 @@ export const EN_STUDIO: StudioMessages = {
   process: "Process",
   about: "About",
   whatWeDo: "WHAT WE DO.",
-  servicesIntro:
-    "From admin tasks to web development and travel support — a range of digital services tailored to your needs.",
+  servicesIntro: "From websites and billing software to ads and automation, we handle all your digital work.",
   startProject: "Start a project →",
 };
 
@@ -215,22 +224,22 @@ export const EN_SITE_PAGES: Omit<StudioSiteCopy, "home" | "studio"> = {
     rights: "All rights reserved.",
   },
   stats: [
-    { value: "Build", label: "Software & web products" },
-    { value: "Ship", label: "Store, Tools, SaaS & AI" },
-    { value: "Publish", label: "News & Journal" },
-    { value: "Support", label: "Clear project communication" },
+    { value: "6", label: "Client projects live" },
+    { value: "10", label: "Products we run ourselves" },
+    { value: "Madurai", label: "Tamil Nadu, India" },
+    { value: "1 day", label: "Reply time, Mon–Sat" },
   ],
   contact: {
     kicker: "Begin",
-    titleLine1: "LET'S BUILD",
-    titleLine2: "SOMETHING",
-    titleLine3: "EXCEPTIONAL.",
-    intro: "Send a message with your requirements and we will get back to you as soon as possible.",
+    titleLine1: "TELL US",
+    titleLine2: "WHAT YOU",
+    titleLine3: "NEED.",
+    intro: "Share what you want to build and a rough budget. We reply within one working day with a plan and a clear quote.",
     email: "Email",
     phone: "Phone",
     whatsapp: "WhatsApp",
     location: "Location",
-    locationValue: "Remote / Worldwide",
+    locationValue: "Madurai, Tamil Nadu · clients across India",
     hours: "Working Hours",
     hoursValue: "Mon–Sat · reply within one business day",
     receivedKicker: "Received",
@@ -249,20 +258,20 @@ export const EN_SITE_PAGES: Omit<StudioSiteCopy, "home" | "studio"> = {
     namePlaceholder: "Your name",
     emailPlaceholder: "your@email.com",
     errorBody: "Something went wrong. Please try again or email us.",
-    contactPageIntro: "Send a message with your requirements and we will get back to you as soon as possible.",
+    contactPageIntro: "Share what you want to build and a rough budget. We reply within one working day with a plan and a clear quote.",
   },
   portfolio: {
     kicker: "Selected work",
     titleLine1: "WORK",
-    titleLine2: "IN THE",
-    titleLine3: "WORLD.",
+    titleLine2: "THAT'S",
+    titleLine3: "LIVE.",
     intro: "Real client projects — ongoing builds and completed deliveries across web, travel, and business systems.",
   },
   footer: {
     titleLine1: "LET'S",
-    titleLine2: "MAKE",
-    titleLine3: "DIGITAL",
-    titleAccent: "MATTER.",
+    titleLine2: "GET YOUR",
+    titleLine3: "BUSINESS",
+    titleAccent: "ONLINE.",
     newsletterPlaceholder: "Enter your email",
     servicesHeading: "Services",
     ecosystemHeading: "Ecosystem",
@@ -282,7 +291,7 @@ export const EN_SITE_PAGES: Omit<StudioSiteCopy, "home" | "studio"> = {
     linkContact: "Contact",
     linkPrivacy: "Privacy Policy",
     linkTerms: "Terms of Service",
-    defaultDescription: "Reliable digital work for businesses everywhere. We deliver excellence in every project.",
+    defaultDescription: "Websites, online shops and billing software for Indian businesses. Based in Madurai, Tamil Nadu.",
   },
   work: {
     kicker: "Work",
@@ -294,6 +303,7 @@ export const EN_SITE_PAGES: Omit<StudioSiteCopy, "home" | "studio"> = {
     viewLive: "View live site →",
     loading: "Loading projects…",
     emptyFilter: "No projects in this filter.",
+    screenshotAlt: "{title} — screenshot of the live website",
   },
   process: {
     kicker: "Process",

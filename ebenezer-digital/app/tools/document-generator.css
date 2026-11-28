@@ -9,9 +9,27 @@
 .docgen-form input, .docgen-form textarea { width:100%; padding:.55rem .6rem; border:1px solid #ddd6cb; font:inherit; }
 .docgen-form label { display:grid; gap:.25rem; font-size:.82rem; }
 .docgen-row { display:grid; grid-template-columns:1fr 1fr; gap:.6rem; }
-.docgen-line { display:grid; grid-template-columns: 2fr .7fr .9fr .7fr; gap:.35rem; }
+.docgen-line { display:grid; grid-template-columns: minmax(0,2fr) minmax(0,.7fr) minmax(0,.9fr) minmax(0,.7fr) 2.2rem; gap:.35rem; align-items:center; }
+.docgen-line-head { font-size:.7rem; color:#6b645c; text-transform:uppercase; letter-spacing:.08em; }
+.docgen-x { border:1px solid #ddd6cb; background:#fff; height:2.2rem; cursor:pointer; color:#8a2b2b; }
+.docgen-x:disabled { opacity:.35; cursor:not-allowed; }
+.docgen-form button:not(.docgen-x) { justify-self:start; border:1px solid #3d5c4a; color:#3d5c4a; background:#fff; padding:.5rem .9rem; cursor:pointer; }
+.docgen-form input, .docgen-form textarea { font-size:16px; min-height:40px; }
+.docgen-paper { overflow-x:auto; }
+@media (max-width: 520px) { .docgen-meta { flex-direction:column; } .docgen-paper .docgen-biz { font-size:1.4rem; } .docgen-bar { flex-wrap:wrap; gap:.5rem; } }
 .docgen-k { margin:.4rem 0 0; font-size:.75rem; letter-spacing:.12em; text-transform:uppercase; color:#6b645c; }
-.docgen-paper h1 { margin:.2rem 0 .4rem; font-size:1.8rem; }
+.docgen-paper .docgen-biz { margin:.2rem 0 .4rem; font-size:1.8rem; }
+.docgen-words { margin-top:.8rem; font-size:.88rem; color:#3a342e; }
+.docgen-form label.docgen-check { display:flex; gap:.5rem; align-items:center; }
+.docgen-form label.docgen-check input { width:auto; min-height:0; }
+/* Embedded inside the shared free-tool page: inherit the tool theme instead of a full-page shell. */
+.docgen.embedded { min-height:0; background:transparent; color:inherit; font-family:inherit; }
+.docgen.embedded .docgen-bar { position:static; background:transparent; border:0; padding:0 0 .8rem; }
+.docgen.embedded .docgen-bar button { background:var(--brand); color:var(--brand-ink); border-radius:10px; font:inherit; font-weight:600; min-height:42px; padding:.55rem .95rem; }
+.docgen.embedded .docgen-grid { padding:0; }
+.docgen.embedded .docgen-form { background:transparent; border:0; padding:0; }
+.docgen.embedded .docgen-form button:not(.docgen-x) { border-color:var(--brand); color:var(--brand); background:transparent; border-radius:10px; }
+.docgen.embedded .docgen-paper { color:#1c1916; border-radius:12px; font-family:Georgia, "Times New Roman", serif; }
 .docgen-kicker { letter-spacing:.2em; font-size:.72rem; color:#3d5c4a; }
 .docgen-meta { display:flex; justify-content:space-between; gap:1rem; margin:1.2rem 0; }
 .docgen-paper table { width:100%; border-collapse:collapse; font-size:.92rem; }
@@ -19,6 +37,11 @@
 .docgen-tot { text-align:right; margin-top:1rem; }
 .docgen-notes { margin-top:1.4rem; color:#5c564f; white-space:pre-wrap; }
 @media print {
+  @page { margin: 14mm; }
+  /* Print only the document: hide site nav/footer and the form. */
+  body * { visibility:hidden !important; }
+  #print-area, #print-area * { visibility:visible !important; }
+  #print-area { position:absolute; left:0; top:0; width:100%; }
   .docgen-bar, .docgen-form { display:none !important; }
   .docgen, .docgen-grid, .docgen-paper { background:#fff; border:0; padding:0; max-width:none; }
 }

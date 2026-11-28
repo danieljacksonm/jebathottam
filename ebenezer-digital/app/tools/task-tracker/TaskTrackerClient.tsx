@@ -48,11 +48,11 @@ export function TaskTrackerClient() {
     <div className="mx-auto max-w-2xl px-4 py-10">
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <div>
-          <p className="text-sm font-semibold text-indigo-700">Free tool · Ebenezer Store</p>
+          <p className="text-sm font-semibold text-emerald-700">Free tool · Ebenezer Store</p>
           <h1 className="text-3xl font-bold text-slate-900">Task Tracker</h1>
           <p className="mt-1 text-slate-600">Simple to-do list saved on this device. No account.</p>
         </div>
-        <Link href="/products/task-tracker" className="text-sm font-medium text-indigo-800 hover:underline">
+        <Link href="/products/task-tracker" className="text-sm font-medium text-emerald-800 hover:underline">
           ← Product page
         </Link>
       </div>
@@ -66,7 +66,7 @@ export function TaskTrackerClient() {
           className="rounded-lg border border-slate-300 px-3 py-2"
         />
         <input type="date" value={due} onChange={(e) => setDue(e.target.value)} className="rounded-lg border border-slate-300 px-3 py-2" />
-        <button type="submit" className="rounded-lg bg-indigo-700 px-4 py-2 text-sm font-semibold text-white">
+        <button type="submit" className="rounded-lg bg-emerald-700 px-4 py-2 text-sm font-semibold text-white">
           Add
         </button>
       </form>

@@ -3,6 +3,7 @@ import { refreshLiveNewsWire } from "@/lib/live-news";
 import { invalidatePublicNewsMemo } from "@/lib/news-service";
 import { rememberNewsForSitemap } from "@/lib/news-sitemap-archive";
 import { upsertNewsLibrary } from "@/lib/news-library";
+import { enqueueNewsLocalesAfterIngest } from "@/lib/news-auto-translate";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
@@ -29,11 +30,25 @@ export async function POST(request: NextRequest) {
     } catch {
       /* archive best-effort */
     }
+    let autoTranslate = { queued: 0, pending: 0 };
+    try {
+      autoTranslate = enqueueNewsLocalesAfterIngest(
+        items.map((n) => ({
+          slug: n.slug,
+          title: n.title,
+          dek: n.dek,
+          body: n.body?.length ? n.body : [n.dek],
+        }))
+      );
+    } catch {
+      /* auto-translate best-effort — never fail the wire refresh */
+    }
     return NextResponse.json({
       ok: true,
       count: items.length,
       fetchedAt,
       latestPublishedAt: items[0]?.publishedAt || null,
+      autoTranslate,
     });
   } catch (err) {
     return NextResponse.json(

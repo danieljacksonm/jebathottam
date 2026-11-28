@@ -7,6 +7,7 @@ import { SaasHeader } from "../SaasHeader";
 import { SITE_NAV } from "@/lib/site-nav";
 import { SiteLegalLinks } from "@/components/SiteLegalLinks";
 import "../saas.css";
+import { outboundAnchorProps } from "@/lib/outbound-link";
 
 function SaasLoginInner() {
   const router = useRouter();
@@ -16,7 +17,7 @@ function SaasLoginInner() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
-  const next = params.get("next") || "/saas";
+  const next = params.get("next") || "/";
 
   const submit = async (e: FormEvent) => {
     e.preventDefault();
@@ -43,7 +44,7 @@ function SaasLoginInner() {
       <SaasHeader />
       <div className="saas-section flex min-h-[calc(100vh-4rem)] items-center justify-center py-12">
         <div className="w-full max-w-md border border-[var(--saas-line)] bg-[rgba(255,252,247,0.03)] p-6 sm:p-8">
-          <p className="saas-kicker">Yegova Billing</p>
+          <p className="saas-kicker">Eben Billing</p>
           <h1 className="mt-2 text-3xl font-semibold">Sign in to your shop</h1>
           <p className="mt-2 text-sm text-[var(--saas-muted)]">
             Cloud billing for Indian traders — invoices, stock, GST reports, and thermal print.
@@ -82,16 +83,16 @@ function SaasLoginInner() {
           <p className="mt-5 text-xs text-[var(--saas-muted)]">
             New shop?{" "}
             <Link href="/saas" className="text-[var(--saas-gold)] hover:underline">
-              Start free on the Yegova homepage
+              Start free on the Eben homepage
             </Link>
             .
           </p>
           <p className="mt-3 text-xs text-[var(--saas-muted)]">
             <Link href="/saas" className="hover:text-[var(--saas-ink)]">
-              ← Back to Yegova
+              ← Back to Eben
             </Link>
             {" · "}
-            <a href={SITE_NAV.studio} className="hover:text-[var(--saas-ink)]">
+            <a href={SITE_NAV.studio} className="hover:text-[var(--saas-ink)]" {...outboundAnchorProps(SITE_NAV.studio, "saas")}>
               Ebenezer Digital
             </a>
           </p>

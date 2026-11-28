@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { db } from "@/lib/db";
 import { pageMetadata } from "@/lib/site-url";
 import { journalArticleHref, SITE_NAV } from "@/lib/site-nav";
+import { outboundAnchorProps } from "@/lib/outbound-link";
 
 export const revalidate = 300;
 
@@ -70,7 +71,7 @@ export default async function InfoBlogIndexPage() {
         {sorted.length === 0 ? <li className="info-lead">No blog posts published yet.</li> : null}
       </ul>
       <p className="mt-10">
-        <Link href={SITE_NAV.journal} className="info-btn info-btn-outline">
+        <Link href={SITE_NAV.journal} className="info-btn info-btn-outline" {...outboundAnchorProps(SITE_NAV.journal, "info")}>
           Open full Journal
         </Link>
       </p>

@@ -3,6 +3,7 @@
 import { Suspense, useCallback, useEffect, useMemo, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { SITE_NAV, newsArticleHref } from "@/lib/site-nav";
+import { outboundAnchorProps } from "@/lib/outbound-link";
 
 type Hit = {
   kind: "NEWS" | "JOURNAL";
@@ -117,11 +118,11 @@ function InfoSearchInner() {
         {empty && (
           <p style={{ color: "var(--info-muted)" }}>
             No stories matched. Try different words, or browse{" "}
-            <a href={SITE_NAV.news} style={{ color: "var(--info-accent)" }}>
+            <a href={SITE_NAV.news} style={{ color: "var(--info-accent)" }} {...outboundAnchorProps(SITE_NAV.news, "info")}>
               News
             </a>{" "}
             and{" "}
-            <a href={SITE_NAV.journal} style={{ color: "var(--info-accent)" }}>
+            <a href={SITE_NAV.journal} style={{ color: "var(--info-accent)" }} {...outboundAnchorProps(SITE_NAV.journal, "info")}>
               Journal
             </a>
             .

@@ -313,16 +313,6 @@
       "title": "DNS คืออะไร? คู่มือฉบับสมบูรณ์",
       "excerpt": "ชื่อโดเมนกลายเป็นที่อยู่ IP ได้อย่างไรไม่ว่าจะเป็นบันทึกการเผยแพร่ความปลอดภัยและการแก้ไขปัญหา",
       "body": "## คำจำกัดความ\n\nDNS (ระบบชื่อโดเมน) เป็นสมุดโทรศัพท์ของอินเทอร์เน็ต มันแปลชื่อที่มนุษย์อ่านได้เช่น example.com เป็นที่อยู่ IP ที่คอมพิวเตอร์ใช้\n\n## วิธีการทำงานของ DNS\n\n1. คุณพิมพ์โดเมนในเบราว์เซอร์\n2. อุปกรณ์ของคุณถามผู้แก้ปัญหา\n3. ตัวแก้ปัญหาจะค้นหาเซิร์ฟเวอร์ที่มีสิทธิ์\n4. ที่อยู่ IP จะกลับมาและการเชื่อมต่อจะเริ่มขึ้น\n\n## ประเภทระเบียนทั่วไป\n\n- ** A ** — ที่อยู่ IPv4\n- ** AAAA ** — ที่อยู่ IPv6\n- ** CNAME ** — นามแฝงของชื่ออื่น"
-    },
-    "what-is-seo": {
-      "title": "SEO คืออะไร? อธิบายการเพิ่มประสิทธิภาพเครื่องมือค้นหา",
-      "excerpt": "การรวบรวมข้อมูลการจัดทำดัชนีการจัดอันดับ SEO ทางเทคนิคเนื้อหาและคอนโซลการค้นหา — ภาพรวมที่ใช้งานได้จริง",
-      "body": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  23 HOURS 47 MINUTES 40 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
-    },
-    "what-is-ssl-tls": {
-      "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  23 HOURS 47 MINUTES 40 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "excerpt": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  23 HOURS 47 MINUTES 39 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "body": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  23 HOURS 47 MINUTES 39 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
     }
   }
 }

@@ -9,6 +9,10 @@ import { ToolsHeader } from "../ToolsHeader";
 import { pageMetadata, AI_URL, TOOLS_URL, JOURNAL_URL } from "@/lib/site-url";
 import { CROSS_SITE_BLOGS } from "@/lib/cross-site-blogs";
 import { TOOLS_GUIDES } from "../guides/data";
+import { outboundAnchorProps } from "@/lib/outbound-link";
+import { VISIT_REL, visitUrl } from "../affiliate-links";
+import { groupForCategory } from "../taxonomy";
+import { SOFTWARE_GROUP_META } from "../software-groups";
 
 type Props = { params: { id: string } };
 
@@ -36,13 +40,14 @@ export default function ToolDetailPage({ params }: Props) {
   const alternatives = TOOLS.filter((t) => t.category === tool.category && t.id !== tool.id).slice(0, 4);
   const features = tool.features?.length ? tool.features : tool.pros.slice(0, 5);
 
+  const group = groupForCategory(tool.category);
   const breadcrumbLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Tools", item: `${TOOLS_URL}/tools` },
-      { "@type": "ListItem", position: 2, name: tool.category, item: `${TOOLS_URL}/tools?cat=${encodeURIComponent(tool.category)}` },
-      { "@type": "ListItem", position: 3, name: tool.name, item: `${TOOLS_URL}/tools/${tool.id}` },
+      { "@type": "ListItem", position: 1, name: "Software picks", item: `${TOOLS_URL}/` },
+      ...(group ? [{ "@type": "ListItem", position: 2, name: SOFTWARE_GROUP_META[group].h1, item: `${TOOLS_URL}/category/${group}` }] : []),
+      { "@type": "ListItem", position: group ? 3 : 2, name: tool.name, item: `${TOOLS_URL}/${tool.id}` },
     ],
   };
 
@@ -52,10 +57,18 @@ export default function ToolDetailPage({ params }: Props) {
       <ToolsHeader />
     <div className="aff-page py-8">
       <p className="text-sm text-[var(--aff-muted)]">
-        <Link href="/tools" className="hover:text-[var(--aff-brand)]">
-          Tools
+        <Link href="/" className="hover:text-[var(--aff-brand)]">
+          Software picks
         </Link>{" "}
-        / {tool.category} / {tool.name}
+        /{" "}
+        {group ? (
+          <Link href={`/category/${group}`} className="hover:text-[var(--aff-brand)]">
+            {SOFTWARE_GROUP_META[group].h1}
+          </Link>
+        ) : (
+          tool.category
+        )}{" "}
+        / {tool.name}
       </p>
 
       <div className="mt-6 grid gap-8 lg:grid-cols-[200px_1fr]">
@@ -96,21 +109,21 @@ export default function ToolDetailPage({ params }: Props) {
                 : "Pricing not independently re-verified — confirm on the official site"}
           </p>
           <p className="mt-2 text-xs text-[var(--aff-muted)]">
-            <Link href="/tools/methodology" className="underline hover:text-[var(--aff-brand)]">
+            <Link href="/methodology" className="underline hover:text-[var(--aff-brand)]">
               How we review tools
             </Link>
           </p>
 
           <div className="mt-5 flex flex-wrap gap-2">
             <a
-              href={tool.url}
-              target={tool.url.startsWith("http") ? "_blank" : undefined}
-              rel={tool.url.startsWith("http") ? "sponsored noopener noreferrer" : undefined}
+              href={visitUrl(tool)}
+              target={visitUrl(tool).startsWith("http") ? "_blank" : undefined}
+              rel={visitUrl(tool).startsWith("http") ? VISIT_REL : undefined}
               className="aff-btn aff-btn-primary"
             >
               Visit official website <ExternalLink className="h-4 w-4" />
             </a>
-            <Link href={`/tools/compare?ids=${tool.id},${alternatives[0]?.id || ""}`} className="aff-btn aff-btn-ghost">
+            <Link href={`/compare?ids=${tool.id},${alternatives[0]?.id || ""}`} className="aff-btn aff-btn-ghost">
               Compare alternatives
             </Link>
             <Link href={`${AI_URL}?mode=tools&prompt=${encodeURIComponent(`Is ${tool.name} right for me?`)}`} className="aff-btn aff-btn-ghost">
@@ -182,7 +195,7 @@ export default function ToolDetailPage({ params }: Props) {
           <h2 className="text-xl font-bold">Alternatives</h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             {alternatives.map((a) => (
-              <Link key={a.id} href={`/tools/${a.id}`} className="aff-card p-4 hover:border-teal-300">
+              <Link key={a.id} href={`/${a.id}`} className="aff-card p-4 hover:border-teal-300">
                 <p className="font-semibold">{a.name}</p>
                 <p className="text-sm text-[var(--aff-muted)] mt-1">{a.tagline}</p>
               </Link>
@@ -196,7 +209,7 @@ export default function ToolDetailPage({ params }: Props) {
         <ul className="mt-4 grid gap-3 sm:grid-cols-2">
           {TOOLS_GUIDES.slice(0, 4).map((g) => (
             <li key={g.slug}>
-              <Link href={`/tools/guides/${g.slug}`} className="aff-card block p-4 hover:border-teal-300">
+              <Link href={`/guides/${g.slug}`} className="aff-card block p-4 hover:border-teal-300">
                 <p className="font-semibold">{g.title}</p>
                 <p className="mt-1 text-sm text-[var(--aff-muted)]">{g.excerpt}</p>
               </Link>
@@ -208,7 +221,7 @@ export default function ToolDetailPage({ params }: Props) {
             .slice(0, 3)
             .map((b) => (
               <li key={b.slug}>
-                <a href={`${JOURNAL_URL}/${b.slug}`} className="aff-card block p-4 hover:border-teal-300">
+                <a href={`${JOURNAL_URL}/${b.slug}`} className="aff-card block p-4 hover:border-teal-300" {...outboundAnchorProps(`${JOURNAL_URL}/${b.slug}`, "tools")}>
                   <p className="font-semibold">{b.title}</p>
                   <p className="mt-1 text-sm text-[var(--aff-muted)]">{b.excerpt}</p>
                 </a>

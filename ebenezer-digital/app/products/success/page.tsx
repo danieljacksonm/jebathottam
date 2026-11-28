@@ -1,13 +1,13 @@
 "use client";
 
 import { Suspense, useEffect, useMemo, useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Download, CheckCircle2, FileText } from "lucide-react";
 import { StoreNav } from "../components/StoreNav";
 import { StoreCursor } from "../components/StoreCursor";
 import { StoreCart } from "../components/StoreCart";
+import { StoreFooter } from "../components/StoreFooter";
 import { useStore } from "../components/StoreProvider";
 import { STORE_PRODUCTS, formatINR, type StoreProduct } from "../data";
 import { useStoreI18n } from "../i18n";
@@ -66,20 +66,16 @@ function SuccessInner() {
 
       <main className="mx-auto max-w-3xl px-4 pb-24 pt-28 text-center sm:px-8">
         <CheckCircle2 className="mx-auto h-12 w-12 text-[var(--s-brand)]" />
-        <h1 className="mt-6 font-serif text-4xl leading-tight sm:text-6xl">
-          YOUR CREATIVE TOOLKIT
-          <br />
-          IS READY.
+        <h1 className="mt-6 font-display text-4xl font-extrabold leading-tight text-[var(--s-ink)] sm:text-5xl">
+          Your files are ready
         </h1>
 
         {product ? (
           <div className="mx-auto mt-12 max-w-md overflow-hidden border border-[var(--s-line)] text-left">
-            <div className="relative aspect-[16/10]">
-              <Image src={product.image} alt={product.name} fill className="object-cover" sizes="400px" />
-            </div>
             <div className="p-6">
-              <p className="text-[10px] uppercase tracking-[0.25em] text-[var(--s-brand)]">{product.category}</p>
-              <h2 className="mt-2 font-serif text-3xl">{product.name}</h2>
+              <img src="/brand/eben-mark.svg" alt="" width={36} height={36} className="rounded-lg" />
+              <p className="mt-4 text-[10px] uppercase tracking-[0.25em] text-[var(--s-brand)]">{product.category}</p>
+              <h2 className="mt-2 font-display text-3xl font-bold text-[var(--s-ink)]">{product.name}</h2>
               <p className="mt-2 text-sm text-[var(--s-muted)]">
                 {formatINR(product.price)}
                 {license ? ` · ${license}` : ""}
@@ -137,6 +133,7 @@ function SuccessInner() {
           linkClassName="hover:text-[var(--s-brand)]"
         />
       </main>
+      <StoreFooter />
     </div>
   );
 }

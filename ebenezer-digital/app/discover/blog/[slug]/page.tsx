@@ -24,7 +24,7 @@ export default function DiscoverBlogArticle({ params }: Props) {
   if (!article) notFound();
   return (
     <div className="discover-root min-h-screen">
-      <EcosystemNav active="discover" />
+      <EcosystemNav active="discover" variant="light" />
       <FactoryArticleView article={article} hubHref="/discover/blog" />
     </div>
   );

@@ -1,0 +1,98 @@
+{
+  "en": {
+    "p-ongoing-jebathottam": {
+      "title": "Jebathottam Ministry Platform",
+      "description": "Full digital ministry platform with blogs, events, gallery, media, prayer requests, team pages, admin CMS, and live chat support for the congregation.",
+      "clientName": "Jesus Is The Way Jebathottam"
+    },
+    "p-ongoing-krishna": {
+      "title": "Sri Krishna Mobiles Shop + POS",
+      "description": "Online spare-parts store with admin stock control and counter POS billing (cash, UPI, card, credit) for retail and wholesale.",
+      "clientName": "Sri Krishna Mobiles"
+    },
+    "p-ongoing-canaan": {
+      "title": "Canaan Travel Hub",
+      "description": "Premium travel website focused on Kodaikanal packages, multilingual pages (EN/TA/HI), enquiry booking, and cinematic brand storytelling.",
+      "clientName": "Canaan Travel Hub"
+    },
+    "p-done-traders": {
+      "title": "Yegova Traders GST Billing System",
+      "description": "GST billing and wholesale traders system with product categories, invoices, customer balances, dashboards, and Android WebView apps for shop use.",
+      "clientName": "Yegova Traders"
+    },
+    "p-done-jebathottam-site": {
+      "title": "Jebathottam Ministry Website & Carmel Tools",
+      "description": "Ministry website for Jesus Is The Way Jebathottam with history, gallery, events content, plus Carmel attendance and member admin tools.",
+      "clientName": "Jebathottam Keelamudiman"
+    },
+    "p-done-manavarkal": {
+      "title": "Manavarkal Education Counselling Website",
+      "description": "SEO-focused education counselling website for engineering/medical admissions guidance, lead capture API, blogs, and district-wise college discovery.",
+      "clientName": "Manavarkal"
+    }
+  },
+  "ta": {
+    "p-ongoing-jebathottam": {
+      "title": "Jebathottam Ministry Platform",
+      "description": "வலைப்பதிவுகள், நிகழ்வுகள், கேலரி, ஊடகங்கள், பிரார்த்தனை கோரிக்கைகள், குழு பக்கங்கள், நிர்வாகி CMS மற்றும் சபைக்கான நேரடி அரட்டை ஆதரவுடன் முழு டிஜிட்டல் அமைச்சக தளம்.",
+      "clientName": "Jesus Is The Way Jebathottam"
+    },
+    "p-ongoing-krishna": {
+      "title": "Sri Krishna Mobiles Shop + POS",
+      "description": "ஆன்லைன் உதிரி பாகங்கள் கடை நிர்வாகி பங்கு கட்டுப்பாடு மற்றும் எதிர் பிஓஎஸ் பில்லிங் (பணம், யுபிஐ, அட்டை, கடன்) சில்லறை மற்றும் மொத்த விற்பனைக்கு.",
+      "clientName": "Sri Krishna Mobiles"
+    },
+    "p-ongoing-canaan": {
+      "title": "Canaan Travel Hub",
+      "description": "கொடைக்கானல் தொகுப்புகள், பன்மொழி பக்கங்கள் (EN/TA/HI), விசாரணை முன்பதிவு மற்றும் சினிமா பிராண்ட் கதை சொல்லல் ஆகியவற்றில் கவனம் செலுத்தும் பிரீமியம் பயண வலைத்தளம்.",
+      "clientName": "Canaan Travel Hub"
+    },
+    "p-done-traders": {
+      "title": "Yegova Traders GST Billing System",
+      "description": "ஜி. எஸ். டி. பில்லிங் மற்றும் மொத்த வர்த்தகர்கள் தயாரிப்பு வகைகள், விலைப்பட்டியல்கள், வாடிக்கையாளர் இருப்பு, டாஷ்போர்டுகள் மற்றும் கடை பயன்பாட்டிற்கான ஆண்ட்ராய்டு வெப்வியூ பயன்பாடுகளுடன் அமைப்பு.",
+      "clientName": "Yegova Traders"
+    },
+    "p-done-jebathottam-site": {
+      "title": "Jebathottam Ministry Website & Carmel Tools",
+      "description": "இயேசு தான் வழி என்ற அமைச்சக இணையதளம் வரலாறு, கேலரி, நிகழ்வுகள் உள்ளடக்கம், மேலும் கார்மெல் வருகை மற்றும் உறுப்பினர் நிர்வாக கருவிகளுடன் கூடிய ஜெபதோட்டம்.",
+      "clientName": "Jebathottam Keelamudiman"
+    },
+    "p-done-manavarkal": {
+      "title": "Manavarkal Education Counselling Website",
+      "description": "பொறியியல்/மருத்துவ சேர்க்கை வழிகாட்டல், முன்னணி பிடிப்பு API, வலைப்பதிவுகள் மற்றும் மாவட்ட வாரியான கல்லூரி கண்டுபிடிப்புக்கான எஸ்சிஓ-மையப்படுத்தப்பட்ட கல்வி ஆலோசனை வலைத்தளம்.",
+      "clientName": "Manavarkal"
+    }
+  },
+  "hi": {
+    "p-ongoing-jebathottam": {
+      "title": "Jebathottam Ministry Platform",
+      "description": "ब्लॉग, कार्यक्रमों, गैलरी, मीडिया, प्रार्थना अनुरोधों, टीम पृष्ठों, एडमिन सी. एम. एस. और मंडली के लिए लाइव चैट समर्थन के साथ पूर्ण डिजिटल मंत्रालय मंच।",
+      "clientName": "Jesus Is The Way Jebathottam"
+    },
+    "p-ongoing-krishna": {
+      "title": "Sri Krishna Mobiles Shop + POS",
+      "description": "खुदरा और थोक के लिए एडमिन स्टॉक कंट्रोल और काउंटर पीओएस बिलिंग (नकद, UPI, कार्ड, क्रेडिट) के साथ ऑनलाइन स्पेयर-पार्ट्स स्टोर।",
+      "clientName": "Sri Krishna Mobiles"
+    },
+    "p-ongoing-canaan": {
+      "title": "Canaan Travel Hub",
+      "description": "प्रीमियम यात्रा वेबसाइट कोडाइकनाल पैकेज, बहुभाषी पृष्ठों (ईएन/टीए/एचआई), पूछताछ बुकिंग और सिनेमाई ब्रांड कहानी कहने पर केंद्रित है।",
+      "clientName": "Canaan Travel Hub"
+    },
+    "p-done-traders": {
+      "title": "Yegova Traders GST Billing System",
+      "description": "दुकान के उपयोग के लिए उत्पाद श्रेणियों, चालानों, ग्राहक शेष, डैशबोर्ड और एंड्रॉइड वेबव्यू ऐप्स के साथ जीएसटी बिलिंग और थोक व्यापारी प्रणाली।",
+      "clientName": "Yegova Traders"
+    },
+    "p-done-jebathottam-site": {
+      "title": "Jebathottam Ministry Website & Carmel Tools",
+      "description": "यीशु इज द वे के लिए मंत्रालय की वेबसाइट जेबाथोट्टम इतिहास, गैलरी, घटनाओं की सामग्री के साथ, साथ ही कार्मेल उपस्थिति और सदस्य प्रशासक उपकरणों के साथ।",
+      "clientName": "Jebathottam Keelamudiman"
+    },
+    "p-done-manavarkal": {
+      "title": "Manavarkal Education Counselling Website",
+      "description": "इंजीनियरिंग/चिकित्सा प्रवेश मार्गदर्शन, लीड कैप्चर एपीआई, ब्लॉग और जिलेवार कॉलेज खोज के लिए एसईओ-केंद्रित शिक्षा परामर्श वेबसाइट।",
+      "clientName": "Manavarkal"
+    }
+  }
+}

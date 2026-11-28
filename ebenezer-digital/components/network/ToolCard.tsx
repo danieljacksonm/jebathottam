@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import {
   AlignLeft,
@@ -48,7 +50,8 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import type { NetworkToolMeta } from "@/lib/network/types";
-import { categoryLabel } from "@/lib/network/registry";
+import { CATEGORY_LABELS } from "@/lib/network/types";
+import { useNx } from "@/components/network/NxI18n";
 
 const ICONS: Record<string, LucideIcon> = {
   Braces,
@@ -105,19 +108,20 @@ export function ToolCard({
   tool: NetworkToolMeta;
   signal?: string;
 }) {
+  const { t, href } = useNx();
   const Icon = ICONS[tool.icon] || WrenchFallback;
   return (
-    <Link href={`/network/tools/${tool.slug}`} className="nx-card nx-tool-card">
+    <Link href={href(`/network/tools/${tool.slug}`)} className="nx-card nx-tool-card">
       <span className="nx-tool-icon" aria-hidden>
         <Icon className="h-5 w-5" />
       </span>
-      <h3>{tool.name}</h3>
-      <p>{tool.description}</p>
+      <h3>{t(tool.name)}</h3>
+      <p>{t(tool.description)}</p>
       <div className="nx-tool-meta">
-        <span>{categoryLabel(tool.category)}</span>
-        {signal ? <span>{signal}</span> : null}
+        <span>{t(CATEGORY_LABELS[tool.category])}</span>
+        {signal ? <span>{t(signal)}</span> : null}
       </div>
-      <span className="nx-tool-cta">Use Tool →</span>
+      <span className="nx-tool-cta">{t("Use Tool")} →</span>
     </Link>
   );
 }

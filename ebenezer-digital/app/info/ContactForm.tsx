@@ -1,12 +1,16 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
+import { FormHoneypot, useFormStartedAt } from "@/components/FormHoneypot";
+import { FORM_STARTED_FIELD, HONEYPOT_FIELD } from "@/lib/form-guard-fields";
 
 export function ContactForm() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "ok" | "err">("idle");
+  const honeypotRef = useRef<HTMLInputElement>(null);
+  const formStarted = useFormStartedAt();
 
   async function onSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -15,20 +19,28 @@ export function ContactForm() {
       const res = await fetch("/api/info/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, message }),
+        body: JSON.stringify({
+          name,
+          email,
+          message,
+          [HONEYPOT_FIELD]: honeypotRef.current?.value || "",
+          [FORM_STARTED_FIELD]: formStarted.get(),
+        }),
       });
       if (!res.ok) throw new Error("fail");
       setStatus("ok");
       setName("");
       setEmail("");
       setMessage("");
+      formStarted.reset();
     } catch {
       setStatus("err");
     }
   }
 
   return (
-    <form className="info-form" onSubmit={onSubmit} noValidate>
+    <form className="info-form" style={{ position: "relative" }} onSubmit={onSubmit} noValidate>
+      <FormHoneypot ref={honeypotRef} />
       <label>
         Name
         <input

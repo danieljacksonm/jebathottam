@@ -54,14 +54,17 @@ export function verifyToken(token: string): AuthToken | null {
 
 export async function authenticateUser(email: string, password: string): Promise<{ user: User; token: string } | null> {
   const configured = process.env.ADMIN_DEFAULT_PASSWORD?.trim();
-  if (process.env.NODE_ENV === "production" && !configured) {
-    console.error(
-      "CRITICAL: ADMIN_DEFAULT_PASSWORD is not set. Refusing default admin password bootstrap."
-    );
+  if (!configured) {
+    // No hardcoded fallback: without ADMIN_DEFAULT_PASSWORD an unset/placeholder admin
+    // password is never bootstrapped (an existing stored hash keeps working).
+    if (process.env.NODE_ENV === "production") {
+      console.error(
+        "CRITICAL: ADMIN_DEFAULT_PASSWORD is not set. Refusing default admin password bootstrap."
+      );
+    }
   } else {
-    const defaultPassword = configured || "admin123";
     const forceReset = process.env.ADMIN_FORCE_PASSWORD_RESET === "1";
-    await db.ensureAdminPassword(defaultPassword, forceReset);
+    await db.ensureAdminPassword(configured, forceReset);
   }
 
   const user = await db.findUserByEmail(email);

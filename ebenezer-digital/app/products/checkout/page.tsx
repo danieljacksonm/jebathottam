@@ -1,7 +1,6 @@
 "use client";
 
 import { Suspense, useMemo, useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { StoreNav } from "../components/StoreNav";
@@ -11,6 +10,8 @@ import { useStore } from "../components/StoreProvider";
 import { STORE_PRODUCTS, formatINR } from "../data";
 import { useStoreI18n } from "../i18n";
 import { localizeProduct } from "../product-i18n";
+import { ProductCover } from "../components/ProductCover";
+import { StoreFooter } from "../components/StoreFooter";
 import { AskAiPanel } from "@/components/AskAiPanel";
 import { SiteContactLinks } from "@/components/SiteContactLinks";
 import { formatProductsForAi } from "@/lib/ai";
@@ -122,7 +123,7 @@ function CheckoutInner() {
       <main className="mx-auto grid max-w-5xl gap-10 px-4 pb-24 pt-28 lg:grid-cols-[1.1fr_0.9fr] sm:px-8">
         <div>
           <p className="text-[11px] uppercase tracking-[0.35em] text-[var(--s-brand)]">Checkout</p>
-          <h1 className="mt-4 font-serif text-4xl sm:text-5xl">{t("completeOrder")}</h1>
+          <h1 className="mt-3 font-display text-4xl font-extrabold text-[var(--s-ink)] sm:text-5xl">{t("completeOrder")}</h1>
           <form onSubmit={pay} className="mt-10 space-y-6">
             <label className="block text-sm text-[var(--s-muted)]">
               Email for receipt &amp; downloads
@@ -131,7 +132,7 @@ function CheckoutInner() {
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className="mt-2 w-full border border-[var(--s-line)] bg-transparent px-4 py-3 text-[var(--s-paper)] outline-none focus:border-[var(--s-brand)]"
+                className="mt-2 w-full rounded-lg border border-[var(--s-line)] bg-[var(--s-surface)] px-4 py-3 text-[var(--s-ink)] outline-none focus:border-[var(--s-brand)]"
                 placeholder="you@email.com"
               />
             </label>
@@ -139,13 +140,13 @@ function CheckoutInner() {
             <button
               type="submit"
               disabled={loading || lines.length === 0}
-              className="min-h-[52px] w-full bg-[var(--s-brand)] text-[11px] font-semibold uppercase tracking-[0.22em] text-[#04110c] disabled:opacity-50"
+              className="s-btn-primary min-h-[52px] w-full justify-center disabled:opacity-50"
               data-cursor="CLICK"
             >
-              {loading ? "Starting payment…" : `${t("buyNow")} ${formatINR(total)}`}
+              {loading ? "Confirming…" : total <= 0 ? `Confirm free order · ${formatINR(total)}` : `Pay ${formatINR(total)}`}
             </button>
             <p className="text-xs text-[var(--s-muted)]">
-              Kits are free for now. When a paid order is needed, PayPal takes cards and PayPal balance worldwide (USD).
+              Every published product in this catalog is free. Confirm your email and we open the download or tool. Paid checkout is not offered on these items.
             </p>
             <SiteContactLinks
               className="text-sm text-[var(--s-muted)]"
@@ -170,33 +171,27 @@ function CheckoutInner() {
           </form>
         </div>
 
-        <aside className="border border-[var(--s-line)] p-6">
-          <h2 className="font-serif text-2xl">Order summary</h2>
+        <aside className="s-card h-fit p-6">
+          <h2 className="font-display text-2xl font-bold text-[var(--s-ink)]">Order summary</h2>
           <div className="mt-6 space-y-4">
             {lines.length === 0 && <p className="text-sm text-[var(--s-muted)]">Cart is empty.</p>}
             {lines.map(({ product, qty }) => (
-              <div key={product.id} className="flex gap-3">
-                <div className="relative h-16 w-12 shrink-0 overflow-hidden">
-                  <Image src={product.image} alt="" fill className="object-cover" sizes="48px" />
-                </div>
-                <div className="min-w-0 flex-1">
-                  <p className="truncate font-serif text-lg">{product.name}</p>
-                  <p className="text-sm text-[var(--s-muted)]">
-                    Qty {qty} · {formatINR(product.price)}
-                  </p>
-                </div>
+              <div key={product.id} className="overflow-hidden rounded-xl border border-[var(--s-line)]">
+                <ProductCover product={product} />
+                <p className="px-4 py-3 text-sm text-[var(--s-muted)]">Qty {qty}</p>
               </div>
             ))}
           </div>
           <div className="mt-6 flex justify-between border-t border-[var(--s-line)] pt-4">
             <span className="text-[var(--s-muted)]">Total</span>
-            <span className="text-[var(--s-brand)]">{formatINR(total)}</span>
+            <span className="text-xl font-bold tabular-nums text-[var(--s-ink)]">{formatINR(total)}</span>
           </div>
           <Link href="/products" className="mt-6 inline-block text-sm text-[var(--s-muted)] hover:text-[var(--s-brand)]">
             ← {t("products")}
           </Link>
         </aside>
       </main>
+      <StoreFooter />
     </div>
   );
 }

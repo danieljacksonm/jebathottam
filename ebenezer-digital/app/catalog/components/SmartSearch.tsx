@@ -18,7 +18,7 @@ export function SmartSearch({
     e.preventDefault();
     const trimmed = q.trim();
     if (!trimmed) return;
-    router.push(`/catalog/recommend?q=${encodeURIComponent(trimmed)}`);
+    router.push(`/q?q=${encodeURIComponent(trimmed)}`);
   }
 
   return (
@@ -27,7 +27,7 @@ export function SmartSearch({
         type="search"
         value={q}
         onChange={(e) => setQ(e.target.value)}
-        placeholder="Search laptops, phones, RAM, SSDs, GPUs and more…"
+        placeholder="Search any product, for example Poco X3"
         aria-label="Product search"
       />
       <button type="submit" className="aff-btn aff-btn-primary shrink-0">

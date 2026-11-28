@@ -278,8 +278,11 @@
   color: inherit;
   border-color: var(--info-line);
 }
-.info-btn-solid {
-  background: var(--info-accent);
+.info-btn-solid,
+a.info-btn-solid,
+a.info-btn-solid:visited {
+  /* emerald-700: white text 5.48:1 (was #0d8f6a, 4.07:1) */
+  background: #047857;
   color: #fff;
 }
 .info-btn-outline {

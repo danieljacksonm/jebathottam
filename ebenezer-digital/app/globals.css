@@ -2806,7 +2806,13 @@ a[href].link-hover-underline:hover::after {
 .eco-nav a {
   color: inherit;
   text-decoration: none;
-  opacity: 0.85;
+  /* a11y: 24px tap targets, full-opacity text for contrast */
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  min-width: 24px;
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 .eco-nav a:hover,
 .eco-nav a.is-active {
@@ -2815,12 +2821,25 @@ a[href].link-hover-underline:hover::after {
 }
 .eco-nav-light {
   background: rgba(255, 255, 255, 0.92);
-  color: #64748b;
+  color: #475569;
   border-bottom-color: #e2e8f0;
 }
 .eco-nav-light a:hover,
 .eco-nav-light a.is-active {
   color: #0d9488;
+}
+.eco-nav-bar .eco-nav,
+.eco-nav-fixed .eco-nav {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  justify-content: flex-start;
+}
+.eco-nav-fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 70;
 }
 
 .eco-footer {

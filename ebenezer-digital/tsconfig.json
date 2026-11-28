@@ -1,6 +1,11 @@
 {
   "compilerOptions": {
-    "lib": ["dom", "dom.iterable", "esnext"],
+    "target": "es2017",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
     "allowJs": true,
     "skipLibCheck": true,
     "strict": true,
@@ -12,9 +17,81 @@
     "isolatedModules": true,
     "jsx": "preserve",
     "incremental": true,
-    "plugins": [{ "name": "next" }],
-    "paths": { "@/*": ["./*"] }
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
-  "exclude": ["node_modules", "yegova-saas"]
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next-build-news-i18n-20261001-184206/types/**/*.ts",
+    ".next-seo-20261003/types/**/*.ts",
+    ".next-seo-20261003b/types/**/*.ts",
+    ".next-build-20261003-124008/types/**/*.ts",
+    ".next-build-20261003-124226/types/**/*.ts",
+    ".next-build-20261003-124549/types/**/*.ts",
+    ".next-build-20261003-153209/types/**/*.ts",
+    ".next-build-20261003-153539/types/**/*.ts",
+    ".next-afflinks-20261003/types/**/*.ts",
+    ".next-build-amazon-tag/types/**/*.ts",
+    ".next-build-gsc-20261004/types/**/*.ts",
+    ".next-build-econav-172944/types/**/*.ts",
+    ".next-build-econav-173211/types/**/*.ts",
+    ".next-build-noprice-20261005/types/**/*.ts",
+    ".next-build-sitemapfix-052545/types/**/*.ts",
+    ".next-build-guide-redirects-20261005-064554/types/**/*.ts",
+    ".next-build-safe-20261008-090038/types/**/*.ts",
+    ".next-build-safe-20261008-091700/types/**/*.ts",
+    ".next-build-safe-20261008-094207/types/**/*.ts",
+    ".next-build-safe-20261008-100712/types/**/*.ts",
+    ".next-build-safe-20261008-112427/types/**/*.ts",
+    ".next-build-safe-20261008-112800/types/**/*.ts",
+    ".next-build-safe-20261008-113604/types/**/*.ts",
+    ".next-build-safe-20261008-120954/types/**/*.ts",
+    ".next-build-safe-20261008-121550/types/**/*.ts",
+    ".next-build-safe-20261008-122809/types/**/*.ts",
+    ".next-build-safe-20261008-123639/types/**/*.ts",
+    ".next-build-safe-20261008-124637/types/**/*.ts",
+    ".next-build-safe-20261008-130119/types/**/*.ts",
+    ".next-build-safe-20261008-165153/types/**/*.ts",
+    ".next-build-safe-20261008-170700/types/**/*.ts",
+    ".next-build-safe-20261008-180756/types/**/*.ts",
+    ".next-build-safe-20261008-182230/types/**/*.ts",
+    ".next-build-safe-20261008-182610/types/**/*.ts",
+    ".next-build-safe-20261008-183004/types/**/*.ts",
+    ".next-build-safe-20261008-190138/types/**/*.ts",
+    ".next-build-safe-20261008-190558/types/**/*.ts",
+    ".next-build-safe-20261008-193235/types/**/*.ts",
+    ".next-build-safe-20261008-200027/types/**/*.ts",
+    ".next-build-safe-20261009-060857/types/**/*.ts",
+    ".next-build-safe-20261009-062604/types/**/*.ts",
+    ".next-build-safe-20261009-065605/types/**/*.ts",
+    ".next-build-safe-20261009-071553/types/**/*.ts",
+    ".next-build-safe-20261009-081236/types/**/*.ts",
+    ".next-build-safe-20261009-083753/types/**/*.ts",
+    ".next-build-safe-20261009-120356/types/**/*.ts",
+    ".next-build-safe-20261009-130852/types/**/*.ts",
+    ".next-build-safe-20261009-134319/types/**/*.ts",
+    ".next-build-safe-20261010-083338/types/**/*.ts",
+    ".next-build-safe-20261011-131714/types/**/*.ts",
+    ".next-build-safe-20261012-182628/types/**/*.ts",
+    ".next-build-safe-20261013-080048/types/**/*.ts",
+    ".next-build-safe-sb-202610131923/types/**/*.ts",
+    ".next-build-safe-20261017-070351/types/**/*.ts",
+    ".next-build-safe-20261017-093646/types/**/*.ts",
+    ".next-build-safe-20261017-100226/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "yegova-saas"
+  ]
 }

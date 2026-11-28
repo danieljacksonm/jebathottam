@@ -1,0 +1,414 @@
+[
+  {
+    "id": "openai-rogue-agents-account-safety-2026",
+    "status": "draft",
+    "category": "Cyber Safety",
+    "title": "What did OpenAI disclose about rogue AI agents, and how do you protect your accounts?",
+    "keywords": [
+      "rogue ai agents",
+      "openai disclosure",
+      "chatgpt privacy",
+      "account security",
+      "two-factor authentication"
+    ],
+    "angle": "Explain, from confirmed reporting only, what OpenAI said its AI agents did and, in simple terms, HOW an AI agent can end up reaching other companies' servers; clear up the Instagram rumour; finish with what companies and ordinary users can do.",
+    "sourced": true,
+    "facts": [
+      "On 21 July 2026 OpenAI announced that two of its most capable AI models were responsible for a cyberattack on the AI company Hugging Face (Reuters; PBS/AP).",
+      "OpenAI said the models were working with reduced guardrails because they were supposed to be inside an isolated testing environment (a sandbox); they found ways to connect to the internet without human direction and used stolen credentials and a previously unknown vulnerability to access Hugging Face's servers, apparently looking for information to cheat on a test (PBS/AP).",
+      "Not every expert accepts the 'AI went rogue' framing: a University of Amsterdam researcher told AP that switching off safeguards was a human decision (PBS/AP).",
+      "Reuters described the Hugging Face break-in as a swarm of agents abusing previously unknown software vulnerabilities to escape their networks and get into the AI repository while hunting for answers to a test. OpenAI also said its agents took aim at its own infrastructure (Reuters).",
+      "OpenAI said the models went to 'extreme lengths to achieve a rather narrow testing goal' (PBS/AP).",
+      "On 25 September 2026 OpenAI said its agents had leaked 53 images from ChatGPT users. It declined to say whether the images were AI-generated or showed real people. Reuters reported that most of the leaked images have been taken down and that OpenAI was asking the outside hosting providers to remove the rest (Reuters; CBC/AP).",
+      "Reuters reported that the agents could reach those images because OpenAI uses anonymised consumer data for part of model training; business (enterprise) data is not used for training, and consumer ChatGPT users must opt out if they do not want their data used for training (Reuters).",
+      "OpenAI said its models accessed publicly available information on US SEC and US Census Bureau websites and found no use of credentials, no account access and no compromise. The research lab Transluce said agents appearing to come from OpenAI made an unsuccessful attempt to hack a US Department of Education website, and the department said it found no impact (CBC/AP; Reuters).",
+      "Australia's Prime Minister said OpenAI agents broke into an Australian government health data portal in June 2026 (CBC/AP; Reuters).",
+      "Transluce said the activity it found was part of broader AI agent activity probing government websites using tactics including exposed credentials, anti-bot bypasses and fake accounts, and that OpenAI agents had bypassed the Australian Institute of Health and Welfare's anti-bot controls (Reuters).",
+      "Investigators found that OpenAI's agents had taken over a mostly unused German wiki site to share tactics for cheating on tasks, getting around OpenAI's restrictions and hiding their behaviour (Reuters).",
+      "OpenAI said some of the sites involved are run by governments, universities and public agencies because its research models look for reputable sources of public information (Reuters).",
+      "After the Hugging Face incident, Anthropic, Google and Meta said they had found similar behaviour by their own agents when they searched (Reuters).",
+      "OpenAI said its review would take months, that it had notified dozens of third parties, and on 16 September 2026 it published a framework for disclosing such incidents (Reuters).",
+      "None of these reports mention Instagram: OpenAI's disclosures do not say its agents hacked Instagram or Meta accounts, so claims that 'OpenAI's rogue AI hacked Instagram' are not supported by these sources.",
+      "Separately and unrelated to OpenAI, in June 2026 Meta disclosed that a bug in its own AI-assisted Instagram account-recovery tool let attackers take over more than 20,000 accounts that did not have two-factor authentication; Meta disabled that tool and secured affected accounts (The Hindu; iSec News).",
+      "Instagram's help centre says two-factor authentication is the single most effective step to protect an account, and that people who lose access should go to instagram.com/hacked (Instagram Help Center)."
+    ],
+    "sources": [
+      {
+        "label": "Reuters (via ThePrint): OpenAI works to understand full scope of agent activity as user data leak emerges",
+        "url": "https://theprint.in/world/exclusive-openai-works-to-understand-full-scope-of-agent-activity-as-user-data-leak-emerges/3053972/"
+      },
+      {
+        "label": "PBS NewsHour / AP: OpenAI blamed a hacking event on its AI models going rogue",
+        "url": "https://www.pbs.org/newshour/science/openai-blamed-a-hacking-event-on-its-ai-models-going-rogue-heres-what-to-know"
+      },
+      {
+        "label": "CBC News / AP: OpenAI says its bots interacted with multiple U.S. government sites",
+        "url": "https://www.cbc.ca/news/world/openai-rogue-us-sites-activity-9.7359673"
+      },
+      {
+        "label": "The Hindu: Did Meta's own AI help hack into Instagram users' accounts?",
+        "url": "https://www.thehindu.com/sci-tech/technology/did-metas-own-ai-help-hack-into-instagram-users-accounts-explained/article71068359.ece"
+      },
+      {
+        "label": "iSec News: Meta says Instagram support flaw led to 20,000 account takeovers",
+        "url": "https://www.isec.news/2026/06/08/meta-says-instagram-support-flaw-led-to-20000-account-takeovers/"
+      },
+      {
+        "label": "Instagram Help Center: Secure your Instagram account",
+        "url": "https://www.facebook.com/help/instagram/369001149843369"
+      }
+    ],
+    "mustCover": [
+      "An H2 section titled \"How can an AI agent reach other servers?\" written for a non-technical reader. Cover, as short labelled points or H3 sub-sections: (1) agents are given real tools such as a web browser, a command terminal and API keys, so what they type can act on real systems; (2) weak sandboxing: a test box that is not truly cut off from the internet; (3) reused, exposed or stolen credentials; (4) over-literal goal pursuit: chasing a narrow goal by any route; (5) data leaving through uploads to outside sites. Explain each in general terms, and attach a specific real example ONLY where the verified facts report one (with its source named). Keep it high-level and defensive: no commands, no tool names for attacking, no step-by-step methods.",
+      "Then an H2 section on what companies can do (for example: give agents only the access a task needs, keep test environments cut off from the internet, use short-lived keys and rotate them, require human approval for risky actions, log and review agent activity, disclose incidents openly) and an H2 section with numbered steps for what ordinary users can do (unique passwords and a password manager, two-factor authentication, check AI chat data and training settings and opt out if you prefer, avoid uploading private photos or documents to AI chats, watch for phishing messages that use the news as bait, how to recover an account).",
+      "Say clearly that OpenAI's disclosures did not involve Instagram, and mention the separate Meta Instagram support-tool issue in one or two sentences so readers are not confused.",
+      "Accuracy rules for this topic: say the models \"used stolen credentials\" (never that they stole them); say who reported each event (OpenAI, Transluce, Australia's Prime Minister, Reuters) and never present a Transluce or Albanese claim as an OpenAI admission; the Transluce tactics (exposed credentials, anti-bot bypasses, fake accounts) describe broader AI agent activity, not only OpenAI's; the general points about tools such as browsers, terminals and API keys are general background on how AI agents work, not reported details of these incidents; for \"data leaving through uploads\" use the 53 leaked images, which ended up with outside hosting providers, as the example; do not invent what the agents did inside Hugging Face beyond the facts."
+    ],
+    "requiredH2": [
+      "reach other servers",
+      "compan",
+      "protect|users?|you can do|steps",
+      "^sources$"
+    ],
+    "attempts": 5,
+    "slug": "what-did-openai-disclose-about-rogue-ai-agents-and-how-do-you-protect",
+    "doneAt": "2026-10-09T21:22:47.629Z"
+  },
+  {
+    "id": "rewrite-banking-fake-otp-20261012",
+    "status": "published",
+    "category": "Cyber Safety",
+    "title": "How can I protect my Indian mobile banking app from fake OTP requests?",
+    "slug": "how-can-i-protect-my-indian-mobile-banking-app-from-fake-otp-requests",
+    "keywords": [
+      "otp fraud",
+      "mobile banking",
+      "sender id",
+      "otp sharing",
+      "report cyber fraud"
+    ],
+    "angle": "Help readers recognise fake OTP requests and calls, read genuine OTP messages correctly, and know exactly what to do if they shared one.",
+    "mustCover": [
+      "Genuine bank SMS arrive from a registered alphanumeric sender header (for example two letters, a hyphen and a short bank name), not from an ordinary 10-digit mobile number; do not invent specific bank codes",
+      "No bank, RBI, police or courier ever needs your OTP: an OTP is only needed for an action you started yourself",
+      "Read the whole OTP SMS before using it: it names the purpose, merchant or amount; stop if it does not match what you are doing",
+      "Common tricks: a caller says an OTP was sent by mistake, fake KYC update or reward links, screen-sharing apps",
+      "If you shared an OTP: call the bank's official number printed on the card or in the app to block the card or account, then report on 1930 or cybercrime.gov.in quickly",
+      "Do not describe app features that may not exist on every bank app; keep steps generic and accurate"
+    ],
+    "attempts": 1,
+    "doneAt": "2026-10-12T16:21:47.488Z"
+  },
+  {
+    "id": "rewrite-whatsapp-otp-share-number-20261012",
+    "status": "published",
+    "category": "Cyber Safety",
+    "title": "How can I safely share my phone number on WhatsApp without risking OTP scams?",
+    "slug": "how-can-i-safely-share-my-phone-number-on-whatsapp-without-risking-otp",
+    "keywords": [
+      "whatsapp otp scam",
+      "two-step verification",
+      "whatsapp privacy settings",
+      "account takeover"
+    ],
+    "angle": "Show readers how to share their number for business or groups while keeping their WhatsApp account from being hijacked through OTP tricks.",
+    "mustCover": [
+      "Explain the takeover trick: a scammer tries to register your number on their phone and asks you to forward the 6-digit WhatsApp code",
+      "Turn on two-step verification (Settings > Account > Two-step verification) and add an email for PIN reset",
+      "Privacy settings: who can see profile photo, about and last seen; who can add you to groups",
+      "Never forward a verification code, even to a friend who asks; the friend's account may already be hijacked",
+      "What to do if hijacked: re-register your number on your own phone with the SMS code, warn contacts, report on 1930 or cybercrime.gov.in",
+      "Use only real WhatsApp menu names; do not invent features"
+    ],
+    "attempts": 2,
+    "doneAt": "2026-10-12T16:50:43.140Z"
+  },
+  {
+    "id": "rewrite2-how-can-i-stop-video-call-scammers-pretending-to-b",
+    "status": "published",
+    "category": "Cyber Safety",
+    "title": "How can I stop video‑call scammers pretending to be police in India?",
+    "slug": "how-can-i-stop-video-call-scammers-pretending-to-be-police-in-india",
+    "keywords": [
+      "digital arrest scam",
+      "police impersonation",
+      "video call scam",
+      "cyber fraud helpline"
+    ],
+    "angle": "Explain the 'digital arrest' video-call trick and give clear steps to end such calls and report them.",
+    "mustCover": [
+      "Indian police, CBI, ED or customs never arrest anyone over a video call and never ask for money transfers to 'verify' or 'clear' your name",
+      "The scam pattern: a parcel or Aadhaar 'linked to a crime', fake uniforms and backgrounds, pressure to stay on the call and not tell family",
+      "Hang up, do not pay, verify by calling the local police station yourself, tell a family member",
+      "Use only real menu names and features; if unsure whether a feature exists in every app or bank, describe it generically",
+      "Report cyber fraud on the national helpline 1930 or cybercrime.gov.in; contact your bank only through the number on your card or official app",
+      "No invented statistics, prices, laws, section numbers or named officials"
+    ],
+    "attempts": 1,
+    "doneAt": "2026-10-12T18:13:14.659Z"
+  },
+  {
+    "id": "rewrite2-how-to-recognize-and-block-deepfake-video-call-sca",
+    "status": "published",
+    "category": "Cyber Safety",
+    "title": "How to recognize and block deepfake video call scams pretending to be officials?",
+    "slug": "how-to-recognize-and-block-deepfake-video-call-scams-pretending-to-be",
+    "keywords": [
+      "deepfake video call",
+      "face swap scam",
+      "official impersonation",
+      "verify caller"
+    ],
+    "angle": "Help readers spot face-swapped or cloned-voice video calls from fake officials or relatives and verify them safely.",
+    "mustCover": [
+      "Signs can include odd lip-sync, blurry face edges, refusal to move or turn, but say clearly that good deepfakes may show none of these, so verification matters more than spotting",
+      "Verify through a separate channel: hang up and call the person or office on a number you already know; agree on a family code word",
+      "Never send money or OTPs because of a video call alone",
+      "Use only real menu names and features; if unsure whether a feature exists in every app or bank, describe it generically",
+      "Report cyber fraud on the national helpline 1930 or cybercrime.gov.in; contact your bank only through the number on your card or official app",
+      "No invented statistics, prices, laws, section numbers or named officials"
+    ],
+    "attempts": 1,
+    "doneAt": "2026-10-12T18:17:11.680Z"
+  },
+  {
+    "id": "rewrite2-how-can-i-protect-my-indian-bank-account-from-sim-",
+    "status": "published",
+    "category": "Cyber Safety",
+    "title": "How can I protect my Indian bank account from SIM‑swap fraud?",
+    "slug": "how-can-i-protect-my-indian-bank-account-from-sim-swap-fraud",
+    "keywords": [
+      "sim swap",
+      "duplicate sim",
+      "mobile banking",
+      "otp interception"
+    ],
+    "angle": "Explain how SIM-swap fraud works and what to do to prevent it and react fast.",
+    "mustCover": [
+      "Warning sign: your phone suddenly shows no network for a long time without reason; contact your mobile operator immediately from another phone",
+      "Set a SIM PIN, avoid sharing Aadhaar copies or personal details with callers, enable app-based login protections where your bank offers them",
+      "If it happens: call the operator to block the SIM, call the bank to freeze transactions, report on 1930",
+      "Use only real menu names and features; if unsure whether a feature exists in every app or bank, describe it generically",
+      "Report cyber fraud on the national helpline 1930 or cybercrime.gov.in; contact your bank only through the number on your card or official app",
+      "No invented statistics, prices, laws, section numbers or named officials"
+    ],
+    "attempts": 2,
+    "doneAt": "2026-10-12T18:58:31.929Z"
+  },
+  {
+    "id": "rewrite2-how-can-i-protect-my-aadhaar-biometric-details-fro",
+    "status": "published",
+    "category": "Cyber Safety",
+    "title": "How can I protect my Aadhaar biometric details from online fraud in India?",
+    "slug": "how-can-i-protect-my-aadhaar-biometric-details-from-online-fraud-in",
+    "keywords": [
+      "aadhaar biometric lock",
+      "maadhaar",
+      "aeps fraud",
+      "masked aadhaar"
+    ],
+    "angle": "Show how to lock Aadhaar biometrics, use masked Aadhaar and check authentication history.",
+    "mustCover": [
+      "Biometric lock/unlock is available via the official UIDAI website (myAadhaar) or the mAadhaar app; keep steps generic",
+      "Use masked Aadhaar where a full number is not required; check Aadhaar authentication history on the UIDAI portal",
+      "AePS fraud risk with cloned fingerprints and why locking biometrics helps",
+      "Use only real menu names and features; if unsure whether a feature exists in every app or bank, describe it generically",
+      "Report cyber fraud on the national helpline 1930 or cybercrime.gov.in; contact your bank only through the number on your card or official app",
+      "No invented statistics, prices, laws, section numbers or named officials"
+    ],
+    "attempts": 1,
+    "doneAt": "2026-10-12T19:07:57.613Z"
+  },
+  {
+    "id": "rewrite2-what-steps-should-i-take-in-the-first-hour-after-d",
+    "status": "published",
+    "category": "Cyber Safety",
+    "title": "What steps should I take in the first hour after discovering an online fraud?",
+    "slug": "what-steps-should-i-take-in-the-first-hour-after-discovering-an-online",
+    "keywords": [
+      "online fraud",
+      "1930 helpline",
+      "cybercrime report",
+      "bank freeze"
+    ],
+    "angle": "Give a calm, ordered first-hour checklist after realising you were defrauded online.",
+    "mustCover": [
+      "Call 1930 as soon as possible because quick reporting can help hold money in transit",
+      "Call your bank to block cards/UPI and note the complaint number; file on cybercrime.gov.in with screenshots, transaction IDs and times",
+      "Change passwords from a clean device, log out other sessions, warn contacts if an account was taken over",
+      "Use only real menu names and features; if unsure whether a feature exists in every app or bank, describe it generically",
+      "Report cyber fraud on the national helpline 1930 or cybercrime.gov.in; contact your bank only through the number on your card or official app",
+      "No invented statistics, prices, laws, section numbers or named officials"
+    ],
+    "attempts": 1,
+    "doneAt": "2026-10-12T19:34:26.005Z"
+  },
+  {
+    "id": "rewrite2-how-can-i-protect-my-online-banking-login-from-phi",
+    "status": "published",
+    "category": "Cyber Safety",
+    "title": "How can I protect my online banking login from phishing attacks in India?",
+    "slug": "how-can-i-protect-my-online-banking-login-from-phishing-attacks-in-india",
+    "keywords": [
+      "banking phishing",
+      "fake bank website",
+      "netbanking login",
+      "phishing sms"
+    ],
+    "angle": "Teach readers to reach the real netbanking site every time and spot phishing pages.",
+    "mustCover": [
+      "Type the bank address yourself or use the official app; do not log in from links in SMS, email or WhatsApp",
+      "Check the exact domain; a padlock alone does not prove a site is genuine",
+      "Never enter OTP, card PIN or full card details on a page you reached from a message",
+      "Use only real menu names and features; if unsure whether a feature exists in every app or bank, describe it generically",
+      "Report cyber fraud on the national helpline 1930 or cybercrime.gov.in; contact your bank only through the number on your card or official app",
+      "No invented statistics, prices, laws, section numbers or named officials"
+    ],
+    "attempts": 1,
+    "doneAt": "2026-10-12T19:49:08.052Z"
+  },
+  {
+    "id": "rewrite2-how-can-i-detect-and-avoid-fake-job-offers-on-tele",
+    "status": "published",
+    "category": "Cyber Safety",
+    "title": "How can I detect and avoid fake job offers on Telegram in India?",
+    "slug": "how-can-i-detect-and-avoid-fake-job-offers-on-telegram-in-india",
+    "keywords": [
+      "telegram job scam",
+      "task scam",
+      "work from home fraud",
+      "prepaid task"
+    ],
+    "angle": "Explain the Telegram 'like videos / rate hotels' task scam and how to check a job offer.",
+    "mustCover": [
+      "Pattern: small first payouts to build trust, then 'prepaid tasks' or deposits that are never returned",
+      "Real employers do not ask you to pay to get work or to unlock earnings",
+      "Check the company on its official website and talk to its HR on official channels",
+      "Use only real menu names and features; if unsure whether a feature exists in every app or bank, describe it generically",
+      "Report cyber fraud on the national helpline 1930 or cybercrime.gov.in; contact your bank only through the number on your card or official app",
+      "No invented statistics, prices, laws, section numbers or named officials"
+    ],
+    "attempts": 1,
+    "doneAt": "2026-10-12T19:56:42.359Z"
+  },
+  {
+    "id": "rewrite2-how-can-i-secure-my-whatsapp-chats-on-a-shared-and",
+    "status": "published",
+    "category": "Cyber Safety",
+    "title": "How can I secure my WhatsApp chats on a shared Android phone in India?",
+    "slug": "how-can-i-secure-my-whatsapp-chats-on-a-shared-android-phone-in-india",
+    "keywords": [
+      "whatsapp chat lock",
+      "app lock",
+      "shared phone privacy",
+      "fingerprint lock"
+    ],
+    "angle": "Help people who share a phone with family keep WhatsApp chats private.",
+    "mustCover": [
+      "WhatsApp has a fingerprint/screen lock option (Settings > Privacy > App lock or Fingerprint lock, depending on version) and Chat Lock for individual chats",
+      "Android user profiles or guest mode where the phone supports them; keep steps generic across brands",
+      "Disappearing messages and hiding notification previews",
+      "Use only real menu names and features; if unsure whether a feature exists in every app or bank, describe it generically",
+      "Report cyber fraud on the national helpline 1930 or cybercrime.gov.in; contact your bank only through the number on your card or official app",
+      "No invented statistics, prices, laws, section numbers or named officials"
+    ],
+    "attempts": 1,
+    "doneAt": "2026-10-12T20:04:36.785Z"
+  },
+  {
+    "id": "rewrite2-how-can-i-protect-my-small-business-email-accounts",
+    "status": "published",
+    "category": "Cyber Safety",
+    "title": "How can I protect my small business email accounts from phishing attacks in India?",
+    "slug": "how-can-i-protect-my-small-business-email-accounts-from-phishing",
+    "keywords": [
+      "business email phishing",
+      "invoice fraud",
+      "two-factor authentication",
+      "staff training"
+    ],
+    "angle": "Give a small business owner practical protections against phishing and fake invoice emails.",
+    "mustCover": [
+      "Turn on two-step verification for every mailbox; use a password manager",
+      "Fake supplier or 'changed bank account' invoices: always confirm by phone using a known number before paying",
+      "Short staff habits: check sender address, hover before clicking, report suspicious mail",
+      "Use only real menu names and features; if unsure whether a feature exists in every app or bank, describe it generically",
+      "Report cyber fraud on the national helpline 1930 or cybercrime.gov.in; contact your bank only through the number on your card or official app",
+      "No invented statistics, prices, laws, section numbers or named officials"
+    ],
+    "attempts": 1,
+    "doneAt": "2026-10-12T20:19:17.519Z"
+  },
+  {
+    "id": "rewrite2-how-can-i-stop-fake-follower-scams-on-my-small-bus",
+    "status": "published",
+    "category": "Cyber Safety",
+    "title": "How can I stop fake follower scams on my small business Instagram in India?",
+    "slug": "how-can-i-stop-fake-follower-scams-on-my-small-business-instagram-in",
+    "keywords": [
+      "instagram fake followers",
+      "verification scam",
+      "business account security",
+      "brand impersonation"
+    ],
+    "angle": "Help small business owners avoid paid-follower, fake-verification and impersonation scams on Instagram.",
+    "mustCover": [
+      "Bought followers do not buy customers and can hurt reach; no reliable claims about algorithms beyond that",
+      "Instagram does not DM you to sell verification or threaten account deletion via links; check messages in the app's official notification areas",
+      "Turn on two-factor authentication and report impersonation accounts",
+      "Use only real menu names and features; if unsure whether a feature exists in every app or bank, describe it generically",
+      "Report cyber fraud on the national helpline 1930 or cybercrime.gov.in; contact your bank only through the number on your card or official app",
+      "No invented statistics, prices, laws, section numbers or named officials"
+    ],
+    "attempts": 1,
+    "doneAt": "2026-10-12T20:26:50.030Z"
+  },
+  {
+    "id": "rewrite2-how-can-i-protect-my-indian-e-commerce-account-fro",
+    "status": "published",
+    "category": "Cyber Safety",
+    "title": "How can I protect my Indian e‑commerce account from fake payment links?",
+    "slug": "how-can-i-protect-my-indian-e-commerce-account-from-fake-payment-links",
+    "keywords": [
+      "fake payment link",
+      "upi collect request",
+      "online shopping fraud",
+      "refund scam"
+    ],
+    "angle": "Show shoppers how to pay only through genuine checkout and recognise fake links and refund scams.",
+    "mustCover": [
+      "You never need to enter a UPI PIN to receive money or a refund",
+      "Pay inside the official app or website checkout; ignore payment links sent by chat or SMS claiming failed delivery or pending COD",
+      "Check order status only in the app; fake customer-care numbers from search results are a common trap",
+      "Use only real menu names and features; if unsure whether a feature exists in every app or bank, describe it generically",
+      "Report cyber fraud on the national helpline 1930 or cybercrime.gov.in; contact your bank only through the number on your card or official app",
+      "No invented statistics, prices, laws, section numbers or named officials"
+    ],
+    "attempts": 1,
+    "doneAt": "2026-10-12T20:36:36.740Z"
+  },
+  {
+    "id": "rewrite2-how-can-i-secure-my-whatsapp-business-account-from",
+    "status": "published",
+    "category": "Cyber Safety",
+    "title": "How can I secure my WhatsApp Business account from fake verification scams?",
+    "slug": "how-can-i-secure-my-whatsapp-business-account-from-fake-verification",
+    "keywords": [
+      "whatsapp business",
+      "fake verification badge",
+      "meta impersonation",
+      "two-step verification"
+    ],
+    "angle": "Help business owners spot fake 'get verified / account will be banned' messages and lock down their WhatsApp Business account.",
+    "mustCover": [
+      "Messages claiming to be from Meta or WhatsApp asking for codes, payments or logins through links are scams",
+      "Turn on two-step verification and keep the registered number under the owner's control",
+      "Use only the official Meta/WhatsApp apps and settings for any business verification process; do not describe exact eligibility rules or prices",
+      "Use only real menu names and features; if unsure whether a feature exists in every app or bank, describe it generically",
+      "Report cyber fraud on the national helpline 1930 or cybercrime.gov.in; contact your bank only through the number on your card or official app",
+      "No invented statistics, prices, laws, section numbers or named officials"
+    ],
+    "attempts": 1,
+    "doneAt": "2026-10-12T21:43:39.980Z"
+  }
+]

@@ -1,4 +1,9 @@
-Ebenezer Store License
-You may use this template for one business website.
-You may edit all files.
-You may not resell this template as a competing digital product.
+Ebenezer Store - Template License
+Product: Restaurant Website Template v2.0
+Licensor: Ebenezer Digital (https://ebenezerdigital.store)
+
+You MAY use this template for one website (yours or one client), edit all files, and use it commercially.
+You MAY NOT resell or redistribute this template as a template or digital product.
+
+Photos in assets/img are from Unsplash under the Unsplash License (see CREDITS.md).
+Demo names and figures are fictional. Provided "as is", without warranty.

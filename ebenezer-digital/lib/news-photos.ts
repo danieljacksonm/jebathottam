@@ -5,7 +5,7 @@ const U = (id: string) =>
 
 export const DESK_PHOTOS = {
   world: U("photo-1451187580459-43490279c0fa"),
-  india: U("photo-1524492412937-b28074a5d7c1"),
+  india: U("photo-1587474260584-136574528ed5"),
   asia: U("photo-1508804185872-d7badad00f7d"),
   europe: U("photo-1467269204594-9661b134dd2b"),
   americas: U("photo-1485871981521-5b1fd3805eee"),
@@ -15,7 +15,7 @@ export const DESK_PHOTOS = {
   business: U("photo-1454165804606-c3d57bc86b40"),
   science: U("photo-1451187580459-43490279c0fa"),
   climate: U("photo-1500382017468-9049fed747ef"),
-  sports: U("photo-1461896836934-ffe607ba6851"),
+  sports: U("photo-1540747913346-19e32dc3e97e"),
   politics: U("photo-1529107386315-e1a2ed48a620"),
   default: U("photo-1504711434969-e33886168f5c"),
 };

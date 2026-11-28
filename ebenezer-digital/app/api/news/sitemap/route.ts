@@ -1,13 +1,15 @@
 import { NextRequest, NextResponse } from "next/server";
+import { serveCachedSitemap } from "@/lib/sitemap-disk-cache";
 import {
   buildNewsSitemapIndexXml,
   buildNewsSitemapXml,
-  listPublicNewsForSitemap,
+  listPublicNewsForGoogleNewsSitemap,
   resolveSiteOrigin,
 } from "@/lib/news-service";
 import { NEWS_GOOGLE_NEWS_MAX_URLS } from "@/lib/news-sitemap-archive";
 import { EMPTY_URLSET_XML, xmlSitemapHeaders } from "@/lib/sitemap-xml";
 import { requestHostFromHeaders } from "@/lib/site-url";
+import { newsGoogleNewsRows } from "@/lib/news-locale-index";
 
 export const dynamic = "force-dynamic";
 
@@ -19,9 +21,9 @@ const RETRY = { ...xmlSitemapHeaders("no-store"), "Retry-After": "60" };
  * ≤1000 stories → single urlset; more → sitemap index of /api/news/sitemap/0…
  * Always returns XML (never JSON). Transient failure → 503 (not empty 200).
  */
-export async function GET(request: NextRequest) {
+async function buildSitemap(request: NextRequest) {
   try {
-    const items = await listPublicNewsForSitemap();
+    const items = newsGoogleNewsRows(await listPublicNewsForGoogleNewsSitemap());
     const origin = resolveSiteOrigin(request.url, requestHostFromHeaders(request.headers));
 
     if (items.length <= NEWS_GOOGLE_NEWS_MAX_URLS) {
@@ -42,4 +44,9 @@ export async function GET(request: NextRequest) {
       headers: RETRY,
     });
   }
+}
+
+/** Disk-cached, stale-while-revalidate wrapper (see lib/sitemap-disk-cache.ts). */
+export async function GET(request: NextRequest) {
+  return serveCachedSitemap(request, 30 * 60 * 1000, () => buildSitemap(request));
 }

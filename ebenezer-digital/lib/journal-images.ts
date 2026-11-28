@@ -21,7 +21,6 @@ const POOLS: Record<JournalImageTopic, string[]> = {
   ai: [
     `https://images.unsplash.com/photo-1677442136019-21780ecad995?${Q}`,
     `https://images.unsplash.com/photo-1620712943543-bcc4688e7485?${Q}`,
-    `https://images.unsplash.com/photo-1535378628312-5c3f1a0e2a2a?${Q}`,
   ],
   business: [
     `https://images.unsplash.com/photo-1460925895917-afdab827c52f?${Q}`,
@@ -35,7 +34,6 @@ const POOLS: Record<JournalImageTopic, string[]> = {
   ],
   cloud: [
     `https://images.unsplash.com/photo-1451187580459-43490279c0fa?${Q}`,
-    `https://images.unsplash.com/photo-1544197150-b99a580bb7a2?${Q}`,
     `https://images.unsplash.com/photo-1558494949-ef010cbdcc31?${Q}`,
   ],
   web: [
@@ -50,8 +48,7 @@ const POOLS: Record<JournalImageTopic, string[]> = {
   ],
   travel: [
     `https://images.unsplash.com/photo-1488646953014-85cb44e25828?${Q}`,
-    `https://images.unsplash.com/photo-1436491865332-7a61a192cc71?${Q}`,
-    `https://images.unsplash.com/photo-1501785888045-ca1397b9a0f3?${Q}`,
+    `https://images.unsplash.com/photo-1503220317375-aaad61436b1b?${Q}`,
   ],
   data: [
     `https://images.unsplash.com/photo-1551288049-bebda4e38f71?${Q}`,
@@ -66,7 +63,6 @@ const POOLS: Record<JournalImageTopic, string[]> = {
   education: [
     `https://images.unsplash.com/photo-1523240795612-9a054b0db644?${Q}`,
     `https://images.unsplash.com/photo-1503676260728-1c00da094a0b?${Q}`,
-    `https://images.unsplash.com/photo-1427504490245-70e384c007af?${Q}`,
   ],
   general: [
     `https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?${Q}`,

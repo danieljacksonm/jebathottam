@@ -1,0 +1,30 @@
+{
+  "entries": [
+    {
+      "at": 1795739173737,
+      "model": "openai/gpt-oss-120b",
+      "tokens": 5929,
+      "run": "2026-11-27T00:20:06.093Z"
+    },
+    {
+      "at": 1795767362546,
+      "model": "openai/gpt-oss-20b",
+      "tokens": 5741,
+      "run": "2026-11-27T08:13:20.790Z"
+    },
+    {
+      "at": 1795767382669,
+      "model": "openai/gpt-oss-20b",
+      "tokens": 5783,
+      "run": "2026-11-27T08:13:20.790Z"
+    }
+  ],
+  "limits": {
+    "openai/gpt-oss-120b": 200000,
+    "qwen/qwen3.8-27b": 200000
+  },
+  "blockedUntil": {
+    "openai/gpt-oss-120b": 1791915666577,
+    "qwen/qwen3.8-27b": 1795545164504
+  }
+}

@@ -9,6 +9,7 @@ import type {
   StudioMessages,
 } from "./page-messages";
 import { SEO_LOCALES, type SeoLocale } from "./seo-locales";
+import { PUBLISHED_LOCALES } from "./supported-locales";
 
 export type PageChrome = {
   home: string;
@@ -118,7 +119,7 @@ export type PageUi = {
   footer: Pick<FooterCopy, "titleLine1" | "titleLine2" | "titleLine3" | "titleAccent">;
 };
 
-const DATA = overlay as Record<string, PageUi>;
+const DATA = overlay as unknown as Record<string, PageUi>;
 
 export function hasPageUi(locale: string): boolean {
   return Boolean(DATA[locale]?.build && DATA[locale]?.shell?.services);
@@ -126,7 +127,8 @@ export function hasPageUi(locale: string): boolean {
 
 export function switcherLocales(): readonly SeoLocale[] {
   return SEO_LOCALES.filter(
-    (code) => code === "en" || code === "ta" || code === "hi" || hasPageUi(code)
+    // Studio switcher: only locales with a complete, checked bundle (supported-locales PUBLISHED_LOCALES).
+    (code) => (PUBLISHED_LOCALES as readonly string[]).includes(code)
   );
 }
 

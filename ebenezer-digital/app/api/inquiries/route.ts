@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { db } from "@/lib/db";
 import { rateLimit, rateLimitResponse } from "@/lib/rate-limit";
+import { checkFormSubmission, logBlocked } from "@/lib/form-guard";
+import { sendFormNotification } from "@/lib/form-mailer";
 
 export async function POST(request: NextRequest) {
   const limited = rateLimit(request, "inquiries", 8, 60_000);
@@ -8,6 +10,14 @@ export async function POST(request: NextRequest) {
 
   try {
     const body = await request.json();
+
+    const guard = checkFormSubmission(request, body, "inquiries");
+    if (!guard.ok) {
+      logBlocked(request, "inquiries", guard.reason);
+      // Quiet rejection: look like a normal success so bots don't adapt.
+      return NextResponse.json({ success: true, id: String(Date.now()) }, { status: 201 });
+    }
+
     const { name, email, phone, service, budget, message } = body;
 
     if (!name || !email || !message) {
@@ -29,6 +39,20 @@ export async function POST(request: NextRequest) {
       service: service || "other",
       budget,
       message,
+    });
+
+    // Email notification is best-effort and never blocks or fails the submission.
+    void sendFormNotification({
+      kind: "Studio enquiry",
+      name: String(name),
+      email: String(email),
+      fields: [
+        ["Phone", phone ? String(phone) : ""],
+        ["Service", String(service || "other")],
+        ["Budget", budget ? String(budget) : ""],
+        ["Inquiry ID", inquiry.id],
+      ],
+      message: String(message),
     });
 
     return NextResponse.json({ success: true, id: inquiry.id }, { status: 201 });

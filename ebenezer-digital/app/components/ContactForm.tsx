@@ -2,9 +2,12 @@
 
 import { useState } from "react";
 import { SITE_EMAIL } from "@/lib/site-contact";
+import { FormHoneypot, useFormStartedAt } from "@/components/FormHoneypot";
+import { FORM_STARTED_FIELD, HONEYPOT_FIELD } from "@/lib/form-guard-fields";
 
 export default function ContactForm() {
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
+  const formStarted = useFormStartedAt();
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -17,6 +20,8 @@ export default function ContactForm() {
       email: String(formData.get("email") || "").trim(),
       message: String(formData.get("message") || "").trim(),
       service: "general",
+      [HONEYPOT_FIELD]: String(formData.get(HONEYPOT_FIELD) || ""),
+      [FORM_STARTED_FIELD]: formStarted.get(),
     };
 
     if (!payload.name || !payload.email || !payload.message) {
@@ -33,6 +38,7 @@ export default function ContactForm() {
       if (!response.ok) throw new Error("Failed");
       setStatus("success");
       form.reset();
+      formStarted.reset();
       setTimeout(() => setStatus("idle"), 5000);
     } catch {
       setStatus("error");
@@ -40,7 +46,8 @@ export default function ContactForm() {
   };
 
   return (
-    <form className="space-y-5" onSubmit={handleSubmit}>
+    <form className="relative space-y-5" onSubmit={handleSubmit}>
+      <FormHoneypot />
       {status === "success" && (
         <p className="text-green-400 text-sm">Message sent successfully. We will reply soon.</p>
       )}

@@ -130,7 +130,7 @@ export default function ToolsComparePage({ searchParams }: Props) {
                   <a
                     href={t.url}
                     className="font-semibold text-[var(--aff-brand-dk)] hover:underline"
-                    rel={t.url.startsWith("http") ? "sponsored noopener noreferrer" : undefined}
+                    rel={t.url.startsWith("http") ? "sponsored nofollow noopener noreferrer" : undefined}
                     target={t.url.startsWith("http") ? "_blank" : undefined}
                   >
                     Visit →

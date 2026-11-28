@@ -17,9 +17,9 @@ const buttonVariants = cva(
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
         brand:
-          "bg-brand-500 text-white hover:bg-brand-600 shadow-lg shadow-brand-500/25",
+          "bg-brand-700 text-white hover:bg-brand-800 shadow-lg shadow-brand-700/25",
         "brand-outline":
-          "border-2 border-brand-500 text-brand-500 hover:bg-brand-500 hover:text-white",
+          "border-2 border-brand-500 text-brand-500 hover:bg-brand-700 hover:text-white",
       },
       size: {
         default: "h-10 px-4 py-2",

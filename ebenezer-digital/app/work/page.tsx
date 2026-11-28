@@ -15,6 +15,7 @@ type Project = {
   liveUrl?: string;
   projectPhase?: "ongoing" | "completed";
   clientName?: string;
+  coverAlt?: string;
 };
 
 export default function WorkPage() {
@@ -48,6 +49,7 @@ export default function WorkPage() {
           liveUrl: p.liveUrl,
           projectPhase: p.projectPhase || "completed",
           clientName: p.clientName,
+          coverAlt: p.coverAlt,
         }));
         setProjects(list);
       })
@@ -101,10 +103,10 @@ export default function WorkPage() {
                 >
                   <Image
                     src={project.coverImage}
-                    alt=""
+                    alt={(w.screenshotAlt || "{title} — screenshot of the live website").replace("{title}", project.title)}
                     fill
                     sizes="(max-width: 1024px) 100vw, 60vw"
-                    className="object-cover transition duration-700 group-hover:scale-[1.04]"
+                    className="object-cover object-top transition duration-700 group-hover:scale-[1.04]"
                   />
                 </Link>
                 <div>

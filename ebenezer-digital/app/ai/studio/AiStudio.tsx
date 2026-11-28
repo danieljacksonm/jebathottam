@@ -1,12 +1,14 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useRequestLocale } from "@/lib/i18n/use-shell-messages";
+import aiShell from "@/data/i18n/ai-shell.json";
 import { useSearchParams } from "next/navigation";
 import Image from "next/image";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { Menu, Share2 } from "lucide-react";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
-import { resolveAiMode, MODEL_BRAND, type AiMode } from "@/lib/ai";
+import { resolveAiMode, type AiMode } from "@/lib/ai";
 import { AiCore } from "./AiCore";
 import { AiComposer } from "./AiComposer";
 import { AiCursor } from "./AiCursor";
@@ -39,12 +41,12 @@ import type {
 } from "./types";
 
 const STARTERS = [
-  { k: "Plan a trip", q: "Plan a calm 5-day trip to Kodaikanal with a simple budget." },
-  { k: "Analyze a document", q: "How should I review a business proposal before I sign it?" },
-  { k: "Build a website", q: "Outline a premium one-page website for a small studio in India." },
-  { k: "Explain an idea", q: "Explain quantum physics as if I am curious, not technical." },
-  { k: "Write something", q: "Write a short, elegant note to a new client." },
-  { k: "Research a topic", q: "What should I know about starting a small digital service business?" },
+  { k: "Plan a website", d: "Pages, content and features for a shop or clinic", q: "I run a small shop in Madurai. What pages and features should my first website have, and what should I prepare before talking to a developer?" },
+  { k: "Write in Tamil", d: "Draft a clear message or post in Tamil", q: "Write a short, polite WhatsApp message in Tamil telling customers our shop will be closed on Sunday for Pongal." },
+  { k: "Explain simply", d: "Understand a topic without jargon", q: "Explain what GST e-invoicing is for a small trader, in simple steps." },
+  { k: "Plan a trip", d: "Day-by-day plan with a simple budget", q: "Plan a calm 3-day trip from Madurai to Kodaikanal with a simple budget and travel tips." },
+  { k: "Grow a business online", d: "Practical steps for Google and WhatsApp", q: "How can a local business in Tamil Nadu get more enquiries from Google Maps and WhatsApp? Give practical steps." },
+  { k: "Review a document", d: "Attach a file and ask questions", q: "How should I review a business proposal or quotation before I sign it? Give me a checklist." },
 ];
 
 const FOLLOWS = ["Summarize this", "Go deeper", "Show examples", "Create a plan", "Compare options"];
@@ -58,6 +60,9 @@ const THINK_CYCLE: ThinkLabel[] = [
 ];
 
 export function AiStudio() {
+  const locale = useRequestLocale();
+  const shell = (aiShell as Record<string, Record<string, any>>)[locale] || (aiShell as any).en;
+  const chip = (k: string) => shell.chips?.[k] || k;
   const params = useSearchParams();
   const reduce = useReducedMotion();
   const mode = resolveAiMode(params.get("mode"));
@@ -479,12 +484,12 @@ export function AiStudio() {
             </button>
           )}
           <div className="ai-head-meta">
-            <Image src="/brand/eben-ai-mark.svg" alt="" width={22} height={22} className="rounded-md" />
+            <Image src="/brand/eben-mark.svg" alt="" width={22} height={22} className="rounded-md" />
             <span className={`ai-live ${health.status}`} />
             <button type="button" className="ai-model" onClick={() => setModelOpen((v) => !v)}>
-              {MODEL_BRAND}
+              Eben AI
             </button>
-            {health.status === "ready" ? <small>Online</small> : <small>Limited</small>}
+            {health.status === "ready" ? <small>{shell.online || "Online"}</small> : <small>{shell.limited || "Limited"}</small>}
           </div>
           <LanguageSwitcher compact />
           <button type="button" className="ai-icon" aria-label="Share" data-cursor="OPEN">
@@ -497,13 +502,13 @@ export function AiStudio() {
             <p>Available on this server</p>
             {(health.models.length ? health.models : [health.model || "qwen2.5:1.5b"]).map((m) => (
               <button key={m} type="button" onClick={() => setModelOpen(false)}>
-                Nzer 1.0
+                Eben AI
               </button>
             ))}
           </div>
         )}
 
-        <AnimatePresence mode="wait">
+        <AnimatePresence mode="wait" initial={false}>
           {!inChat ? (
             <motion.div
               key="land"
@@ -513,18 +518,13 @@ export function AiStudio() {
               exit={{ opacity: 0, filter: reduce ? undefined : "blur(8px)" }}
               transition={{ duration: reduce ? 0.15 : 0.45 }}
             >
-              <AiCore state={focused || input ? "typing" : core} size="lg" />
               <div className="flex items-center gap-2">
-                <Image src="/brand/eben-ai-mark.svg" alt="" width={28} height={28} className="rounded-md" />
+                <Image src="/brand/eben-mark.svg" alt="" width={28} height={28} className="rounded-md" />
                 <p className="ai-kicker">Eben AI</p>
               </div>
-              <h1>
-                ASK
-                <br />
-                ANYTHING.
-              </h1>
+              <h1>{shell.helpTitle || "What can I help you with?"}</h1>
               <p className="ai-sub">
-                An intelligent space for thinking, creating and discovering.
+                {shell.helpLead || "Ask, write, plan and research in English, Tamil, Hindi and more. Free to use, made in Madurai by Ebenezer Digital."}
               </p>
               <AiComposer
                 landing
@@ -548,31 +548,15 @@ export function AiStudio() {
                 onBlur={() => setFocused(false)}
                 placeholder="What would you like to explore?"
               />
-              <div className="ai-chips">
+              <div className="ai-cards">
                 {STARTERS.map((s) => (
                   <button key={s.k} type="button" onClick={() => void send(s.q)}>
-                    {s.k}
+                    <strong>{chip(s.k)}</strong>
+                    <span>{(shell.starterDescs && shell.starterDescs[s.k]) || s.d}</span>
                   </button>
                 ))}
               </div>
-              <div className="ai-story">
-                <article>
-                  <p>Ask</p>
-                  <h3>A quiet place to think out loud.</h3>
-                </article>
-                <article>
-                  <p>Create</p>
-                  <h3>Writing, plans, and structure — without noise.</h3>
-                </article>
-                <article>
-                  <p>Analyze</p>
-                  <h3>Drop a file. Keep the thread.</h3>
-                </article>
-                <article>
-                  <p>Discover</p>
-                  <h3>News, store, and billing — one calm mind.</h3>
-                </article>
-              </div>
+              <p className="ai-disclaimer">{shell.disclaimer || "Eben AI can make mistakes. Check important facts. Chats stay on this device."}</p>
             </motion.div>
           ) : (
             <motion.div
@@ -599,7 +583,7 @@ export function AiStudio() {
                         />
                       </div>
                     ) : (
-                      <p className="ai-line-meta">You</p>
+                      <p className="ai-line-meta">{shell.you || "You"}</p>
                     )}
                     <div className="ai-line-body">
                       {m.role === "assistant" && !m.content && busy ? (
@@ -618,6 +602,21 @@ export function AiStudio() {
                               })
                             }
                           />
+                          {!(busy && messages[messages.length - 1]?.id === m.id) && (
+                            <div className="ai-msg-tools">
+                              <button
+                                type="button"
+                                onClick={(e) => {
+                                  void navigator.clipboard?.writeText(m.content);
+                                  const el = e.currentTarget;
+                                  el.textContent = "Copied";
+                                  setTimeout(() => (el.textContent = "Copy"), 1500);
+                                }}
+                              >
+                                Copy
+                              </button>
+                            </div>
+                          )}
                           {extractArtifacts(m.content, m.id).length > 0 && (
                             <button
                               type="button"
@@ -641,17 +640,17 @@ export function AiStudio() {
                 {lastAssistant && !busy && (
                   <div className="ai-follow">
                     {FOLLOWS.map((f) => (
-                      <button key={f} type="button" onClick={() => void send(f)}>
-                        {f}
+                      <button key={chip(f)} type="button" onClick={() => void send(f)}>
+                        {chip(f)}
                       </button>
                     ))}
                   </div>
                 )}
                 {core === "error" && !busy && (
                   <div className="ai-recover">
-                    <p>Something interrupted the connection.</p>
+                    <p>{shell.interrupted || "Something interrupted the connection."}</p>
                     <button type="button" onClick={() => void send(messages.filter((m) => m.role === "user").slice(-1)[0]?.content)}>
-                      Try again
+                      {shell.tryAgain || "Try again"}
                     </button>
                   </div>
                 )}
@@ -673,7 +672,7 @@ export function AiStudio() {
                 focused={focused}
                 onFocus={() => setFocused(true)}
                 onBlur={() => setFocused(false)}
-                placeholder="Continue the thought…"
+                placeholder={shell.continuePh || "Continue the thought…"}
               />
             </motion.div>
           )}
@@ -694,8 +693,8 @@ export function AiStudio() {
         <div className="ai-spot" role="dialog" aria-label="Settings">
           <button className="ai-backdrop" onClick={() => setSettingsOpen(false)} aria-label="Close settings" />
           <div className="ai-spot-card ai-settings">
-            <p className="ai-kicker">Preferences</p>
-            <h2>Appearance</h2>
+            <p className="ai-kicker">{shell.preferences || "Preferences"}</p>
+            <h2>{shell.appearance || "Appearance"}</h2>
             <div className="ai-set-row">
               <button type="button" onClick={() => setSettings((s) => ({ ...s, theme: "dark" }))}>
                 Dark
@@ -711,17 +710,17 @@ export function AiStudio() {
                 </button>
               ))}
             </div>
-            <p className="ai-fine">Conversations stay on this device. Delete a chat anytime from the sidebar.</p>
+            <p className="ai-fine">{shell.settingsFine || "Conversations stay on this device. Delete a chat anytime from the sidebar."}</p>
           </div>
         </div>
       )}
 
       {dropOn && (
         <div className="ai-drop" aria-hidden>
-          DROP TO ANALYZE
+          {shell.dropAnalyze || "DROP TO ANALYZE"}
         </div>
       )}
-      {offline && <div className="ai-offline">You’re offline. The conversation is kept.</div>}
+      {offline && <div className="ai-offline">{shell.offline || "You're offline. The conversation is kept."}</div>}
     </div>
   );
 }

@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
-import { NETWORK_URL } from "@/lib/site-url";
+import { getNx, nxMetadata } from "@/lib/network/i18n-server";
 import ToolFinderClient from "./ToolFinderClient";
 
-export const metadata: Metadata = {
-  title: "Tool Finder — Describe What You Need",
-  description: "Describe a task in plain language and get a matching free tool from Ebenezer Digital Network.",
-  alternates: { canonical: `${NETWORK_URL}/finder` },
-};
+export function generateMetadata(): Metadata {
+  const { t } = getNx();
+  return nxMetadata({
+    internalPath: "/network/finder",
+    title: t("Tool Finder — Describe What You Need"),
+    description: t("Describe a task in plain language and get a matching free tool from Ebenezer Digital Network."),
+  });
+}
 
 export default function ToolFinderPage() {
   return <ToolFinderClient />;

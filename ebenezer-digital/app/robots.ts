@@ -3,14 +3,31 @@ import { headers } from "next/headers";
 import { originForKind, requestHostFromHeaders, siteKindFromHost } from "@/lib/site-url";
 
 /** AI crawlers explicitly allowed (in addition to *). */
+/** SEO-tool crawlers that only add load (no search traffic): blocked everywhere. */
+const BLOCKED_AGENTS = ["SemrushBot", "AhrefsBot", "MJ12bot", "DotBot"];
+
 const AI_AGENTS = [
+  // Search engines
+  "Googlebot",
+  "Bingbot",
+  "Applebot",
+  // OpenAI (training, ChatGPT search, user-initiated browsing)
   "GPTBot",
+  "OAI-SearchBot",
   "ChatGPT-User",
+  // Anthropic
+  "ClaudeBot",
+  "Claude-SearchBot",
+  "Claude-User",
   "Claude-Web",
   "anthropic-ai",
+  // Gemini / AI Overviews, Perplexity, Apple Intelligence
   "Google-Extended",
   "PerplexityBot",
+  "Perplexity-User",
   "Applebot-Extended",
+  // Common Crawl (used by many AI corpora)
+  "CCBot",
 ];
 
 export default function robots(): MetadataRoute.Robots {
@@ -29,10 +46,8 @@ export default function robots(): MetadataRoute.Robots {
     "/login",
     "/register",
     "/app",
-    "/saas/login",
     "/products/checkout",
     "/products/account",
-    "/products/success",
     "/info/search",
     "/search",
   ];
@@ -43,6 +58,7 @@ export default function robots(): MetadataRoute.Robots {
       ? [
           "/",
           "/llms.txt",
+          "/llms-full.txt",
           "/sitemap.html",
           "/sitemaps/",
           "/api/blog/rss",
@@ -51,7 +67,7 @@ export default function robots(): MetadataRoute.Robots {
           "/api/news/sitemap",
           "/api/news/sitemap/",
         ]
-      : ["/", "/llms.txt", "/sitemap.html", "/sitemaps/", "/api/blog/rss"];
+      : ["/", "/llms.txt", "/llms-full.txt", "/sitemap.html", "/sitemaps/", "/api/blog/rss"];
 
   return {
     rules: [
@@ -65,6 +81,7 @@ export default function robots(): MetadataRoute.Robots {
         allow: sharedAllow,
         disallow: sharedDisallow,
       })),
+      ...BLOCKED_AGENTS.map((userAgent) => ({ userAgent, disallow: "/" })),
     ],
     sitemap: sitemaps.length === 1 ? sitemaps[0] : sitemaps,
     host: base.replace(/^https:\/\//, ""),

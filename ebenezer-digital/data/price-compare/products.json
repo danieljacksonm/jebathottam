@@ -1,0 +1,3560 @@
+[
+ {
+  "id": "samsung-galaxy-a36-5g-8gb-128gb",
+  "slug": "samsung-galaxy-a36-5g-8gb-128gb",
+  "name": "Samsung Galaxy A36 5G",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "variant": "8GB / 128GB",
+  "ramGb": 8,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/v/q/g/-original-imahrjshzbzbbfw9.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-galaxy-a36-5g-dark-blue-128-gb/p/itmfbcf889169338?pid=MOBHNJ8FRCKPXUAS",
+    "title": "Samsung Galaxy A36 5G (Dark Blue, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0HJ1YVT1V",
+    "title": "Samsung Galaxy A36 5G (Dark Blue, 8GB RAM, 128GB Storage) | Snapdragon 6 Gen 3 Octa-Core Processor | 50MP + 8MP AI Dual Camera | 12MP Front Camera | 6.7-inch FHD+ Super AMOLED 120Hz Display |",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:30:51.742Z"
+ },
+ {
+  "id": "samsung-galaxy-s25-fe-5g-8gb-128gb",
+  "slug": "samsung-galaxy-s25-fe-5g-8gb-128gb",
+  "name": "Samsung Galaxy S25 FE 5G",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "variant": "8GB / 128GB",
+  "ramGb": 8,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/3/i/8/-original-imahrjqgk3ajjbjz.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-galaxy-s25-fe-5g-jetblack-128-gb/p/itm90e887b150eea?pid=MOBHQCH6HZZH3BTH",
+    "title": "Samsung Galaxy S25 FE 5G (Navy, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0FNMR6KTQ",
+    "title": "Samsung Galaxy S25 FE 5G Smartphone with Galaxy AI (Navy, 8GB RAM, 128GB Storage), 12MP Front Camera, ProVisual Engine, Long Battery Life",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:31:13.022Z"
+ },
+ {
+  "id": "samsung-galaxy-a36-5g-8gb-256gb",
+  "slug": "samsung-galaxy-a36-5g-8gb-256gb",
+  "name": "Samsung Galaxy A36 5G",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "variant": "8GB / 256GB",
+  "ramGb": 8,
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/v/q/g/-original-imahrjshzbzbbfw9.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-galaxy-a36-5g-dark-blue-256-gb/p/itm6394642a12b11?pid=MOBHNJ8FMV7RRDBA",
+    "title": "Samsung Galaxy A36 5G (Dark Blue, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0HJ2G5LD5",
+    "title": "Samsung Galaxy A36 5G (Dark Blue, 8GB RAM, 256GB Storage) | Snapdragon 6 Gen 3 Octa-Core Processor | 50MP + 8MP AI Dual Camera | 12MP Front Camera | 6.7-inch FHD+ Super AMOLED 120Hz Display |",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:31:50.537Z"
+ },
+ {
+  "id": "samsung-galaxy-f70-pro-5g-6gb-128gb",
+  "slug": "samsung-galaxy-f70-pro-5g-6gb-128gb",
+  "name": "Samsung Galaxy F70 Pro 5G",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "variant": "6GB / 128GB",
+  "ramGb": 6,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/o/h/2/-resized-original-imahpwzp75kzjytb.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-galaxy-f70-pro-5g-alpha-black-128-gb/p/itm37bbb9ed78024?pid=MOBHZ8YSB7NVXSGY",
+    "title": "Samsung Galaxy F70 Pro 5G (Alpha Black, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0HDYHWHHP",
+    "title": "Samsung Galaxy F70 Pro 5G (Aura Green, 128 GB) (6 GB RAM) | 6000 mAh Battery | 6.7\" FHD+ Super AMOLED Display | Dimensity 6300 | Oualcomm Octa Core Processor",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:32:13.609Z"
+ },
+ {
+  "id": "samsung-galaxy-f70e-5g-4gb-128gb",
+  "slug": "samsung-galaxy-f70e-5g-4gb-128gb",
+  "name": "Samsung Galaxy F70e 5G",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "variant": "4GB / 128GB",
+  "ramGb": 4,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/o/q/o/-resized-original-imahqmeqyq7qzsfy.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-galaxy-f70e-5g-spotlight-blue-128-gb/p/itmfe8b93b7695f6?pid=MOBHQGZQYHNBZHNW",
+    "title": "Samsung Galaxy F70e 5G (Spotlight Blue, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0GNZSK9HJ",
+    "title": "Samsung Galaxy F70e 5G (Spotlight Blue, 128 GB) (4 GB RAM) | 6000 mAh Battery | 6.74\" PLS LCD Display | Dimensity 6300 | Octa Core Processor |",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:32:39.494Z"
+ },
+ {
+  "id": "samsung-galaxy-s26-ultra-5g-12gb-256gb",
+  "slug": "samsung-galaxy-s26-ultra-5g-12gb-256gb",
+  "name": "Samsung Galaxy S26 Ultra 5G",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "variant": "12GB / 256GB",
+  "ramGb": 12,
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/d/0/x/-resized-original-imahhyzrnhgzvdk4.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-galaxy-s26-ultra-5g-white-256-gb/p/itmf4799d3841c43?pid=MOBHKGAPRHSYRRH4",
+    "title": "Samsung Galaxy S26 Ultra 5G (Black, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0GL8G49LV",
+    "title": "Samsung Galaxy S26 Ultra 5G (Cobalt Violet, 12GB RAM, 256GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:33:04.312Z"
+ },
+ {
+  "id": "samsung-galaxy-f07-4gb-64gb",
+  "slug": "samsung-galaxy-f07-4gb-64gb",
+  "name": "Samsung Galaxy F07",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "variant": "4GB / 64GB",
+  "ramGb": 4,
+  "storageGb": 64,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/t/r/o/-original-imahjwcmjfzax5rj.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-galaxy-f07-green-64-gb/p/itm294cbb65839e6?pid=MOBHMGHHXHYZEAVB",
+    "title": "Samsung Galaxy F07 (Green, 64 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0FT7T3GZF",
+    "title": "Samsung Galaxy F07 (Green, 64 GB) (4 GB RAM)",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:33:28.567Z"
+ },
+ {
+  "id": "samsung-galaxy-s25-fe-5g-8gb-256gb",
+  "slug": "samsung-galaxy-s25-fe-5g-8gb-256gb",
+  "name": "Samsung Galaxy S25 FE 5G",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "variant": "8GB / 256GB",
+  "ramGb": 8,
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/p/i/j/-original-imahrjpyyjznzzsx.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-galaxy-s25-fe-5g-white-256-gb/p/itm20782228ab618?pid=MOBHQCH6J7VQD8CA",
+    "title": "Samsung Galaxy S25 FE 5G (White, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:33:51.013Z"
+ },
+ {
+  "id": "samsung-galaxy-s25-edge-5g-12gb-512gb",
+  "slug": "samsung-galaxy-s25-edge-5g-12gb-512gb",
+  "name": "Samsung Galaxy S25 Edge 5G",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "variant": "12GB / 512GB",
+  "ramGb": 12,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/j/u/c/-resized-original-imahgfmzrtryrszp.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-galaxy-s25-edge-5g-titanium-jetblack-512-gb/p/itma2ff84b74527b?pid=MOBHBXJHW2VN5A2M",
+    "title": "Samsung Galaxy S25 Edge 5G (Titanium Jetblack, 512 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0F7LL5ZXX",
+    "title": "Samsung Galaxy S25 Edge 5G AI Smartphone (Titanium JetBlack, 12GB RAM, 512GB Storage) | Precision Built with Titanium | Ultra-Sleek and Premium with a 200 MP Camera | Snapdragon 8 Elite for Galaxy",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:34:20.763Z"
+ },
+ {
+  "id": "apple-iphone-16-plus-128gb",
+  "slug": "apple-iphone-16-plus-128gb",
+  "name": "Apple iPhone 16 Plus",
+  "brand": "APPLE",
+  "category": "smartphones",
+  "variant": "128GB",
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/r/q/y/-resized-original-imahggetjqfp9fwv.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-iphone-16-plus-teal-128-gb/p/itmfa939eebe8adf?pid=MOBH4DQFEUZVMK6G",
+    "title": "Apple iPhone 16 Plus (Teal, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:34:42.464Z"
+ },
+ {
+  "id": "apple-iphone-16-pro-128gb",
+  "slug": "apple-iphone-16-pro-128gb",
+  "name": "Apple iPhone 16 Pro",
+  "brand": "APPLE",
+  "category": "smartphones",
+  "variant": "128GB",
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/v/2/w/-original-imahggesubmyd2ht.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-iphone-16-pro-white-titanium-128-gb/p/itm50f720fdcec51?pid=MOBH4JCVQZPCHWJD",
+    "title": "Apple iPhone 16 Pro (White Titanium, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:35:09.159Z"
+ },
+ {
+  "id": "apple-iphone-16-pro-max-256gb",
+  "slug": "apple-iphone-16-pro-max-256gb",
+  "name": "Apple iPhone 16 Pro Max",
+  "brand": "APPLE",
+  "category": "smartphones",
+  "variant": "256GB",
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/w/z/h/-original-imahggetkf6y67sr.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-iphone-16-pro-max-black-titanium-256-gb/p/itm7e75db4f27bd5?pid=MOBH4DQFNXH8SZ9D",
+    "title": "Apple iPhone 16 Pro Max (Black Titanium, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:35:25.317Z"
+ },
+ {
+  "id": "apple-iphone-17-256gb",
+  "slug": "apple-iphone-17-256gb",
+  "name": "Apple iPhone 17",
+  "brand": "APPLE",
+  "category": "smartphones",
+  "variant": "256GB",
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/2/p/o/-original-imahqvad9pbyujab.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-iphone-17-black-256-gb/p/itmc61b40459dd98?pid=MOBHQV9YCUG4ZQZK",
+    "title": "Apple iPhone 17 (Black, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:35:46.693Z"
+ },
+ {
+  "id": "apple-iphone-17-512gb",
+  "slug": "apple-iphone-17-512gb",
+  "name": "Apple iPhone 17",
+  "brand": "APPLE",
+  "category": "smartphones",
+  "variant": "512GB",
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/0/a/f/-original-imahqvadmn9uydqz.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-iphone-17-lavender-512-gb/p/itm4129c66363e5b?pid=MOBHQV9YGGQJRZ39",
+    "title": "Apple iPhone 17 (Lavender, 512 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:36:05.096Z"
+ },
+ {
+  "id": "apple-iphone-15-plus-128gb",
+  "slug": "apple-iphone-15-plus-128gb",
+  "name": "Apple iPhone 15 Plus",
+  "brand": "APPLE",
+  "category": "smartphones",
+  "variant": "128GB",
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/h/d/9/-original-imagtc2qzgnnuhxh.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-iphone-15-plus-black-128-gb/p/itme3a53984760fb?pid=MOBGTAGPNRQA7CS3",
+    "title": "Apple iPhone 15 Plus (Black, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:36:31.559Z"
+ },
+ {
+  "id": "apple-iphone-15-128gb",
+  "slug": "apple-iphone-15-128gb",
+  "name": "Apple iPhone 15",
+  "brand": "APPLE",
+  "category": "smartphones",
+  "variant": "128GB",
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/z/h/l/-original-imahqvadwhgxgx2n.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-iphone-15-blue-128-gb/p/itm387c20f1f5347?pid=MOBHQV9YZGYG64U7",
+    "title": "Apple iPhone 15 (Blue, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:36:54.488Z"
+ },
+ {
+  "id": "oneplus-n6-5g-4gb-128gb",
+  "slug": "oneplus-n6-5g-4gb-128gb",
+  "name": "OnePlus N6 5G",
+  "brand": "OnePlus",
+  "category": "smartphones",
+  "variant": "4GB / 128GB",
+  "ramGb": 4,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/y/i/x/n6-5g-n6-oneplus-resized-original-imahzvfjuqp6kz8y.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oneplus-n6-5g-fresh-mint-128-gb/p/itm73a3c7e824695?pid=MOBHZVFJZJS8EE7G",
+    "title": "OnePlus N6 5G (Fresh Mint, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0H3LBSGF8",
+    "title": "OnePlus N6 | 4GB+128GB | Fresh Mint | Segment's Biggest 8000mAh Battery | Segment's Fastest 45W Charging | 48-Month Smoothness | Smooth 120Hz Display | 50MP Camera | Military-Grade Durability",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:37:18.781Z"
+ },
+ {
+  "id": "oneplus-nord-ce6-lite-8gb-128gb",
+  "slug": "oneplus-nord-ce6-lite-8gb-128gb",
+  "name": "OnePlus Nord CE6 Lite",
+  "brand": "OnePlus",
+  "category": "smartphones",
+  "variant": "8GB / 128GB",
+  "ramGb": 8,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/z/w/f/nord-ce6-lite-oneplus-nord-ce6-lite-oneplus-original-imahn85tfyxwr36j.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oneplus-nord-ce6-lite-hyper-black-128-gb/p/itm894a5599b758b?pid=MOBHN86VFKDWVHXF",
+    "title": "OnePlus Nord CE6 Lite (Vivid Mint, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:38:30.044Z"
+ },
+ {
+  "id": "oneplus-n6x-4gb-64gb",
+  "slug": "oneplus-n6x-4gb-64gb",
+  "name": "OnePlus N6X",
+  "brand": "OnePlus",
+  "category": "smartphones",
+  "variant": "4GB / 64GB",
+  "ramGb": 4,
+  "storageGb": 64,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/w/t/w/n6x-n6x-oneplus-resized-original-imahpthqdgz56a6z.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oneplus-n6x-burgundy-red-128-gb/p/itm4be54d70a3bed?pid=MOBHPTHQSDCZZVNH",
+    "title": "OnePlus N6X (Burgundy Red, 64 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0H7SB1JH7",
+    "title": "OnePlus N6x | 4GB+64GB | Burgundy Red | 7000mAh Battery | Power for Days | 36-Months Smoothness | Smooth 120Hz Display | Largest 5300mm2 Cooling System | Military-Grade Durability",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:38:32.036Z"
+ },
+ {
+  "id": "oneplus-nord-ce6-8gb-128gb",
+  "slug": "oneplus-nord-ce6-8gb-128gb",
+  "name": "OnePlus Nord CE6",
+  "brand": "OnePlus",
+  "category": "smartphones",
+  "variant": "8GB / 128GB",
+  "ramGb": 8,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/n/n/y/nord-ce6-nord-ce6-oneplus-original-imahn8y84yepn2xs.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oneplus-nord-ce6-fresh-blue-256-gb/p/itmd7b224b18cb05?pid=MOBHN82GBZSGMDE4",
+    "title": "OnePlus Nord CE6 (Lunar Pearl, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0GWLHWCLJ",
+    "title": "OnePlus Nord CE6 | 8GB+128GB | Fresh Blue | Snapdragon 7s Gen 4 | Segment's Fastest Touch Response | 8000mAh Battery | 144Hz 1.5K AMOLED Display | 50MP Main + 32MP Selfie 4K Cameras | IP66,68,69,69K",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:39:02.340Z"
+ },
+ {
+  "id": "oneplus-n6-lite-4gb-64gb",
+  "slug": "oneplus-n6-lite-4gb-64gb",
+  "name": "OnePlus N6 Lite",
+  "brand": "OnePlus",
+  "category": "smartphones",
+  "variant": "4GB / 64GB",
+  "ramGb": 4,
+  "storageGb": 64,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/9/a/c/n6-lite-n6-lite-oneplus-original-imahrhh6ntfwae8q.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oneplus-n6-lite-neo-green-64-gb/p/itm5e0f509abf90e?pid=MOBHRHH6UVYFMRZM",
+    "title": "OnePlus N6 Lite (Midnight Hype, 64 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0HBPQJN54",
+    "title": "OnePlus N6 Lite | 4GB+64GB | Neo Green | Massive 7000mAh Long-Lasting Battery | 120Hz Ultra Smooth Display | 36 Months Fast & Smooth | Military-Grade Durability",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:39:24.451Z"
+ },
+ {
+  "id": "oneplus-nord-6-8gb-256gb",
+  "slug": "oneplus-nord-6-8gb-256gb",
+  "name": "OnePlus Nord 6",
+  "brand": "OnePlus",
+  "category": "smartphones",
+  "variant": "8GB / 256GB",
+  "ramGb": 8,
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/p/k/x/nord-6-nord-6-one-plus-original-imahmbw2evsyjuh2.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oneplus-nord-6-pitch-black-256-gb/p/itmc49f71cdc4080?pid=MOBHMBW2KKBSFG9R",
+    "title": "OnePlus Nord 6 (Fresh Mint, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0GRBBPBGQ",
+    "title": "OnePlus Nord 6 | 8GB+256GB | Fresh Mint | Snapdragon 8s Gen 4 | Segment's First Stable 165FPS Gaming | Segment's Largest 9000mAh Battery | Most Complete IP Rating | Personalized AI",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:39:48.531Z"
+ },
+ {
+  "id": "oppo-find-x9-12gb-256gb",
+  "slug": "oppo-find-x9-12gb-256gb",
+  "name": "OPPO Find X9",
+  "brand": "OPPO",
+  "category": "smartphones",
+  "variant": "12GB / 256GB",
+  "ramGb": 12,
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/y/u/h/-resized-original-imahhx5uvub4udzz.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oppo-find-x9-titanium-grey-256-gb/p/itma96fe4cab1395?pid=MOBHGZZ8GH2Z85MY",
+    "title": "OPPO Find X9 (Space Black, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:40:47.344Z"
+ },
+ {
+  "id": "oppo-k14x-5g-4gb-64gb",
+  "slug": "oppo-k14x-5g-4gb-64gb",
+  "name": "OPPO K14x 5G",
+  "brand": "OPPO",
+  "category": "smartphones",
+  "variant": "4GB / 64GB",
+  "ramGb": 4,
+  "storageGb": 64,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/m/t/n/-resized-original-imahmkx5z6zzz3zp.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oppo-k14x-5g-prism-violet-64-gb/p/itm188c7a4b69292?pid=MOBHKZF3DGME8JHG",
+    "title": "OPPO K14x 5G (Prism Violet, 64 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0GTQ6TB8B",
+    "title": "OPPO K14x 5G (ICY Blue, 4GB RAM, 64GB)",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:40:49.812Z"
+ },
+ {
+  "id": "oppo-k14-plus-5g-6gb-128gb",
+  "slug": "oppo-k14-plus-5g-6gb-128gb",
+  "name": "OPPO K14 Plus 5G",
+  "brand": "OPPO",
+  "category": "smartphones",
+  "variant": "6GB / 128GB",
+  "ramGb": 6,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/r/1/d/-original-imahrnf4cmgvsneb.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oppo-k14-plus-5g-solar-orange-128-gb/p/itm6b2b1016fd57a?pid=MOBHR3ZYZXYQ2GYK",
+    "title": "OPPO K14 Plus 5G (Solar Orange, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0HLVH3G45",
+    "title": "OPPO K14 Plus 5G (Star White, 128 GB) (6 GB RAM)",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:41:17.376Z"
+ },
+ {
+  "id": "oppo-k14-lite-4gb-64gb",
+  "slug": "oppo-k14-lite-4gb-64gb",
+  "name": "OPPO K14 Lite",
+  "brand": "OPPO",
+  "category": "smartphones",
+  "variant": "4GB / 64GB",
+  "ramGb": 4,
+  "storageGb": 64,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/k/s/7/-original-imahr9hbwttuykt3.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oppo-k14-lite-feather-purple-64-gb/p/itmb13fea9340374?pid=MOBHQZZ2HVKFBAGP",
+    "title": "OPPO K14 Lite (Stone Brown, 64 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0HKJC1QSS",
+    "title": "OPPO K14 Lite Smartphone, Feather Purple, 4GB RAM, 64GB",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:41:33.655Z"
+ },
+ {
+  "id": "oppo-k14x-5g-6500mah-and-45w-supervooc-charger-ai-6gb-128gb",
+  "slug": "oppo-k14x-5g-6500mah-and-45w-supervooc-charger-ai-6gb-128gb",
+  "name": "OPPO K14x 5G",
+  "brand": "OPPO",
+  "category": "smartphones",
+  "variant": "6GB / 128GB",
+  "ramGb": 6,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/8/u/n/-resized-original-imahpn3dg5zvnbzy.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oppo-k14x-5g-6500mah-45w-supervooc-charger-ai-icy-blue-128-gb/p/itmdcac5ae642971?pid=MOBHPHSHQF9SHK43",
+    "title": "OPPO K14x 5G 6500mAh and 45W SUPERVOOC Charger & AI (Prism Violet, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:41:51.695Z"
+ },
+ {
+  "id": "oppo-reno14-5g-8gb-256gb",
+  "slug": "oppo-reno14-5g-8gb-256gb",
+  "name": "OPPO Reno14 5G",
+  "brand": "OPPO",
+  "category": "smartphones",
+  "variant": "8GB / 256GB",
+  "ramGb": 8,
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/a/u/k/-resized-original-imahdzg7pc55yuzy.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oppo-reno14-5g-pearl-white-256-gb/p/itm4d9e853eee6cf?pid=MOBHDDQ9VFGH23ZW",
+    "title": "OPPO Reno14 5G (Pearl White, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:42:18.328Z"
+ },
+ {
+  "id": "oppo-k13x-5g-6000mah-and-45w-supervooc-charger-ai-4gb-128gb",
+  "slug": "oppo-k13x-5g-6000mah-and-45w-supervooc-charger-ai-4gb-128gb",
+  "name": "OPPO K13x 5G",
+  "brand": "OPPO",
+  "category": "smartphones",
+  "variant": "4GB / 128GB",
+  "ramGb": 4,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/b/s/n/-resized-original-imahm5cxbfyttgqy.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oppo-k13x-5g-6000mah-45w-supervooc-charger-ai-sunset-peach-128-gb/p/itm62b2e62fbb43e?pid=MOBHDY9PFEUDUVBH",
+    "title": "OPPO K13x 5G 6000mAh and 45W SUPERVOOC Charger & AI (Sunset Peach, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:42:35.319Z"
+ },
+ {
+  "id": "vivo-t1-5g-4gb-128gb",
+  "slug": "vivo-t1-5g-4gb-128gb",
+  "name": "vivo T1 5G",
+  "brand": "Vivo",
+  "category": "smartphones",
+  "variant": "4GB / 128GB",
+  "ramGb": 4,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/d/1/b/-resized-original-imagbe5qddy9xr6y.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/vivo-t1-5g-starlight-black-128-gb/p/itm594222523bd8f?pid=MOBGB9TYNDFYKNQ6",
+    "title": "vivo T1 5G (Starlight Black, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:43:00.549Z"
+ },
+ {
+  "id": "vivo-t1-pro-5g-6gb-128gb",
+  "slug": "vivo-t1-pro-5g-6gb-128gb",
+  "name": "vivo T1 Pro 5G",
+  "brand": "Vivo",
+  "category": "smartphones",
+  "variant": "6GB / 128GB",
+  "ramGb": 6,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/7/v/w/-resized-original-imagdznjzgvkkhtx.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/vivo-t1-pro-5g-turbo-black-128-gb/p/itmdbb5d58c3018d?pid=MOBGDRHVYUZFQEDE",
+    "title": "vivo T1 Pro 5G (Turbo Cyan, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:43:22.218Z"
+ },
+ {
+  "id": "vivo-v50-5g-8gb-128gb",
+  "slug": "vivo-v50-5g-8gb-128gb",
+  "name": "vivo V50 5G",
+  "brand": "Vivo",
+  "category": "smartphones",
+  "variant": "8GB / 128GB",
+  "ramGb": 8,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/v/z/r/-resized-original-imahc6hdfzgzczzj.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/vivo-v50-5g-rose-red-128-gb/p/itm12bbdca230795?pid=MOBH8Z32B8YBGQHN",
+    "title": "vivo V50 5G (Rose Red, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:43:48.549Z"
+ },
+ {
+  "id": "vivo-t5x-5g-6gb-128gb",
+  "slug": "vivo-t5x-5g-6gb-128gb",
+  "name": "vivo T5x 5G",
+  "brand": "Vivo",
+  "category": "smartphones",
+  "variant": "6GB / 128GB",
+  "ramGb": 6,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/q/s/p/t5x-5g-v2545-vivo-original-imahp9qdvzgnzy8c.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/vivo-t5x-5g-cosmic-green-128-gb/p/itm7da8aa253e72b?pid=MOBHQC8ZMRCP62TS",
+    "title": "vivo T5x 5G (Cosmic Green, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0GTTXP6WF",
+    "title": "vivo T5x 5G (Cyber Green, 6GB RAM, 128GB Storage) | 50MP AI Dual Camera | 32MP Selfie | 6.76\" FHD+ Display | 7200mAh Battery | Dimensity 7400-Turbo Processor | Fast Charging | Dual SIM Smartphone",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:44:03.875Z"
+ },
+ {
+  "id": "vivo-t5-lite-44w-5g-4gb-128gb",
+  "slug": "vivo-t5-lite-44w-5g-4gb-128gb",
+  "name": "vivo T5 Lite 5G",
+  "brand": "Vivo",
+  "category": "smartphones",
+  "variant": "4GB / 128GB",
+  "ramGb": 4,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/q/o/c/-resized-original-imahpdscch8sdmcq.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/vivo-t5-lite-44w-5g-wave-blue-128-gb/p/itm5420c578ec2df?pid=MOBHNDTDQCGAFYXG",
+    "title": "vivo T5 Lite 44W 5G (Twilight Shadow, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:45:26.605Z"
+ },
+ {
+  "id": "vivo-t5-pro-5g-8gb-256gb",
+  "slug": "vivo-t5-pro-5g-8gb-256gb",
+  "name": "vivo T5 Pro 5G",
+  "brand": "Vivo",
+  "category": "smartphones",
+  "variant": "8GB / 256GB",
+  "ramGb": 8,
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/h/d/z/-resized-original-imahmhjaxfexnj7n.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/vivo-t5-pro-5g-cosmic-black-128-gb/p/itma21e2e09d4493?pid=MOBHM4FZHYYZW8YZ",
+    "title": "vivo T5 Pro 5G (Glacier Blue, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0GY55281Q",
+    "title": "vivo T5 Pro 5G (Glacier Blue, 8GB RAM, 256GB Storage) | 50MP Camera | 6.83\" FHD+ AMOLED Display | Snapdragon 7s Gen 4 | 9020mAh Battery",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:45:38.867Z"
+ },
+ {
+  "id": "vivo-t5-5g-8gb-128gb",
+  "slug": "vivo-t5-5g-8gb-128gb",
+  "name": "vivo T5 5G",
+  "brand": "Vivo",
+  "category": "smartphones",
+  "variant": "8GB / 128GB",
+  "ramGb": 8,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/8/z/o/-original-imahquf7pjjrvnss.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/vivo-t5-5g-silver-green-128-gb/p/itm8fa150d1fa2d2?pid=MOBHQC8D6EURCBKD",
+    "title": "vivo T5 5G (Royal Bronze, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:46:15.165Z"
+ },
+ {
+  "id": "samsung-galaxy-z-fold8-ultra-5g-12gb-512gb",
+  "slug": "samsung-galaxy-z-fold8-ultra-5g-12gb-512gb",
+  "name": "Samsung Galaxy Z Fold8 Ultra 5G",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "variant": "12GB / 512GB",
+  "ramGb": 12,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/6/5/f/-resized-original-imahpjt4jvnryxsz.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-galaxy-z-fold8-ultra-5g-cream-256-gb/p/itmeed3a92a5e2fd?pid=MOBHZUFNZB9ZCE9C",
+    "title": "Samsung Galaxy Z Fold8 Ultra 5G (Graphite, 512 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0H6WLYG5L",
+    "title": "Samsung Galaxy Z Fold8 Ultra 5G Smartphone with Galaxy AI (Cream, 12GB RAM, 512GB Storage), Snapdragon 8 Elite Gen 5, 5000mAh Battery, 200MP Camera, Now Nudge, Photo Assist",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:47:06.484Z"
+ },
+ {
+  "id": "samsung-galaxy-s25-5g-snapdragon-12gb-128gb",
+  "slug": "samsung-galaxy-s25-5g-snapdragon-12gb-128gb",
+  "name": "Samsung Galaxy S25 5G Snapdragon",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "variant": "12GB / 128GB",
+  "ramGb": 12,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/m/v/q/-original-imahrkfunma8fdpq.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-galaxy-s25-5g-snapdragon-icyblue-128-gb/p/itm95bd766346a05?pid=MOBHQDMKATG28X27",
+    "title": "Samsung Galaxy S25 5G Snapdragon (Icyblue, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0H3FLD9NM",
+    "title": "Samsung Galaxy S25 5G (Navy, 12GB RAM, 128GB Storage) | Snapdragon 8 Elite for Galaxy Processor | 50MP Triple Camera | 6.2-inch Dynamic AMOLED 2X Display | 4000mAh Battery | 5G Smartphone",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:47:31.909Z"
+ },
+ {
+  "id": "samsung-galaxy-s25-5g-snapdragon-12gb-256gb",
+  "slug": "samsung-galaxy-s25-5g-snapdragon-12gb-256gb",
+  "name": "Samsung Galaxy S25 5G Snapdragon",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "variant": "12GB / 256GB",
+  "ramGb": 12,
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/s/a/7/-original-imahrkn2ecbgzzqt.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-galaxy-s25-5g-snapdragon-navy-256-gb/p/itm21a6fef66d537?pid=MOBHQCH6WUTZHHBH",
+    "title": "Samsung Galaxy S25 5G Snapdragon (Navy, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0H2J3PRKV",
+    "title": "Samsung Galaxy S25 5G (Icyblue, 12GB RAM, 256GB Storage) | Snapdragon 8 Elite for Galaxy | 50MP Triple Camera | 12MP Front Camera | 6.2\" Full HD+ Display | 4000mAh Battery",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:47:55.681Z"
+ },
+ {
+  "id": "samsung-galaxy-j2-2018-2gb-16gb",
+  "slug": "samsung-galaxy-j2-2018-2gb-16gb",
+  "name": "Samsung Galaxy J2 2018",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "variant": "2GB / 16GB",
+  "ramGb": 2,
+  "storageGb": 16,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/jgpfs7k0/mobile/a/q/y/samsung-j2-2018-sm-j250g-original-imaf4uwk3udf3uj4.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-galaxy-j2-2018-gold-16-gb/p/itmf5yh2sbgf3h8n?pid=MOBF47DRKFBAYVFX",
+    "title": "Samsung Galaxy J2 2018 (Gold, 16 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:48:22.991Z"
+ },
+ {
+  "id": "samsung-galaxy-s8-4gb-64gb",
+  "slug": "samsung-galaxy-s8-4gb-64gb",
+  "name": "Samsung Galaxy S8",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "variant": "4GB / 64GB",
+  "ramGb": 4,
+  "storageGb": 64,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/j1nvwcw0/mobile/q/w/v/samsung-galaxy-s8-plus-sm-g955f-original-imaet6mkffszygpy.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-galaxy-s8-midnight-black-64-gb/p/itmethryekvuhajh?pid=MOBESYV7WFY6K7ZX",
+    "title": "Samsung Galaxy S8 (Midnight Black, 64 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:48:41.978Z"
+ },
+ {
+  "id": "samsung-galaxy-on-nxt-3gb-16gb",
+  "slug": "samsung-galaxy-on-nxt-3gb-16gb",
+  "name": "Samsung Galaxy On Nxt",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "variant": "3GB / 16GB",
+  "ramGb": 3,
+  "storageGb": 16,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/jbqtqq80/mobile/e/z/z/samsung-galaxy-on-nxt-sm-g610fzkiins-original-imafff34qgyjw5pb.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-galaxy-nxt-black-16-gb/p/itmfyzyptzscnmkg?pid=MOBFYZYPVYFYNEZZ",
+    "title": "Samsung Galaxy On Nxt (Black, 16 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:49:04.208Z"
+ },
+ {
+  "id": "apple-iphone-16e-128gb",
+  "slug": "apple-iphone-16e-128gb",
+  "name": "Apple iPhone 16e",
+  "brand": "APPLE",
+  "category": "smartphones",
+  "variant": "128GB",
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/1/p/c/-original-imah9khhnfvstqka.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-iphone-16e-black-128-gb/p/itm730f9c68ad562?pid=MOBH9JVHHRBD4BZP",
+    "title": "Apple iPhone 16e (Black, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0GQVL6STN",
+    "title": "Apple iPhone 16e 128 GB: Built for Apple Intelligence, A18 Chip, Supersized Battery Life, 48MP Fusion. Camera, 15.40 cm (6.1″) Super Retina XDR Display; White",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:49:51.657Z"
+ },
+ {
+  "id": "apple-iphone-16e-256gb",
+  "slug": "apple-iphone-16e-256gb",
+  "name": "Apple iPhone 16e",
+  "brand": "APPLE",
+  "category": "smartphones",
+  "variant": "256GB",
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/u/r/r/-resized-original-imah9khh8wgzdafb.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-iphone-16e-white-256-gb/p/itm20137f3cfd0e6?pid=MOBH9JVHAKWSEHH6",
+    "title": "Apple iPhone 16e (White, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:50:18.448Z"
+ },
+ {
+  "id": "apple-iphone-18-pro-256gb",
+  "slug": "apple-iphone-18-pro-256gb",
+  "name": "Apple iPhone 18 Pro",
+  "brand": "APPLE",
+  "category": "smartphones",
+  "variant": "256GB",
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/y/3/n/-original-imahraz4kxuz4rgu.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-iphone-18-pro-burgundy-256-gb/p/itm2b2c10b01cc46?pid=MOBHQT5JBPDHYHJM",
+    "title": "Apple iPhone 18 Pro (Burgundy, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0HLL18KV6",
+    "title": "iPhone 18 Pro (256 GB) - BlackWith Apple Care",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:50:47.344Z"
+ },
+ {
+  "id": "apple-iphone-18-pro-max-1tb",
+  "slug": "apple-iphone-18-pro-max-1tb",
+  "name": "Apple iPhone 18 Pro max",
+  "brand": "APPLE",
+  "category": "smartphones",
+  "variant": "1TB",
+  "storageGb": 1024,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/b/4/7/-original-imahrazyadggh5tp.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-iphone-18-pro-max-burgundy-1-tb/p/itm935b953a6e8ad?pid=MOBHQT5JGBQ5D3PG",
+    "title": "Apple iPhone 18 Pro max (Burgundy, 1 TB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:51:12.302Z"
+ },
+ {
+  "id": "apple-iphone-17-pro-512gb",
+  "slug": "apple-iphone-17-pro-512gb",
+  "name": "Apple iPhone 17 Pro",
+  "brand": "APPLE",
+  "category": "smartphones",
+  "variant": "512GB",
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/b/j/o/-original-imahft5nm9eewyzh.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-iphone-17-pro-silver-512-gb/p/itmfe915ac778113?pid=MOBHFN6YWF7QVBBG",
+    "title": "Apple iPhone 17 Pro (Silver, 512 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:52:35.202Z"
+ },
+ {
+  "id": "apple-iphone-duo-256gb",
+  "slug": "apple-iphone-duo-256gb",
+  "name": "Apple iPhone Duo",
+  "brand": "APPLE",
+  "category": "smartphones",
+  "variant": "256GB",
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/t/k/k/-original-imahr2gn7frppzdu.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-iphone-duo-star-white-256-gb/p/itm7a74e1c6af48a?pid=MOBHQT5J5FDZMD89",
+    "title": "Apple iPhone Duo (Star White, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:53:12.976Z"
+ },
+ {
+  "id": "apple-iphone-air-256gb",
+  "slug": "apple-iphone-air-256gb",
+  "name": "Apple iPhone Air",
+  "brand": "APPLE",
+  "category": "smartphones",
+  "variant": "256GB",
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/r/y/1/-resized-original-imahft57fwtucrsa.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-iphone-air-space-black-256-gb/p/itm98092611013dd?pid=MOBHFN6YV7VZGNFZ",
+    "title": "Apple iPhone Air (Space Black, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0FQFBDQJ1",
+    "title": "Apple iPhone Air (256 GB) - Space Black",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:53:15.134Z"
+ },
+ {
+  "id": "oppo-find-x9s-12gb-512gb",
+  "slug": "oppo-find-x9s-12gb-512gb",
+  "name": "OPPO Find X9s",
+  "brand": "OPPO",
+  "category": "smartphones",
+  "variant": "12GB / 512GB",
+  "ramGb": 12,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/3/x/x/-resized-original-imahnhztzrzxnwdg.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oppo-find-x9s-midnight-grey-256-gb/p/itmeca45f29bf010?pid=MOBHN7ZWY3GUHTHB",
+    "title": "OPPO Find X9s (Lavender Sky, 512 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0GZ7KC3KQ",
+    "title": "OPPO Find X9s 5G (Midnight Grey, 12GB, 512GB) | Hasselblad 50MP Triple Camera | 120× Super Zoom | MediaTek Dimensity 9500s | 7025mAh 80W SUPERVOOC | ColorOS 16",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:55:16.495Z"
+ },
+ {
+  "id": "oppo-k14x-5g-6gb-128gb",
+  "slug": "oppo-k14x-5g-6gb-128gb",
+  "name": "OPPO K14x 5G",
+  "brand": "OPPO",
+  "category": "smartphones",
+  "variant": "6GB / 128GB",
+  "ramGb": 6,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/8/u/n/-resized-original-imahpn3dg5zvnbzy.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oppo-k14x-5g-6500mah-45w-supervooc-charger-ai-prism-violet-128-gb/p/itmdcac5ae642971?pid=MOBHPHSHQF9SHK43",
+    "title": "OPPO K14x 5G 6500mAh and 45W SUPERVOOC Charger & AI (Prism Violet, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0GNHKT8FZ",
+    "title": "OPPO K14x 5G (Prism Violet, 6GB RAM, 128GB Storage) | 6500mAh Battery and 45W Fast Charging | 5G Connectivity and Large Display | AI Camera with Dual SIM | Android Smartphone",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:55:47.698Z"
+ },
+ {
+  "id": "oppo-f35-5g-8gb-128gb",
+  "slug": "oppo-f35-5g-8gb-128gb",
+  "name": "OPPO F35 5G",
+  "brand": "OPPO",
+  "category": "smartphones",
+  "variant": "8GB / 128GB",
+  "ramGb": 8,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/1/u/r/-original-imahrupgbmyzhvcf.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oppo-f35-5g-titanium-grey-128-gb/p/itm337202b9d6fc7?pid=MOBHRHZHXUBVTAPU",
+    "title": "OPPO F35 5G (Wave Blue, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0HJQWWPL5",
+    "title": "OPPO F35 5G | 8GB+128GB | Wave Blue | 8000mAh Battery + 80W SUPERVOOC | 6.57\" 120Hz AMOLED Display | Dimensity 6360 MAX 5G | 50MP Front & 50MP Rear Camera | IP69K Water & Dust Resistance",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:56:19.911Z"
+ },
+ {
+  "id": "oppo-k13-5g-with-8gb-256gb",
+  "slug": "oppo-k13-5g-with-8gb-256gb",
+  "name": "OPPO K13 5G with",
+  "brand": "OPPO",
+  "category": "smartphones",
+  "variant": "8GB / 256GB",
+  "ramGb": 8,
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/w/a/g/-original-imahm5cxajhxvhsk.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oppo-k13-5g-7000mah-80w-supervooc-charger-in-the-box-icy-purple-256-gb/p/itm6f2ebf6d205cf?pid=MOBHB392HWDHA8HH",
+    "title": "OPPO K13 5G with 7000mAh and 80W SUPERVOOC Charger In-The-Box (Icy Purple, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:56:36.229Z"
+ },
+ {
+  "id": "oppo-f33-5g-8gb-128gb",
+  "slug": "oppo-f33-5g-8gb-128gb",
+  "name": "OPPO F33 5G",
+  "brand": "OPPO",
+  "category": "smartphones",
+  "variant": "8GB / 128GB",
+  "ramGb": 8,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/z/p/q/-resized-original-imahmjjrrhb9gfz5.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oppo-f33-5g-forest-green-256-gb/p/itm8c5d4a65602fd?pid=MOBHM48FPDYAV84F",
+    "title": "OPPO F33 5G (Pearl White, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0GV3NRMKF",
+    "title": "OPPO F33 5G Smartphone (8GB RAM, 128GB Storage, Forest Green) |50MP AI Camera |7000mAh Long Battery |45W Fast Charging-with No Cost EMI/Bank Offers",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:56:55.068Z"
+ },
+ {
+  "id": "oppo-reno13-5g-8gb-256gb",
+  "slug": "oppo-reno13-5g-8gb-256gb",
+  "name": "OPPO Reno13 5G",
+  "brand": "OPPO",
+  "category": "smartphones",
+  "variant": "8GB / 256GB",
+  "ramGb": 8,
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/p/5/w/reno13-5g-cph2689-oppo-original-imah89ybhs2fpcpn.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oppo-reno13-5g-ivory-white-256-gb/p/itm8df418b666678?pid=MOBH92AG9FYHYMZ3",
+    "title": "OPPO Reno13 5G (Ivory White, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T10:57:10.494Z"
+ },
+ {
+  "id": "vivo-t5-lite-5g-4gb-128gb",
+  "slug": "vivo-t5-lite-5g-4gb-128gb",
+  "name": "vivo T5 Lite 5G",
+  "brand": "Vivo",
+  "category": "smartphones",
+  "variant": "4GB / 128GB",
+  "ramGb": 4,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/q/o/c/-resized-original-imahpdscch8sdmcq.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/vivo-t5-lite-44w-5g-twilight-shadow-64-gb/p/itm5420c578ec2df?pid=MOBHNDTDQCGAFYXG",
+    "title": "vivo T5 Lite 44W 5G (Twilight Shadow, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0HCP39GFN",
+    "title": "vivo T5 Lite 5G Smartphone, Wave Blue, 128GB, 4GB RAM",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:58:34.476Z"
+ },
+ {
+  "id": "vivo-t4-lite-5g-4gb-4gb",
+  "slug": "vivo-t4-lite-5g-4gb-4gb",
+  "name": "Vivo T4 Lite 5G",
+  "brand": "Vivo",
+  "category": "smartphones",
+  "variant": "4GB / 4GB",
+  "ramGb": 4,
+  "storageGb": 4,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/4/r/i/-original-imahnq7mcqxru4nv.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/vivo-t4-lite-5g-titanium-gold-2026-4gb-64gb/p/itm49fb53d099f3c?pid=MOBHNCRKA4XQFSRM",
+    "title": "Vivo T4 Lite 5G (Prism Blue 2026) ( 4GB 64GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0H93TYZPH",
+    "title": "VIVO T4 Lite 5G 4GB RAM, 64 GB Storage, Titanium Gold | 6.74&#x27;&#x27; HD+ 90Hz LCD | Dimensity 6300 | 50MP Dual AI Camera | Android 14 | 6000mAh Battery | IP64 | Side Fingerprint | 15W Charging | Dual SIM VIVO T4 Lite 5G 4GB RAM, 64 GB Storage, Titanium Gold | 6.74'' HD+ 90Hz LCD | Dimensity 6300 | 50MP Dual AI Camera | Android 14 | 6000mAh Battery | IP64 | Side Fingerprint | 15W Charging | Dual SIM",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T10:59:52.843Z"
+ },
+ {
+  "id": "vivo-t5e-4gb-64gb",
+  "slug": "vivo-t5e-4gb-64gb",
+  "name": "vivo T5e",
+  "brand": "Vivo",
+  "category": "smartphones",
+  "variant": "4GB / 64GB",
+  "ramGb": 4,
+  "storageGb": 64,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/n/9/x/-resized-original-imahphx62ufczxgm.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/vivo-t5e-shadow-grey-64-gb/p/itm180ca0a991a2b?pid=MOBHPBM6FNMA7ZC7",
+    "title": "vivo T5e (Shadow Grey, 64 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:00:08.627Z"
+ },
+ {
+  "id": "vivo-x300-fe-12gb-256gb",
+  "slug": "vivo-x300-fe-12gb-256gb",
+  "name": "vivo X300 FE",
+  "brand": "Vivo",
+  "category": "smartphones",
+  "variant": "12GB / 256GB",
+  "ramGb": 12,
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/n/q/b/-resized-original-imahnhc3jzeqmvh8.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/vivo-x300-fe-urban-olive-256-gb/p/itm0c1929579cabb?pid=MOBHMKZ8KFFYHSZ5",
+    "title": "vivo X300 FE (Urban Olive, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0GX94B58L",
+    "title": "vivo X300 FE 5G (Urban Olive, 12GB RAM, 256GB Storage) with No Cost EMI/Additional Exchange Offers",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T11:00:31.766Z"
+ },
+ {
+  "id": "vivo-x300-ultra-16gb-512gb",
+  "slug": "vivo-x300-ultra-16gb-512gb",
+  "name": "vivo X300 Ultra",
+  "brand": "Vivo",
+  "category": "smartphones",
+  "variant": "16GB / 512GB",
+  "ramGb": 16,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/i/l/s/-resized-original-imahnhc3hzmawdqz.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/vivo-x300-ultra-eclipse-black-photographer-kit-512-gb/p/itmf44c5dc872130?pid=MOBHMKZ8K8YRHE4P",
+    "title": "vivo X300 Ultra (Victory Green, 512 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0GWMH3LQW",
+    "title": "vivo X300 Ultra 5G (Eclipse Black, 16GB RAM, 512GB Storage) with No Cost EMI/Additional Exchange Offers",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T11:00:58.472Z"
+ },
+ {
+  "id": "vivo-v60e-8gb-128gb",
+  "slug": "vivo-v60e-8gb-128gb",
+  "name": "vivo V60e",
+  "brand": "Vivo",
+  "category": "smartphones",
+  "variant": "8GB / 128GB",
+  "ramGb": 8,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/a/p/v/-resized-original-imahgjfvtjnqabka.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/vivo-v60e-elite-purple-128-gb/p/itmf871852657b21?pid=MOBHGY7Z9RCDDDGS",
+    "title": "vivo V60e (Elite Purple, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:01:20.258Z"
+ },
+ {
+  "id": "vivo-x-fold5-5g-16gb-512gb",
+  "slug": "vivo-x-fold5-5g-16gb-512gb",
+  "name": "vivo X Fold5 5G",
+  "brand": "Vivo",
+  "category": "smartphones",
+  "variant": "16GB / 512GB",
+  "ramGb": 16,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/o/q/y/x-fold5-5g-v2429-vivo-resized-original-imahkaneuud6hce6.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/vivo-x-fold5-titanium-gray-512-gb/p/itm7a261c3ce8590?pid=MOBHDT6U6MEFZ7TB",
+    "title": "vivo X Fold5 5G (Grey, 512 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:01:47.817Z"
+ },
+ {
+  "id": "realme-9-5g-6gb-128gb",
+  "slug": "realme-9-5g-6gb-128gb",
+  "name": "realme 9 5G",
+  "brand": "Realme",
+  "category": "smartphones",
+  "variant": "6GB / 128GB",
+  "ramGb": 6,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/l0jwbrk0/mobile/a/p/r/-original-imagcb64gwkhzdk5.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/realme-9-5g-supersonic-black-64-gb/p/itm4f3814d50ff53?pid=MOBGC2Q5JHRNRFKY",
+    "title": "realme 9 5G (Stargaze White, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:02:12.338Z"
+ },
+ {
+  "id": "realme-9-5g-se-6gb-128gb",
+  "slug": "realme-9-5g-se-6gb-128gb",
+  "name": "realme 9 5G SE",
+  "brand": "Realme",
+  "category": "smartphones",
+  "variant": "6GB / 128GB",
+  "ramGb": 6,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/l0jwbrk0/mobile/a/i/f/-original-imagcb65xhtbvfkx.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/realme-9-5g-se-azure-glow-128-gb/p/itmc13efe78f2116?pid=MOBGC2Q5JDDWEH8F",
+    "title": "realme 9 5G SE (Starry Glow, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:02:36.898Z"
+ },
+ {
+  "id": "realme-9-pro-5g-8gb-128gb",
+  "slug": "realme-9-pro-5g-8gb-128gb",
+  "name": "realme 9 Pro 5G",
+  "brand": "Realme",
+  "category": "smartphones",
+  "variant": "8GB / 128GB",
+  "ramGb": 8,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/v/c/v/-resized-original-imagbmf2gztrhvzr.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/realme-9-pro-5g-midnight-black-128-gb/p/itmce357e4a0ca24?pid=MOBGB4ZYSNJYHHQR",
+    "title": "realme 9 Pro 5G (Sunrise Blue, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:03:00.737Z"
+ },
+ {
+  "id": "realme-9i-4gb-128gb",
+  "slug": "realme-9i-4gb-128gb",
+  "name": "realme 9i",
+  "brand": "Realme",
+  "category": "smartphones",
+  "variant": "4GB / 128GB",
+  "ramGb": 4,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/s/5/d/-resized-original-imagagnfgh6ed7tp.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/realme-9i-prism-black-64-gb/p/itm3e9987219f652?pid=MOBGBMZHMUHYWFAE",
+    "title": "realme 9i (Prism Blue, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:03:46.338Z"
+ },
+ {
+  "id": "realme-c30-2gb-32gb",
+  "slug": "realme-c30-2gb-32gb",
+  "name": "realme C30",
+  "brand": "Realme",
+  "category": "smartphones",
+  "variant": "2GB / 32GB",
+  "ramGb": 2,
+  "storageGb": 32,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/l4ln8nk0/mobile/p/h/p/-original-imagfggryyzyvhgw.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/realme-c30-denim-black-32-gb/p/itmfcf69b2db5059?pid=MOBGF37G7FRK8FBJ",
+    "title": "realme C30 (Bamboo Green, 32 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:04:20.770Z"
+ },
+ {
+  "id": "realme-c31-3gb-32gb",
+  "slug": "realme-c31-3gb-32gb",
+  "name": "realme C31",
+  "brand": "Realme",
+  "category": "smartphones",
+  "variant": "3GB / 32GB",
+  "ramGb": 3,
+  "storageGb": 32,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/l1dwknk0/mobile/p/r/0/-original-imagcyj2prahc4pk.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/realme-c31-light-silver-32-gb/p/itme0f2960da9bbb?pid=MOBGCGVAXYT3EGYR",
+    "title": "realme C31 (Dark Green, 32 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:04:23.377Z"
+ },
+ {
+  "id": "realme-c35-4gb-128gb",
+  "slug": "realme-c35-4gb-128gb",
+  "name": "realme C35",
+  "brand": "Realme",
+  "category": "smartphones",
+  "variant": "4GB / 128GB",
+  "ramGb": 4,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/1/k/g/-resized-original-imagc7ukmgugpdfy.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/realme-c35-glowing-black-64-gb/p/itmafb045222b2cf?pid=MOBGBTHFZZN4ADNF",
+    "title": "realme C35 (Glowing Black, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:05:26.819Z"
+ },
+ {
+  "id": "redmi-note-15-se-5g-snapdragon-6gb-128gb",
+  "slug": "redmi-note-15-se-5g-snapdragon-6gb-128gb",
+  "name": "REDMI Note 15 SE 5G Snapdragon",
+  "brand": "REDMI",
+  "category": "smartphones",
+  "variant": "6GB / 128GB",
+  "ramGb": 6,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/z/b/z/-resized-original-imahn99tk2z4jh4j.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/redmi-note-15-se-5g-snapdragon-crimson-reserve-128-gb/p/itm9673d59744d29?pid=MOBHN52FTTUWZGBA",
+    "title": "REDMI Note 15 SE 5G Snapdragon (Crimson Reserve, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:05:38.470Z"
+ },
+ {
+  "id": "redmi-a7-pro-5g-4gb-64gb",
+  "slug": "redmi-a7-pro-5g-4gb-64gb",
+  "name": "REDMI A7 Pro 5G",
+  "brand": "REDMI",
+  "category": "smartphones",
+  "variant": "4GB / 64GB",
+  "ramGb": 4,
+  "storageGb": 64,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/n/b/o/a7-pro-5g-a7-pro-5g-redmi-resized-original-imahmp4zvn3qvuzg.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/redmi-a7-pro-5g-black-64-gb/p/itm88c66032a6b5e?pid=MOBHMJZYNVJ7T2GB",
+    "title": "REDMI A7 Pro 5G (Sunset Orange, 64 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0GS5Y7QBF",
+    "title": "Redmi A7 Pro 5G (Mist Blue, 4GB RAM, 64GB Storage) | Segment's Fastest Processor | Segment's Largest Battery | Segment's Largest & Smoothest 6.9in 120Hz Display",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T11:06:03.354Z"
+ },
+ {
+  "id": "redmi-note-15-se-5g-8gb-256gb",
+  "slug": "redmi-note-15-se-5g-8gb-256gb",
+  "name": "REDMI Note 15 SE 5G",
+  "brand": "REDMI",
+  "category": "smartphones",
+  "variant": "8GB / 256GB",
+  "ramGb": 8,
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/z/b/z/-resized-original-imahn99tk2z4jh4j.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/redmi-note-15-se-5g-crimson-reserve-256-gb/p/itm0a3d77a2bc839?pid=MOBHN52FUSYGZSZD",
+    "title": "REDMI Note 15 SE 5G (Crimson Reserve, 256 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0GX1L9X1W",
+    "title": "Redmi Note 15 SE 5G Smartphone, Crimson Reserve, 8GB RAM, 256GB, 5800mAh Battery, IP66 Military Grade",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T11:06:23.187Z"
+ },
+ {
+  "id": "redmi-15c-5g-8gb-128gb",
+  "slug": "redmi-15c-5g-8gb-128gb",
+  "name": "REDMI 15C 5G",
+  "brand": "REDMI",
+  "category": "smartphones",
+  "variant": "8GB / 128GB",
+  "ramGb": 8,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/p/q/s/15c-5g-2508crn2bi-redmi-original-imahjn7gbwyvkkfj.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/redmi-15c-5g-moonlight-blue-128-gb/p/itmc1345bb45eef3?pid=MOBHGGZ228KHHPQC",
+    "title": "REDMI 15C 5G (Midnight Black, 128 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:06:39.202Z"
+ },
+ {
+  "id": "redmi-note-15-pro-5g-special-edition-carbon-black-16gb-ram-512gb-rom-16gb-512gb",
+  "slug": "redmi-note-15-pro-5g-special-edition-carbon-black-16gb-ram-512gb-rom-16gb-512gb",
+  "name": "REDMI Note 15 Pro+ 5G Special Edition Carbon Black 16GB RAM 512GB ROM",
+  "brand": "REDMI",
+  "category": "smartphones",
+  "variant": "16GB / 512GB",
+  "ramGb": 16,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/c/t/o/-resized-original-imahqtbchgvzer78.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/redmi-note-15-pro-5g-special-carbon-black-16gb-ram-512gb-rom-carbon-black-512-gb/p/itmbbff4d12d3216?pid=MOBHPHU74JNPCVC7",
+    "title": "REDMI Note 15 Pro+ 5G Special Edition Carbon Black 16GB RAM 512GB ROM (Carbon Black, 512 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:07:08.302Z"
+ },
+ {
+  "id": "redmi-a7-3gb-64gb",
+  "slug": "redmi-a7-3gb-64gb",
+  "name": "REDMI A7",
+  "brand": "REDMI",
+  "category": "smartphones",
+  "variant": "3GB / 64GB",
+  "ramGb": 3,
+  "storageGb": 64,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/c/r/i/-resized-original-imahmkv53hvscyyc.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/redmi-a7-black-64-gb/p/itmb3debaedac31e?pid=MOBHMYVZJXHXRJYE",
+    "title": "REDMI A7 (Black, 64 GB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0GVFVND7C",
+    "title": "Redmi A7 4G (Sky Blue, 3 GB RAM, 64GB Storage) | Large 17.48cm (6.88) Smooth 120Hz Display | 5200mAh 2-Day Battery | Royale Design | Charger in the Box",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T11:07:35.389Z"
+ },
+ {
+  "id": "hp-victus-intel-core-i5-13th-gen-13420-h-16gb-512gb",
+  "slug": "hp-victus-intel-core-i5-13th-gen-13420-h-16gb-512gb",
+  "name": "HP Victus Intel Core i5 13th Gen 13420 H",
+  "brand": "HP",
+  "category": "laptops",
+  "variant": "16GB / 512GB",
+  "ramGb": 16,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/f/5/j/-original-imahrz92h2zqqpgs.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/hp-victus-intel-core-i5-13th-gen-13420-h-16-gb-512-gb-ssd-windows-11-home-6-graphics-nvidia-geforce-rtx-3050-15-fa2196tx-15-fa2197tx-gaming-laptop/p/itm8143e1b0af034?pid=COMHGWQESQN4BAHV",
+    "title": "HP Victus Intel Core i5 13th Gen 13420 H - (16 GB/512 GB SSD/Windows 11 Home/6 GB Graphics/NVIDIA GeForce RTX 3050) 15-fa2196tx / 15-fa2197TX Gaming Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:08:01.683Z"
+ },
+ {
+  "id": "hp-omnibook-3-next-gen-ai-pc-snapdragon-x-16gb-512gb",
+  "slug": "hp-omnibook-3-next-gen-ai-pc-snapdragon-x-16gb-512gb",
+  "name": "HP Omnibook 3 Next Gen AI PC Snapdragon X",
+  "brand": "HP",
+  "category": "laptops",
+  "variant": "16GB / 512GB",
+  "ramGb": 16,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/q/5/b/-original-imahrbztrzafwazg.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/hp-omnibook-3-next-gen-ai-pc-snapdragon-x-16-gb-512-gb-ssd-windows-11-home-14-hz0024qu-laptop/p/itmbd5346cd09abc?pid=COMHZGK2ACSECZB5",
+    "title": "HP Omnibook 3 Next Gen AI PC Snapdragon X - (16 GB/512 GB SSD/Windows 11 Home) Omnibook 3 14-hz0024QU Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:08:26.371Z"
+ },
+ {
+  "id": "hp-14-ai-pc-intel-core-ultra-7-155h-16gb-512gb",
+  "slug": "hp-14-ai-pc-intel-core-ultra-7-155h-16gb-512gb",
+  "name": "HP 14 AI PC Intel Core Ultra 7 155H",
+  "brand": "HP",
+  "category": "laptops",
+  "variant": "16GB / 512GB",
+  "ramGb": 16,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/r/m/m/-original-imahr5dr8zpzrmmv.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/hp-14-ai-pc-intel-core-ultra-7-155h-16-gb-512-gb-ssd-windows-11-home-14-ep1151tu-14-gr1036tu-thin-light-laptop/p/itmb03e7985652f2?pid=COMHF8G932EYZAJF",
+    "title": "HP 14 AI PC Intel Core Ultra 7 155H - (16 GB/512 GB SSD/Windows 11 Home) 14-ep1151TU/14-gr1036TU Thin and Light Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:08:47.583Z"
+ },
+ {
+  "id": "hp-15-2026-ddr5-5600mhz-amd-ryzen-5-hexa-core-7535u-8gb-512gb",
+  "slug": "hp-15-2026-ddr5-5600mhz-amd-ryzen-5-hexa-core-7535u-8gb-512gb",
+  "name": "HP 15 (2026) DDR5 5600Mhz AMD Ryzen 5 Hexa Core 7535U",
+  "brand": "HP",
+  "category": "laptops",
+  "variant": "8GB / 512GB",
+  "ramGb": 8,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/8/o/c/15-thin-and-light-laptop-hp-original-imahrmhw34rbqnv5.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/hp-15-2026-ddr5-5600mhz-amd-ryzen-5-hexa-core-7535u-8-gb-512-gb-ssd-windows-11-home-copilot-key-thin-light-laptop/p/itm8b5a333ff3179?pid=COMHRMN2VVMGCYAY",
+    "title": "HP 15 (2026) DDR5 5600Mhz AMD Ryzen 5 Hexa Core 7535U - (8 GB/512 GB SSD/Windows 11 Home) 15 - Copilot Key Thin and Light Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:09:08.239Z"
+ },
+ {
+  "id": "hp-omnibook-3-next-gen-ai-pc-snapdragon-x-8gb-512gb",
+  "slug": "hp-omnibook-3-next-gen-ai-pc-snapdragon-x-8gb-512gb",
+  "name": "HP Omnibook 3 Next Gen AI PC Snapdragon X",
+  "brand": "HP",
+  "category": "laptops",
+  "variant": "8GB / 512GB",
+  "ramGb": 8,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/i/k/c/-original-imahrdy2y5gaxjys.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/hp-omnibook-3-next-gen-ai-pc-snapdragon-x-8-gb-512-gb-ssd-windows-11-home-14-hz0056qu-laptop/p/itme5ec3bea8ac97?pid=COMHR3J3CCHHP7VZ",
+    "title": "HP Omnibook 3 Next Gen AI PC Snapdragon X - (8 GB/512 GB SSD/Windows 11 Home) 14-hz0056QU Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:09:28.982Z"
+ },
+ {
+  "id": "lenovo-100e-chromebook-gen-4-mediatek-kompanio-520-4gb-32gb",
+  "slug": "lenovo-100e-chromebook-gen-4-mediatek-kompanio-520-4gb-32gb",
+  "name": "Lenovo 100e Chromebook Gen 4 MediaTek Kompanio 520",
+  "brand": "Lenovo",
+  "category": "laptops",
+  "variant": "4GB / 32GB",
+  "ramGb": 4,
+  "storageGb": 32,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/c/g/4/-enriched-transparent-original-imahgfdyf6grkw9r.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/lenovo-100e-chromebook-gen-4-mediatek-kompanio-520-4-gb-32-gb-emmc-storage-chrome-os/p/itm041aea27f1885?pid=COMHA9FK8YXVUUWA",
+    "title": "Lenovo 100e Chromebook Gen 4 MediaTek Kompanio 520 - (4 GB/32 GB EMMC Storage/Chrome OS) 100e Chromebook Gen 4 Chromebook",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:09:56.081Z"
+ },
+ {
+  "id": "lenovo-chromebook-11ijl9-intel-celeron-dual-core-n4500-4gb-64gb",
+  "slug": "lenovo-chromebook-11ijl9-intel-celeron-dual-core-n4500-4gb-64gb",
+  "name": "Lenovo Chromebook 11IJL9 Intel Celeron Dual Core N4500",
+  "brand": "Lenovo",
+  "category": "laptops",
+  "variant": "4GB / 64GB",
+  "ramGb": 4,
+  "storageGb": 64,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/t/r/u/-original-imahrbztnfnyrz5w.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/lenovo-chromebook-11ijl9-intel-celeron-dual-core-n4500-4-gb-64-gb-emmc-storage-chrome-os/p/itmd2a376187074e?pid=COMHCYMG83BGNQHH",
+    "title": "Lenovo Chromebook 11IJL9 Intel Celeron Dual Core N4500 - (4 GB/64 GB EMMC Storage/Chrome OS) Chromebook 11IJL9 Chromebook",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:10:17.301Z"
+ },
+ {
+  "id": "lenovo-ideapad-slim-3-with-1yr-adp-snapdragon-x-16gb-1tb",
+  "slug": "lenovo-ideapad-slim-3-with-1yr-adp-snapdragon-x-16gb-1tb",
+  "name": "Lenovo IdeaPad Slim 3 with 1Yr ADP Snapdragon X",
+  "brand": "Lenovo",
+  "category": "laptops",
+  "variant": "16GB / 1TB",
+  "ramGb": 16,
+  "storageGb": 1024,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/x/k/g/-original-imahrbztfzzqywdc.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/lenovo-ideapad-slim-3-1yr-adp-snapdragon-x-16-gb-1-tb-ssd-windows-11-home-15q8x10-thin-light-laptop/p/itm9f8e47980095e?pid=COMHHDEES8YNG4HP",
+    "title": "Lenovo IdeaPad Slim 3 with 1Yr ADP Snapdragon X - (16 GB/1 TB SSD/Windows 11 Home) 15Q8X10 Thin and Light Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:10:47.117Z"
+ },
+ {
+  "id": "lenovo-chromebook-mediatek-kompanio-520-4gb-128gb",
+  "slug": "lenovo-chromebook-mediatek-kompanio-520-4gb-128gb",
+  "name": "Lenovo Chromebook MediaTek Kompanio 520",
+  "brand": "Lenovo",
+  "category": "laptops",
+  "variant": "4GB / 128GB",
+  "ramGb": 4,
+  "storageGb": 128,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/f/e/m/-original-imahrbztynjhcxyg.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/lenovo-chromebook-mediatek-kompanio-520-4-gb-128-gb-emmc-storage-chrome-os-14m868/p/itm4dc67999fe3de?pid=COMGSYYSHRSUEGMG",
+    "title": "Lenovo Chromebook MediaTek Kompanio 520 - (4 GB/128 GB EMMC Storage/Chrome OS) 14M868 Chromebook",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:11:07.319Z"
+ },
+ {
+  "id": "lenovo-loq-intel-core-i7-14th-gen-14650hx-16gb-512gb",
+  "slug": "lenovo-loq-intel-core-i7-14th-gen-14650hx-16gb-512gb",
+  "name": "Lenovo LOQ Intel Core i7 14th Gen 14650HX",
+  "brand": "Lenovo",
+  "category": "laptops",
+  "variant": "16GB / 512GB",
+  "ramGb": 16,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/q/s/w/-original-imahrphffetkrhvw.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/lenovo-loq-intel-core-i7-14th-gen-14650hx-16-gb-512-gb-ssd-windows-11-home-6-graphics-nvidia-geforce-rtx-4050-144-hz-15irx9-gaming-laptop/p/itmc156376c456b5?pid=COMHR4HGMG3WV4QH",
+    "title": "Lenovo LOQ Intel Core i7 14th Gen 14650HX - (16 GB/512 GB SSD/Windows 11 Home/6 GB Graphics/NVIDIA GeForce RTX 4050/144 Hz) LOQ 15IRX9 Gaming Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:12:22.148Z"
+ },
+ {
+  "id": "avita-liber-v14-intel-core-i7-10th-gen-10510u-16gb-1tb",
+  "slug": "avita-liber-v14-intel-core-i7-10th-gen-10510u-16gb-1tb",
+  "name": "Avita Liber V14 Intel Core i7 10th Gen 10510U",
+  "brand": "Avita",
+  "category": "laptops",
+  "variant": "16GB / 1TB",
+  "ramGb": 16,
+  "storageGb": 1024,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/u/v/j/v14-thin-and-light-laptop-avita-original-imah3mx94pwc4yxy.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/avita-liber-core-i7-10th-gen-16-gb-1-tb-ssd-windows-10-home-ns14a8inr671-pag-thin-light-laptop/p/itmbe8a49652ca6f?pid=COMFV2DHBEDNGJTD",
+    "title": "Avita Liber V14 Intel Core i7 10th Gen 10510U - (16 GB/1 TB SSD/Windows 11 Home) NS14A8INR671-PAG Thin and Light Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:12:36.307Z"
+ },
+ {
+  "id": "asus-expertbook-p1-intel-core-3-100u-8gb-512gb",
+  "slug": "asus-expertbook-p1-intel-core-3-100u-8gb-512gb",
+  "name": "ASUS ExpertBook P1 Intel Core 3 100U",
+  "brand": "ASUS",
+  "category": "laptops",
+  "variant": "8GB / 512GB",
+  "ramGb": 8,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/e/z/v/-original-imahs3nemjpubckg.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/asus-expertbook-p1-intel-core-3-100u-8-gb-512-gb-ssd-windows-11-home-p1403cvayb-s62421ws-thin-light-laptop/p/itm9635bb026df5b?pid=COMHQY8B7GP3TH2J",
+    "title": "ASUS ExpertBook P1 Intel Core 3 100U - (8 GB/512 GB SSD/Windows 11 Home) P1403CVAYB-S62421WS Thin and Light Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:13:51.800Z"
+ },
+ {
+  "id": "asus-chromebook-cx14-intel-celeron-dual-core-n50-4gb-64gb",
+  "slug": "asus-chromebook-cx14-intel-celeron-dual-core-n50-4gb-64gb",
+  "name": "ASUS Chromebook CX14 Intel Celeron Dual Core N50",
+  "brand": "ASUS",
+  "category": "laptops",
+  "variant": "4GB / 64GB",
+  "ramGb": 4,
+  "storageGb": 64,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/f/u/d/-enriched-transparent-2-original-imahmhhncbddugp2.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/asus-chromebook-cx14-intel-celeron-dual-core-n50-4-gb-64-gb-emmc-storage-chrome-os-cx1405cta-s60620-laptop/p/itm5a14f3731bf15?pid=COMHKQA3R42GHHJF",
+    "title": "ASUS Chromebook CX14 Intel Celeron Dual Core N50 - (4 GB/64 GB EMMC Storage/Chrome OS) CX1405CTA-S60620 Chromebook Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:13:54.050Z"
+ },
+ {
+  "id": "asus-expertbook-p5-with-full-metal-oled-ai-pc-1-yr-adp-intel-core-ultra-5-225h-16gb-512gb",
+  "slug": "asus-expertbook-p5-with-full-metal-oled-ai-pc-1-yr-adp-intel-core-ultra-5-225h-16gb-512gb",
+  "name": "ASUS ExpertBook P5 with Full Metal OLED AI PC 1 Yr ADP Intel Core Ultra 5 225H",
+  "brand": "ASUS",
+  "category": "laptops",
+  "variant": "16GB / 512GB",
+  "ramGb": 16,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/d/5/y/-original-imahr5drjd9ytpgf.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/asus-expertbook-p5-full-metal-oled-ai-pc-1-yr-adp-intel-core-ultra-5-225h-16-gb-512-gb-ssd-windows-11-home-p5406cca-sf0162ws-thin-light-laptop/p/itm0bac7126cc72b?pid=COMHHT9GEJYTRY9N",
+    "title": "ASUS ExpertBook P5 with Full Metal OLED AI PC 1 Yr ADP Intel Core Ultra 5 225H - (16 GB/512 GB SSD/Windows 11 Home) P5406CCA-SF0162WS Thin and Light Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:14:10.295Z"
+ },
+ {
+  "id": "asus-expertbook-p1-with-1-yr-adp-i5-14th-gen-intel-core-5-210h-16gb-512gb",
+  "slug": "asus-expertbook-p1-with-1-yr-adp-i5-14th-gen-intel-core-5-210h-16gb-512gb",
+  "name": "ASUS ExpertBook P1 with 1 Yr ADP (i5 14th Gen) Intel Core 5 210H",
+  "brand": "ASUS",
+  "category": "laptops",
+  "variant": "16GB / 512GB",
+  "ramGb": 16,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/q/m/t/-original-imahs3nedjwy4nxd.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/asus-expertbook-p1-1-yr-adp-i5-14th-gen-intel-core-5-210h-16-gb-512-gb-ssd-windows-11-home-p1403cva-s61565ws-p1403cvayb-s62423ws-thin-light-laptop/p/itmd8d14da7d4e32?pid=COMHGYAFJWATPZ8K",
+    "title": "ASUS ExpertBook P1 with 1 Yr ADP (i5 14th Gen) Intel Core 5 210H - (16 GB/512 GB SSD/Windows 11 Home) P1403CVA-S61565WS / P1403CVAYB-S62423WS Thin and Light Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:14:39.510Z"
+ },
+ {
+  "id": "dell-alienware-15-amd-ryzen-7-260-16gb-512gb",
+  "slug": "dell-alienware-15-amd-ryzen-7-260-16gb-512gb",
+  "name": "DELL Alienware 15 AMD Ryzen 7 260",
+  "brand": "DELL",
+  "category": "laptops",
+  "variant": "16GB / 512GB",
+  "ramGb": 16,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/s/w/r/-original-imahrbze7zgzqmca.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/dell-alienware-15-amd-ryzen-7-260-16-gb-512-gb-ssd-windows-11-home-6-graphics-nvidia-geforce-rtx-3050-165-hz-can15265cto03mino-gaming-laptop/p/itm6eee8325fa798?pid=COMHPH5FHSZMCPV4",
+    "title": "DELL Alienware 15 AMD Ryzen 7 260 - (16 GB/512 GB SSD/Windows 11 Home/6 GB Graphics/NVIDIA GeForce RTX 3050/165 Hz) CAN15265CTO03MINO Gaming Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:15:00.932Z"
+ },
+ {
+  "id": "dell-15-inspiron-intel-core-3-16gb-512gb",
+  "slug": "dell-15-inspiron-intel-core-3-16gb-512gb",
+  "name": "DELL 15 Inspiron Intel Core 3",
+  "brand": "DELL",
+  "category": "laptops",
+  "variant": "16GB / 512GB",
+  "ramGb": 16,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/n/y/m/-original-imahrux9xjqzyhjz.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/dell-15-inspiron-intel-core-3-16-gb-512-gb-ssd-windows-11-home-dc15250-thin-light-laptop/p/itm7e498a75536a6?pid=COMHD99WCABHRWQN",
+    "title": "DELL 15 Inspiron Intel Core 3 - (16 GB/512 GB SSD/Windows 11 Home) DC15250 Thin and Light Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:15:27.874Z"
+ },
+ {
+  "id": "dell-15-inspiron-intel-core-3-100u-8gb-512gb",
+  "slug": "dell-15-inspiron-intel-core-3-100u-8gb-512gb",
+  "name": "DELL 15 Inspiron Intel Core 3 100U",
+  "brand": "DELL",
+  "category": "laptops",
+  "variant": "8GB / 512GB",
+  "ramGb": 8,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/z/k/t/-original-imahrux95udxvzf8.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/dell-15-inspiron-intel-core-3-100u-8-gb-512-gb-ssd-windows-11-home-dc15250-thin-light-laptop/p/itm6301210b49374?pid=COMHFSGXNDCHA5QN",
+    "title": "DELL 15 Inspiron Intel Core 3 100U - (8 GB/512 GB SSD/Windows 11 Home) DC15250 Thin and Light Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:15:50.561Z"
+ },
+ {
+  "id": "dell-15-2026-amd-ryzen-5-hexa-core-7530u-16gb-512gb",
+  "slug": "dell-15-2026-amd-ryzen-5-hexa-core-7530u-16gb-512gb",
+  "name": "DELL 15 (2026) AMD Ryzen 5 Hexa Core 7530U",
+  "brand": "DELL",
+  "category": "laptops",
+  "variant": "16GB / 512GB",
+  "ramGb": 16,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/y/l/w/-original-imahrux9gb8kngjt.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/dell-15-2026-amd-ryzen-5-hexa-core-7530u-16-gb-512-gb-ssd-windows-11-home-dc15255-thin-light-laptop/p/itmd20ac87f34826?pid=COMHDWZ6CMGSZFHJ",
+    "title": "DELL 15 (2026) AMD Ryzen 5 Hexa Core 7530U - (16 GB/512 GB SSD/Windows 11 Home) DC15255 Thin and Light Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:16:12.595Z"
+ },
+ {
+  "id": "dell-14-plus-next-gen-ai-pc-microsoft-office-home-2024-intel-core-ultra-5-226v-16gb-512gb",
+  "slug": "dell-14-plus-next-gen-ai-pc-microsoft-office-home-2024-intel-core-ultra-5-226v-16gb-512gb",
+  "name": "DELL 14 Plus Next Gen AI PC Microsoft Office Home 2024 Intel Core Ultra 5 226V",
+  "brand": "DELL",
+  "category": "laptops",
+  "variant": "16GB / 512GB",
+  "ramGb": 16,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/y/x/z/-original-imahs3neucgguqz7.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/dell-14-plus-next-gen-ai-pc-microsoft-office-home-2024-intel-core-ultra-5-226v-16-gb-512-gb-ssd-windows-11-home-db14250-thin-light-laptop/p/itm35f6fc2e7327a?pid=COMHEARK9EASHAA9",
+    "title": "DELL 14 Plus Next Gen AI PC Microsoft Office Home 2024 Intel Core Ultra 5 226V - (16 GB/512 GB SSD/Windows 11 Home) DB14250 Thin and Light Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:16:32.584Z"
+ },
+ {
+  "id": "acer-aspire-14-ai-office-2024-m365-basic-snapdragon-x-16gb-512gb",
+  "slug": "acer-aspire-14-ai-office-2024-m365-basic-snapdragon-x-16gb-512gb",
+  "name": "Acer Aspire 14 AI Office 2024 + M365 Basic Snapdragon X",
+  "brand": "Acer",
+  "category": "laptops",
+  "variant": "16GB / 512GB",
+  "ramGb": 16,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/u/5/b/-original-imahr5dsyfvytum4.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/acer-aspire-14-ai-office-2024-m365-basic-snapdragon-x-16-gb-512-gb-ssd-windows-11-home-a14-11m-thin-light-laptop/p/itm08730687919bb?pid=COMHFSHUTDFXBZKR",
+    "title": "Acer Aspire 14 AI Office 2024 + M365 Basic Snapdragon X - (16 GB/512 GB SSD/Windows 11 Home) A14-11M Thin and Light Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:16:50.295Z"
+ },
+ {
+  "id": "acer-aspire-7-i5-14th-gen-intel-core-5-210h-16gb-512gb",
+  "slug": "acer-aspire-7-i5-14th-gen-intel-core-5-210h-16gb-512gb",
+  "name": "Acer Aspire 7(i5 14th Gen) Intel Core 5 210H",
+  "brand": "Acer",
+  "category": "laptops",
+  "variant": "16GB / 512GB",
+  "ramGb": 16,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/2/o/f/-original-imahfjepscrwrnvv.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/acer-aspire-7-i5-14th-gen-intel-core-5-210h-16-gb-512-gb-ssd-windows-11-home-6-graphics-nvidia-geforce-rtx-4050-a715-79g-gaming-laptop/p/itm96c08ed7d9792?pid=COMHMQGHHKWNM6AW",
+    "title": "Acer Aspire 7(i5 14th Gen) Intel Core 5 210H - (16 GB/512 GB SSD/Windows 11 Home/6 GB Graphics/NVIDIA GeForce RTX 4050) A715-79G Gaming Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:18:04.540Z"
+ },
+ {
+  "id": "acer-aspire-14-amd-ryzen-5-3500u-8gb-256gb",
+  "slug": "acer-aspire-14-amd-ryzen-5-3500u-8gb-256gb",
+  "name": "Acer Aspire 14 AMD Ryzen 5 3500U",
+  "brand": "Acer",
+  "category": "laptops",
+  "variant": "8GB / 256GB",
+  "ramGb": 8,
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/l/x/q/-original-imahr5drauffegkj.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/acer-aspire-14-amd-ryzen-5-3500u-8-gb-256-gb-ssd-windows-11-home-as14-39-notebook/p/itmcebc71222b7d0?pid=COMHPDSBZGUAUVBT",
+    "title": "Acer Aspire 14 AMD Ryzen 5 3500U - (8 GB/256 GB SSD/Windows 11 Home) AS14-39 Notebook",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:18:06.803Z"
+ },
+ {
+  "id": "acer-aspire-7-intel-core-5-210h-16gb-512gb",
+  "slug": "acer-aspire-7-intel-core-5-210h-16gb-512gb",
+  "name": "Acer Aspire 7 Intel Core 5 210H",
+  "brand": "Acer",
+  "category": "laptops",
+  "variant": "16GB / 512GB",
+  "ramGb": 16,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/n/y/6/-original-imahr5drrgeak6nz.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/acer-aspire-7-intel-core-5-210h-16-gb-512-gb-ssd-windows-11-home-4-graphics-nvidia-geforce-rtx-3050-a715-79g-gaming-laptop/p/itm16e348955bedb?pid=COMHPE4FG5QGHGZH",
+    "title": "Acer Aspire 7 Intel Core 5 210H - (16 GB/512 GB SSD/Windows 11 Home/4 GB Graphics/NVIDIA GeForce RTX 3050) A715-79G Gaming Laptop",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:18:25.476Z"
+ },
+ {
+  "id": "acer-aspire-14-amd-ryzen-3-3200u-8gb-512gb",
+  "slug": "acer-aspire-14-amd-ryzen-3-3200u-8gb-512gb",
+  "name": "Acer Aspire 14 AMD Ryzen 3 3200U",
+  "brand": "Acer",
+  "category": "laptops",
+  "variant": "8GB / 512GB",
+  "ramGb": 8,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/n/d/z/-original-imahr5dshqxdfjmd.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/acer-aspire-14-amd-ryzen-3-3200u-8-gb-512-gb-ssd-windows-11-home-as14-39-notebook/p/itm4f3c5d31d72cf?pid=COMHPDSBJKJFC7MN",
+    "title": "Acer Aspire 14 AMD Ryzen 3 3200U - (8 GB/512 GB SSD/Windows 11 Home) AS14-39 Notebook",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:18:51.203Z"
+ },
+ {
+  "id": "apple-macbook-air-m5-2026-m5-16gb-512gb",
+  "slug": "apple-macbook-air-m5-2026-m5-16gb-512gb",
+  "name": "Apple MacBook Air (M5, 2026) M5",
+  "brand": "APPLE",
+  "category": "laptops",
+  "variant": "16GB / 512GB",
+  "ramGb": 16,
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/m/y/t/-enriched-transparent-2-original-imahzxavagexcfpp.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-macbook-air-m5-2026-m5-16-gb-512-gb-ssd-tahoe-mdhe4hn-a/p/itm8505e2f874525?pid=COMHZQX47WQ7YJZP",
+    "title": "Apple MacBook Air (M5, 2026) M5 - (16 GB/512 GB SSD/Tahoe) MDHE4HN/A",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:19:08.636Z"
+ },
+ {
+  "id": "apple-macbook-air-m5-2026-m5-24gb-1tb",
+  "slug": "apple-macbook-air-m5-2026-m5-24gb-1tb",
+  "name": "Apple MacBook Air (M5, 2026) M5",
+  "brand": "APPLE",
+  "category": "laptops",
+  "variant": "24GB / 1TB",
+  "ramGb": 24,
+  "storageGb": 1024,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/n/o/s/-original-imahzxav5kq8gade.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-macbook-air-m5-2026-m5-24-gb-1-tb-ssd-tahoe-mdhk4hn-a/p/itm81706d46d2612?pid=COMHZQX4GRPZZEU3",
+    "title": "Apple MacBook Air (M5, 2026) M5 - (24 GB/1 TB SSD/Tahoe) MDHK4HN/A",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:20:31.832Z"
+ },
+ {
+  "id": "apple-macbook-pro-m5-max-2026-m5-max-48gb-2tb",
+  "slug": "apple-macbook-pro-m5-max-2026-m5-max-48gb-2tb",
+  "name": "Apple MacBook Pro (M5 Max, 2026) M5 Max",
+  "brand": "APPLE",
+  "category": "laptops",
+  "variant": "48GB / 2TB",
+  "ramGb": 48,
+  "storageGb": 2048,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/computer/v/9/v/-original-imahzxavzdxcnfr7.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-macbook-pro-m5-max-2026-m5-max-48-gb-2-tb-ssd-tahoe-mge94hn-a/p/itmbb61162eb9a54?pid=COMHZQX4GKV95HFH",
+    "title": "Apple MacBook Pro (M5 Max, 2026) M5 Max - (48 GB/2 TB SSD/Tahoe) MGE94HN/A",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:21:16.976Z"
+ },
+ {
+  "id": "samsung-t7-1050-mbs-pc-mac-android-portable-type-c-enabled-3y-warranty",
+  "slug": "samsung-t7-1050-mbs-pc-mac-android-portable-type-c-enabled-3y-warranty",
+  "name": "Samsung T7 / 1050 Mbs / PC,Mac,Android / Portable,Type C Enabled / 3Y Warranty",
+  "brand": "Samsung",
+  "category": "ssd",
+  "storageGb": 500,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/external-hard-drive/ssd/x/b/6/samsung-mu-pc2t0t-ww-enriched-transparent-original-imaftxkfzmpw4xpk.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-t7-1050-mbs-pc-mac-android-portable-type-c-enabled-3y-warranty-usb-3-2-1-tb-external-solid-state-drive-ssd/p/itmce3d59cd47952?pid=ACCFTZGRGNFRT8HS",
+    "title": "Samsung T7 / 1050 Mbs / PC,Mac,Android / Portable,Type C Enabled / 3Y Warranty / USB 3.2 500 GB External Solid State Drive (SSD)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:21:26.437Z"
+ },
+ {
+  "id": "samsung-990-pro-2-tb-desktop-black-pcie-nvme-internal-solid-state-drive-ssd",
+  "slug": "samsung-990-pro-2-tb-desktop-black-pcie-nvme-internal-solid-state-drive-ssd",
+  "name": "Samsung 990 PRO 2 TB Desktop Black PCIe NVMe Internal Solid State Drive (SSD)",
+  "brand": "Samsung",
+  "category": "ssd",
+  "storageGb": 2048,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/internal-hard-drive/p/i/z/-original-imahhg4ueepgtf3p.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-990-pro-1-tb-desktop-black-pcie-nvme-internal-solid-state-drive-ssd-mz-v9p1t0bw/p/itm835bf2a64a640?pid=IHDGQAK6FGZNBESG",
+    "title": "Samsung 990 PRO 2 TB Desktop Black PCIe NVMe Internal Solid State Drive (SSD) (MZ-V9P2T0BW)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B0B9C4DKKG",
+    "title": "Samsung 990 PRO SSD 2TB PCIe 4.0 M.2 Internal SSD, Seq. Read Speeds Up to 7,450 MB/s for High End Computing, Gaming, Video Editing and Heavy Duty Workstations, MZ-V9P2T0BW",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T11:21:43.881Z"
+ },
+ {
+  "id": "sandisk-e61-1050-mbs-window-mac-os-android-portable-type-c-enabled-5-y",
+  "slug": "sandisk-e61-1050-mbs-window-mac-os-android-portable-type-c-enabled-5-y",
+  "name": "SanDisk E61/1050 Mbs/Window,Mac OS,Android/Portable,Type C Enabled/5 Y",
+  "brand": "SanDisk",
+  "category": "ssd",
+  "storageGb": 500,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/external-hard-drive/d/p/e/-enriched-transparent-original-imahfh6mzfzfdzmy.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/sandisk-e61-1-tb-external-solid-state-drive-ssd-1050-mb-s-window-mac-os-android-portable-type-c-enabled-usb-3-2/p/itm0c206e0687ae9?pid=ACCGYSPE4V2ZHZRD",
+    "title": "SanDisk E61/1050 Mbs/Window,Mac OS,Android/Portable,Type C Enabled/5 Y Warranty/USB 3.2 500 GB External Solid State Drive (SSD)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:22:08.883Z"
+ },
+ {
+  "id": "samsung-t7-shield-1tb-usb-3-2-gen-2-10-gbps-ip65-rated-speed-upto-1050",
+  "slug": "samsung-t7-shield-1tb-usb-3-2-gen-2-10-gbps-ip65-rated-speed-upto-1050",
+  "name": "Samsung T7 Shield 1TB USB 3.2 Gen 2(10 Gbps),IP65 Rated,Speed upto 1050",
+  "brand": "Samsung",
+  "category": "ssd",
+  "storageGb": 1024,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/external-hard-drive/ssd/y/9/9/t7-shield-1tb-usb-3-2-gen-2-10gbps-ip65-rated-speeds-upto-1050-enriched-transparent-original-imagdv4mgenygtyy.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-t7-shield-1tb-usb-3-2-gen-2-10-gbps-ip65-rated-speed-upto-1050-mb-s-mu-pe1t0r-1-tb-external-solid-state-drive-ssd/p/itm9336d1bdf50e5?pid=ACCGDTJ2DYAQ328R",
+    "title": "Samsung T7 Shield 1TB USB 3.2 Gen 2(10 Gbps),IP65 Rated,Speed upto 1050 MB/s,(MU-PE1T0R) 1 TB External Solid State Drive (SSD)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   },
+   "amazon": {
+    "url": "https://www.amazon.in/dp/B09YHQ2J5T",
+    "title": "Samsung T7 Shield Portable SSD 1TB USB 3.2 Gen2 External SSD, Up to 1,050MB/s, Rugged, IP65 Water & Dust Resistant, for Photographers, Content Creators and Gaming, Mac Compatible, MU-PE1T0R, Blue",
+    "priceKind": "exact",
+    "matchedBy": "rules"
+   }
+  },
+  "addedAt": "2026-10-14T11:22:23.816Z"
+ },
+ {
+  "id": "crucial-x9-4-0-tb-external-solid-state-drive-ssd-1050mb-s-usb-3-2-c",
+  "slug": "crucial-x9-4-0-tb-external-solid-state-drive-ssd-1050mb-s-usb-3-2-c",
+  "name": "Crucial X9 4.0 TB External Solid State Drive (SSD) 1050MB/s, USB 3.2 C,",
+  "brand": "Crucial",
+  "category": "ssd",
+  "storageGb": 4096,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/external-hard-drive/d/2/q/-original-imah4stm3db8bkrq.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/crucial-x9-1-0-tb-external-solid-state-drive-ssd-1050mb-s-usb-3-2-c-windows-mac-android-reliable-games-files-backups/p/itm68d63e40ac626?pid=ACCH2F54CHYM6GHP",
+    "title": "Crucial X9 4.0 TB External Solid State Drive (SSD) 1050MB/s, USB 3.2 C, Windows, Mac & Android, Reliable for Games, Files & Backups",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:22:46.230Z"
+ },
+ {
+  "id": "sandisk-e30-window-mac-os-android-portable-type-c-enabled-3-y-warranty",
+  "slug": "sandisk-e30-window-mac-os-android-portable-type-c-enabled-3-y-warranty",
+  "name": "SanDisk E30 / Window,Mac OS,Android / Portable,Type C Enabled / 3 Y Warranty",
+  "brand": "SanDisk",
+  "category": "ssd",
+  "storageGb": 480,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/kpsnzww0/external-hard-drive/ssd/k/u/4/portable-ssd-sdssde30-2t00-g25-sandisk-original-imag3xx7j9eg8rs8.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/sandisk-e30-1-tb-external-solid-state-drive-ssd-800-mb-s-usb-3-2-compatible-window-mac-os-android-type-c-enabled/p/itmf25597135f901?pid=ACCG25YJM3SJDNFU",
+    "title": "SanDisk E30 / Window,Mac OS,Android / Portable,Type C Enabled / 3 Y Warranty USB 3.2 480 GB External Solid State Drive (SSD)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:23:04.991Z"
+ },
+ {
+  "id": "consistent-s7-ssd-256-gb-all-in-one-pc-s-desktop-laptop-network-attached",
+  "slug": "consistent-s7-ssd-256-gb-all-in-one-pc-s-desktop-laptop-network-attached",
+  "name": "Consistent S7 SSD 256 GB All in One PC's, Desktop, Laptop, Network Attached",
+  "brand": "Consistent",
+  "category": "ssd",
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/internal-hard-drive/r/b/b/ctssd256s7-256-con-ssd-consistent-original-imah9gf8p4bygmtx.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/consistent-ctssd128s6-128-gb-laptop-desktop-all-one-pc-s-black-sata-internal-solid-state-drive-ssd-s6/p/itm183a46f039abb?pid=IHDG9S9PBHMGAGZM",
+    "title": "Consistent S7 SSD 256 GB All in One PC's, Desktop, Laptop, Network Attached Storage, Servers, Surveillance Systems Black SATA III Internal Solid State Drive (SSD) (256 CON SSD)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:23:24.236Z"
+ },
+ {
+  "id": "seagate-one-touch-with-up-to-1030-mb-s-for-windows-mac-with-android-app-and",
+  "slug": "seagate-one-touch-with-up-to-1030-mb-s-for-windows-mac-with-android-app-and",
+  "name": "Seagate One Touch with up to 1030 Mb/s for Windows & Mac, with Android App and",
+  "brand": "Seagate",
+  "category": "ssd",
+  "storageGb": 1024,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/krntoy80/external-hard-drive/ssd/r/v/m/one-touch-with-up-to-1030-mb-s-for-windows-mac-with-android-app-original-imag5dsfgfdfzwgm.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/seagate-one-touch-up-1030-mb-s-windows-mac-android-app-3-years-data-recovery-services-portable-2-tb-external-solid-state-drive-ssd/p/itmfe1ba5639972d?pid=ACCG58PFYVHJUJZR",
+    "title": "Seagate One Touch with up to 1030 Mb/s for Windows & Mac, with Android App and 3 years Data Recovery Services - Portable 1 TB External Solid State Drive (SSD)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:23:51.943Z"
+ },
+ {
+  "id": "sandisk-creator-phone-ssd-1tb-compatible-with-magsafe-up-to-1000-mb-s-read",
+  "slug": "sandisk-creator-phone-ssd-1tb-compatible-with-magsafe-up-to-1000-mb-s-read",
+  "name": "SanDisk Creator Phone SSD 1TB, compatible with MagSafe, up to 1000 MB/s read",
+  "brand": "SanDisk",
+  "category": "ssd",
+  "storageGb": 1024,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/external-hard-drive/l/k/6/-original-imahfmykcdpkewbm.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/sandisk-creator-phone-ssd-1tb-compatible-magsafe-up-1000-mb-s-read-speeds-1-tb-external-solid-state-drive-ssd/p/itmd19aac68c8600?pid=ACCHFF6G4QZVVAGP",
+    "title": "SanDisk Creator Phone SSD 1TB, compatible with MagSafe, up to 1000 MB/s read speeds 1 TB External Solid State Drive (SSD)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:24:20.787Z"
+ },
+ {
+  "id": "samsung-990-1-tb-desktop-black-pcie-nvme-internal-solid-state-drive-ssd-mz",
+  "slug": "samsung-990-1-tb-desktop-black-pcie-nvme-internal-solid-state-drive-ssd-mz",
+  "name": "Samsung 990 1 TB Desktop Black PCIe NVMe Internal Solid State Drive (SSD) (MZ",
+  "brand": "Samsung",
+  "category": "ssd",
+  "storageGb": 1024,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/internal-hard-drive/h/i/c/-original-imahq6yqy929j4v4.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-990-1-tb-desktop-black-pcie-nvme-internal-solid-state-drive-ssd-mz-v9v1t0bw/p/itm45d6c6695889a?pid=IHDHPDU7ZSPY34DE",
+    "title": "Samsung 990 1 TB Desktop Black PCIe NVMe Internal Solid State Drive (SSD) (MZ -V9V1T0BW)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:25:12.976Z"
+ },
+ {
+  "id": "evm-evm25-4-tb-all-in-one-pc-s-desktop-laptop-black-sata-internal-solid-state",
+  "slug": "evm-evm25-4-tb-all-in-one-pc-s-desktop-laptop-black-sata-internal-solid-state",
+  "name": "EVM EVM25 4 TB All in One PC's, Desktop, Laptop Black SATA Internal Solid State",
+  "brand": "EVM",
+  "category": "ssd",
+  "storageGb": 4096,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/internal-hard-drive/t/t/a/evm-4tb-sata-ssd-4tb-evm25-4tb-evm-original-imahhtmhf87kwhmz.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/evm-evm25-512-gb-all-one-pc-s-desktop-laptop-black-sata-internal-solid-state-drive-ssd-evm25-512gb/p/itmc6e48c7ea7336?pid=IHDHFABJGCF3AFRV",
+    "title": "EVM EVM25 4 TB All in One PC's, Desktop, Laptop Black SATA Internal Solid State Drive (SSD) (EVM25/4TB)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:26:05.968Z"
+ },
+ {
+  "id": "foxin-pro-512-gb-all-in-one-pc-s-desktop-laptop-surveillance-systems",
+  "slug": "foxin-pro-512-gb-all-in-one-pc-s-desktop-laptop-surveillance-systems",
+  "name": "Foxin Pro 512 GB All in One PC's, Desktop, Laptop, Surveillance Systems,",
+  "brand": "Foxin",
+  "category": "ssd",
+  "storageGb": 512,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/internal-hard-drive/s/p/z/fx-512-gb-pro-fx-512-gb-pro-ssd-foxin-original-imahg97vqfeanwyv.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/foxin-pro-128-gb-laptop-desktop-black-sata-iii-internal-solid-state-drive-ssd-fox-ssd-128/p/itm1e3bcbfcf4be9?pid=IHDGRWKJX6QQVUFR",
+    "title": "Foxin Pro 512 GB All in One PC's, Desktop, Laptop, Surveillance Systems, Servers, Network Attached Storage Black SATA III Internal Solid State Drive (SSD) (FX 512 GB PRO SSD)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:26:55.980Z"
+ },
+ {
+  "id": "samsung-870-evo-250-gb-laptop-desktop-black-sata-iii-internal-solid-state",
+  "slug": "samsung-870-evo-250-gb-laptop-desktop-black-sata-iii-internal-solid-state",
+  "name": "Samsung 870 Evo 250 GB Laptop, Desktop Black SATA III Internal Solid State",
+  "brand": "Samsung",
+  "category": "ssd",
+  "storageGb": 250,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/kl175ow0/internal-hard-drive/4/v/t/mz-77e250bw-samsung-original-imagy8tepwjt96gg.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-870-evo-500-gb-laptop-desktop-black-sata-iii-internal-solid-state-drive-ssd-mz-77e500bw/p/itmb39c766baf55d?pid=IHDGY4JHKGZYCNXH",
+    "title": "Samsung 870 Evo 250 GB Laptop, Desktop Black SATA III Internal Solid State Drive (SSD) (MZ-77E250BW)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:27:07.088Z"
+ },
+ {
+  "id": "samsung-ssd-008-500-gb-laptop-black-sata-internal-solid-state-drive-ssd-980",
+  "slug": "samsung-ssd-008-500-gb-laptop-black-sata-internal-solid-state-drive-ssd-980",
+  "name": "Samsung SSD-008 500 GB Laptop Black SATA Internal Solid State Drive (SSD) (980",
+  "brand": "Samsung",
+  "category": "ssd",
+  "storageGb": 500,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/ko0d6kw0/internal-hard-drive/k/x/z/980-500gb-up-to-3-100-mb-s-pcie-3-0-nvme-m-2-2280-internal-solid-original-imag2kjydcfevtwy.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-980-500-gb-laptop-desktop-black-pcie-nvme-internal-solid-state-drive-ssd-mz-v8v500bw/p/itmb48e42e5e9102?pid=IHDG2KJY2QFTFMH7",
+    "title": "Samsung SSD-008 500 GB Laptop Black SATA Internal Solid State Drive (SSD) (980 500GB Up to 3,100 MB/s PCIe 3.0 NVMe M.2 (2280) Internal Solid State Drive (SSD) (MZ-V8V500))",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:27:15.141Z"
+ },
+ {
+  "id": "samsung-mu-pe4t0s-ww-t7-shield-usb-3-2-gen-2-10-gbps-ip65-rated-speed-1050",
+  "slug": "samsung-mu-pe4t0s-ww-t7-shield-usb-3-2-gen-2-10-gbps-ip65-rated-speed-1050",
+  "name": "Samsung MU-PE4T0S/WW / T7 Shield USB 3.2 Gen 2(10 Gbps),IP65 Rated,Speed 1050",
+  "brand": "Samsung",
+  "category": "ssd",
+  "storageGb": 4096,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/external-hard-drive/ssd/i/m/d/mu-pe4t0s-ww-samsung-enriched-transparent-original-imagtygpt9zzgb8t.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-t7-shield-1-tb-external-solid-state-drive-ssd-1050-mb-s-usb-3-2-gen2-ip65-rated-compatible-windows-mac/p/itm5dacdf5f9ebea?pid=ACCGSZF3HUHCHBAZ",
+    "title": "Samsung MU-PE4T0S/WW / T7 Shield USB 3.2 Gen 2(10 Gbps),IP65 Rated,Speed 1050 MB/s 4 TB External Solid State Drive (SSD)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:27:26.771Z"
+ },
+ {
+  "id": "evm-epssdpro-2-tb-external-solid-state-drive-ssd-2000-mb-s-10-year-warranty",
+  "slug": "evm-epssdpro-2-tb-external-solid-state-drive-ssd-2000-mb-s-10-year-warranty",
+  "name": "EVM EPSSDPro 2 TB External Solid State Drive (SSD) 2000 MB/s, 10 Year Warranty,",
+  "brand": "EVM",
+  "category": "ssd",
+  "storageGb": 2048,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/external-hard-drive/ssd/l/z/y/epssdpro-1t-evm-original-imahzqjgrjey6wfg.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/evm-epssdpro-1-tb-external-solid-state-drive-ssd-2000-mb-s-10-year-warranty-window-mac-os-android-type-c-enabled-usb-3-2/p/itmf91e9b5596d24?pid=ACCHFCHNKC7SFGDU",
+    "title": "EVM EPSSDPro 2 TB External Solid State Drive (SSD) 2000 MB/s, 10 Year Warranty, Window, Mac OS, Android, Type C Enabled, USB 3.2",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:27:36.999Z"
+ },
+ {
+  "id": "samsung-t7-shield-2-tb-external-solid-state-drive-ssd-1050-mb-s-usb-3-2-gen",
+  "slug": "samsung-t7-shield-2-tb-external-solid-state-drive-ssd-1050-mb-s-usb-3-2-gen",
+  "name": "Samsung T7 Shield 2 TB External Solid State Drive (SSD) 1050 MB/s, USB 3.2 Gen",
+  "brand": "Samsung",
+  "category": "ssd",
+  "storageGb": 2048,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/l2jcccw0/external-hard-drive/ssd/i/j/8/t7-shield-2tb-usb-3-2-gen-2-10gbps-ip65-rated-speeds-upto-1050-original-imagdv4j4skbyzt2.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-t7-shield-1tb-usb-3-2-gen-2-10-gbps-ip65-rated-speed-upto-1050-mb-s-mu-pe1t0k-1-tb-external-solid-state-drive-ssd/p/itmd6019e2419a6b?pid=ACCGDTJ2EVWSMBAK",
+    "title": "Samsung T7 Shield 2 TB External Solid State Drive (SSD) 1050 MB/s, USB 3.2 Gen 2, IP65 Rated, Compatible with Windows and Mac",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:27:55.914Z"
+ },
+ {
+  "id": "foxin-nvme-256-gb-all-in-one-pc-s-desktop-laptop-black-pcie-nvme-internal",
+  "slug": "foxin-nvme-256-gb-all-in-one-pc-s-desktop-laptop-black-pcie-nvme-internal",
+  "name": "Foxin NVME 256 GB All in One PC's, Desktop, Laptop Black PCIe NVMe Internal",
+  "brand": "Foxin",
+  "category": "ssd",
+  "storageGb": 256,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/internal-hard-drive/m/2/2/fx-256-nvme-foxin-original-imahrjhdagzzmmtg.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/foxin-nvme-256-gb-all-one-pc-s-desktop-laptop-black-pcie-internal-solid-state-drive-ssd-fx-nvme/p/itm6fce497d40dda?pid=IHDHBG383WGSFGUB",
+    "title": "Foxin NVME 256 GB All in One PC's, Desktop, Laptop Black PCIe NVMe Internal Solid State Drive (SSD) (FX 256 NVME)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:28:03.382Z"
+ },
+ {
+  "id": "frontech-ultima-series-54-46-cm-22-inch-full-hd-led-backlit-va-panel-with",
+  "slug": "frontech-ultima-series-54-46-cm-22-inch-full-hd-led-backlit-va-panel-with",
+  "name": "Frontech Ultima Series 54.46 cm (22 inch) Full HD LED Backlit VA Panel with",
+  "brand": "Frontech",
+  "category": "monitors",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/monitor/i/p/l/mon-0079c-100-full-hd-va-panel-22-2024-mon-0079c-frontech-original-imahzw97xfhny2xm.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/frontech-ultima-series-54-46-cm-22-inch-full-hd-led-backlit-va-panel-hdmi-vga-monitor-mon-0079c/p/itm222dc80082352?pid=MONH3H7XYMMSJBCB",
+    "title": "Frontech Ultima Series 54.46 cm (22 inch) Full HD LED Backlit VA Panel with HDMI, VGA Monitor (MON-0079C)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:28:21.676Z"
+ },
+ {
+  "id": "samsung-odyssey-g5-68-4-cm-27-inch-quad-hd-led-backlit-ips-panel-with-hdr10",
+  "slug": "samsung-odyssey-g5-68-4-cm-27-inch-quad-hd-led-backlit-ips-panel-with-hdr10",
+  "name": "Samsung Odyssey G5 68.4 cm (27 inch) Quad HD LED Backlit IPS Panel with HDR10,",
+  "brand": "Samsung",
+  "category": "monitors",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/monitor/q/x/v/-original-imahqmznzbbzytwk.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-odyssey-g5-68-4-cm-27-inch-quad-hd-led-backlit-ips-panel-hdr10-freesync-premium-ports-dp-2-hdmi-headphone-wall-mountable-fast-gaming-monitor-ls27fg530ewxxl/p/itm9d030c05320f5?pid=MONHHHSYWZBTM5FM",
+    "title": "Samsung Odyssey G5 68.4 cm (27 inch) Quad HD LED Backlit IPS Panel with HDR10, FreeSync Premium, Ports-DP,2 HDMI,Headphone, Wall Mountable, Fast Gaming Gaming Monitor (LS27FG530EWXXL)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:28:33.351Z"
+ },
+ {
+  "id": "frontech-55-88-cm-22-inch-hd-led-backlit-va-panel-with-hdmi-vga-monitor",
+  "slug": "frontech-55-88-cm-22-inch-hd-led-backlit-va-panel-with-hdmi-vga-monitor",
+  "name": "Frontech - 55.88 cm (22 inch) HD LED Backlit VA Panel with HDMI, VGA Monitor",
+  "brand": "Frontech",
+  "category": "monitors",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/monitor/y/3/n/mon-0060-60-hd-va-panel-22-2023-mon-0060-frontech-original-imahnthcpk4fpzyk.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/frontech-55-88-cm-22-inch-hd-led-backlit-va-panel-hdmi-vga-monitor-mon-0060/p/itmf746581f8464d?pid=MONH8G7ZVTCRFJRR",
+    "title": "Frontech - 55.88 cm (22 inch) HD LED Backlit VA Panel with HDMI, VGA Monitor (MON_0060)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:28:41.189Z"
+ },
+ {
+  "id": "acer-ka2-series-60-45-cm-24-inch-full-hd-led-backlit-ips-panel-with-6-axis",
+  "slug": "acer-ka2-series-60-45-cm-24-inch-full-hd-led-backlit-ips-panel-with-6-axis",
+  "name": "Acer KA2 Series 60.45 cm (24 inch) Full HD LED Backlit IPS Panel with 6 axis",
+  "brand": "Acer",
+  "category": "monitors",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/monitor/j/x/q/-enriched-transparent-1-original-imahnu9s5ktwaahs.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/acer-ka2-series-60-45-cm-24-inch-full-hd-led-backlit-ips-panel-6-axis-color-adjustment-2x2w-inbuilt-speakers-display-widget-visioncare-energy-star-certified-robust-stand-monitor-ka242y/p/itm5ee22c9795b9c?pid=MONH47NQTMSHRZNY",
+    "title": "Acer KA2 Series 60.45 cm (24 inch) Full HD LED Backlit IPS Panel with 6 axis Color Adjustment, 2X2W Inbuilt Speakers, Display Widget, VisionCare, ENERGY STAR Certified, Robust Stand Monitor (KA242Y)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:28:51.157Z"
+ },
+ {
+  "id": "hp-m-series-54-61-cm-22-inch-full-hd-led-backlit-ips-panel-with-eye-safe",
+  "slug": "hp-m-series-54-61-cm-22-inch-full-hd-led-backlit-ips-panel-with-eye-safe",
+  "name": "HP M Series 54.61 cm (22 inch) Full HD LED Backlit IPS Panel with Eye Safe",
+  "brand": "HP",
+  "category": "monitors",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/monitor/q/q/a/-original-imahzx537aahvtrw.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/hp-m-series-54-61-cm-22-inch-full-hd-led-backlit-ips-panel-eye-safe-certified-3-sided-micro-edge-amd-free-sync-1xvga-1xhdmi-1-4-300-nits-monitor-m22f/p/itmba1bec9f05eae?pid=MONG36GHMTJSUW7Q",
+    "title": "HP M Series 54.61 cm (22 inch) Full HD LED Backlit IPS Panel with Eye Safe Certified, 3-Sided Micro-Edge, AMD Free Sync, 1xVGA, 1xHDMI 1.4, 300 nits Monitor (M22f)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:28:59.567Z"
+ },
+ {
+  "id": "samsung-s3-curved-80-11-cm-32-inches-curved-full-hd-led-backlit-va-panel-with",
+  "slug": "samsung-s3-curved-80-11-cm-32-inches-curved-full-hd-led-backlit-va-panel-with",
+  "name": "Samsung S3 Curved 80.11 cm (32 inches) Curved Full HD LED Backlit VA Panel with",
+  "brand": "Samsung",
+  "category": "monitors",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/monitor/h/l/x/-original-imahrhtfh8fz7uzr.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-s3-curved-80-11-cm-32-inches-full-hd-led-backlit-va-panel-1500r-curvature-d-sub-hdmi-headphone-jack-monitor-ls32d390gawxxl/p/itm9994d58c7b64d?pid=MONHCRD8RHB3NAZY",
+    "title": "Samsung S3 Curved 80.11 cm (32 inches) Curved Full HD LED Backlit VA Panel with 1500R Curvature, D-Sub, HDMI, Headphone Jack Monitor (LS32D390GAWXXL)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:29:11.138Z"
+ },
+ {
+  "id": "zebronics-ea-series-54-61-cm-22-inch-full-hd-led-backlit-ips-panel-with-300",
+  "slug": "zebronics-ea-series-54-61-cm-22-inch-full-hd-led-backlit-ips-panel-with-300",
+  "name": "ZEBRONICS EA Series 54.61 cm (22 inch) Full HD LED Backlit IPS Panel with 300",
+  "brand": "ZEBRONICS",
+  "category": "monitors",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/monitor/d/q/i/-original-imahgs5n96eckykp.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/zebronics-ea-series-54-61-cm-22-inch-full-hd-led-backlit-ips-panel-300-nits-hdr10-1-07b-colors-2-x-hdmi-dp-bezel-less-design-built-in-speakers-wall-mountable-monitor-zeb-ea122-21-5-inches/p/itm6a6284656c166?pid=MONHHY3YRJ6ZEJBX",
+    "title": "ZEBRONICS EA Series 54.61 cm (22 inch) Full HD LED Backlit IPS Panel with 300 Nits, HDR10, 1.07B Colors, 2 x HDMI, 2 x DP, Bezel-Less Design, Built-in Speakers, Wall Mountable Monitor (Zeb-EA122-21.5 Inches)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:29:22.852Z"
+ },
+ {
+  "id": "lenovo-l-series-60-5-cm-24-inch-full-hd-led-backlit-ips-panel-with-2x3w",
+  "slug": "lenovo-l-series-60-5-cm-24-inch-full-hd-led-backlit-ips-panel-with-2x3w",
+  "name": "Lenovo L Series 60.5 cm (24 inch) Full HD LED Backlit IPS Panel with 2x3W",
+  "brand": "Lenovo",
+  "category": "monitors",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/monitor/7/j/0/-original-imahryuwecgej2ff.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/lenovo-l-series-60-5-cm-24-inch-full-hd-led-backlit-ips-panel-2x3w-speakers-99-srgb-1x-hdmi-1-4-vga-tilt-ultraslim-monitor-l24-4c/p/itm6e55ff15c372a?pid=MONHGWFAXH9JVVVV",
+    "title": "Lenovo L Series 60.5 cm (24 inch) Full HD LED Backlit IPS Panel with 2x3W Speakers, 99%sRGB, 1x HDMI 1.4, 1x VGA, Tilt, Ultraslim Monitor (L24-4C)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:29:30.284Z"
+ },
+ {
+  "id": "samsung-odyssey-neo-g9-144-81-cm-57-inches-curved-duhd-va-panel-with-hdr10",
+  "slug": "samsung-odyssey-neo-g9-144-81-cm-57-inches-curved-duhd-va-panel-with-hdr10",
+  "name": "Samsung Odyssey Neo G9 144.81 cm (57 inches) Curved DUHD VA Panel with HDR10+,",
+  "brand": "Samsung",
+  "category": "monitors",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/monitor/p/d/k/-original-imahqmzngxsyhr7c.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-odyssey-neo-g9-144-81-cm-57-inches-curved-duhd-va-panel-hdr10-quantum-mini-led-usb-dp-hdmi-ports-height-adjustable-stand-gaming-monitor-ls57cg950nwxxl/p/itmb4cbb146fc4b1?pid=MONH5NUBVNUW335Z",
+    "title": "Samsung Odyssey Neo G9 144.81 cm (57 inches) Curved DUHD VA Panel with HDR10+, Quantum Mini LED, USB, DP, HDMI Ports, Height Adjustable Stand Gaming Monitor (LS57CG950NWXXL)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:29:40.451Z"
+ },
+ {
+  "id": "frontech-50-8-cm-20-inch-hd-led-backlit-va-panel-with-hdmi-vga-monitor",
+  "slug": "frontech-50-8-cm-20-inch-hd-led-backlit-va-panel-with-hdmi-vga-monitor",
+  "name": "Frontech - 50.8 cm (20 inch) HD LED Backlit VA Panel with HDMI, VGA Monitor",
+  "brand": "Frontech",
+  "category": "monitors",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/monitor/0/t/x/mon-0074-hd-20-2024-mon-0074-frontech-original-imahfcg7gfpbrean.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/frontech-50-8-cm-20-inch-hd-led-backlit-va-panel-hdmi-vga-monitor-mon-0074/p/itm9e337ade78a95?pid=MONH3VBQMXCYT5SQ",
+    "title": "Frontech - 50.8 cm (20 inch) HD LED Backlit VA Panel with HDMI, VGA Monitor (MON_0074)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:29:47.074Z"
+ },
+ {
+  "id": "samsung-s3-54-61-cm-22-inch-full-hd-led-backlit-ips-panel-with-dual-hdmi",
+  "slug": "samsung-s3-54-61-cm-22-inch-full-hd-led-backlit-ips-panel-with-dual-hdmi",
+  "name": "Samsung S3 54.61 cm (22 inch) Full HD LED Backlit IPS Panel with Dual HDMI",
+  "brand": "Samsung",
+  "category": "monitors",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/monitor/y/q/s/-original-imahqmznyssrzxfh.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-s3-54-61-cm-22-inch-full-hd-led-backlit-ips-panel-dual-hdmi-ports-2ea-super-slim-borderless-design-eye-saver-mode-wall-mountable-flat-monitor-game-mode-monitor-ls22f320gawxxl/p/itma64ec02100b09?pid=MONHEUYATF7UQTS2",
+    "title": "Samsung S3 54.61 cm (22 inch) Full HD LED Backlit IPS Panel with Dual HDMI Ports (2EA), Super Slim Borderless Design, Eye Saver Mode, Wall Mountable, Flat Monitor, Game Mode Monitor (LS22F320GAWXXL)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:29:55.766Z"
+ },
+ {
+  "id": "frontech-46-99-cm-19-inch-hd-led-backlit-va-panel-with-hdmi-vga-monitor",
+  "slug": "frontech-46-99-cm-19-inch-hd-led-backlit-va-panel-with-hdmi-vga-monitor",
+  "name": "Frontech - 46.99 cm (19 inch) HD LED Backlit VA Panel with HDMI, VGA Monitor",
+  "brand": "Frontech",
+  "category": "monitors",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/monitor/c/v/v/mon-0061-60-hd-va-panel-18-5-2023-mon-0061-frontech-original-imahz8peducgcupz.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/frontech-46-99-cm-19-inch-hd-led-backlit-va-panel-hdmi-vga-monitor-mon-0061/p/itm5dbd01119e22b?pid=MONGS24HGUQH7DP6",
+    "title": "Frontech - 46.99 cm (19 inch) HD LED Backlit VA Panel with HDMI, VGA Monitor (MON-0061)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:30:03.219Z"
+ },
+ {
+  "id": "lg-mr50-series-80-0-cm-32-inch-curved-full-hd-led-backlit-va-panel-with-hdmi",
+  "slug": "lg-mr50-series-80-0-cm-32-inch-curved-full-hd-led-backlit-va-panel-with-hdmi",
+  "name": "LG MR50 Series 80.0 cm (32 inch) Curved Full HD LED Backlit VA Panel with HDMI",
+  "brand": "LG",
+  "category": "monitors",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/monitor/g/g/k/-original-imahpq4qzg6j8pqs.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/lg-mr50-series-80-0-cm-32-inch-curved-full-hd-led-backlit-va-panel-hdmi-x-2-vga-headphone-out-reader-mode-flicker-safe-tilt-adjustable-3-side-virtually-borderless-monitor-32mr50c-bb-ctrvmr/p/itmf36cd7de6d940?pid=MONH8YXFQTDGD9YX",
+    "title": "LG MR50 Series 80.0 cm (32 inch) Curved Full HD LED Backlit VA Panel with HDMI X 2, VGA, Headphone Out, Reader Mode, Flicker Safe, Tilt Adjustable, 3-Side Virtually Borderless Monitor (32MR50C-BB.CTRVMR)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:30:13.191Z"
+ },
+ {
+  "id": "samsung-essential-monitor-s3-59-8-cm-24-inch-curved-full-hd-led-backlit-va",
+  "slug": "samsung-essential-monitor-s3-59-8-cm-24-inch-curved-full-hd-led-backlit-va",
+  "name": "Samsung Essential Monitor S3 59.8 cm (24 inch) Curved Full HD LED Backlit VA",
+  "brand": "Samsung",
+  "category": "monitors",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/monitor/v/f/t/-original-imahrhtfhw8pujya.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-essential-monitor-s3-59-8-cm-24-inch-curved-full-hd-led-backlit-va-panel-gaming-24-fhd-ls24d368gawxxl-black/p/itm1ae56ddafe274?pid=MONHZ3KBZ3K4JTMP",
+    "title": "Samsung Essential Monitor S3 59.8 cm (24 inch) Curved Full HD LED Backlit VA Panel Gaming Monitor (24\" FHD Curved Monitor LS24D368GAWXXL, Black)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:30:23.970Z"
+ },
+ {
+  "id": "dell-se-series-68-58-cm-27-inch-quad-hd-led-backlit-ips-panel-with-amd",
+  "slug": "dell-se-series-68-58-cm-27-inch-quad-hd-led-backlit-ips-panel-with-amd",
+  "name": "DELL SE Series 68.58 cm (27 inch) Quad HD LED Backlit IPS Panel with AMD",
+  "brand": "DELL",
+  "category": "monitors",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/monitor/c/s/0/-original-imahs3zdkpganafc.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/dell-se-series-68-58-cm-27-inch-quad-hd-led-backlit-ips-panel-amd-freesync-eye-comfort-technology-flicker-free-hdmi-dp-connectivity-elegant-design-monitor-se2726d/p/itm81d565e52ac95?pid=MONHMGG8ZGGZPCHY",
+    "title": "DELL SE Series 68.58 cm (27 inch) Quad HD LED Backlit IPS Panel with AMD FreeSync, Eye Comfort Technology, Flicker-Free, HDMI/DP Connectivity, Elegant Design Monitor (SE2726D)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:30:33.508Z"
+ },
+ {
+  "id": "samsung-s3-curved-68-4-cm-27-inch-curved-full-hd-led-backlit-va-panel-with",
+  "slug": "samsung-s3-curved-68-4-cm-27-inch-curved-full-hd-led-backlit-va-panel-with",
+  "name": "Samsung S3 Curved 68.4 cm (27 inch) Curved Full HD LED Backlit VA Panel with",
+  "brand": "Samsung",
+  "category": "monitors",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/monitor/l/1/f/-original-imahppchbca8p7wk.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-s3-curved-68-4-cm-27-inch-full-hd-led-backlit-va-panel-1800r-screen-srgb-95-ports-hdmi-d-sub-headphone-game-mode-eyesaver-flicker-free-off-timer-plus-monitor-ls27d368gawxxl/p/itm0022044ec0932?pid=MONHFPW29EQGCR36",
+    "title": "Samsung S3 Curved 68.4 cm (27 inch) Curved Full HD LED Backlit VA Panel with 1800R Curved Screen, sRGB 95%, Ports-HDMI, D-Sub, Headphone, Game Mode, EyeSaver Mode, Flicker Free, Off Timer Plus Monitor (LS27D368GAWXXL)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:30:43.493Z"
+ },
+ {
+  "id": "vivo-buds-50hrs-playback-spatial-audio-dual-mic-ai-enc-dual-device-pairing",
+  "slug": "vivo-buds-50hrs-playback-spatial-audio-dual-mic-ai-enc-dual-device-pairing",
+  "name": "vivo Buds, 50Hrs Playback, Spatial Audio, Dual-Mic AI ENC, Dual-Device Pairing",
+  "brand": "Vivo",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/q/3/y/-original-imahpqfxfekthwtn.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/vivo-buds-50hrs-playback-spatial-audio-dual-mic-ai-enc-dual-device-pairing-bluetooth/p/itm743e4f00add37?pid=ACCHPQ3MGSDXRGVZ",
+    "title": "vivo Buds, 50Hrs Playback, Spatial Audio, Dual-Mic AI ENC, Dual-Device Pairing Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:31:03.801Z"
+ },
+ {
+  "id": "triggr-wukong-35db-anc-4-mic-enc-dual-pairing-60h-battery-monkey-king",
+  "slug": "triggr-wukong-35db-anc-4-mic-enc-dual-pairing-60h-battery-monkey-king",
+  "name": "TRIGGR Wukong 35dB ANC, 4-mic ENC, Dual Pairing, 60H Battery, Monkey-king",
+  "brand": "TRIGGR",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/c/a/w/-original-imahqsvkgfumhjsh.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/triggr-wukong-35db-anc-4-mic-enc-dual-pairing-60h-battery-monkey-king-design-v6-0-bluetooth/p/itm541af26e27f25?pid=ACCHPJJBTZGA8VP9",
+    "title": "TRIGGR Wukong 35dB ANC, 4-mic ENC, Dual Pairing, 60H Battery, Monkey-king Design, v6.0 Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:31:15.767Z"
+ },
+ {
+  "id": "boat-airdopes-71-40-h-battery-enx-tech-low-latency-stream-ad-free-music-via",
+  "slug": "boat-airdopes-71-40-h-battery-enx-tech-low-latency-stream-ad-free-music-via",
+  "name": "boAt Airdopes 71,40 H Battery, ENx Tech, Low Latency, Stream Ad Free Music via",
+  "brand": "BoAt",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/p/4/o/-original-imahfcwnf3vhngjq.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/boat-airdopes-71-40-h-battery-enx-tech-low-latency-stream-ad-free-music-via-app-bluetooth/p/itm63134e79353d1?pid=ACCGTQY9W3AFJYZR",
+    "title": "boAt Airdopes 71,40 H Battery, ENx Tech, Low Latency, Stream Ad Free Music via App Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:31:26.963Z"
+ },
+ {
+  "id": "allons-tws-bluetooth-earbuds-true-wireless-headphone-with-magsafe-charging-case",
+  "slug": "allons-tws-bluetooth-earbuds-true-wireless-headphone-with-magsafe-charging-case",
+  "name": "allons TWS Bluetooth Earbuds True Wireless Headphone with MagSafe Charging Case",
+  "brand": "Allons",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/shopsy-headphone/y/v/i/bluetooth-yes-tws-bluetooth-earbuds-pro-true-wireless-headphone-original-imahhqcs4smyszff.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/allons-tws-bluetooth-earbuds-true-wireless-headphone-magsafe-charging-case-a82/p/itmd500b6dac395a?pid=ACCHFYEJUCTKH7Q8",
+    "title": "allons TWS Bluetooth Earbuds True Wireless Headphone with MagSafe Charging Case A82 Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:31:32.830Z"
+ },
+ {
+  "id": "stonsell-premium-m19-earbuds-tws-buds-5-1-earbuds-with-48h-playtime-gaming",
+  "slug": "stonsell-premium-m19-earbuds-tws-buds-5-1-earbuds-with-48h-playtime-gaming",
+  "name": "StonSell Premium M19 Earbuds/TWS/Buds 5.1 Earbuds with 48H Playtime, Gaming",
+  "brand": "StonSell",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/k/1/5/earbuds-m19-with-power-bank-rock-touch-original-imah95wnks5y2nfn.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/magenese-premium-m19-tws-bluetooth-5-0-wireless-digital-display-13mm-drivers-j2/p/itmc9d75a95243fe?pid=ACCH9YYDS8UMNJ2T",
+    "title": "StonSell Premium M19 Earbuds/TWS/Buds 5.1 Earbuds with 48H Playtime, Gaming Headphones Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:31:44.548Z"
+ },
+ {
+  "id": "hoppup-xo6-gaming-earbuds-with-35ms-low-latency-rgb-led-13mm-drivers-50h",
+  "slug": "hoppup-xo6-gaming-earbuds-with-35ms-low-latency-rgb-led-13mm-drivers-50h",
+  "name": "HOPPUP Xo6 Gaming Earbuds with 35MS Low Latency, RGB LED, 13MM DRIVERS & 50H",
+  "brand": "HOPPUP",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/r/k/p/xo6-gaming-earbuds-with-35ms-low-latency-rgb-led-13mm-drivers-enriched-transparent-original-imahfayb8x85j7kv.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/hoppup-xo6-gaming-earbuds-35ms-low-latency-rgb-led-13mm-drivers-50h-playtime-bluetooth/p/itma7accf9fb3ec3?pid=ACCHYKHV8BJHYBZU",
+    "title": "HOPPUP Xo6 Gaming Earbuds with 35MS Low Latency, RGB LED, 13MM DRIVERS & 50H PlayTime Bluetooth Gaming",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:31:55.118Z"
+ },
+ {
+  "id": "oneplus-nord-buds-3r-tws-earbud-10min-charge-for-8hr-music-3d-audio-2-mic",
+  "slug": "oneplus-nord-buds-3r-tws-earbud-10min-charge-for-8hr-music-3d-audio-2-mic",
+  "name": "OnePlus Nord Buds 3r TWS Earbud, 10min charge for 8hr Music, 3D Audio, 2-mic",
+  "brand": "OnePlus",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/7/n/o/-original-imahfsg7chmgrugu.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oneplus-nord-buds-3r-tws-earbud-10min-charge-8hr-music-3d-audio-2-mic-call-bluetooth/p/itm87ffbf2a0bf08?pid=ACCHF3U4VUQCEGQ5",
+    "title": "OnePlus Nord Buds 3r TWS Earbud, 10min charge for 8hr Music, 3D Audio, 2-mic call Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:32:15.817Z"
+ },
+ {
+  "id": "oneplus-bullets-wireless-z3-bluetooth",
+  "slug": "oneplus-bullets-wireless-z3-bluetooth",
+  "name": "OnePlus Bullets Wireless Z3 Bluetooth",
+  "brand": "OnePlus",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/v/5/6/bullets-wireless-z3-oneplus-original-imahe6hbgrhhy9xr.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oneplus-bullets-wireless-z3-bluetooth/p/itme85fef80e03a9?pid=ACCHCY7SC9JNUFTQ",
+    "title": "OnePlus Bullets Wireless Z3 Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:32:34.664Z"
+ },
+ {
+  "id": "oneplus-nord-buds-2r-true-wireless-in-ear-earbuds-with-dual-mic-ai-crystal",
+  "slug": "oneplus-nord-buds-2r-true-wireless-in-ear-earbuds-with-dual-mic-ai-crystal",
+  "name": "OnePlus Nord Buds 2r True Wireless in Ear Earbuds with Dual Mic & AI Crystal",
+  "brand": "OnePlus",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/v/y/i/-enriched-transparent-original-imagr4t8mwhmtyg9.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oneplus-nord-buds-2r-true-wireless-ear-earbuds-dual-mic-ai-crystal-clear-call-bluetooth/p/itm567528a0c20e3?pid=ACCGQRC2ANF7E2RY",
+    "title": "OnePlus Nord Buds 2r True Wireless in Ear Earbuds with Dual Mic & AI Crystal Clear Call Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:32:43.456Z"
+ },
+ {
+  "id": "oneplus-nord-buds-4-tws-earbuds-with-52db-real-time-anc-12mm-titanium-coated",
+  "slug": "oneplus-nord-buds-4-tws-earbuds-with-52db-real-time-anc-12mm-titanium-coated",
+  "name": "OnePlus Nord Buds 4 TWS Earbuds with 52dB Real-time ANC, 12mm Titanium-coated",
+  "brand": "OnePlus",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/p/x/c/-original-imahhfgpuffgbpgg.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oneplus-nord-buds-4-tws-earbuds-52db-real-time-anc-12mm-titanium-coated-drivers-bluetooth/p/itmc6c439c8d3bf7?pid=ACCHZ3ACGTWVGBYG",
+    "title": "OnePlus Nord Buds 4 TWS Earbuds with 52dB Real-time ANC, 12mm Titanium-coated Drivers Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:32:53.984Z"
+ },
+ {
+  "id": "oneplus-nord-buds-3-pro-truly-wireless-earbuds-with-49db-active-noise",
+  "slug": "oneplus-nord-buds-3-pro-truly-wireless-earbuds-with-49db-active-noise",
+  "name": "OnePlus Nord Buds 3 Pro Truly Wireless Earbuds with 49dB Active Noise",
+  "brand": "OnePlus",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/2/l/x/nrd-bds-3-pro-oneplus-enriched-transparent-original-imahe6hbkc5jqzmv.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oneplus-nord-buds-3-pro-truly-wireless-earbuds-49db-active-noise-cancellation-bluetooth/p/itma08c19798dfe8?pid=ACCH23YZ98PPGXSH",
+    "title": "OnePlus Nord Buds 3 Pro Truly Wireless Earbuds with 49dB Active Noise Cancellation Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:33:04.044Z"
+ },
+ {
+  "id": "oneplus-nord-buds-3-with-up-to-32db-anc-bluetooth",
+  "slug": "oneplus-nord-buds-3-with-up-to-32db-anc-bluetooth",
+  "name": "OnePlus Nord Buds 3 with up to 32dB ANC Bluetooth",
+  "brand": "OnePlus",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/r/3/g/-enriched-transparent-original-imah4d4k5s3wtupu.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/oneplus-nord-buds-3-up-32db-anc-bluetooth/p/itm5ccf10ad44d73?pid=ACCH47XTY5U5SVPF",
+    "title": "OnePlus Nord Buds 3 with up to 32dB ANC Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:33:15.633Z"
+ },
+ {
+  "id": "nothing-ear-2-2023-dual-chamber-sound-hi-res-audio-smart-anc-dual",
+  "slug": "nothing-ear-2-2023-dual-chamber-sound-hi-res-audio-smart-anc-dual",
+  "name": "Nothing Ear (2) 2023 | Dual chamber sound | Hi-res audio | Smart ANC | Dual",
+  "brand": "Nothing",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/x/m/v/-original-imagnydghgvy9huf.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/nothing-ear-2-dual-chamber-sound-hi-res-audio-smart-anc-connection-bluetooth-headset/p/itmd0fdab5d8d2f6?pid=ACCGMW9ZZG2ADGSQ",
+    "title": "Nothing Ear (2) 2023 | Dual chamber sound | Hi-res audio | Smart ANC | Dual connection Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:33:30.096Z"
+ },
+ {
+  "id": "nothing-ear-2024-chatgpt-compatible-hi-res-audio-ldac-lhdc-bluetooth",
+  "slug": "nothing-ear-2024-chatgpt-compatible-hi-res-audio-ldac-lhdc-bluetooth",
+  "name": "Nothing Ear 2024 | ChatGPT Compatible | Hi-Res Audio | LDAC & LHDC Bluetooth",
+  "brand": "Nothing",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/c/y/h/-original-imahf5x4schyxssh.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/nothing-ear-2024-chatgpt-compatible-hi-res-audio-ldac-lhdc-bluetooth/p/itm6d79168be59b2?pid=ACCGZ6Q36XFTJXDD",
+    "title": "Nothing Ear 2024 | ChatGPT Compatible | Hi-Res Audio | LDAC & LHDC Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:33:47.891Z"
+ },
+ {
+  "id": "nothing-ear-a-2024-chatgpt-compatible-hi-res-audio-ldac-bluetooth",
+  "slug": "nothing-ear-a-2024-chatgpt-compatible-hi-res-audio-ldac-bluetooth",
+  "name": "Nothing Ear (a) 2024 | ChatGPT Compatible | Hi-Res audio | LDAC Bluetooth",
+  "brand": "Nothing",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/j/e/y/-enriched-transparent-original-imahfqhnanzmxsfy.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/nothing-ear-a-2024-chatgpt-compatible-hi-res-audio-ldac-bluetooth/p/itm2d49dccfaa98b?pid=ACCGZ6Q3SXNW3VQF",
+    "title": "Nothing Ear (a) 2024 | ChatGPT Compatible | Hi-Res audio | LDAC Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:34:04.032Z"
+ },
+ {
+  "id": "nothing-ear-open-open-sound-technology-dual-mics-14-2mm-dynamic-driver-30hrs",
+  "slug": "nothing-ear-open-open-sound-technology-dual-mics-14-2mm-dynamic-driver-30hrs",
+  "name": "Nothing Ear (Open)|Open Sound Technology|Dual Mics|14.2mm Dynamic Driver|30Hrs",
+  "brand": "Nothing",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/w/g/p/-original-imahfs7zcag6mn7v.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/nothing-ear-open-open-sound-technology-dual-mics-14-2mm-dynamic-driver-30hrs-bluetooth/p/itm44919cdfaae1b?pid=ACCHFEZ5KXKM8MRX",
+    "title": "Nothing Ear (Open)|Open Sound Technology|Dual Mics|14.2mm Dynamic Driver|30Hrs Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:34:14.172Z"
+ },
+ {
+  "id": "nothing-ear-stick-bluetooth",
+  "slug": "nothing-ear-stick-bluetooth",
+  "name": "Nothing Ear (stick) Bluetooth",
+  "brand": "Nothing",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/v/c/3/-enriched-transparent-original-imagh3ygjs4gmr6d.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/nothing-ear-stick-bluetooth/p/itm6b61ae506f190?pid=ACCGEDSQM6ZV3CAE",
+    "title": "Nothing Ear (stick) Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:34:22.024Z"
+ },
+ {
+  "id": "apple-airpods-pro-3-bluetooth",
+  "slug": "apple-airpods-pro-3-bluetooth",
+  "name": "Apple AirPods Pro 3 Bluetooth",
+  "brand": "APPLE",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/y/j/y/-enriched-transparent-original-imahftff4z9zffxz.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-airpods-pro-3-bluetooth/p/itm64bdd83a7f0c6?pid=ACCHFSVMRU4ZGNSY",
+    "title": "Apple AirPods Pro 3 Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:34:41.833Z"
+ },
+ {
+  "id": "apple-airpods-4-wireless-earbuds-with-active-noise-cancellation-adaptive-audio",
+  "slug": "apple-airpods-4-wireless-earbuds-with-active-noise-cancellation-adaptive-audio",
+  "name": "Apple AirPods 4 Wireless Earbuds with Active Noise Cancellation, Adaptive Audio",
+  "brand": "APPLE",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/i/p/p/-enriched-transparent-original-imah9a3tahjtnyd8.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-airpods-4-wireless-earbuds-active-noise-cancellation-adaptive-audio-bluetooth/p/itm8fa3b69c4f879?pid=ACCH4JE2BAJH75N3",
+    "title": "Apple AirPods 4 Wireless Earbuds with Active Noise Cancellation, Adaptive Audio Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:34:48.388Z"
+ },
+ {
+  "id": "apple-airpods-4-wireless-earbuds-personalised-spatial-audio-sweat-and-water",
+  "slug": "apple-airpods-4-wireless-earbuds-personalised-spatial-audio-sweat-and-water",
+  "name": "Apple AirPods 4 Wireless Earbuds, Personalised Spatial Audio,Sweat and Water",
+  "brand": "APPLE",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/h/k/g/-enriched-transparent-original-imah4jvf79j6xdtd.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-airpods-4-wireless-earbuds-personalised-spatial-audio-sweat-water-resistant-bluetooth/p/itmdf102348be4b9?pid=ACCH4JE2SWZHZXE2",
+    "title": "Apple AirPods 4 Wireless Earbuds, Personalised Spatial Audio,Sweat and Water Resistant Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:34:56.397Z"
+ },
+ {
+  "id": "apple-airpods-5-bluetooth",
+  "slug": "apple-airpods-5-bluetooth",
+  "name": "Apple AirPods 5 Bluetooth",
+  "brand": "APPLE",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/w/0/b/-original-imahr2nygh5mzuvz.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-airpods-5-bluetooth/p/itmece55877f7dbb?pid=ACCHR2FZVYQRMV7A",
+    "title": "Apple AirPods 5 Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:35:04.211Z"
+ },
+ {
+  "id": "apple-airpods-pro-2nd-generation-with-magsafe-case-usb-c-bluetooth",
+  "slug": "apple-airpods-pro-2nd-generation-with-magsafe-case-usb-c-bluetooth",
+  "name": "Apple AirPods Pro (2nd generation) with MagSafe Case (USB-C) Bluetooth",
+  "brand": "APPLE",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/e/a/f/-enriched-transparent-original-imagtc44nk4b3hfg.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-airpods-pro-2nd-generation-magsafe-case-usb-c-bluetooth/p/itm60c8f5a308352?pid=ACCGTCYRNADXCXNG",
+    "title": "Apple AirPods Pro (2nd generation) with MagSafe Case (USB-C) Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:35:11.590Z"
+ },
+ {
+  "id": "apple-airpods-2nd-gen-with-charging-case-bluetooth-headset-with-mic",
+  "slug": "apple-airpods-2nd-gen-with-charging-case-bluetooth-headset-with-mic",
+  "name": "Apple AirPods(2nd gen) with Charging Case Bluetooth Headset with Mic",
+  "brand": "APPLE",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/x/r/e/mmef2hn-a-apple-enriched-transparent-original-imag3qe9hphsevrt.png?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/apple-airpods-2nd-gen-charging-case-bluetooth-headset-mic/p/itm8f1b2b0173ce4?pid=ACCFF2R85H8YG4WH",
+    "title": "Apple AirPods(2nd gen) with Charging Case Bluetooth Headset with Mic",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:35:18.385Z"
+ },
+ {
+  "id": "samsung-galaxy-buds4-pro-hi-fi-audio-voice-detect-2-way-speaker-adaptive",
+  "slug": "samsung-galaxy-buds4-pro-hi-fi-audio-voice-detect-2-way-speaker-adaptive",
+  "name": "Samsung Galaxy Buds4 Pro, Hi-Fi Audio, Voice Detect, 2-way Speaker, Adaptive",
+  "brand": "Samsung",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/x/q/q/-original-imahhdjmqrj7gzgv.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-galaxy-buds4-pro-hi-fi-audio-voice-detect-2-way-speaker-adaptive-anc-2-0-bluetooth/p/itm7c20c9d33201f?pid=ACCHKZ8YHW2CZZQC",
+    "title": "Samsung Galaxy Buds4 Pro, Hi-Fi Audio, Voice Detect, 2-way Speaker, Adaptive ANC 2.0 Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:35:30.995Z"
+ },
+ {
+  "id": "samsung-sm-r410n-galaxy-buds-core-black-bluetooth",
+  "slug": "samsung-sm-r410n-galaxy-buds-core-black-bluetooth",
+  "name": "Samsung SM-R410N Galaxy Buds Core - Black Bluetooth",
+  "brand": "Samsung",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/d/p/u/sm-r410n-galaxy-buds-core-black-samsung-original-imahfrh8bbnhjrzg.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-sm-r410n-galaxy-buds-core-black-bluetooth/p/itm336b3438729be?pid=ACCHFZZUG49FVZA4",
+    "title": "Samsung SM-R410N Galaxy Buds Core - Black Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:35:48.853Z"
+ },
+ {
+  "id": "samsung-galaxy-buds4-hi-fi-audio-live-translation-adaptive-anc-and-eq-2-0",
+  "slug": "samsung-galaxy-buds4-hi-fi-audio-live-translation-adaptive-anc-and-eq-2-0",
+  "name": "Samsung Galaxy Buds4, Hi-Fi Audio, Live Translation, Adaptive ANC and EQ 2.0,",
+  "brand": "Samsung",
+  "category": "earbuds",
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/a/t/k/-original-imahhdjmcezffgwc.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-galaxy-buds4-hi-fi-audio-live-translation-adaptive-anc-eq-2-0-360-audio-bluetooth/p/itm9f4e49465b0e1?pid=ACCHKZ8YXUEAQVYG",
+    "title": "Samsung Galaxy Buds4, Hi-Fi Audio, Live Translation, Adaptive ANC and EQ 2.0, 360 Audio Bluetooth",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:35:56.843Z"
+ },
+ {
+  "id": "foxin-ram-udimm-ddr4-16-gb-dual-channel-pc-16gb-ddr4-desktop-ram-3200-mhz",
+  "slug": "foxin-ram-udimm-ddr4-16-gb-dual-channel-pc-16gb-ddr4-desktop-ram-3200-mhz",
+  "name": "Foxin RAM - UDIMM DDR4 16 GB (Dual Channel) PC (16GB DDR4 Desktop RAM 3200 MHz)",
+  "brand": "Foxin",
+  "category": "ram",
+  "storageGb": 16,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/ram/m/v/c/16gb-ddr4-desktop-ram-3200-mhz-foxin-original-imahrhrfyxx8exgj.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/foxin-ram-udimm-ddr4-16-gb-dual-channel-pc-16gb-desktop-3200-mhz/p/itm557c7f6755f3e?pid=RAMHRHR27KCAJS7S",
+    "title": "Foxin RAM - UDIMM DDR4 16 GB (Dual Channel) PC (16GB DDR4 Desktop RAM 3200 MHz)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:36:25.544Z"
+ },
+ {
+  "id": "foxin-ram-udimm-ddr4-16-gb-dual-channel-pc-16gb-ddr4-desktop-ram-2666-mhz",
+  "slug": "foxin-ram-udimm-ddr4-16-gb-dual-channel-pc-16gb-ddr4-desktop-ram-2666-mhz",
+  "name": "Foxin RAM - UDIMM DDR4 16 GB (Dual Channel) PC (16GB DDR4 Desktop RAM 2666 MHz)",
+  "brand": "Foxin",
+  "category": "ram",
+  "storageGb": 16,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/ram/f/e/e/16gb-ddr4-desktop-ram-2666-mhz-foxin-original-imahrhzydt9tjgdw.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/foxin-ram-udimm-ddr4-16-gb-dual-channel-pc-16gb-desktop-2666-mhz/p/itm8bd77de57b0db?pid=RAMHRHZYAMPCJ4U3",
+    "title": "Foxin RAM - UDIMM DDR4 16 GB (Dual Channel) PC (16GB DDR4 Desktop RAM 2666 MHz)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:36:35.311Z"
+ },
+ {
+  "id": "samsung-ddr4-2666-ddr4-8-gb-single-channel-laptop-ddr4-m471a1k43cb1-ctd",
+  "slug": "samsung-ddr4-2666-ddr4-8-gb-single-channel-laptop-ddr4-m471a1k43cb1-ctd",
+  "name": "Samsung DDR4 2666 DDR4 8 GB (Single Channel) Laptop ddr4 (M471A1K43CB1-CTD)",
+  "brand": "Samsung",
+  "category": "ram",
+  "storageGb": 8,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/kxp0mfk0/ram/t/o/s/m471a1k43cb1-ctd-samsung-original-imaga33b7hwfqrya.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/samsung-ddr4-2666-8-gb-single-channel-laptop-m471a1k43cb1-ctd/p/itmf9qyf6csrh3ef?pid=RAMF9P78ZW5HKZAG",
+    "title": "Samsung DDR4 2666 DDR4 8 GB (Single Channel) Laptop ddr4 (M471A1K43CB1-CTD)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:36:44.924Z"
+ },
+ {
+  "id": "hynix-1600mhz-ddr3-8-gb-dual-channel-laptop-hmt41gs6afr8a-pb-pc3l-12800s",
+  "slug": "hynix-1600mhz-ddr3-8-gb-dual-channel-laptop-hmt41gs6afr8a-pb-pc3l-12800s",
+  "name": "Hynix 1600Mhz DDR3 8 GB (Dual Channel) Laptop (HMT41GS6AFR8A-PB PC3L 12800S ,",
+  "brand": "Hynix",
+  "category": "ram",
+  "storageGb": 8,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/ram/p/r/u/hmt41gs6afr8a-pb-pc3l-12800s-cl-11-hynix-original-imah3572k6bz3gzj.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/hynix-1600mhz-ddr3-8-gb-dual-channel-laptop-hmt41gs6afr8a-pb-pc3l-12800s-cl-11/p/itmfgh2zzv7e9yss?pid=RAMFGHFJRSNFQX8G",
+    "title": "Hynix 1600Mhz DDR3 8 GB (Dual Channel) Laptop (HMT41GS6AFR8A-PB PC3L 12800S , CL 11)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:36:54.228Z"
+ },
+ {
+  "id": "evm-laptop-ram-ddr3-8-gb-dual-channel-laptop-ddr3-evmt8g1333s86p",
+  "slug": "evm-laptop-ram-ddr3-8-gb-dual-channel-laptop-ddr3-evmt8g1333s86p",
+  "name": "EVM Laptop RAM DDR3 8 GB (Dual Channel) Laptop DDR3 (EVMT8G1333S86P)",
+  "brand": "EVM",
+  "category": "ram",
+  "storageGb": 8,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/ram/z/l/e/evmt8g1333s86p-evm-original-imahfczxdp8chwmf.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/evm-laptop-ram-ddr3-8-gb-evmt8g1600s86p/p/itm78d3c68ac498a?pid=RAMHFYJYEMFHGRN9",
+    "title": "EVM Laptop RAM DDR3 8 GB (Dual Channel) Laptop DDR3 (EVMT8G1333S86P)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:37:03.610Z"
+ },
+ {
+  "id": "geonixx-geonix-desktop-ram-support-h81-h61-all-brand-motherbrands-ddr3-8-gb",
+  "slug": "geonixx-geonix-desktop-ram-support-h81-h61-all-brand-motherbrands-ddr3-8-gb",
+  "name": "Geonixx Geonix Desktop RAM Support H81, H61 All Brand MotherBrands DDR3 8 GB",
+  "brand": "Geonixx",
+  "category": "ram",
+  "storageGb": 8,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/ram/x/a/b/8-gb-ddr3-1600mhz-geonixx-original-imahzkfgfk7zt56z.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/geonixx-geonix-desktop-ram-support-h81-h61-all-brand-motherbrands-ddr3-8-gb-dual-channel-pc-8-1600mhz/p/itm19c0f56acdebb?pid=RAMHZKFJEYMWZJAB",
+    "title": "Geonixx Geonix Desktop RAM Support H81, H61 All Brand MotherBrands DDR3 8 GB (Dual Channel) PC ddr3 (8 GB DDR3 1600mhz)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:37:13.818Z"
+ },
+ {
+  "id": "consistent-1600-ddr3-8-gb-single-channel-pc-8gb-ddr3-pc3-1600",
+  "slug": "consistent-1600-ddr3-8-gb-single-channel-pc-8gb-ddr3-pc3-1600",
+  "name": "Consistent 1600 DDR3 8 GB (Single Channel) PC (8GB DDR3 PC3-1600)",
+  "brand": "Consistent",
+  "category": "ram",
+  "storageGb": 8,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/l29c9e80/ram/f/9/m/8gb-ddr3-pc3-1600-consistent-original-imagdn8xhhjyszgx.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/consistent-1600-ddr3-8-gb-single-channel-pc-dasktop-8gb-ddr3/p/itm1ada13da124b8?pid=RAMGDN8YAUYE9ZA8",
+    "title": "Consistent 1600 DDR3 8 GB (Single Channel) PC (8GB DDR3 PC3-1600)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:37:24.046Z"
+ },
+ {
+  "id": "crucial-3200mhz-crucial-notebook-8gb-ram-memory-with-10-years-warranty-ddr4-8",
+  "slug": "crucial-3200mhz-crucial-notebook-8gb-ram-memory-with-10-years-warranty-ddr4-8",
+  "name": "Crucial 3200Mhz Crucial Notebook 8gb ram Memory with 10 Years Warranty DDR4 8",
+  "brand": "Crucial",
+  "category": "ram",
+  "storageGb": 8,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/ram/u/e/c/0ct8g4sfra32a-crucial-original-imahgvu2ytvchbza.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/crucial-3200mhz-notebook-memory-10-years-warranty-ddr4-8-gb-dual-channel-laptop-sdram-cb8gs3200-ct8g4sfra32a/p/itmf54b8cbacfec0?pid=RAMGF4JZFFU5YPPY",
+    "title": "Crucial 3200Mhz Crucial Notebook 8gb ram Memory with 10 Years Warranty DDR4 8 GB (Dual Channel) Laptop SDRAM (CB16GS3200) or (0CT8G4SFRA32A)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:37:33.661Z"
+ },
+ {
+  "id": "xpg-gammix-d35-ddr4-8-gb-single-channel-pc-sdram",
+  "slug": "xpg-gammix-d35-ddr4-8-gb-single-channel-pc-sdram",
+  "name": "XPG Gammix D35 DDR4 8 GB (Single Channel) PC SDRAM",
+  "brand": "XPG",
+  "category": "ram",
+  "storageGb": 8,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/ram/l/f/z/na-xpg-original-imahghjgehmr7gbg.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/xpg-gammix-d35-ddr4-8-gb-single-channel-pc-sdram/p/itmb0443baff28f3?pid=RAMHGGY7FCDBZGWY",
+    "title": "XPG Gammix D35 DDR4 8 GB (Single Channel) PC SDRAM",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:37:43.891Z"
+ },
+ {
+  "id": "simmtronic-desktop-ram-u-dimm-ddr3-8-gb-single-channel-pc-8gb-ddr3l-desktop",
+  "slug": "simmtronic-desktop-ram-u-dimm-ddr3-8-gb-single-channel-pc-8gb-ddr3l-desktop",
+  "name": "Simmtronic Desktop RAM U-DIMM DDR3 8 GB (Single Channel) PC 8GB DDR3L Desktop",
+  "brand": "Simmtronic",
+  "category": "ram",
+  "storageGb": 8,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/ram/w/7/f/8gb-desktop-ram-simmtronic-original-imah8p3djptqstsh.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/simmtronic-desktop-ram-u-dimm-ddr3-8-gb-single-channel-pc-8gb-ddr3l-8gb-ram/p/itm57765de87bba9?pid=RAMG82CFHJ6FHBNB",
+    "title": "Simmtronic Desktop RAM U-DIMM DDR3 8 GB (Single Channel) PC 8GB DDR3L Desktop RAM (8GB Desktop RAM)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:37:55.349Z"
+ },
+ {
+  "id": "foxin-ram-udimm-ddr3-8-gb-dual-channel-pc-8gb-ddr3-desktop-ram-1600-mhz",
+  "slug": "foxin-ram-udimm-ddr3-8-gb-dual-channel-pc-8gb-ddr3-desktop-ram-1600-mhz",
+  "name": "Foxin RAM - UDIMM DDR3 8 GB (Dual Channel) PC (8GB DDR3 Desktop RAM 1600 MHz)",
+  "brand": "Foxin",
+  "category": "ram",
+  "storageGb": 8,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/ram/o/f/2/8gb-ddr3-desktop-ram-1600-mhz-foxin-original-imahrhqcfwhthvp3.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/foxin-ram-udimm-ddr3-8-gb-dual-channel-pc-8gb-desktop-1600-mhz/p/itmdbe697e29ce2b?pid=RAMHRHQCPP43YCRS",
+    "title": "Foxin RAM - UDIMM DDR3 8 GB (Dual Channel) PC (8GB DDR3 Desktop RAM 1600 MHz)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:38:06.899Z"
+ },
+ {
+  "id": "consistebt-1600-ddr3-8-gb-dual-channel-laptop-consistent-8gb-ddr3-1600",
+  "slug": "consistebt-1600-ddr3-8-gb-dual-channel-laptop-consistent-8gb-ddr3-1600",
+  "name": "CONSISTEBT 1600 DDR3 8 GB (Dual Channel) Laptop (Consistent 8GB DDR3 1600",
+  "brand": "CONSISTEBT",
+  "category": "ram",
+  "storageGb": 8,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/ram/0/p/h/consistent-8gb-ddr3-1600-laptop-ram-consistebt-original-imahqgfaxhtdtugy.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/consistebt-1600-ddr3-8-gb-dual-channel-laptop-consistent-8gb-ram/p/itm6341a699205e7?pid=RAMHQGFBAKGMHFGZ",
+    "title": "CONSISTEBT 1600 DDR3 8 GB (Dual Channel) Laptop (Consistent 8GB DDR3 1600 Laptop RAM)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:38:14.848Z"
+ },
+ {
+  "id": "wnd-8500-ddr3-1-gb-single-channel-laptop-ddr3-8500",
+  "slug": "wnd-8500-ddr3-1-gb-single-channel-laptop-ddr3-8500",
+  "name": "wnd 8500 DDR3 1 GB (Single Channel) Laptop (DDR3 8500)",
+  "brand": "Wnd",
+  "category": "ram",
+  "storageGb": 1,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/ram/b/k/s/ddr3-8500-wnd-original-imahr37jyqt89rff.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/wnd-8500-ddr3-1-gb-single-channel-laptop-ddr3-8500/p/itmd6597ea9ec687?pid=RAMHR37JMHDGBKSU",
+    "title": "wnd 8500 DDR3 1 GB (Single Channel) Laptop (DDR3 8500)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:38:25.306Z"
+ },
+ {
+  "id": "hynix-1600mhz-low-voltage-ddr3-4-gb-laptop-skhynix-hmt451s6afr8a-pb-pc3l-1600s",
+  "slug": "hynix-1600mhz-low-voltage-ddr3-4-gb-laptop-skhynix-hmt451s6afr8a-pb-pc3l-1600s",
+  "name": "Hynix 1600Mhz low voltage DDR3 4 GB Laptop (SkHynix HMT451S6AFR8A-PB PC3L 1600s)",
+  "brand": "Hynix",
+  "category": "ram",
+  "storageGb": 4,
+  "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/ram/q/j/e/skhynix-hmt451s6afr8a-pb-pc3l-1600s-hynix-original-imah26hseddexugh.jpeg?q=70",
+  "stores": {
+   "flipkart": {
+    "url": "https://www.flipkart.com/hynix-1600mhz-low-voltage-ddr3-4-gb-laptop-skhynix-hmt451s6afr8a-pb-pc3l-1600s/p/itmfgeuxvphrznbt?pid=RAMFGEDY32D2XHGY",
+    "title": "Hynix 1600Mhz low voltage DDR3 4 GB Laptop (SkHynix HMT451S6AFR8A-PB PC3L 1600s)",
+    "priceKind": "exact",
+    "matchedBy": "listing"
+   }
+  },
+  "addedAt": "2026-10-14T11:38:36.855Z"
+ }
+]

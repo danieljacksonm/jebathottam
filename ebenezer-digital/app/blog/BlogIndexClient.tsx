@@ -1,18 +1,16 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { usePathname } from "next/navigation";
-import { localeFromPathname } from "@/lib/i18n/locale-utils";
 import { useSearchParams } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
-import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { JournalNav } from "./components/JournalNav";
 import { JournalProgress } from "./components/JournalProgress";
 import { formatDate, readingTime, splitHeadline, type JournalPost } from "./lib";
 import { rotateList, useRotate } from "./useRotate";
 import { Suspense } from "react";
+import { outboundAnchorProps } from "@/lib/outbound-link";
 import {
   SITE_EMAIL,
   SITE_PHONE_DISPLAY,
@@ -23,6 +21,7 @@ import { SITE_NAV } from "@/lib/site-nav";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { SiteLegalLinks } from "@/components/SiteLegalLinks";
 import { sortEditorialFirst } from "@/lib/journal-filter";
+import { useHostPages } from "@/lib/i18n/use-host-pages";
 import "./journal.css";
 
 const PAGE_SIZE = 24;
@@ -49,17 +48,13 @@ function BlogIndexInner({
   initialCategories?: string[];
 }) {
   const searchParams = useSearchParams();
+  const journal = useHostPages().journal;
   const [posts, setPosts] = useState<JournalPost[]>(initialPosts);
   const [loading, setLoading] = useState(!initialPosts.length);
   const [query, setQuery] = useState("");
   const [activeCategory, setActiveCategory] = useState("ALL");
   const [apiCategories, setApiCategories] = useState<string[]>(initialCategories);
   const [visible, setVisible] = useState(PAGE_SIZE);
-  const reduceMotion = useReducedMotion();
-  const { scrollY } = useScroll();
-  const heroY = useTransform(scrollY, [0, 500], [0, reduceMotion ? 0 : 80]);
-  const heroScale = useTransform(scrollY, [0, 600], [1, reduceMotion ? 1 : 1.06]);
-  const heroOpacity = useTransform(scrollY, [0, 420], [1, reduceMotion ? 1 : 0.5]);
 
   useEffect(() => {
     const cat = searchParams.get("cat");
@@ -71,7 +66,6 @@ function BlogIndexInner({
     if (query.trim()) params.set("q", query.trim());
     if (activeCategory && activeCategory !== "ALL") params.set("cat", activeCategory);
     params.set("limit", "48");
-    params.set("locale", localeFromPathname(window.location.pathname));
     fetch(`/api/blog/list?${params.toString()}`)
       .then((r) => r.json())
       .then((data) => {
@@ -144,7 +138,7 @@ function BlogIndexInner({
     <div className="journal-root relative min-h-screen">
       <div className="journal-grain" />
       <JournalProgress />
-      <div className="h-[4.25rem]" aria-hidden />
+      <div className="h-[calc(4.25rem+2.6rem)]" aria-hidden />
       <JournalNav
         categories={categories}
         onSearch={setQuery}
@@ -152,10 +146,10 @@ function BlogIndexInner({
       />
 
       {/* CINEMATIC INTRO */}
-      <section className="journal-hero relative min-h-[72svh] max-h-[820px] overflow-hidden">
-        <motion.div style={{ y: heroY, scale: heroScale }} className="absolute inset-0">
+      <section className="journal-hero relative overflow-hidden">
+        <div className="absolute inset-0">
           <Image
-            src={featured?.coverImage || "/images/journal/hero.jpg"}
+            src="/images/journal/hero.jpg"
             alt=""
             fill
             priority
@@ -164,64 +158,46 @@ function BlogIndexInner({
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-[var(--j-ink)]" />
           <div className="journal-hero-glow pointer-events-none absolute inset-0" />
-        </motion.div>
+        </div>
 
-        <motion.div
-          style={{ opacity: heroOpacity }}
-          className="relative z-10 flex h-full flex-col justify-end px-4 pb-16 sm:px-8 lg:px-12"
+        <div
+          className="journal-hero-copy relative z-10 flex h-full max-w-[1440px] flex-col justify-end px-4 pb-16 sm:px-8 lg:px-12"
         >
           <div className="mb-8 flex flex-wrap items-center gap-3">
-            <p className="text-[11px] uppercase tracking-[0.45em] text-[var(--j-brand)]">
-              Ebenezer Digital Journal
-            </p>
-            <span className="hidden h-px w-10 bg-[var(--j-gold)]/50 sm:block" />
-            <p className="text-[11px] uppercase tracking-[0.28em] text-[var(--j-muted)]">
-              Deep guides · Technology · Business · AI
+            <p className="journal-kicker">{journal.kicker}</p>
+            <span className="journal-rule hidden sm:block" />
+            <p className="text-[11px] uppercase tracking-[0.22em] text-white/75">
+              {journal.topics}
             </p>
           </div>
-          <motion.h1
-            initial="hidden"
-            animate="show"
-            variants={{
-              hidden: {},
-              show: { transition: { staggerChildren: 0.08 } },
-            }}
-            className="journal-hero-title max-w-5xl font-serif text-[14vw] leading-[0.88] tracking-tight sm:text-[9vw] lg:text-[7.5vw]"
-          >
-            {["DEEP", "GUIDES,", "INSIGHT."].map((line) => (
-              <motion.span
-                key={line}
-                variants={{
-                  hidden: { y: "110%", opacity: 0 },
-                  show: { y: 0, opacity: 1, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } },
-                }}
-                className="block overflow-hidden"
-              >
-                <span className="block">{line}</span>
-              </motion.span>
+          <h1 className="journal-hero-title max-w-5xl font-serif text-[12vw] leading-[0.9] text-white sm:text-[7.5vw] lg:text-[5.6vw]">
+            {[journal.line1, journal.line2, journal.line3].map((line) => (
+              <span key={line} className="block">
+                {line}
+              </span>
             ))}
-          </motion.h1>
+          </h1>
           <div className="mt-10 flex flex-wrap items-end justify-between gap-6">
-            <p className="max-w-lg text-base leading-relaxed text-[var(--j-muted)] sm:text-lg">
-              Practical tutorials, technology analysis, and business explainers — written for professionals who need clarity.
+            <p className="max-w-lg text-base leading-relaxed text-white/80 sm:text-lg">
+              {journal.intro}
             </p>
             <div className="flex flex-wrap gap-3">
               <a href="#featured" className="journal-cta" data-cursor="SCROLL">
-                Read featured
+                {journal.readFeatured}
               </a>
               <a href="#stream" className="journal-cta journal-cta-ghost" data-cursor="SCROLL">
-                Latest guides
+                {journal.latestGuides}
               </a>
             </div>
           </div>
-        </motion.div>
+        </div>
       </section>
 
       {/* FEATURED STORY */}
       <section id="featured" className="px-4 py-20 sm:px-8 lg:px-12">
-        {loading && <p className="text-[var(--j-muted)]">Loading journal…</p>}
+        {loading && <p className="text-[var(--j-muted)]">{journal.loading}</p>}
         {!loading && !featured && (
-          <p className="text-[var(--j-muted)]">No published stories yet.</p>
+          <p className="text-[var(--j-muted)]">{journal.empty}</p>
         )}
         {featured && (
           <Link href={`/blog/${featured.slug}`} className="group journal-feature block" data-cursor="READ">
@@ -278,7 +254,7 @@ function BlogIndexInner({
           </div>
         )}
         <div className="relative">
-          <p className="mb-8 text-[11px] uppercase tracking-[0.35em] text-[var(--j-muted)]">Explore</p>
+          <p className="mb-8 text-[11px] uppercase tracking-[0.35em] text-[var(--j-muted)]">{journal.explore}</p>
           <div className="flex flex-wrap gap-x-8 gap-y-4">
             {["ALL", ...categories].map((cat) => (
               <button
@@ -301,8 +277,8 @@ function BlogIndexInner({
       {trending.length > 1 && (
         <section className="py-16">
           <div className="mb-8 flex items-end justify-between px-4 sm:px-8 lg:px-12">
-            <h3 className="font-serif text-3xl sm:text-4xl">What we&apos;re reading</h3>
-            <p className="text-[11px] uppercase tracking-[0.3em] text-[var(--j-muted)]">Drag / swipe</p>
+            <h3 className="font-serif text-3xl sm:text-4xl">{journal.reading}</h3>
+            <p className="text-[11px] uppercase tracking-[0.3em] text-[var(--j-muted)]">{journal.drag}</p>
           </div>
           <div className="flex gap-4 overflow-x-auto px-4 pb-4 sm:px-8 lg:px-12 snap-x snap-mandatory">
             {trending.map((post, i) => (
@@ -335,7 +311,7 @@ function BlogIndexInner({
       <section className="border-y border-[var(--j-line)] px-4 py-16 sm:px-8 lg:px-12">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
-            <p className="text-[11px] uppercase tracking-[0.35em] text-[var(--j-brand)]">Topics</p>
+            <p className="text-[11px] uppercase tracking-[0.35em] text-[var(--j-brand)]">{journal.topicsLabel}</p>
             <h3 className="mt-4 max-w-2xl font-serif text-4xl leading-[1.05] sm:text-5xl">
               Technology, business, and digital transformation.
             </h3>
@@ -355,7 +331,7 @@ function BlogIndexInner({
       <section className="border-y border-[var(--j-line)] px-4 py-12 sm:px-8 lg:px-12">
         <div className="flex flex-wrap items-center justify-between gap-6">
           <div>
-            <p className="text-[11px] uppercase tracking-[0.35em] text-[var(--j-brand)]">Also available</p>
+            <p className="text-[11px] uppercase tracking-[0.35em] text-[var(--j-brand)]">{journal.also}</p>
             <h3 className="mt-3 max-w-xl font-serif text-3xl leading-[1.1] sm:text-4xl">
               Want today&apos;s news?
             </h3>
@@ -367,7 +343,7 @@ function BlogIndexInner({
             href={SITE_NAV.news}
             className="inline-flex min-h-[48px] items-center gap-2 border border-[var(--j-brand)] px-5 text-[11px] font-semibold uppercase tracking-[0.22em] text-[var(--j-brand)] transition hover:bg-[var(--j-brand)] hover:text-[#04110c]"
             data-cursor="NEWS"
-          >
+           {...outboundAnchorProps(SITE_NAV.news, "journal")}>
             Read Today&apos;s News <ArrowUpRight className="h-4 w-4" />
           </a>
         </div>
@@ -375,7 +351,7 @@ function BlogIndexInner({
 
       {/* EDITORIAL STREAM */}
       <section id="stream" className="px-4 py-20 sm:px-8 lg:px-12">
-        <h3 className="mb-12 font-serif text-3xl sm:text-5xl">The editorial stream</h3>
+        <h3 className="mb-12 font-serif text-3xl sm:text-5xl">{journal.stream}</h3>
         <div className="space-y-16">
           {stream.map((post, i) => {
             const mode = i % 5;
@@ -451,7 +427,7 @@ function BlogIndexInner({
       {/* LATEST NUMBERED */}
       <section className="border-t border-[var(--j-line)] px-4 py-20 sm:px-8 lg:px-12">
         <div className="mb-10 flex flex-wrap items-end justify-between gap-4">
-          <h3 className="font-serif text-3xl sm:text-5xl">Latest stories</h3>
+          <h3 className="font-serif text-3xl sm:text-5xl">{journal.latestStories}</h3>
           <p className="text-[11px] uppercase tracking-[0.3em] text-[var(--j-muted)]">
             {latest.length} more · rotates every 10s
           </p>
@@ -498,7 +474,7 @@ function BlogIndexInner({
 
       {/* WHY WE EXIST */}
       <section className="px-4 py-24 sm:px-8 lg:px-12">
-        <p className="text-[11px] uppercase tracking-[0.35em] text-[var(--j-brand)]">Why we exist</p>
+        <p className="text-[11px] uppercase tracking-[0.35em] text-[var(--j-brand)]">{journal.why}</p>
         <h3 className="mt-6 max-w-4xl font-serif text-4xl leading-[1.05] sm:text-6xl">
           We build digital systems.
           <br />
@@ -538,10 +514,10 @@ function BlogIndexInner({
               placeholder="Email for new stories"
             />
             <div className="text-sm text-[var(--j-muted)]">
-              <Link href="https://ebenezerdigital.com" className="block text-[var(--j-paper)] hover:text-[var(--j-brand)]">
+              <Link href="https://ebenezerdigital.com" className="block text-[var(--j-paper)] hover:text-[var(--j-brand)]" {...outboundAnchorProps("https://ebenezerdigital.com", "journal")}>
                 Ebenezer Digital Studio
               </Link>
-              <Link href="https://ebenezerdigital.com/contact" className="mt-2 block hover:text-[var(--j-brand)]">
+              <Link href="https://ebenezerdigital.com/contact" className="mt-2 block hover:text-[var(--j-brand)]" {...outboundAnchorProps("https://ebenezerdigital.com/contact", "journal")}>
                 Contact
               </Link>
               <a href={`mailto:${SITE_EMAIL}`} className="mt-2 block hover:text-[var(--j-brand)]">

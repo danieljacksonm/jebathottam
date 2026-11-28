@@ -1,0 +1,41 @@
+{
+  "kind": "network",
+  "slug": "how-to-resize-a-photo-to-2mb-for-bank-kyc-document-uploads",
+  "title": "How to resize a photo to 2MB for bank KYC document uploads?",
+  "excerpt": "Learn to shrink photos to the 2MB limit required by Indian bank KYC portals. This guide shows how to adjust dimensions, pick the right format, compress wisely, and verify the final file size using free online tools.",
+  "body": "**Quick answer:** To meet a 2MB KYC upload limit, first lower the image dimensions, then apply moderate compression, and finally check the file size. Free tools such as an image resizer, an image compressor, and an image converter let you do this in a few minutes without installing software.\n\nMany Indian users hit the 2MB ceiling when they try to upload Aadhaar, PAN, or GST certificate photos taken on a phone. The file is often several megabytes because modern cameras save high‑resolution JPEGs. This article walks you through every practical step so the upload succeeds on the first try.\n\n## Simple details\n\n- Target size: 2 MB maximum\n- Typical starting size: 4–8 MB from a phone camera\n- Tools needed: free online resizer, compressor, and optional converter\n- Time per photo: 2–5 minutes\n- Works for: bank KYC, government portals, online applications\n\n## Why 2MB matters for KYC uploads\n\nBanks and government portals set a 2MB ceiling to keep their servers fast and to avoid time‑outs during verification. If your file exceeds the limit the portal rejects it and you must start over. A shop owner in Jaipur once missed a loan deadline because a 5 MB GST certificate photo failed to upload. Resizing beforehand saves that frustration.\n\n## Choose the right file format\n\nJPEG compresses far better than PNG for photographs and scanned documents. If your source file is a PNG, convert it first. Use an [image converter](https://ebenezerdigital.net/tools/image-converter) to change PNG to JPEG before you resize. This single step can cut the size by 30–50 percent without any visible loss.\n\n## Resize and compress your photo\n\n### Step 1 – Reduce dimensions\n\nOpen the [image resizer](https://ebenezerdigital.net/tools/image-resizer). Upload the photo. Enter a new width such as 1024 pixels; the height adjusts automatically to keep the aspect ratio. Download the resized copy.\n\n### Step 2 – Apply compression\n\nOpen the [image compressor](https://ebenezerdigital.net/tools/image-compressor). Upload the resized file. Choose a quality setting around “medium” (often labelled 70‑80 %). Download the compressed version.\n\n### Step 3 – Verify the size\n\nRight‑click the final file on your computer and check Properties (Windows) or Get Info (Mac). If it is still above 2 MB, return to the compressor and lower the quality a notch. Repeat until the size reads 2 MB or less.\n\n## Reality check\n\n- Heavy compression can blur small text on a PAN card or Aadhaar letter.\n- You may need two or three compression passes to hit the exact limit.\n- Some portals also restrict image dimensions (e.g., max 2000 px). Check the portal’s help page before you start.\n\n## Who this is for and who should skip\n\n**Use this guide if:**\n\n- You upload KYC photos for bank accounts, loan applications, or GST registration.\n- Your phone or scanner produces files larger than 2 MB.\n- You prefer free browser‑based tools over paid software.\n\n**Skip if:**\n\n- Your images are already under 2 MB.\n- The portal accepts PDFs only; then use an image‑to‑PDF tool instead.\n\n## Verdict\n\nResizing dimensions first, then compressing, is the fastest reliable way to meet a 2MB KYC limit. The three free tools linked above handle the whole workflow in a browser, so you can finish the task while waiting for your chai.\n\n## Quick checklist before you upload\n\n- Convert PNG to JPEG if needed.\n- Resize width to 1024 px (or the portal’s max).\n- Compress at medium quality.\n- Confirm final file size ≤ 2 MB.\n- Open the file once more to ensure text is readable.\n\n## Frequently asked questions\n\n### Can I do this on my phone without a computer?\n\nYes. All three tools work in mobile browsers. Upload the photo, follow the same steps, and download the result back to your gallery.\n\n### Will the photo still be accepted if I compress it heavily?\n\nMost banks only verify that the image is clear enough for manual review. Keep text legible; if the numbers on a PAN card become fuzzy, lower the compression a little.\n\n### What if the portal also asks for a specific pixel size?\n\nEnter those exact pixel dimensions in the resizer instead of 1024 px. The compressor step remains the same.\n\n## Summary\n\n- Lower dimensions first, then compress.\n- Convert PNG to JPEG for better size reduction.\n- Use the free resizer, compressor, and converter once each.\n- Verify the final file size before submitting.\n- Keep a readable copy for your records.",
+  "category": "Images & Everyday",
+  "tags": [
+    "resize photo",
+    "bank kyc",
+    "image compression",
+    "free tools"
+  ],
+  "seoTitle": "Resize photo to 2MB for bank KYC upload",
+  "seoDescription": "Step‑by‑step guide to resize and compress images to 2MB for bank KYC uploads. Covers dimensions, format choice, compression, and free tools.",
+  "author": "Ebenezer Free Tools Editorial",
+  "publishedAt": "2026-11-26T05:01:36.064Z",
+  "updatedAt": "2026-11-26T05:01:36.064Z",
+  "status": "draft",
+  "words": 705,
+  "provider": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "gate": {
+    "words": 705,
+    "h2": 10,
+    "faqQs": 3,
+    "avgSent": 10.5,
+    "ownLinks": 3,
+    "maxSim": 0.003,
+    "maxWith": "journal:how-can-i-check-if-my-phone-is-secretly-using-mobile-data-in-the",
+    "reviewed": false,
+    "problems": [
+      "too short: 699 words (min 1200) — add depth: explanation, examples, steps",
+      "only 13 paragraphs — it reads like a wall of text; use more, shorter paragraphs",
+      "no numbered step list",
+      "only 2 contractions — write naturally (it's, don't, you'll, isn't)",
+      "unsourced statistic pattern \"50 percent\"",
+      "mentions a year: 2000"
+    ]
+  },
+  "journal": []
+}

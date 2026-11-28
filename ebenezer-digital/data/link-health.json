@@ -1,0 +1,866 @@
+{
+  "az-redmi-15c-5g-4gb-128gb": {
+    "checkedAt": "2026-11-28T00:33:03.741Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-iqoo-z10-lite-5g-4gb-64gb": {
+    "checkedAt": "2026-11-28T00:33:07.943Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-poco-c85-5g-6gb-128gb": {
+    "checkedAt": "2026-11-28T00:33:12.182Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-galaxy-m06-5g-4gb-128gb": {
+    "checkedAt": "2026-11-28T00:33:16.392Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-redmi-14c-5g-4gb-128gb": {
+    "checkedAt": "2026-11-28T00:33:20.631Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-galaxy-m17-5g-4gb-128gb": {
+    "checkedAt": "2026-11-28T00:33:24.930Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-motorola-g45-5g-8gb-128gb": {
+    "checkedAt": "2026-11-28T00:33:29.126Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-motorola-g35-5g-8gb-128gb": {
+    "checkedAt": "2026-11-28T00:33:33.569Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-redmi-note-13-5g-6gb-128gb": {
+    "checkedAt": "2026-11-28T06:33:03.733Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-motorola-g64-5g-12gb-256gb": {
+    "checkedAt": "2026-11-28T06:33:07.963Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-galaxy-m36-5g-6gb-128gb": {
+    "checkedAt": "2026-11-28T06:33:12.206Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-redmi-note-14-5g-6gb-128gb": {
+    "checkedAt": "2026-11-28T06:33:16.528Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-realme-narzo-80x-5g-6gb-128gb": {
+    "checkedAt": "2026-11-28T06:33:20.770Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-realme-narzo-80-lite-5g-6gb-128gb": {
+    "checkedAt": "2026-11-28T06:33:25.006Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-realme-p3x-5g": {
+    "checkedAt": "2026-11-28T06:33:29.575Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-realme-15x-5g-8gb-128gb": {
+    "checkedAt": "2026-11-28T06:33:33.834Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-poco-m7-plus-5g-6gb-128gb": {
+    "checkedAt": "2026-11-28T12:33:03.541Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-iqoo-z10x-5g-6gb-128gb": {
+    "checkedAt": "2026-11-28T12:33:07.775Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-oneplus-nord-ce4-lite-5g-8gb-128gb": {
+    "checkedAt": "2026-11-28T12:33:12.108Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-poco-x6-5g-8gb-256gb": {
+    "checkedAt": "2026-11-28T12:33:16.497Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-motorola-g96-5g-8gb-128gb": {
+    "checkedAt": "2026-11-28T12:33:20.734Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-galaxy-a17-5g-6gb-128gb": {
+    "checkedAt": "2026-11-28T12:33:24.974Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-oneplus-nord-ce5-8gb-128gb": {
+    "checkedAt": "2026-11-28T12:33:29.259Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-galaxy-a35-5g-8gb-128gb": {
+    "checkedAt": "2026-11-28T12:33:33.496Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-oneplus-nord-ce6-8gb-128gb": {
+    "checkedAt": "2026-11-24T06:33:04.156Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-galaxy-m15-5g-prime-4gb-128gb": {
+    "checkedAt": "2026-11-24T06:33:08.675Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-boat-airdopes-91": {
+    "checkedAt": "2026-11-24T06:33:12.921Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-boat-airdopes-141-anc": {
+    "checkedAt": "2026-11-24T06:33:17.167Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-boat-airdopes-311-pro": {
+    "checkedAt": "2026-11-24T06:33:21.405Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-25w-type-c-adapter": {
+    "checkedAt": "2026-11-24T06:33:25.810Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-xiaomi-power-bank-4i-20000mah-33w": {
+    "checkedAt": "2026-11-24T06:33:30.059Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-ambrane-10000mah-power-bank-22-5w": {
+    "checkedAt": "2026-11-24T06:33:34.541Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-galaxy-20000mah-power-bank": {
+    "checkedAt": "2026-11-24T12:33:04.022Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-amazon-fire-tv-stick-4k-plus": {
+    "checkedAt": "2026-11-24T12:33:08.272Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-amazon-fire-tv-stick-lite": {
+    "checkedAt": "2026-11-24T12:33:12.715Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-amazon-kindle-paperwhite-16gb": {
+    "checkedAt": "2026-11-24T12:33:16.946Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-galaxy-a56-5g-8gb-128gb": {
+    "checkedAt": "2026-11-24T12:33:21.200Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-iqoo-z11-lite-5g-4gb-128gb": {
+    "checkedAt": "2026-11-24T12:33:25.370Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-oneplus-n6-6gb-128gb": {
+    "checkedAt": "2026-11-24T12:33:29.607Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-oneplus-n6x-4gb-128gb": {
+    "checkedAt": "2026-11-24T12:33:33.817Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-oneplus-nord-6-8gb-256gb": {
+    "checkedAt": "2026-11-24T18:33:03.373Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-oneplus-nord-ce6-lite-8gb-128gb": {
+    "checkedAt": "2026-11-24T18:33:07.617Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-iqoo-z11xa-5g-8gb-128gb": {
+    "checkedAt": "2026-11-24T18:33:11.817Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-galaxy-m17e-5g-4gb-128gb": {
+    "checkedAt": "2026-11-24T18:33:16.036Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-redmi-a7-pro-5g-4gb-128gb": {
+    "checkedAt": "2026-11-24T18:33:20.468Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-tecno-pop-x-5g-4gb-128gb": {
+    "checkedAt": "2026-11-24T18:33:24.722Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-iqoo-z11-5g-6gb-128gb": {
+    "checkedAt": "2026-11-24T18:33:28.933Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-lava-bold-n4-pro-5g-6gb-128gb": {
+    "checkedAt": "2026-11-24T18:33:33.171Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-galaxy-m47-5g-6gb-128gb": {
+    "checkedAt": "2026-11-25T00:33:04.096Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-apple-iphone-16-128gb": {
+    "checkedAt": "2026-11-25T00:33:08.271Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-motorola-edge-70-fusion-8gb-128gb": {
+    "checkedAt": "2026-11-25T00:33:12.563Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-redmi-turbo-5-8gb-256gb": {
+    "checkedAt": "2026-11-25T00:33:16.776Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-boat-wave-call-3-smartwatch": {
+    "checkedAt": "2026-11-25T00:33:20.980Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-noise-twist-smartwatch": {
+    "checkedAt": "2026-11-25T00:33:25.199Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-redmi-watch-move": {
+    "checkedAt": "2026-11-25T00:33:29.379Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-fastrack-astor-fr2-pro": {
+    "checkedAt": "2026-11-25T00:33:33.552Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-fire-boltt-rise-smartwatch": {
+    "checkedAt": "2026-11-25T06:33:04.197Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-oneplus-watch-2r": {
+    "checkedAt": "2026-11-25T06:33:08.474Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-galaxy-watch8-40mm-lte": {
+    "checkedAt": "2026-11-25T06:33:12.711Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-apple-watch-series-11-gps-46mm": {
+    "checkedAt": "2026-11-25T06:33:16.954Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-galaxy-tab-s10-lite-6gb-128gb": {
+    "checkedAt": "2026-11-25T06:33:21.193Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-redmi-pad-2-4gb-128gb": {
+    "checkedAt": "2026-11-25T06:33:25.389Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-galaxy-tab-a11-plus-6gb-128gb": {
+    "checkedAt": "2026-11-25T06:33:29.568Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-apple-ipad-11-a16-128gb": {
+    "checkedAt": "2026-11-25T06:33:33.800Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-lenovo-idea-tab-6gb-128gb-pen": {
+    "checkedAt": "2026-11-25T12:33:03.497Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-oneplus-pad-go-2-8gb-256gb-5g": {
+    "checkedAt": "2026-11-25T12:33:07.789Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-hp-victus-ryzen-7-rtx-4050": {
+    "checkedAt": "2026-11-25T12:33:12.036Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-hp-15-intel-core-5-16gb-512gb": {
+    "checkedAt": "2026-11-25T12:33:16.287Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-apple-macbook-neo-13-a18-pro": {
+    "checkedAt": "2026-11-25T12:33:20.525Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-dell-15-core-ultra-5-225u": {
+    "checkedAt": "2026-11-25T12:33:24.780Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-lenovo-ideapad-slim-3-i7-13620h": {
+    "checkedAt": "2026-11-25T12:33:29.010Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-hp-15-ryzen-3-7320u-8gb-512gb": {
+    "checkedAt": "2026-11-25T12:33:33.235Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-lenovo-loq-ryzen-7-rtx-3050": {
+    "checkedAt": "2026-11-25T18:33:03.927Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-asus-vivobook-15-core-3-100u": {
+    "checkedAt": "2026-11-25T18:33:08.176Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-oneplus-nord-buds-3r": {
+    "checkedAt": "2026-11-25T18:33:12.441Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-realme-buds-t310": {
+    "checkedAt": "2026-11-25T18:33:16.686Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-oneplus-nord-buds-4": {
+    "checkedAt": "2026-11-25T18:33:20.894Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-boat-airdopes-219": {
+    "checkedAt": "2026-11-25T18:33:25.093Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-galaxy-buds-core": {
+    "checkedAt": "2026-11-25T18:33:29.321Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-oneplus-buds-4": {
+    "checkedAt": "2026-11-25T18:33:33.552Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-boat-rockerz-255-pro-plus": {
+    "checkedAt": "2026-11-26T00:33:04.377Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-noise-buds-n1": {
+    "checkedAt": "2026-11-26T00:33:08.659Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-45w-travel-adaptor": {
+    "checkedAt": "2026-11-26T00:33:13.017Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-apple-20w-usb-c-power-adapter": {
+    "checkedAt": "2026-11-26T00:33:17.265Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-amazon-basics-20000mah-power-bank-22-5w": {
+    "checkedAt": "2026-11-26T00:33:21.515Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-xiaomi-power-bank-4i-10000mah": {
+    "checkedAt": "2026-11-26T00:33:25.761Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-boat-energyshroom-pb331-magsafe": {
+    "checkedAt": "2026-11-26T00:33:29.963Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-amazon-basics-25w-usb-c-charger": {
+    "checkedAt": "2026-11-26T00:33:34.219Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-galaxy-s25-5g-12gb-256gb": {
+    "checkedAt": "2026-11-26T06:33:04.189Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-redmi-note-14-pro-5g-8gb-128gb": {
+    "checkedAt": "2026-11-26T06:33:08.407Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-galaxy-buds3-pro": {
+    "checkedAt": "2026-11-26T06:33:12.578Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-sony-wf-1000xm6": {
+    "checkedAt": "2026-11-26T06:33:16.784Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-sony-wf-c510": {
+    "checkedAt": "2026-11-26T06:33:21.016Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-crucial-p310-1tb-pcie-gen4-nvme-ssd": {
+    "checkedAt": "2026-11-26T06:33:25.257Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-realme-pad-3-8gb-128gb-wi-fi": {
+    "checkedAt": "2026-11-26T06:33:29.505Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-lenovo-yoga-slim-7-aura-edition-core-ultra-5-226v-16gb-1tb": {
+    "checkedAt": "2026-11-26T06:33:33.701Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-odyssey-g5-g55c-27-inch-qhd-curved-gaming-monitor": {
+    "checkedAt": "2026-11-26T12:33:04.022Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-iqoo-z10-lite-5g-cyber-green": {
+    "checkedAt": "2026-11-26T12:33:08.312Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-redmi-15c-5g-prime-edition": {
+    "checkedAt": "2026-11-26T12:33:12.613Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-motorola-g35-5g-midnight-black": {
+    "checkedAt": "2026-11-26T12:33:17.012Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-realme-narzo-80-lite-4g-see-blue-4gb-64gb": {
+    "checkedAt": "2026-11-26T12:33:21.320Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-boat-airdopes-141-anc-earbuds": {
+    "checkedAt": "2026-11-26T12:33:25.608Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-realme-buds-t110": {
+    "checkedAt": "2026-11-26T12:33:29.932Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-oneplus-nord-buds-3": {
+    "checkedAt": "2026-11-26T12:33:34.181Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-goboult-z40-tws-earbuds": {
+    "checkedAt": "2026-11-26T18:33:04.368Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-realme-earbuds-air-7": {
+    "checkedAt": "2026-11-26T18:33:08.618Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-urbn-slate-qi2-magsafe-power-bank-10000mah": {
+    "checkedAt": "2026-11-26T18:33:12.872Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-portronics-luxcell-wireless-mini-10k": {
+    "checkedAt": "2026-11-26T18:33:17.146Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-ambrane-20000mah-pocket-power-bank": {
+    "checkedAt": "2026-11-26T18:33:21.417Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-25w-usb-c-travel-adaptor": {
+    "checkedAt": "2026-11-26T18:33:25.664Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-ambrane-65w-charger-adapter-3-ports": {
+    "checkedAt": "2026-11-26T18:33:29.954Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-portronics-adapto-20w-type-c-fast-pd-adapter": {
+    "checkedAt": "2026-11-26T18:33:34.297Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-ambrane-unbreakable-60w-type-c-cable": {
+    "checkedAt": "2026-11-27T00:33:03.688Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-boat-type-a-to-c-65w-fast-charging-cable": {
+    "checkedAt": "2026-11-27T00:33:08.098Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-portronics-konnect-l-por-1403-1-2m-type-c-cable": {
+    "checkedAt": "2026-11-27T00:33:12.403Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-noise-pulse-4-max-smart-watch": {
+    "checkedAt": "2026-11-27T00:33:16.672Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-boat-wave-sigma-3-curv": {
+    "checkedAt": "2026-11-27T00:33:21.122Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-fire-boltt-ninja-call-pro-max": {
+    "checkedAt": "2026-11-27T00:33:25.405Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-xiaomi-redmi-watch-5-active-matte-silver": {
+    "checkedAt": "2026-11-27T00:33:29.696Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-sandisk-ultra-dual-drive-64gb": {
+    "checkedAt": "2026-11-27T00:33:33.952Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-sandisk-ultra-flair-128gb-usb-3-0-pen-drive": {
+    "checkedAt": "2026-11-27T06:33:04.243Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-crucial-p3-plus-1tb": {
+    "checkedAt": "2026-11-27T06:33:08.515Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-western-digital-wd-blue-sn5000-nvme-500gb": {
+    "checkedAt": "2026-11-27T06:33:12.779Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-portable-ssd-t7-1tb-blue": {
+    "checkedAt": "2026-11-27T06:33:17.047Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-logitech-mk240-nano-wireless-set": {
+    "checkedAt": "2026-11-27T06:33:21.293Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-logitech-mk215-wireless-keyboard-and-mouse-combo": {
+    "checkedAt": "2026-11-27T06:33:25.527Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-logitech-m221-wireless-mouse": {
+    "checkedAt": "2026-11-27T06:33:29.836Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-logitech-b100-wired-usb-mouse": {
+    "checkedAt": "2026-11-27T06:33:34.144Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-portronics-toad-23-wireless-optical-mouse": {
+    "checkedAt": "2026-11-27T12:33:03.774Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-galaxy-m07-4gb-64gb": {
+    "checkedAt": "2026-11-27T12:33:08.030Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-motorola-g06-tapestry-4gb-ram-64gb": {
+    "checkedAt": "2026-11-27T12:33:12.447Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-lava-bold-n1-5g-champagne-gold": {
+    "checkedAt": "2026-11-27T12:33:16.709Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-goboult-y1-pro-jet-black": {
+    "checkedAt": "2026-11-27T12:33:20.947Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-realme-buds-t200-lite": {
+    "checkedAt": "2026-11-27T12:33:25.332Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-ptron-bassbuds-spark": {
+    "checkedAt": "2026-11-27T12:33:29.610Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-noise-buds-vs104-mint-green": {
+    "checkedAt": "2026-11-27T12:33:33.874Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-xiaomi-mi-33w-fast-charging-cable": {
+    "checkedAt": "2026-11-27T18:33:03.998Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-samsung-45w-type-c-travel-adaptor": {
+    "checkedAt": "2026-11-27T18:33:08.284Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-noise-twist-round-dial-smart-watch": {
+    "checkedAt": "2026-11-27T18:33:12.523Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-fastrack-new-limitless-x2-1-91-ultravu": {
+    "checkedAt": "2026-11-27T18:33:16.797Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-fire-boltt-phoenix-ultra-1-39-hd-smart-watch": {
+    "checkedAt": "2026-11-27T18:33:21.061Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-sandisk-cruzer-blade-64gb-usb-2-0": {
+    "checkedAt": "2026-11-27T18:33:25.307Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-logitech-m331-silent-plus": {
+    "checkedAt": "2026-11-27T18:33:29.585Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  },
+  "az-zebronics-k20-rupee-key-usb-keyboard": {
+    "checkedAt": "2026-11-27T18:33:33.990Z",
+    "dp": 405,
+    "img": 200,
+    "strikes": 0
+  }
+}

@@ -1,3 +1,4 @@
+import { bandMax } from "./bands";
 import { loadCatalogStore } from "./repository";
 import type { CatalogProduct, Offer } from "@/app/catalog/types";
 import { CATALOG_CATEGORIES } from "@/app/catalog/data";
@@ -20,10 +21,18 @@ export function getProductsByCategory(categoryId: string): CatalogProduct[] {
   return listActiveProducts().filter((p) => p.categoryId === categoryId);
 }
 
+function isBlockedMerchantOffer(offer: Offer): boolean {
+  const blob = `${offer.merchantId} ${offer.url} ${offer.affiliateUrl || ""}`.toLowerCase();
+  return blob.includes("flipkart");
+}
+
 export function getOffersForProduct(productId: string): Offer[] {
   return loadCatalogStore()
-    .offers.filter((o) => o.productId === productId)
-    .sort((a, b) => a.price - b.price);
+    .offers.filter((o) => o.productId === productId && !isBlockedMerchantOffer(o))
+    .sort(
+      (a, b) =>
+        (a.price ?? Number.POSITIVE_INFINITY) - (b.price ?? Number.POSITIVE_INFINITY)
+    );
 }
 
 export function getBestOffer(productId: string): Offer | null {
@@ -117,8 +126,12 @@ export function applyProductFilters(
     if (filters.price_max) {
       const max = Number(filters.price_max);
       const offer = getOffer(p.id);
-      if (!Number.isNaN(max) && offer && offer.price > max) return false;
+      if (!Number.isNaN(max) && offer && typeof offer.price === "number" && offer.price > max) return false;
       if (!Number.isNaN(max) && !offer) return false;
+    }
+
+    if (filters.band) {
+      if (bandMax(p.budgetBand) > bandMax(filters.band)) return false;
     }
 
     if (filters.q) {

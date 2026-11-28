@@ -28,6 +28,10 @@ export type CatalogCategoryId =
   | "usb-hubs"
   | "cables"
   | "chargers"
+  | "power-banks"
+  | "streaming"
+  | "ereaders"
+  | "smartwatches"
   | "cooling";
 
 export type CatalogCategory = {
@@ -65,13 +69,16 @@ export type Offer = {
   productId: string;
   variantId?: string;
   merchantId: string;
-  price: number;
+  /** Omit unless the figure was checked on the merchant page. */
+  price?: number;
   currency: "INR" | "USD";
   availability: "in_stock" | "limited" | "out_of_stock" | "unknown";
   url: string;
   affiliateUrl?: string;
   shippingNote?: string;
   warranty?: string;
+  /** Amazon ASIN — /go redirects to amazon.in/dp/<ASIN>?tag=… when set. */
+  asin?: string;
   lastCheckedAt: string; // ISO
   source: "manual" | "affiliate_feed" | "api";
   confidence: "high" | "medium" | "low";
@@ -120,6 +127,12 @@ export type CatalogProduct = {
   status: "active" | "archived";
   seoTitle?: string;
   seoDescription?: string;
+  /** Amazon ASIN for the exact listing. */
+  asin?: string;
+  /** Budget band key (see lib/catalog/bands.ts) — shown instead of a live price. */
+  budgetBand?: string;
+  /** One-line editorial verdict. */
+  verdict?: string;
   updatedAt: string;
 };
 

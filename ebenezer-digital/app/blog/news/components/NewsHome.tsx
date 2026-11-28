@@ -1,5 +1,6 @@
 "use client";
 
+import { RelTime } from "@/app/blog/news/components/RelTime";
 import { useMemo, useRef, useState, type ReactNode } from "react";
 import { rotateList, useRotate } from "../../useRotate";
 import { NewsImage } from "./NewsImage";
@@ -7,15 +8,16 @@ import Link from "next/link";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
+import { outboundAnchorProps } from "@/lib/outbound-link";
 import {
   NEWS_NAV,
   readingMinutes,
-  relativeNewsTime,
   splitNewsHeadline,
   storiesForNav,
   type NewsArticle,
 } from "../data";
 import { useNews } from "./NewsProvider";
+import { useHostPages } from "@/lib/i18n/use-host-pages";
 import { LiveTimeline } from "./LiveTimeline";
 import { WorldDeskMap } from "./WorldDeskMap";
 import { IndiaDesk } from "./IndiaDesk";
@@ -28,7 +30,8 @@ import {
   SITE_PHONE_TEL,
   SITE_WHATSAPP_URL,
 } from "@/lib/site-contact";
-import { newsHref } from "@/lib/news-url";
+import { newsHref, NEWS_STORY_LINK_PROPS } from "@/lib/news-url";
+import { useRequestLocale } from "@/lib/i18n/use-shell-messages";
 
 function StoryLink({
   story,
@@ -39,9 +42,10 @@ function StoryLink({
   className?: string;
   children: ReactNode;
 }) {
+  const newsLocale = useRequestLocale();
   return (
     <div className={className}>
-      <Link href={newsHref(story)} className="group contents" data-cursor="READ">
+      <Link href={newsHref(story, newsLocale)} {...NEWS_STORY_LINK_PROPS} className="group contents" data-cursor="READ">
         {children}
       </Link>
       <div className="col-span-full mt-2 flex flex-wrap items-center gap-3">
@@ -53,7 +57,9 @@ function StoryLink({
 }
 
 export function NewsHome() {
+  const newsLocale = useRequestLocale();
   const { articles, loading, updatedAt, loadMore, hasMore } = useNews();
+  const n = useHostPages().news;
   const [playing, setPlaying] = useState<string | null>(null);
   const featureRef = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll({
@@ -181,7 +187,7 @@ export function NewsHome() {
   }
 
   if (!lead) {
-    return <p className="px-4 py-24 text-[var(--n-muted)]">No stories on the desk yet.</p>;
+    return <p className="px-4 py-24 text-[var(--n-muted)]">{n.empty}</p>;
   }
 
   const lines = splitNewsHeadline(lead.title);
@@ -195,10 +201,10 @@ export function NewsHome() {
         <div className="news-masthead mb-8 overflow-hidden border-y border-[var(--n-gold)] py-6">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="news-kicker text-[var(--n-live)]">Ebenezer World News</p>
+              <p className="news-kicker text-[var(--n-live)]">{n.kicker}</p>
               <h1 className="news-display mt-2 text-[11vw] leading-[0.9] sm:text-[6vw] lg:text-[4.2vw]">
-                THE DESK
-                <span className="block text-[var(--n-gold)]">IS LIVE.</span>
+                <span className="block">{n.desk1}{" "}</span>
+                <span className="block text-[var(--n-gold)]">{n.desk2}</span>
               </h1>
             </div>
             <div className="max-w-sm text-right">
@@ -206,11 +212,11 @@ export function NewsHome() {
                 news.ebenezerdigital.info
               </p>
               <p className="mt-2 text-sm leading-relaxed text-[var(--n-muted)]">
-                One royal paper desk for the world — live wires up top, deeper modules below.
+                {n.dek}
               </p>
               {updatedAt && (
                 <p className="mt-3 text-[10px] uppercase tracking-[0.2em] text-[var(--n-live)]">
-                  Latest story {relativeNewsTime(updatedAt).replace(/^Updated /, "")}
+                  Latest story <RelTime value={updatedAt} from={/^Updated /} to="" />
                 </p>
               )}
             </div>
@@ -219,15 +225,15 @@ export function NewsHome() {
 
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <p className="news-kicker text-[var(--n-muted)]">What is happening now</p>
+            <p className="news-kicker text-[var(--n-muted)]">{n.happening}</p>
             <p className="mt-2 max-w-xl text-sm text-[var(--n-muted)]">
-              BBC, Reuters, The Hindu, NDTV, NYT, Al Jazeera and more — composed like a morning front page.
+              {n.sources}
             </p>
           </div>
         </div>
         <div className="mt-6 grid gap-8 lg:grid-cols-[1.35fr_0.65fr]">
           <StoryLink story={lead} className="group news-lead-card block">
-            <p className="news-kicker text-[var(--n-live)]">{lead.breaking ? "Breaking" : lead.region}</p>
+            <p className="news-kicker text-[var(--n-live)]">{lead.breaking ? n.breaking : lead.region}</p>
             <h2 className="news-display mt-4 text-[12vw] sm:text-[7.5vw] lg:text-[5.6vw]">
               {lines.map((line) => (
                 <span key={line} className="block">
@@ -248,16 +254,16 @@ export function NewsHome() {
             <div className="mt-5 flex flex-wrap items-end justify-between gap-4">
               <p className="max-w-xl text-sm leading-relaxed text-[var(--n-muted)]">{lead.dek}</p>
               <span className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em]">
-                Read full story <ArrowUpRight className="h-4 w-4" />
+                {n.readFull} <ArrowUpRight className="h-4 w-4" />
               </span>
             </div>
             <p className="mt-3 text-[11px] uppercase tracking-[0.18em] text-[var(--n-muted)]">
-              {lead.sourceLabel} · {relativeNewsTime(lead.publishedAt)} · {readingMinutes(lead)} min
+              {lead.sourceLabel} · <RelTime value={lead.publishedAt} /> · {readingMinutes(lead)} min
             </p>
           </StoryLink>
 
           <aside className="flex flex-col border-t border-[var(--n-line)] lg:border-l lg:border-t-0 lg:pl-8">
-            <p className="news-kicker py-4 text-[var(--n-muted)]">What matters</p>
+            <p className="news-kicker py-4 text-[var(--n-muted)]">{n.matters}</p>
             {secondary.map((s) => (
               <StoryLink
                 key={s.id}
@@ -267,7 +273,7 @@ export function NewsHome() {
                 <p className="text-[10px] uppercase tracking-[0.22em] text-[var(--n-live)]">{s.region}</p>
                 <h2 className="mt-2 font-serif text-xl leading-snug transition group-hover:translate-x-0.5 sm:text-2xl">{s.title}</h2>
                 <p className="mt-2 line-clamp-2 text-sm text-[var(--n-muted)]">{s.dek}</p>
-                <p className="mt-2 text-[11px] text-[var(--n-muted)]">{relativeNewsTime(s.publishedAt)}</p>
+                <p className="mt-2 text-[11px] text-[var(--n-muted)]"><RelTime value={s.publishedAt} /></p>
               </StoryLink>
             ))}
             {compact.slice(0, 5).map((s) => (
@@ -285,15 +291,15 @@ export function NewsHome() {
       {wireMore.length > 0 && (
         <section className="border-y border-[var(--n-line)] px-4 py-12 sm:px-8 lg:px-12">
           <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
-            <h2 className="news-display text-4xl sm:text-5xl">More of the wire</h2>
-            <p className="text-[10px] uppercase tracking-[0.2em] text-[var(--n-muted)]">{wireMore.length} more stories</p>
+            <h2 className="news-display text-4xl sm:text-5xl">{n.moreWire}</h2>
+            <p className="text-[10px] uppercase tracking-[0.2em] text-[var(--n-muted)]">{wireMore.length} {n.moreStories}</p>
           </div>
           <div className="grid gap-x-8 gap-y-1 md:grid-cols-2">
             {wireMore.map((s) => (
               <div key={s.id} className="border-t border-[var(--n-line)] py-3">
-                <Link href={newsHref(s)} className="block" data-cursor="READ">
+                <Link href={newsHref(s, newsLocale)} {...NEWS_STORY_LINK_PROPS} className="block" data-cursor="READ">
                   <p className="text-[10px] uppercase tracking-[0.18em] text-[var(--n-muted)]">
-                    {s.region} · {s.sourceLabel} · {relativeNewsTime(s.publishedAt)}
+                    {s.region} · {s.sourceLabel} · <RelTime value={s.publishedAt} />
                   </p>
                   <h3 className="mt-1 font-serif text-xl leading-snug">{s.title}</h3>
                 </Link>
@@ -310,8 +316,8 @@ export function NewsHome() {
 
       {/* TOP STORIES — irregular grid */}
       <section id="top-stories" className="px-4 py-20 sm:px-8 lg:px-12">
-        <p className="news-kicker text-[var(--n-muted)]">What should I read</p>
-        <h2 className="news-display mt-3 text-5xl sm:text-7xl">Top stories</h2>
+        <p className="news-kicker text-[var(--n-muted)]">{n.whatRead}</p>
+        <h2 className="news-display mt-3 text-5xl sm:text-7xl">{n.topStories}</h2>
         <div className="mt-12 grid gap-6 md:grid-cols-6">
           {topBig && (
             <StoryLink story={topBig} className="group md:col-span-4 md:row-span-2">
@@ -362,7 +368,7 @@ export function NewsHome() {
               <motion.p style={{ opacity: metaOpacity }} className="mt-6 max-w-lg text-sm text-white/70">
                 {cinematic.dek}
               </motion.p>
-              <Link href={newsHref(cinematic)} className="mt-8 inline-flex w-fit items-center gap-2 text-[11px] uppercase tracking-[0.22em]" data-cursor="READ">
+              <Link href={newsHref(cinematic, newsLocale)} {...NEWS_STORY_LINK_PROPS} className="mt-8 inline-flex w-fit items-center gap-2 text-[11px] uppercase tracking-[0.22em]" data-cursor="READ">
                 Enter the story <ArrowUpRight className="h-4 w-4" />
               </Link>
             </motion.div>
@@ -376,8 +382,8 @@ export function NewsHome() {
       {/* TRENDING */}
       <section className="py-20">
         <div className="mb-8 flex items-end justify-between px-4 sm:px-8 lg:px-12">
-          <h2 className="news-display text-5xl sm:text-7xl">Trending now</h2>
-          <p className="text-[10px] uppercase tracking-[0.24em] text-[var(--n-muted)]">Swipe</p>
+          <h2 className="news-display text-5xl sm:text-7xl">{n.trending}</h2>
+          <p className="text-[10px] uppercase tracking-[0.24em] text-[var(--n-muted)]">{n.swipe}</p>
         </div>
         <div className="flex gap-6 overflow-x-auto px-4 pb-4 sm:px-8 lg:px-12">
           {trending.map((s, i) => (
@@ -395,7 +401,7 @@ export function NewsHome() {
 
       {/* MOST READ */}
       <section className="border-y border-[var(--n-line)] px-4 py-16 sm:px-8 lg:px-12">
-        <h2 className="news-display text-4xl sm:text-6xl">Most read</h2>
+        <h2 className="news-display text-4xl sm:text-6xl">{n.mostRead}</h2>
         <ol className="mt-8 divide-y divide-[var(--n-line)]">
           {mostRead.map((s, i) => (
             <li key={s.id}>
@@ -416,8 +422,8 @@ export function NewsHome() {
       {/* TECH */}
       {tech[0] && (
         <section id="desk-technology" className="bg-[#0c0c0c] px-4 py-20 text-[var(--n-paper)] sm:px-8 lg:px-12">
-          <p className="news-kicker text-white/50">Technology</p>
-          <h2 className="news-display mt-3 text-5xl sm:text-7xl">The machine room.</h2>
+          <p className="news-kicker text-white/50">{n.technology}</p>
+          <h2 className="news-display mt-3 text-5xl sm:text-7xl">{n.machineRoom}</h2>
           <StoryLink story={tech[0]} className="group mt-10 grid gap-8 lg:grid-cols-2">
             <div className="relative aspect-[16/11] overflow-hidden">
               <NewsImage src={tech[0].coverImage} alt={tech[0].title} fill className="object-cover transition duration-700 group-hover:scale-105" sizes="50vw" />
@@ -433,8 +439,8 @@ export function NewsHome() {
       {/* SPORTS */}
       {sports[0] && (
         <section id="desk-sports" className="px-4 py-20 sm:px-8 lg:px-12">
-          <p className="news-kicker text-[var(--n-live)]">Sports</p>
-          <h2 className="news-display mt-3 text-5xl sm:text-7xl">In motion.</h2>
+          <p className="news-kicker text-[var(--n-live)]">{n.sports}</p>
+          <h2 className="news-display mt-3 text-5xl sm:text-7xl">{n.inMotion}</h2>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {sports.slice(0, 3).map((s) => (
               <StoryLink key={s.id} story={s} className="group">
@@ -454,8 +460,8 @@ export function NewsHome() {
       {/* OPINION */}
       {opinion[0] && (
         <section id="desk-opinion" className="border-y border-[var(--n-line)] px-4 py-20 sm:px-8 lg:px-12">
-          <p className="news-kicker text-[var(--n-muted)]">Opinion</p>
-          <h2 className="news-display mt-3 text-5xl sm:text-7xl">A longer view.</h2>
+          <p className="news-kicker text-[var(--n-muted)]">{n.opinion}</p>
+          <h2 className="news-display mt-3 text-5xl sm:text-7xl">{n.longerView}</h2>
           <blockquote className="mt-10 max-w-4xl font-serif text-3xl leading-tight sm:text-5xl">
             “{opinion[0].dek}”
           </blockquote>
@@ -473,8 +479,8 @@ export function NewsHome() {
 
       {/* VISUAL / VIDEO posters — no fake streams */}
       <section className="px-4 py-20 sm:px-8 lg:px-12">
-        <p className="news-kicker text-[var(--n-muted)]">Visual desk</p>
-        <h2 className="news-display mt-3 text-5xl sm:text-7xl">Field stills.</h2>
+        <p className="news-kicker text-[var(--n-muted)]">{n.visualDesk}</p>
+        <h2 className="news-display mt-3 text-5xl sm:text-7xl">{n.fieldStills}</h2>
         <div className="mt-10 grid gap-4 md:grid-cols-3">
           {visual[0] && (
             <StoryLink story={visual[0]} className="group relative md:col-span-2 md:row-span-2">
@@ -498,8 +504,8 @@ export function NewsHome() {
 
       {/* AUDIO BRIEFING */}
       <section className="border-t border-[var(--n-line)] px-4 py-20 sm:px-8 lg:px-12">
-        <p className="news-kicker text-[var(--n-muted)]">Audio briefing</p>
-        <h2 className="news-display mt-3 text-5xl sm:text-7xl">Listen to the desk.</h2>
+        <p className="news-kicker text-[var(--n-muted)]">{n.audioBriefing}</p>
+        <h2 className="news-display mt-3 text-5xl sm:text-7xl">{n.listen}</h2>
         <div className="mt-10 space-y-4">
           {audio.map((s) => {
             const on = playing === s.id;
@@ -525,7 +531,7 @@ export function NewsHome() {
                     {readingMinutes(s)} min read · {s.region}
                   </p>
                 </div>
-                <Link href={newsHref(s)} className="text-[11px] uppercase tracking-[0.2em]" data-cursor="READ">
+                <Link href={newsHref(s, newsLocale)} {...NEWS_STORY_LINK_PROPS} className="text-[11px] uppercase tracking-[0.2em]" data-cursor="READ">
                   Open
                 </Link>
               </div>
@@ -536,8 +542,8 @@ export function NewsHome() {
 
       {/* DATA — real counts only */}
       <section className="px-4 py-20 sm:px-8 lg:px-12">
-        <p className="news-kicker text-[var(--n-muted)]">On the desk</p>
-        <h2 className="news-display mt-3 text-5xl sm:text-7xl">Coverage, by the numbers.</h2>
+        <p className="news-kicker text-[var(--n-muted)]">{n.onTheDesk}</p>
+        <h2 className="news-display mt-3 text-5xl sm:text-7xl">{n.byNumbers}</h2>
         <div className="mt-12 grid gap-8 sm:grid-cols-3">
           {[
             ["Stories live", String(articles.length)],
@@ -574,14 +580,14 @@ export function NewsHome() {
       {/* NEWSLETTER */}
       <section id="subscribe" className="border-t border-[var(--n-line)] px-4 py-24 sm:px-8 lg:px-12">
         <h2 className="news-display text-6xl sm:text-8xl">
-          The day
+          {n.day1}
           <br />
-          in your
+          {n.day2}
           <br />
-          inbox.
+          {n.day3}
         </h2>
         <p className="mt-6 max-w-md text-sm text-[var(--n-muted)]">
-          One briefing. No clutter. Subscribe to the Ebenezer News desk.
+          {n.subscribeLead}
         </p>
         <NewsletterSignup
           variant="news"
@@ -599,19 +605,19 @@ export function NewsHome() {
             onClick={() => void loadMore()}
             className="border border-[var(--n-ink)] px-6 py-3 text-[11px] uppercase tracking-[0.22em]"
           >
-            Older stories
+            {n.older}
           </button>
         </div>
       )}
       <footer className="bg-[var(--n-ink)] px-4 py-24 text-[var(--n-paper)] sm:px-8 lg:px-12">
         <h2 className="news-display text-[16vw] leading-[0.85] sm:text-[9vw]">
-          STAY
+          {n.stay1}
           <br />
-          INFORMED.
+          {n.stay2}
         </h2>
         <div className="mt-16 grid gap-10 sm:grid-cols-3">
           <div className="space-y-2 text-sm text-white/70">
-            <p className="text-[10px] uppercase tracking-[0.22em] text-white/40">Sections</p>
+            <p className="text-[10px] uppercase tracking-[0.22em] text-white/40">{n.sections}</p>
             {NEWS_NAV.map((n) => (
               <a key={n} href={`#desk-${n.toLowerCase()}`} className="block hover:text-white">
                 {n}
@@ -619,16 +625,16 @@ export function NewsHome() {
             ))}
           </div>
           <div className="space-y-2 text-sm text-white/70">
-            <p className="text-[10px] uppercase tracking-[0.22em] text-white/40">The desk</p>
-            <Link href="/blog" className="block hover:text-white">Journal</Link>
-            <a href="/api/news/rss" className="block hover:text-white">RSS</a>
-            <a href="/api/news/sitemap" className="block hover:text-white">News sitemap</a>
+            <p className="text-[10px] uppercase tracking-[0.22em] text-white/40">{n.theDesk}</p>
+            <a href="https://journal.ebenezerdigital.info/" className="block hover:text-white">{n.journalLink}</a>
+            <a href="/api/news/rss" className="block hover:text-white">{n.rss}</a>
+            <a href="/api/news/sitemap" className="block hover:text-white">{n.newsSitemap}</a>
             <a href="/api/news/ical" className="block hover:text-white">iCal</a>
-            <Link href="/blog/newsroom/feeds" className="block hover:text-white">Submit to Google &amp; Microsoft</Link>
-            <Link href="/blog/newsroom/about" className="block hover:text-white">About</Link>
-            <Link href="/blog/newsroom/editorial-policy" className="block hover:text-white">Editorial policy</Link>
-            <Link href="/blog/newsroom/contact" className="block hover:text-white">Newsroom contact</Link>
-            <Link href="https://ebenezerdigital.com/contact" className="block hover:text-white">Studio contact</Link>
+            <Link href="/blog/newsroom/feeds" className="block hover:text-white">{n.submitGoogle}</Link>
+            <Link href="/blog/newsroom/about" className="block hover:text-white">{n.about}</Link>
+            <Link href="/blog/newsroom/editorial-policy" className="block hover:text-white">{n.editorial}</Link>
+            <Link href="/blog/newsroom/contact" className="block hover:text-white">{n.newsroomContact}</Link>
+            <Link href="https://ebenezerdigital.com/contact" className="block hover:text-white" {...outboundAnchorProps("https://ebenezerdigital.com/contact", "news")}>{n.studioContact}</Link>
             <a href={`mailto:${SITE_EMAIL}`} className="block hover:text-white">
               {SITE_EMAIL}
             </a>
@@ -645,9 +651,9 @@ export function NewsHome() {
             </a>
           </div>
           <div className="space-y-2 text-sm text-white/70">
-            <p className="text-[10px] uppercase tracking-[0.22em] text-white/40">Standards</p>
-            <p>Authors, times, and sources are shown on every story.</p>
-            <p>We do not invent views, ratings, or follower counts.</p>
+            <p className="text-[10px] uppercase tracking-[0.22em] text-white/40">{n.standards}</p>
+            <p>{n.standards1}</p>
+            <p>{n.standards2}</p>
             <p className="pt-6 text-xs text-white/40">© {new Date().getFullYear()} Ebenezer News · .info</p>
             <SiteLegalLinks className="mt-3 text-xs text-white/50" linkClassName="hover:text-white" />
           </div>

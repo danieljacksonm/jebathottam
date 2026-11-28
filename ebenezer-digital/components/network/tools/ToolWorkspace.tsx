@@ -2,7 +2,7 @@
 
 import { NetworkErrorBoundary } from "@/components/network/NetworkErrorBoundary";
 import type { ComponentType } from "react";
-import { Panel, Result } from "./tool-ui";
+import { Panel, Result, useNxT } from "./tool-ui";
 import {
   Base64Encoder,
   ColorConverter,
@@ -110,11 +110,12 @@ const TOOL_MAP: Record<string, ComponentType<ToolProps>> = {
 };
 
 export function ToolWorkspace({ slug }: { slug: string }) {
+  const t = useNxT();
   const Tool = TOOL_MAP[slug];
   if (!Tool) {
     return (
       <Panel>
-        <Result>This tool isn&apos;t available yet. Try browsing the tools directory.</Result>
+        <Result>{t("This tool isn't available yet. Try browsing the tools directory.")}</Result>
       </Panel>
     );
   }

@@ -11,12 +11,12 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#0A0A0B",
     icons: [
       {
-        src: "/icon",
+        src: "/brand/eben-icon-32.png",
         sizes: "32x32",
         type: "image/png",
       },
       {
-        src: "/apple-icon",
+        src: "/brand/eben-apple-180.png",
         sizes: "180x180",
         type: "image/png",
       },

@@ -22,7 +22,7 @@ const PRODUCTS = [
   {
     name: "Ebenezer SaaS",
     href: SAAS_URL,
-    blurb: "Cloud billing and shop operations (Yegova).",
+    blurb: "Ebenezer billing: GST billing, stock and invoices for shops.",
   },
   {
     name: "Eben AI",

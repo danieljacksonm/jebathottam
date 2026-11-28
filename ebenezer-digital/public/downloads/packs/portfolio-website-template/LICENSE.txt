@@ -1,4 +1,17 @@
-Ebenezer Store License
-You may use this template for one business website.
-You may edit all files.
-You may not resell this template as a competing digital product.
+Ebenezer Store - Template License
+Product: Portfolio Website Template v2.0
+Licensor: Ebenezer Digital (https://ebenezerdigital.store)
+
+You MAY:
+- Use this template to build one website for yourself or for one client.
+- Edit, extend and re-style all HTML, CSS and JavaScript files.
+- Use it for personal or commercial projects.
+
+You MAY NOT:
+- Resell, share or give away this template (edited or unedited) as a template,
+  theme or digital product of your own.
+
+Photos in assets/img are from Unsplash and covered by the Unsplash License
+(see CREDITS.md). Demo names, companies, quotes and figures are fictional.
+
+The template is provided "as is", without warranty of any kind.

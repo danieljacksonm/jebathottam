@@ -10,7 +10,7 @@ export function ecosystemLinksForTopic(topic: string): { label: string; href: st
     links.push({ label: "JSON Formatter tool", href: `${SITE_NAV.network}/tools/json-formatter` });
   }
   if (/bill|invoice|gst|shop|retail|pos/.test(t)) {
-    links.push({ label: "Yegova Billing SaaS", href: SITE_NAV.saas });
+    links.push({ label: "Eben Billing", href: SITE_NAV.saas });
     links.push({ label: "Invoice templates", href: `${SITE_NAV.store}/invoice-receipt-templates` });
   }
   if (/web|website|next|react|laravel/.test(t)) {

@@ -1,16 +1,26 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { pageMetadata } from "@/lib/site-url";
+import { NETWORK_URL, pageMetadata } from "@/lib/site-url";
 import { SaasHeader } from "../SaasHeader";
 import { BILLING_LOGIN_PATH, BILLING_REGISTER_PATH } from "@/lib/billing-url";
 import "../saas.css";
 
-export const metadata: Metadata = pageMetadata({
-  title: "Shop Inventory Software | Stock & Billing | Yegova",
+// The saas host (separate Yegova app) has no /shop-inventory page, so canonicalise to the
+// Eben-side copy on ebenezerdigital.net instead of a 404 on saas.ebenezerdigital.com.
+const CANONICAL = `${NETWORK_URL}/saas/shop-inventory`;
+const baseMetadata = pageMetadata({
+  title: "Shop Inventory Software | Stock & Billing | Eben",
   description:
     "Track shop stock, low-stock alerts, and billing in one cloud app. Built for Indian retail — GST-ready invoices included.",
   path: "/saas/shop-inventory",
 });
+
+export const metadata: Metadata = {
+  ...baseMetadata,
+  metadataBase: new URL(NETWORK_URL),
+  alternates: { canonical: CANONICAL, languages: { en: CANONICAL, "x-default": CANONICAL } },
+  openGraph: { ...baseMetadata.openGraph, url: CANONICAL },
+};
 
 export default function ShopInventoryPage() {
   return (
@@ -20,7 +30,7 @@ export default function ShopInventoryPage() {
         <p className="saas-kicker">Capability</p>
         <h1>Shop inventory software for retail</h1>
         <p className="saas-lead">
-          Add products, track quantities, and bill customers from one dashboard. Yegova Billing connects stock
+          Add products, track quantities, and bill customers from one dashboard. Eben Billing connects stock
           movements to GST invoices automatically.
         </p>
         <div className="saas-cta-row">

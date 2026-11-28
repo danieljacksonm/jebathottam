@@ -1,0 +1,250 @@
+{
+  "en": {
+    "metaTitle": "Eben Billing | Free Cloud Billing for Traders & Shops",
+    "metaDescription": "Eben Billing is free cloud billing for Indian shops — GST invoices, stock, party ledger, thermal print, and reports. No credit card needed.",
+    "h1": "Free cloud billing for Indian shops",
+    "lead": "Invoices, GST reports, stock, party ledger, and thermal print — built for traders who need a calm, clear counter tool. Free to start. No credit card.",
+    "ctaStart": "Start free",
+    "ctaLogin": "Sign in to your shop",
+    "featuresTitle": "What you get",
+    "features": [
+      {
+        "title": "Invoice Studio",
+        "desc": "Create GST invoices fast — barcode search, discount, round-off, and cash / UPI / card / credit payment modes."
+      },
+      {
+        "title": "GST Reports",
+        "desc": "CGST and SGST rate-wise reports, day book, sales summary, and payment-mode split ready for review."
+      },
+      {
+        "title": "Stock Control",
+        "desc": "Stock inward, adjustments, movement history, and low-stock alerts on the dashboard."
+      },
+      {
+        "title": "Party Ledger",
+        "desc": "Track customer balances, outstanding dues, and full account statements in one place."
+      },
+      {
+        "title": "Quotes & Credit Notes",
+        "desc": "Convert quotations to invoices in one click. Credit notes restore stock automatically."
+      },
+      {
+        "title": "Print Formats",
+        "desc": "Print on A4, A5, thermal 80mm, or 58mm — choose the paper your counter already uses."
+      }
+    ],
+    "kicker": "Free cloud billing for Indian shops",
+    "brand": "Eben Billing",
+    "shopGets": "What your shop gets",
+    "shopGetsSub": "Built for kirana stores, mobile shops, travel desks, and small traders who need billing without complicated software.",
+    "stepsTitle": "Start in three steps",
+    "step1": "Register your shop",
+    "step2": "Add products and customers",
+    "step3": "Create your first invoice",
+    "ctaAccount": "Create free shop account",
+    "headerFeatures": "Features",
+    "headerGuides": "Guides",
+    "headerPricing": "Pricing",
+    "headerStart": "Start free",
+    "headerSignIn": "Sign in",
+    "guidesTitle": "Guides for shop owners",
+    "guidesLead": "Learn how Eben Billing helps Indian shops with GST invoices, stock, and thermal print.",
+    "guideGst": "GST billing",
+    "guideStock": "Shop inventory",
+    "plansTitle": "Plans",
+    "planFree": "Free trial",
+    "planFreeDesc": "Use the core billing tools free. No card required to begin.",
+    "planOnline": "Online plan",
+    "planOnlineDesc": "Cloud sync, multi-device access, and team seats — coming soon.",
+    "planOffline": "Offline plan",
+    "planOfflineDesc": "Work without internet and sync later — coming soon.",
+    "getNotified": "Get notified",
+    "browseKits": "Browse store kits"
+  },
+  "ta": {
+    "metaTitle": "Eben Billing | வியாபாரிகள் & கடைகளுக்கான இலவச கிளவுட் பில்லிங்",
+    "metaDescription": "Eben Billing இந்திய கடைகளுக்கான இலவச கிளவுட் பில்லிங் — GST இன்வாய்ஸ், ஸ்டாக், கட்சி லெட்ஜர், தெர்மல் பிரிண்ட் மற்றும் அறிக்கைகள். கிரெடிட் கார்டு தேவையில்லை.",
+    "h1": "இந்திய கடைகளுக்கான இலவச கிளவுட் பில்லிங்",
+    "lead": "இன்வாய்ஸ், GST அறிக்கைகள், ஸ்டாக், கட்சி லெட்ஜர், தெர்மல் பிரிண்ட் — அமைதியான கவுண்டர் கருவி. இலவசமாகத் தொடங்குங்கள். கிரெடிட் கார்டு தேவையில்லை.",
+    "ctaStart": "இலவசமாகத் தொடங்குங்கள்",
+    "ctaLogin": "உங்கள் கடையில் உள்நுழைக",
+    "featuresTitle": "நீங்கள் பெறுவது",
+    "features": [
+      {
+        "title": "இன்வாய்ஸ் ஸ்டுடியோ",
+        "desc": "GST இன்வாய்ஸை வேகமாக உருவாக்குங்கள் — பார்கோடு தேடல், தள்ளுபடி, ரவுண்ட்-ஆஃப், cash / UPI / card / credit."
+      },
+      {
+        "title": "GST அறிக்கைகள்",
+        "desc": "CGST/SGST விகித அறிக்கைகள், day book, விற்பனை சுருக்கம், பேமென்ட் முறை பிரிவு."
+      },
+      {
+        "title": "ஸ்டாக் கட்டுப்பாடு",
+        "desc": "ஸ்டாக் உள்ளீடு, சரிசெய்தல், இயக்க வரலாறு, குறைந்த ஸ்டாக் எச்சரிக்கை."
+      },
+      {
+        "title": "கட்சி லெட்ஜர்",
+        "desc": "வாடிக்கையாளர் பாலன்ஸ், நிலுவை, முழு கணக்கு அறிக்கை — ஒரே இடத்தில்."
+      },
+      {
+        "title": "மேற்கோள் & கிரெடிட் நோட்ஸ்",
+        "desc": "மேற்கோளை ஒரே கிளிக்கில் இன்வாய்ஸாக மாற்றுங்கள். கிரெடிட் நோட் ஸ்டாக்கைத் திருப்பும்."
+      },
+      {
+        "title": "பிரிண்ட் வடிவங்கள்",
+        "desc": "A4, A5, thermal 80mm அல்லது 58mm — உங்கள் கவுண்டர் பேப்பரைத் தேர்ந்தெடுங்கள்."
+      }
+    ],
+    "kicker": "இந்திய கடைகளுக்கான இலவச கிளவுட் பில்லிங்",
+    "brand": "Eben Billing",
+    "shopGets": "உங்கள் கடை பெறுவது",
+    "shopGetsSub": "கிரானா, மொபைல் கடை, டிராவல் டெஸ்க் மற்றும் சிறிய வியாபாரிகளுக்காக — சிக்கலான மென்பொருள் இல்லாமல் பில்லிங்.",
+    "stepsTitle": "மூன்று படிகளில் தொடங்குங்கள்",
+    "step1": "உங்கள் கடையைப் பதிவு செய்யுங்கள்",
+    "step2": "பொருட்களையும் வாடிக்கையாளர்களையும் சேருங்கள்",
+    "step3": "முதல் இன்வாய்ஸை உருவாக்குங்கள்",
+    "ctaAccount": "இலவச கடை கணக்கை உருவாக்குங்கள்",
+    "headerFeatures": "அம்சங்கள்",
+    "headerGuides": "வழிகாட்டிகள்",
+    "headerPricing": "விலை",
+    "headerStart": "இலவசமாகத் தொடங்குங்கள்",
+    "headerSignIn": "உள்நுழைக",
+    "guidesTitle": "கடை உரிமையாளர்களுக்கான வழிகாட்டிகள்",
+    "guidesLead": "GST இன்வாய்ஸ், ஸ்டாக், தெர்மல் பிரிண்ட் மூலம் Eben Billing இந்திய கடைகளுக்கு எப்படி உதவுகிறது என்று அறியுங்கள்.",
+    "guideGst": "GST பில்லிங்",
+    "guideStock": "கடை இன்வென்டரி",
+    "plansTitle": "திட்டங்கள்",
+    "planFree": "இலவச முயற்சி",
+    "planFreeDesc": "முக்கிய பில்லிங் கருவிகளை இலவசமாகப் பயன்படுத்துங்கள். தொடங்க கார்டு தேவையில்லை.",
+    "planOnline": "ஆன்லைன் திட்டம்",
+    "planOnlineDesc": "கிளவுட் ஒத்திசைவு, பல சாதன அணுகல், குழு இருக்கைகள் — விரைவில்.",
+    "planOffline": "ஆஃப்லைன் திட்டம்",
+    "planOfflineDesc": "இணையம் இல்லாமல் வேலை செய்து பின்னர் ஒத்திசைக்க — விரைவில்.",
+    "getNotified": "அறிவிப்பு பெறுக",
+    "browseKits": "ஸ்டோர் கிட்களைப் பாருங்கள்"
+  },
+  "hi": {
+    "metaTitle": "Eben Billing | व्यापारियों और दुकानों के लिए मुफ़्त क्लाउड बिलिंग",
+    "metaDescription": "Eben Billing भारतीय दुकानों के लिए मुफ़्त क्लाउड बिलिंग — GST इनवॉइस, स्टॉक, पार्टी लेजर, थर्मल प्रिंट और रिपोर्ट। क्रेडिट कार्ड की ज़रूरत नहीं।",
+    "h1": "भारतीय दुकानों के लिए मुफ़्त क्लाउड बिलिंग",
+    "lead": "इनवॉइस, GST रिपोर्ट, स्टॉक, पार्टी लेजर और थर्मल प्रिंट — शांत, साफ़ काउंटर टूल। मुफ़्त शुरू करें। क्रेडिट कार्ड नहीं चाहिए।",
+    "ctaStart": "मुफ़्त शुरू करें",
+    "ctaLogin": "अपनी दुकान में साइन इन",
+    "featuresTitle": "आपको क्या मिलता है",
+    "features": [
+      {
+        "title": "इनवॉइस स्टूडियो",
+        "desc": "GST इनवॉइस तेज़ी से बनाएँ — बारकोड सर्च, छूट, राउंड-ऑफ़, cash / UPI / card / credit।"
+      },
+      {
+        "title": "GST रिपोर्ट",
+        "desc": "CGST/SGST दर-वार रिपोर्ट, डे बुक, सेल्स सारांश, पेमेंट मोड विभाजन।"
+      },
+      {
+        "title": "स्टॉक नियंत्रण",
+        "desc": "स्टॉक इनवर्ड, एडजस्टमेंट, मूवमेंट इतिहास, लो-स्टॉक अलर्ट।"
+      },
+      {
+        "title": "पार्टी लेजर",
+        "desc": "ग्राहक बैलेंस, बकाया और पूरा खाता स्टेटमेंट एक जगह।"
+      },
+      {
+        "title": "कोट और क्रेडिट नोट",
+        "desc": "कोटेशन को एक क्लिक में इनवॉइस बनाएँ। क्रेडिट नोट स्टॉक वापस करता है।"
+      },
+      {
+        "title": "प्रिंट फ़ॉर्मैट",
+        "desc": "A4, A5, थर्मल 80mm या 58mm — जो पेपर काउंटर पर है वही चुनें।"
+      }
+    ],
+    "kicker": "भारतीय दुकानों के लिए मुफ़्त क्लाउड बिलिंग",
+    "brand": "Eben Billing",
+    "shopGets": "आपकी दुकान को क्या मिलता है",
+    "shopGetsSub": "किराना, मोबाइल दुकान, ट्रैवल डेस्क और छोटे व्यापारियों के लिए — बिना उलझे सॉफ़्टवेयर के बिलिंग।",
+    "stepsTitle": "तीन कदमों में शुरू करें",
+    "step1": "अपनी दुकान रजिस्टर करें",
+    "step2": "प्रोडक्ट और ग्राहक जोड़ें",
+    "step3": "अपना पहला इनवॉइस बनाएँ",
+    "ctaAccount": "मुफ़्त दुकान खाता बनाएँ",
+    "headerFeatures": "फ़ीचर्स",
+    "headerGuides": "गाइड",
+    "headerPricing": "मूल्य",
+    "headerStart": "मुफ़्त शुरू करें",
+    "headerSignIn": "साइन इन",
+    "guidesTitle": "दुकान मालिकों के लिए गाइड",
+    "guidesLead": "जानें कि Eben Billing GST इनवॉइस, स्टॉक और थर्मल प्रिंट से भारतीय दुकानों की कैसे मदद करता है।",
+    "guideGst": "GST बिलिंग",
+    "guideStock": "दुकान इन्वेंटरी",
+    "plansTitle": "प्लान",
+    "planFree": "मुफ़्त ट्रायल",
+    "planFreeDesc": "मुख्य बिलिंग टूल मुफ़्त इस्तेमाल करें। शुरू करने के लिए कार्ड नहीं चाहिए।",
+    "planOnline": "ऑनलाइन प्लान",
+    "planOnlineDesc": "क्लाउड सिंक, मल्टी-डिवाइस पहुँच, टीम सीट — जल्द।",
+    "planOffline": "ऑफ़लाइन प्लान",
+    "planOfflineDesc": "बिना इंटरनेट काम करें, बाद में सिंक — जल्द।",
+    "getNotified": "सूचना पाएँ",
+    "browseKits": "स्टोर किट देखें"
+  },
+  "ml": {
+    "metaTitle": "Eben ബില്ലിംഗ് | വ്യാപാരികൾക്കും കടകൾക്കും സൌജന്യ ക്ലൌഡ് ബില്ലിംഗ്",
+    "metaDescription": "ഇന്ത്യൻ കടകൾക്കുള്ള സൌജന്യ ക്ലൌഡ് ബില്ലിംഗാണ് എബൻ ബില്ലിംഗ്-ജി. എസ്. ടി. ഇൻവോയ്സുകൾ, സ്റ്റോക്ക്, പാർട്ടി ലെഡ്ജർ, തെർമൽ പ്രിന്റ്, റിപ്പോർട്ടുകൾ. ക്രെഡിറ്റ് കാർഡ് ആവശ്യമില്ല.",
+    "h1": "ഇന്ത്യൻ കടകൾക്കായി സൌജന്യ ക്ലൌഡ് ബില്ലിംഗ്",
+    "lead": "ഇൻവോയ്സുകൾ, ജി. എസ്. ടി റിപ്പോർട്ടുകൾ, സ്റ്റോക്ക്, പാർട്ടി ലെഡ്ജർ, തെർമൽ പ്രിന്റ്-ശാന്തവും വ്യക്തവുമായ കൌണ്ടർ ഉപകരണം ആവശ്യമുള്ള വ്യാപാരികൾക്കായി നിർമ്മിച്ചതാണ്. ആരംഭിക്കാൻ സൌജന്യമാണ്. ക്രെഡിറ്റ് കാർഡ് ഇല്ല.",
+    "ctaStart": "സൌജന്യമായി ആരംഭിക്കുക",
+    "ctaLogin": "നിങ്ങളുടെ കടയിൽ സൈൻ ഇൻ ചെയ്യുക",
+    "featuresTitle": "നിങ്ങൾക്ക് ലഭിക്കുന്നത്",
+    "features": [
+      {
+        "title": "ഇൻവോയ്സ് സ്റ്റുഡിയോ",
+        "desc": "ജി. എസ്. ടി. ഇൻവോയ്സുകൾ വേഗത്തിൽ സൃഷ്ടിക്കുക-ബാർകോഡ് തിരയൽ, കിഴിവ്, റൌണ്ട് ഓഫ്, ക്യാഷ്/യുപിഐ/കാർഡ്/ക്രെഡിറ്റ് പേയ്മെന്റ് മോഡുകൾ."
+      },
+      {
+        "title": "ജിഎസ്ടി റിപ്പോർട്ടുകൾ",
+        "desc": "സിജിഎസ്ടി, എസ്ജിഎസ്ടി നിരക്ക് തിരിച്ചുള്ള റിപ്പോർട്ടുകൾ, ഡേ ബുക്ക്, വിൽപ്പന സംഗ്രഹം, അവലോകനത്തിന് തയ്യാറായ പേയ്മെന്റ്-മോഡ് സ്പ്ലിറ്റ് എന്നിവ."
+      },
+      {
+        "title": "സ്റ്റോക്ക് നിയന്ത്രണം",
+        "desc": "ഡാഷ്ബോർഡിലെ സ്റ്റോക്ക് ഇൻവാർഡ്, ക്രമീകരണങ്ങൾ, ചലന ചരിത്രം, ലോ-സ്റ്റോക്ക് അലേർട്ടുകൾ എന്നിവ."
+      },
+      {
+        "title": "പാർട്ടി ലെഡർ",
+        "desc": "ഉപഭോക്തൃ ബാലൻസ്, കുടിശ്ശിക, മുഴുവൻ അക്കൌണ്ട് സ്റ്റേറ്റ്മെന്റുകൾ എന്നിവ ഒരിടത്ത് ട്രാക്ക് ചെയ്യുക."
+      },
+      {
+        "title": "ഉദ്ധരണികൾ & ക്രെഡിറ്റ് കുറിപ്പുകൾ",
+        "desc": "ഒരു ക്ലിക്കിൽ ഉദ്ധരണികൾ ഇൻവോയ്സുകളിലേക്ക് പരിവർത്തനം ചെയ്യുക. ക്രെഡിറ്റ് നോട്ടുകൾ സ്റ്റോക്ക് സ്വയമേവ പുനഃസ്ഥാപിക്കുന്നു."
+      },
+      {
+        "title": "പ്രിന്റ് ഫോർമാറ്റുകൾ",
+        "desc": "A4, A5, താപ 80 മില്ലീമീറ്റർ, അല്ലെങ്കിൽ 58 മില്ലീമീറ്റർ പ്രിന്റ്-നിങ്ങളുടെ കൌണ്ടർ ഇതിനകം ഉപയോഗിക്കുന്ന പേപ്പർ തിരഞ്ഞെടുക്കുക."
+      }
+    ],
+    "kicker": "ഇന്ത്യൻ കടകൾക്കായി സൌജന്യ ക്ലൌഡ് ബില്ലിംഗ്",
+    "brand": "എബൻ ബില്ലിംഗ്",
+    "shopGets": "നിങ്ങളുടെ കടയ്ക്ക് എന്താണ് ലഭിക്കുന്നത്",
+    "shopGetsSub": "കിരാണ സ്റ്റോറുകൾ, മൊബൈൽ ഷോപ്പുകൾ, യാത്രാ മേശകൾ, സങ്കീർണ്ണമായ സോഫ്റ്റ്വെയർ ഇല്ലാതെ ബില്ലിംഗ് ആവശ്യമുള്ള ചെറുകിട വ്യാപാരികൾ എന്നിവർക്കായി നിർമ്മിച്ചതാണ് ഇത്.",
+    "stepsTitle": "മൂന്ന് ഘട്ടങ്ങളിലായി തുടങ്ങുക",
+    "step1": "നിങ്ങളുടെ കട രജിസ്റ്റർ ചെയ്യുക",
+    "step2": "ഉൽപ്പന്നങ്ങളും ഉപഭോക്താക്കളും ചേർക്കുക",
+    "step3": "നിങ്ങളുടെ ആദ്യ ഇൻവോയ്സ് സൃഷ്ടിക്കുക",
+    "ctaAccount": "സൌജന്യ ഷോപ്പ് അക്കൌണ്ട് സൃഷ്ടിക്കുക",
+    "headerFeatures": "സവിശേഷതകൾ",
+    "headerGuides": "ഗൈഡുകൾ",
+    "headerPricing": "വിലനിർണ്ണയം",
+    "headerStart": "സൌജന്യമായി ആരംഭിക്കുക",
+    "headerSignIn": "സൈൻ ഇൻ ചെയ്യുക",
+    "guidesTitle": "കട ഉടമകൾക്കുള്ള ഗൈഡുകൾ",
+    "guidesLead": "ജി. എസ്. ടി. ഇൻവോയ്സുകൾ, സ്റ്റോക്ക്, തെർമൽ പ്രിന്റ് എന്നിവ ഉപയോഗിച്ച് ഇന്ത്യൻ ഷോപ്പുകളെ എബൻ ബില്ലിംഗ് എങ്ങനെ സഹായിക്കുന്നുവെന്ന് അറിയുക.",
+    "guideGst": "ജിഎസ്ടി ബില്ലിംഗ്",
+    "guideStock": "ഷോപ്പ് ഇൻവെന്ററി",
+    "plansTitle": "പദ്ധതികൾ",
+    "planFree": "സൌജന്യ ട്രയൽ",
+    "planFreeDesc": "കോർ ബില്ലിംഗ് ടൂളുകൾ സൌജന്യമായി ഉപയോഗിക്കുക. ആരംഭിക്കാൻ കാർഡ് ആവശ്യമില്ല.",
+    "planOnline": "ഓൺലൈൻ പദ്ധതി",
+    "planOnlineDesc": "ക്ലൌഡ് സിങ്ക്, മൾട്ടി-ഡിവൈസ് ആക്സസ്, ടീം സീറ്റുകൾ-ഉടൻ വരുന്നു.",
+    "planOffline": "ഓഫ്ലൈൻ പ്ലാൻ",
+    "planOfflineDesc": "ഇന്റർനെറ്റ് ഇല്ലാതെ പ്രവർത്തിക്കുകയും പിന്നീട് സമന്വയിപ്പിക്കുകയും ചെയ്യുക-ഉടൻ വരുന്നു.",
+    "getNotified": "അറിയിപ്പ് നേടുക",
+    "browseKits": "സ്റ്റോർ കിറ്റുകൾ ബ്രൌസ് ചെയ്യുക"
+  }
+}

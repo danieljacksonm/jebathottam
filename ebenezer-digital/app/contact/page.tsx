@@ -5,12 +5,15 @@ import { pageMetadata } from "@/lib/site-url";
 import { resolveRequestLocale } from "@/lib/i18n/request-locale";
 import { getStudioSiteCopy } from "@/lib/i18n/studio-site-copy";
 
-export const metadata: Metadata = pageMetadata({
-  title: "Contact | Ebenezer Digital Services",
-  description:
-    "Email, WhatsApp, or send a project brief. Ebenezer Digital replies quickly with a clear quote and timeline.",
-  path: "/contact",
-});
+export function generateMetadata(): Metadata {
+  return pageMetadata({
+    title: "Contact | Ebenezer Digital Services",
+    description:
+      "Email, WhatsApp, or send a project brief. Ebenezer Digital replies quickly with a clear quote and timeline.",
+    path: "/contact",
+    locale: resolveRequestLocale(),
+  });
+}
 
 export default function ContactPage() {
   const c = getStudioSiteCopy(resolveRequestLocale()).contact;

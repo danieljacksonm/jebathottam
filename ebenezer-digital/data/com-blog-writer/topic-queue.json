@@ -1,0 +1,77 @@
+[
+  {
+    "id": "com-q-001",
+    "status": "published",
+    "category": "Software & Languages",
+    "title": "How should a small business choose between HTML, Java and C for a new system?",
+    "keywords": [
+      "html",
+      "java",
+      "c",
+      "software",
+      "website",
+      "pos",
+      "billing"
+    ],
+    "angle": "The reader will know which language fits a website, a shop POS, or a low-level system — and what to ask a developer.",
+    "mustCover": [
+      "Explain HTML as page structure for websites, not a full business backend.",
+      "Explain Java as common for larger business apps and Android-related work, in plain words.",
+      "Explain C as used where speed or hardware control matters, rarely for a marketing site.",
+      "Link to Ebenezer web development and SaaS/POS-related services or work pages.",
+      "Give a simple decision checklist a non-engineer can use in a briefing call."
+    ],
+    "requiredH2": [
+      "html",
+      "java",
+      "checklist|how to choose|decision"
+    ],
+    "attempts": 1,
+    "slug": "how-should-a-small-business-choose-between-html-java-and-c-for-a-new",
+    "doneAt": "2026-10-08T16:42:33.594Z"
+  },
+  {
+    "id": "com-q-002",
+    "status": "draft",
+    "category": "Business Systems",
+    "title": "How can a local shop move from paper bills to GST-ready POS software?",
+    "keywords": [
+      "pos",
+      "gst",
+      "billing",
+      "shop",
+      "invoice",
+      "software"
+    ],
+    "angle": "The reader can plan a safe move from paper to digital billing without losing daily sales.",
+    "mustCover": [
+      "Cover staff training, item master, and parallel-run days.",
+      "Mention that custom POS and GST billing are services Ebenezer delivers.",
+      "Link to Sri Krishna Mobiles or Yegova work pages and SaaS/billing services."
+    ],
+    "attempts": 5,
+    "slug": "how-can-a-local-shop-move-from-paper-bills-to-gst-ready-pos-software",
+    "doneAt": "2026-10-10T08:13:24.833Z"
+  },
+  {
+    "id": "com-q-003",
+    "status": "published",
+    "category": "Travel & Ministry Sites",
+    "title": "What should a church or ministry website include beyond a homepage?",
+    "keywords": [
+      "ministry",
+      "church",
+      "website",
+      "contact",
+      "events"
+    ],
+    "angle": "The reader will know the essential pages and forms a trustworthy ministry site needs.",
+    "mustCover": [
+      "Cover about, contact, gatherings or events, and clear next steps for visitors.",
+      "Link to Jebathottam ministry work and web development services."
+    ],
+    "attempts": 1,
+    "slug": "what-should-a-church-or-ministry-website-include-beyond-a-homepage",
+    "doneAt": "2026-10-10T16:13:01.130Z"
+  }
+]

@@ -17,7 +17,7 @@ export type LocaleMeta = {
 };
 
 /** Locales that may appear in URLs, hreflang, sitemap, and the language switcher. */
-export const PUBLISHED_LOCALES = ["en", "ta", "hi"] as const satisfies readonly SeoLocale[];
+export const PUBLISHED_LOCALES = ["en", "ta", "hi", "ml", "te", "kn", "ar", "fr", "de", "es"] as const satisfies readonly SeoLocale[];
 
 export type PublishedLocale = (typeof PUBLISHED_LOCALES)[number];
 
@@ -44,6 +44,62 @@ export const LOCALE_META: Record<PublishedLocale, LocaleMeta> = {
     nativeName: "हिन्दी",
     htmlLang: "hi",
     ogLocale: "hi_IN",
+    dir: "ltr",
+  },
+  ml: {
+    code: "ml",
+    name: "Malayalam",
+    nativeName: "മലയാളം",
+    htmlLang: "ml",
+    ogLocale: "ml_IN",
+    dir: "ltr",
+  },
+  te: {
+    code: "te",
+    name: "Telugu",
+    nativeName: "తెలుగు",
+    htmlLang: "te",
+    ogLocale: "te_IN",
+    dir: "ltr",
+  },
+  kn: {
+    code: "kn",
+    name: "Kannada",
+    nativeName: "ಕನ್ನಡ",
+    htmlLang: "kn",
+    ogLocale: "kn_IN",
+    dir: "ltr",
+  },
+  ar: {
+    code: "ar",
+    name: "Arabic",
+    nativeName: "العربية",
+    htmlLang: "ar",
+    ogLocale: "ar_AE",
+    dir: "rtl",
+  },
+  fr: {
+    code: "fr",
+    name: "French",
+    nativeName: "Français",
+    htmlLang: "fr",
+    ogLocale: "fr_FR",
+    dir: "ltr",
+  },
+  de: {
+    code: "de",
+    name: "German",
+    nativeName: "Deutsch",
+    htmlLang: "de",
+    ogLocale: "de_DE",
+    dir: "ltr",
+  },
+  es: {
+    code: "es",
+    name: "Spanish",
+    nativeName: "Español",
+    htmlLang: "es",
+    ogLocale: "es_ES",
     dir: "ltr",
   },
 };

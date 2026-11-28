@@ -1,13 +1,17 @@
+import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/site-url";
 import { resolveRequestLocale } from "@/lib/i18n/request-locale";
 import { getStudioSiteCopy } from "@/lib/i18n/studio-site-copy";
 
-export const metadata = pageMetadata({
-  title: "Why Ebenezer Digital | About our studio",
-  description:
-    "We focus on clear communication, on-time delivery, and practical digital work for businesses in India and worldwide.",
-  path: "/why",
-});
+export function generateMetadata(): Metadata {
+  return pageMetadata({
+    title: "Why Ebenezer Digital | About our studio",
+    description:
+      "We focus on clear communication, on-time delivery, and practical digital work for businesses in India and worldwide.",
+    path: "/why",
+    locale: resolveRequestLocale(),
+  });
+}
 
 export default function WhyPage() {
   const copy = getStudioSiteCopy(resolveRequestLocale());

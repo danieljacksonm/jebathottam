@@ -1,0 +1,153 @@
+[
+  {
+    "id": "seed-tools-1",
+    "kind": "tools",
+    "status": "done",
+    "attempts": 1,
+    "createdAt": "2026-10-13T18:17:59.276Z",
+    "last": "published",
+    "slug": "how-can-i-write-better-prompts-to-get-professional-results-from-ai"
+  },
+  {
+    "id": "seed-tools-2",
+    "kind": "tools",
+    "status": "done",
+    "attempts": 1,
+    "createdAt": "2026-10-13T18:17:59.277Z",
+    "last": "published",
+    "slug": "how-do-i-create-a-consistent-brand-kit-in-canva-for-my-freelance"
+  },
+  {
+    "id": "seed-network-1",
+    "kind": "network",
+    "status": "done",
+    "attempts": 1,
+    "createdAt": "2026-10-13T18:17:59.277Z",
+    "last": "published",
+    "slug": "how-to-calculate-gst-inclusive-and-exclusive-prices-for-retail-billing"
+  },
+  {
+    "id": "seed-network-2",
+    "kind": "network",
+    "status": "done",
+    "attempts": 2,
+    "createdAt": "2026-10-13T18:17:59.277Z",
+    "last": "published",
+    "notBefore": "2026-10-13T22:36:07.756Z",
+    "slug": "how-to-compress-large-pdfs-to-meet-government-portal-upload-limits"
+  },
+  {
+    "id": "seed-discover-1",
+    "kind": "discover",
+    "status": "done",
+    "attempts": 1,
+    "createdAt": "2026-10-13T18:17:59.277Z",
+    "last": "published",
+    "slug": "should-i-use-a-mobile-app-or-a-website-for-my-daily-business-tasks"
+  },
+  {
+    "id": "seed-discover-2",
+    "kind": "discover",
+    "status": "done",
+    "attempts": 1,
+    "createdAt": "2026-10-13T18:17:59.277Z",
+    "last": "published",
+    "slug": "should-i-use-a-website-template-or-hire-a-custom-developer-for-my"
+  },
+  {
+    "id": "seed-products-1",
+    "kind": "products",
+    "status": "done",
+    "attempts": 2,
+    "createdAt": "2026-10-13T18:17:59.277Z",
+    "last": "published",
+    "notBefore": "2026-10-13T20:39:19.349Z",
+    "slug": "how-many-years-of-software-updates-should-a-smartphone-actually-have"
+  },
+  {
+    "id": "seed-products-2",
+    "kind": "products",
+    "status": "done",
+    "attempts": 1,
+    "createdAt": "2026-10-13T18:17:59.277Z",
+    "last": "published",
+    "slug": "is-active-noise-cancellation-really-worth-the-extra-cost-for-daily"
+  },
+  {
+    "id": "seed-ai-1",
+    "kind": "ai",
+    "status": "failed",
+    "attempts": 6,
+    "createdAt": "2026-10-13T18:17:59.277Z",
+    "last": "draft: 9 main sections — merge into 4-7 clear sections; placeholder or AI-chatter text \"I cannot\"",
+    "notBefore": "2026-10-16T17:57:50.200Z"
+  },
+  {
+    "id": "seed-ai-2",
+    "kind": "ai",
+    "status": "done",
+    "attempts": 3,
+    "createdAt": "2026-10-13T18:17:59.277Z",
+    "last": "published",
+    "notBefore": "2026-10-16T13:26:01.066Z",
+    "slug": "can-i-use-ai-to-translate-my-product-catalogue-for-regional-customers"
+  },
+  {
+    "id": "seed-saas-1",
+    "kind": "saas",
+    "status": "done",
+    "attempts": 2,
+    "createdAt": "2026-10-13T18:17:59.277Z",
+    "last": "published",
+    "notBefore": "2026-10-13T20:45:30.805Z",
+    "slug": "what-is-the-difference-between-a-tax-invoice-and-a-bill-of-supply"
+  },
+  {
+    "id": "seed-saas-2",
+    "kind": "saas",
+    "status": "done",
+    "attempts": 2,
+    "createdAt": "2026-10-13T18:17:59.277Z",
+    "last": "published",
+    "notBefore": "2026-10-16T17:58:30.469Z",
+    "slug": "how-to-track-daily-stock-levels-in-a-small-retail-shop"
+  },
+  {
+    "id": "seed-store-1",
+    "kind": "store",
+    "status": "done",
+    "attempts": 2,
+    "createdAt": "2026-10-13T18:17:59.277Z",
+    "last": "published",
+    "notBefore": "2026-10-13T20:48:31.898Z",
+    "slug": "is-a-saas-starter-kit-better-than-building-from-scratch-for-my-startup"
+  },
+  {
+    "id": "seed-store-2",
+    "kind": "store",
+    "status": "done",
+    "attempts": 1,
+    "createdAt": "2026-10-13T18:17:59.277Z",
+    "last": "published",
+    "slug": "what-is-the-difference-between-personal-and-commercial-digital-licenses"
+  },
+  {
+    "id": "seed-info-1",
+    "kind": "info",
+    "status": "done",
+    "attempts": 2,
+    "createdAt": "2026-10-13T18:17:59.277Z",
+    "last": "published",
+    "notBefore": "2026-10-13T20:53:59.986Z",
+    "slug": "how-do-i-lock-my-bank-app-if-i-accidentally-share-an-otp"
+  },
+  {
+    "id": "seed-info-2",
+    "kind": "info",
+    "status": "done",
+    "attempts": 1,
+    "createdAt": "2026-10-13T18:17:59.277Z",
+    "last": "published",
+    "slug": "is-this-whatsapp-message-a-scam-or-real-news"
+  }
+]

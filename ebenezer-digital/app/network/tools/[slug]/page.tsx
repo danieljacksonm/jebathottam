@@ -1,12 +1,17 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
+import { getFreeTool } from "@/app/tools/_free/registry";
 import type { Metadata } from "next";
 import { ToolWorkspace } from "@/components/network/tools/ToolWorkspace";
 import { ToolCard } from "@/components/network/ToolCard";
-import { getLiveTools, getRelatedTools, getToolBySlug, categoryLabel } from "@/lib/network/registry";
+import { getLiveTools, getRelatedTools, getToolBySlug } from "@/lib/network/registry";
+import { CATEGORY_LABELS } from "@/lib/network/types";
+import { localizeTool } from "@/lib/network/i18n";
+import { getNx, nxMetadata } from "@/lib/network/i18n-server";
 import { getGuidesForTool } from "@/lib/network/guides";
 import { NETWORK_URL, AI_URL, TOOLS_URL } from "@/lib/site-url";
 import { ToolViewTracker } from "./ToolViewTracker";
+import { outboundAnchorProps } from "@/lib/outbound-link";
 
 type Props = { params: { slug: string } };
 
@@ -17,29 +22,25 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: Props): Metadata {
   const tool = getToolBySlug(params.slug);
   if (!tool) return { title: "Tool" };
-  const url = `${NETWORK_URL}/tools/${tool.slug}`;
-  return {
-    title: tool.seoTitle,
-    description: tool.seoDescription,
-    alternates: { canonical: url },
-    openGraph: {
-      title: tool.seoTitle,
-      description: tool.seoDescription,
-      url,
-      type: "website",
-      siteName: "Ebenezer Digital Network",
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: tool.seoTitle,
-      description: tool.seoDescription,
-    },
-  };
+  const { t } = getNx();
+  return nxMetadata({
+    internalPath: `/network/tools/${tool.slug}`,
+    title: t(tool.seoTitle),
+    description: t(tool.seoDescription),
+  });
 }
 
 export default function NetworkToolPage({ params }: Props) {
-  const tool = getToolBySlug(params.slug);
-  if (!tool) notFound();
+  const base = getToolBySlug(params.slug);
+  if (!base) {
+    // The 80+ browser tools live on the tools host; send /tools/{slug} there instead of a 404.
+    if (getFreeTool(params.slug)) permanentRedirect(`${TOOLS_URL}/${params.slug}`);
+    notFound();
+  }
+  const { t, href, locale } = getNx();
+  const tool = localizeTool(base, t);
+  const catLabel = t(CATEGORY_LABELS[tool.category]);
+  const pageUrl = `${NETWORK_URL}${href(`/network/tools/${tool.slug}`)}`;
   const related = getRelatedTools(tool.slug, 4);
   const guides = getGuidesForTool(tool.slug, 2);
 
@@ -47,19 +48,19 @@ export default function NetworkToolPage({ params }: Props) {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: NETWORK_URL },
-      { "@type": "ListItem", position: 2, name: "Tools", item: `${NETWORK_URL}/tools` },
+      { "@type": "ListItem", position: 1, name: t("Home"), item: `${NETWORK_URL}${locale === "en" ? "" : `/${locale}`}` },
+      { "@type": "ListItem", position: 2, name: t("Tools"), item: `${NETWORK_URL}${href("/network/tools")}` },
       {
         "@type": "ListItem",
         position: 3,
-        name: categoryLabel(tool.category),
-        item: `${NETWORK_URL}/tools/c/${tool.category}`,
+        name: catLabel,
+        item: `${NETWORK_URL}${href(`/network/tools/c/${tool.category}`)}`,
       },
       {
         "@type": "ListItem",
         position: 4,
         name: tool.name,
-        item: `${NETWORK_URL}/tools/${tool.slug}`,
+        item: pageUrl,
       },
     ],
   };
@@ -85,7 +86,8 @@ export default function NetworkToolPage({ params }: Props) {
     operatingSystem: "Any",
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
     description: tool.description,
-    url: `${NETWORK_URL}/tools/${tool.slug}`,
+    url: pageUrl,
+    inLanguage: locale,
   };
 
   return (
@@ -98,16 +100,16 @@ export default function NetworkToolPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(softLd) }} />
 
       <nav aria-label="Breadcrumb" className="text-sm text-[var(--nx-muted)]">
-        <Link href="/network" className="hover:text-[var(--nx-brand)]">
-          Home
+        <Link href={href("/network")} className="hover:text-[var(--nx-brand)]">
+          {t("Home")}
         </Link>
         {" / "}
-        <Link href="/network/tools" className="hover:text-[var(--nx-brand)]">
-          Tools
+        <Link href={href("/network/tools")} className="hover:text-[var(--nx-brand)]">
+          {t("Tools")}
         </Link>
         {" / "}
-        <Link href={`/network/tools/c/${tool.category}`} className="hover:text-[var(--nx-brand)]">
-          {categoryLabel(tool.category)}
+        <Link href={href(`/network/tools/c/${tool.category}`)} className="hover:text-[var(--nx-brand)]">
+          {catLabel}
         </Link>
         {" / "}
         <span className="text-[var(--nx-ink)]">{tool.name}</span>
@@ -122,13 +124,13 @@ export default function NetworkToolPage({ params }: Props) {
 
       <section className="mt-12 grid gap-8 lg:grid-cols-2">
         <div className="nx-prose">
-          <h2>How to use it</h2>
+          <h2>{t("How to use it")}</h2>
           <ol>
             {tool.howItWorks.map((step) => (
               <li key={step}>{step}</li>
             ))}
           </ol>
-          <h3>Features</h3>
+          <h3>{t("Features")}</h3>
           <ul>
             {tool.features.map((f) => (
               <li key={f}>{f}</li>
@@ -137,7 +139,7 @@ export default function NetworkToolPage({ params }: Props) {
         </div>
         {tool.faqs.length > 0 ? (
           <div>
-            <h2 className="text-xl font-bold">Common questions</h2>
+            <h2 className="text-xl font-bold">{t("Common questions")}</h2>
             <div className="mt-3 space-y-4">
               {tool.faqs.map((f) => (
                 <div key={f.q}>
@@ -152,11 +154,11 @@ export default function NetworkToolPage({ params }: Props) {
 
       {related.length > 0 ? (
         <section className="mt-12">
-          <h2 className="text-xl font-bold">Related tools</h2>
-          <p className="mt-1 text-sm text-[var(--nx-muted)]">Useful next steps for the same kind of work.</p>
+          <h2 className="text-xl font-bold">{t("Related tools")}</h2>
+          <p className="mt-1 text-sm text-[var(--nx-muted)]">{t("Useful next steps for the same kind of work.")}</p>
           <div className="nx-grid-tools mt-4">
-            {related.map((t) => (
-              <ToolCard key={t.id} tool={t} />
+            {related.map((r) => (
+              <ToolCard key={r.id} tool={r} />
             ))}
           </div>
         </section>
@@ -164,14 +166,14 @@ export default function NetworkToolPage({ params }: Props) {
 
       {guides.length > 0 ? (
         <section className="mt-12">
-          <h2 className="text-xl font-bold">Related guides</h2>
+          <h2 className="text-xl font-bold">{t("Related guides")}</h2>
           <ul className="mt-3 space-y-3">
             {guides.map((g) => (
               <li key={g.slug}>
-                <Link href={`/network/guides/${g.slug}`} className="font-semibold text-[var(--nx-brand)] hover:underline">
-                  {g.title}
+                <Link href={href(`/network/guides/${g.slug}`)} className="font-semibold text-[var(--nx-brand)] hover:underline">
+                  {t(g.title)}
                 </Link>
-                <p className="text-sm text-[var(--nx-muted)]">{g.excerpt}</p>
+                <p className="text-sm text-[var(--nx-muted)]">{t(g.excerpt)}</p>
               </li>
             ))}
           </ul>
@@ -180,17 +182,17 @@ export default function NetworkToolPage({ params }: Props) {
 
       <section className="mt-12 mb-8 nx-card p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
         <div>
-          <p className="font-semibold">Need a smarter recommendation?</p>
+          <p className="font-semibold">{t("Need a smarter recommendation?")}</p>
           <p className="text-sm text-[var(--nx-muted)] mt-1">
-            Ask Ebenezer AI, or compare software on our tools directory.
+            {t("Ask Ebenezer AI, or compare software on our tools directory.")}
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
-          <a href={`${AI_URL}?mode=general`} className="nx-btn nx-btn-primary">
-            Ask AI
+          <a href={`${AI_URL}?mode=general`} className="nx-btn nx-btn-primary" {...outboundAnchorProps(`${AI_URL}?mode=general`, "network")}>
+            {t("Ask AI")}
           </a>
-          <a href={TOOLS_URL} className="nx-btn nx-btn-ghost">
-            Compare software
+          <a href={TOOLS_URL} className="nx-btn nx-btn-ghost" {...outboundAnchorProps(TOOLS_URL, "network")}>
+            {t("Compare software")}
           </a>
         </div>
       </section>

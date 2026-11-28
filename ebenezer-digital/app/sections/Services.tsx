@@ -101,10 +101,12 @@ const FALLBACK_SERVICES: ServiceItem[] = [
 function FeaturedServices({
   featuredServices,
   sectionsLabel,
+  servicesIntro,
   linkTo,
 }: {
   featuredServices: FeaturedService[];
   sectionsLabel: string;
+  servicesIntro?: string;
   linkTo?: string;
 }) {
   const lp = useLocalePath();
@@ -113,11 +115,14 @@ function FeaturedServices({
     <section id="services" className="relative overflow-hidden px-4 py-24 sm:px-8 lg:px-10">
       <div className="mx-auto max-w-7xl">
         <p className="studio-kicker">{sectionsLabel}</p>
+        {servicesIntro ? (
+          <p className="mt-4 max-w-2xl text-[var(--st-muted)]">{servicesIntro}</p>
+        ) : null}
         <ul className="mt-10 grid gap-6 md:grid-cols-2">
           {featuredServices.map((service) => (
             <li key={service.slug} className="border border-[var(--st-line)] p-6">
               <Link href={lp(linkTo || `/services/${service.slug}`)} className="block">
-                <h3 className="text-xl text-white">{service.title}</h3>
+                <h2 className="text-xl text-white">{service.title}</h2>
                 <p className="mt-2 text-sm leading-relaxed text-[var(--st-muted)]">{service.value}</p>
               </Link>
             </li>
@@ -137,14 +142,22 @@ function FeaturedServices({
 export default function Services({
   featuredServices,
   sectionsLabel = "Services",
+  servicesIntro,
 }: {
   featuredServices?: FeaturedService[];
   sectionsLabel?: string;
+  servicesIntro?: string;
 }) {
   const locale = useRequestLocale();
   const cards = homepageCards(locale);
   if (featuredServices?.length) {
-    return <FeaturedServices featuredServices={featuredServices} sectionsLabel={sectionsLabel} />;
+    return (
+      <FeaturedServices
+        featuredServices={featuredServices}
+        sectionsLabel={sectionsLabel}
+        servicesIntro={servicesIntro}
+      />
+    );
   }
   if (cards?.length) {
     return (
@@ -220,7 +233,7 @@ function ServicesCatalog({ sectionsLabel }: { sectionsLabel: string }) {
           BUILD.
         </h2>
         <p className="mt-6 max-w-xl text-[var(--st-muted)]">
-          From admin work to websites, travel desks, and AI — services stay the same. The way you meet them is new.
+          From websites and billing software to ads and automation, we handle all your digital work.
         </p>
 
         {loading ? (

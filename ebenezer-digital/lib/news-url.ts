@@ -70,10 +70,19 @@ export function newsPublicUrl(region: string, slug: string): string {
   return `${NEWS_URL.replace(/\/$/, "")}${newsPublicPath(region, slug)}`;
 }
 
-/** Relative href for in-app News links (pretty category URL). */
-export function newsHref(article: { region: string; slug: string }): string {
-  return newsPublicPath(article.region, article.slug);
+/** Relative href for in-app News links (pretty category URL), keeping the UI locale (/mr/india/slug). */
+export function newsHref(article: { region: string; slug: string }, locale?: string): string {
+  const path = newsPublicPath(article.region, article.slug);
+  return locale && locale !== "en" ? `/${locale}${path}` : path;
 }
+
+/** News desk home for the current locale (English stays /blog/news → /). */
+export function newsHomeHref(locale?: string): string {
+  return locale && locale !== "en" ? `/${locale}` : "/blog/news";
+}
+
+/** Story links from lists/cards open in a new tab. */
+export const NEWS_STORY_LINK_PROPS = { target: "_blank", rel: "noopener noreferrer" } as const;
 
 /**
  * Reconstruct the historical (buggy) slug derived from a source URL.
@@ -125,7 +134,8 @@ export type NewsSourceType =
   | "SOURCE_SUMMARY"
   | "PARTNER_WIRE"
   | "OPINION"
-  | "ANALYSIS";
+  | "ANALYSIS"
+  | "EXPLAINER";
 
 export function sourceTypeLabel(type: NewsSourceType): string {
   switch (type) {
@@ -139,6 +149,8 @@ export function sourceTypeLabel(type: NewsSourceType): string {
       return "Opinion";
     case "ANALYSIS":
       return "Analysis";
+    case "EXPLAINER":
+      return "Explainer";
     default:
       return "Editorial";
   }

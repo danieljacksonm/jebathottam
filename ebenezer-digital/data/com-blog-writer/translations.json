@@ -1,0 +1,4946 @@
+{
+  "how-should-a-small-business-choose-between-html-java-and-c-for-a-new": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-08T18:20:49.485Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-08T18:22:23.806Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 0.928,
+      "at": "2026-10-08T18:42:16.990Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 0.928,
+      "at": "2026-10-08T18:44:17.881Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-08T18:45:45.789Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-08T18:47:12.635Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-08T18:48:37.093Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-08T18:50:04.937Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-08T18:52:08.402Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-08T18:53:52.054Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 0.928,
+      "at": "2026-10-08T18:57:28.554Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 0.928,
+      "at": "2026-10-08T19:01:38.853Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-08T19:51:18.484Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-08T19:53:54.009Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-08T19:56:13.106Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-08T19:58:40.768Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 0.997,
+      "at": "2026-10-08T20:01:11.177Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-08T20:04:34.491Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.993,
+      "at": "2026-10-08T20:08:12.875Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-08T20:11:44.274Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-08T20:42:03.270Z"
+    }
+  },
+  "what-should-a-church-or-ministry-website-include-beyond-a-homepage": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-10T16:14:10.998Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-10T16:15:15.552Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 0.987,
+      "at": "2026-10-10T16:44:58.946Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-10T16:46:20.851Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-10T16:47:21.562Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-10T16:48:23.457Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 0.987,
+      "at": "2026-10-10T16:49:23.854Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 0.987,
+      "at": "2026-10-10T16:50:26.444Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-10T16:52:03.920Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-10T16:53:15.617Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-10T16:55:18.797Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-10T16:57:32.627Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-10T16:59:59.179Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-10T17:03:25.432Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-10T17:06:20.889Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-10T17:46:24.374Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 0.997,
+      "at": "2026-10-10T17:48:43.918Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-10T17:50:55.609Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.97,
+      "at": "2026-10-10T17:53:48.048Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 0.987,
+      "at": "2026-10-10T17:56:26.503Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-10T17:58:31.663Z"
+    }
+  },
+  "how-can-a-small-retail-shop-create-a-website-that-turns-visitors-into": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-11T00:12:59.550Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 0.983,
+      "at": "2026-10-11T00:13:57.244Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-11T00:41:06.025Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-11T00:42:19.658Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-11T00:43:14.681Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 0.975,
+      "at": "2026-10-11T00:44:10.700Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-11T00:45:04.138Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-11T00:45:59.180Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-11T00:48:05.478Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-11T00:49:22.742Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 0.936,
+      "at": "2026-10-11T00:55:36.636Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T15:59:00.463Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 0.942,
+      "at": "2026-10-11T01:42:22.576Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T16:01:14.891Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 0.939,
+      "at": "2026-10-11T01:47:47.103Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T23:04:43.328Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T23:07:59.028Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T23:11:11.095Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.969,
+      "at": "2026-10-11T01:58:12.942Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T23:14:51.738Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T23:59:52.754Z"
+    }
+  },
+  "how-can-a-mom-and-pop-store-set-up-gst-compliant-pos-with-offline-backup": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-13T00:58:59.496Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-13T01:00:12.444Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-13T01:15:03.933Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 0.965,
+      "at": "2026-10-13T01:16:39.228Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-13T01:17:48.654Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-13T01:41:25.831Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T06:00:10.121Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T06:01:38.960Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T14:03:49.882Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T14:05:14.466Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T14:07:29.413Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T14:09:02.341Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T14:13:05.642Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T14:15:55.670Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 0.904,
+      "at": "2026-10-12T00:58:09.217Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T14:18:47.038Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T15:42:47.594Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T15:46:59.331Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.973,
+      "at": "2026-11-18T15:48:30.583Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T15:53:07.338Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T15:56:30.034Z"
+    }
+  },
+  "how-can-you-use-google-search-console-to-verify-a-new-sites-index": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-12T16:18:50.298Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-12T16:20:39.245Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-12T20:02:47.430Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 0.948,
+      "at": "2026-10-12T20:04:21.036Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-12T20:05:24.845Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-12T20:06:24.035Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-12T20:07:20.893Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-12T20:08:24.059Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-12T20:09:53.477Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-12T20:11:06.424Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T11:46:19.544Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T11:48:02.092Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T11:51:32.365Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T11:53:08.098Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T11:54:37.817Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T11:56:19.790Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 0.987,
+      "at": "2026-11-18T11:58:27.572Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T12:01:44.079Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.997,
+      "at": "2026-11-18T12:05:03.419Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T13:59:41.439Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T14:01:51.621Z"
+    }
+  },
+  "how-does-a-small-business-decide-when-to-use-java-versus-python-for": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-13T00:31:38.056Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-13T00:32:55.677Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-13T01:01:39.239Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-13T01:03:13.446Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-13T01:04:22.901Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-13T01:05:35.800Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-13T01:06:44.967Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-13T01:07:58.219Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-13T01:09:51.181Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-13T01:11:19.728Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T00:15:42.953Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T00:19:11.821Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T00:22:20.491Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T06:08:30.518Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T06:53:10.343Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T06:55:43.959Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 0.992,
+      "at": "2026-11-18T06:57:51.610Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T07:00:40.180Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.956,
+      "at": "2026-11-18T07:02:53.612Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T07:07:03.372Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T07:10:39.410Z"
+    }
+  },
+  "why-should-travel-agencies-prioritize-secure-ssl-forms-over-whatsapp": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-13T16:29:42.565Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-13T16:31:04.884Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-14T04:57:03.328Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-14T04:58:28.078Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-14T04:59:29.737Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-14T05:00:31.032Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-14T05:01:28.904Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-14T05:02:32.570Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-14T05:04:11.459Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-14T05:05:35.746Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-14T05:06:38.978Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-14T05:07:47.480Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-14T05:09:37.435Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-14T05:11:49.755Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-14T05:13:05.350Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-14T05:14:28.107Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-14T05:17:56.726Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T00:03:46.426Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.997,
+      "at": "2026-11-18T00:06:28.927Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T00:08:38.496Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T00:11:50.821Z"
+    }
+  },
+  "how-do-you-hand-over-a-finished-website-to-avoid-future-technical-debt": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-14T16:46:16.017Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-14T16:47:27.674Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T23:14:53.867Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T23:16:23.669Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T23:17:29.107Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T23:18:36.320Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T23:19:38.101Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T23:20:45.817Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T23:22:31.441Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-16T12:58:13.286Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-16T13:34:34.212Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-16T16:16:50.011Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-16T16:33:17.281Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T13:08:02.679Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T13:15:51.370Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-17T19:02:34.261Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 0.995,
+      "at": "2026-11-17T20:57:21.906Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-17T21:01:46.752Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.988,
+      "at": "2026-11-17T21:08:25.407Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-17T21:13:02.797Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-17T21:15:58.504Z"
+    }
+  },
+  "why-should-a-retail-business-choose-custom-saas-over-off-the-shelf": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T00:26:44.988Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T00:27:47.533Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T02:50:03.063Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T02:51:36.769Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T02:52:45.979Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T02:53:50.701Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T02:54:47.469Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T02:55:50.432Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T02:57:26.174Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T02:58:41.890Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T03:02:03.937Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T03:04:56.740Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T03:08:35.162Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T03:10:30.566Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T21:05:27.686Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T21:08:30.645Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T21:15:59.722Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T21:20:01.101Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.971,
+      "at": "2026-10-15T21:22:22.854Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T23:09:25.945Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T23:13:22.380Z"
+    }
+  },
+  "how-does-a-sitemap-help-google-crawl-a-small-business-site": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T08:39:46.053Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T08:41:01.951Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T11:42:11.859Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T11:44:07.579Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T11:45:43.477Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T11:46:53.691Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T11:48:02.967Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T11:49:25.618Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T11:51:26.665Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T11:53:22.191Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T11:55:51.005Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T11:59:12.852Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T12:02:29.436Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T12:43:58.242Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T12:49:03.126Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T12:54:49.508Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 0.988,
+      "at": "2026-10-15T13:00:41.192Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T18:04:06.739Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.995,
+      "at": "2026-10-15T18:08:47.687Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T18:13:07.961Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-15T18:17:03.868Z"
+    }
+  },
+  "what-should-a-business-owner-know-about-api-integrations-for-retail": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-17T00:56:00.937Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-17T00:57:15.725Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-17T06:46:46.013Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-17T06:48:13.789Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-17T06:49:15.345Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-17T06:50:21.107Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-17T09:56:15.595Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-17T09:57:23.808Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-17T09:59:08.276Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-17T10:00:52.825Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-17T10:03:00.824Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T05:06:38.792Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T05:08:50.996Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T05:10:40.228Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T05:12:23.524Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T05:18:06.095Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T05:22:23.237Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T05:27:55.615Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.981,
+      "at": "2026-11-17T18:56:47.172Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T12:55:36.749Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T13:02:26.813Z"
+    }
+  },
+  "how-can-ministry-websites-securely-process-recurring-online-donations": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T16:35:46.497Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T16:36:49.871Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T20:45:07.226Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T20:49:07.048Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T20:50:06.332Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T20:51:08.527Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T20:52:05.203Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T20:53:06.967Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T20:54:46.181Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T20:56:05.657Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T21:01:42.020Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T21:08:04.342Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T23:50:20.279Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T23:56:44.742Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-18T23:59:39.967Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T00:07:03.963Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-17T18:11:48.499Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-17T18:44:26.227Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.929,
+      "at": "2026-11-17T18:47:27.486Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-17T18:49:11.247Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-17T18:51:59.452Z"
+    }
+  },
+  "should-a-small-business-choose-a-static-site-or-a-dynamic-web-app": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T00:31:43.338Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T00:32:44.065Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T02:42:35.527Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T02:43:52.068Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T02:44:48.986Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T02:45:44.512Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T02:46:35.545Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T02:47:29.586Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T02:48:53.970Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T02:49:59.365Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T02:52:08.306Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T02:53:36.659Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T02:56:59.584Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T03:02:58.040Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T12:44:53.987Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T12:47:31.302Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T12:50:17.737Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T12:52:59.370Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.988,
+      "at": "2026-10-19T12:55:40.587Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T12:57:50.025Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T13:06:35.662Z"
+    }
+  },
+  "how-can-a-small-shop-automate-gst-invoice-sharing-via-whatsapp": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T16:29:37.451Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-19T16:31:04.174Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T05:57:22.485Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T05:59:09.233Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T06:00:46.705Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T06:02:12.437Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T06:03:45.159Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T06:05:10.084Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T06:07:26.833Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T06:09:10.890Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T06:13:45.384Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T06:19:05.379Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T19:14:07.682Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T19:20:31.093Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-14T22:02:25.306Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-14T22:05:25.315Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 0.995,
+      "at": "2026-11-16T15:03:18.421Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 0.988,
+      "at": "2026-11-17T17:54:15.726Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.982,
+      "at": "2026-11-17T17:59:23.538Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-17T18:04:34.879Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-17T18:08:16.221Z"
+    }
+  },
+  "why-do-core-web-vitals-scores-affect-my-sites-conversion-rate": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T11:49:01.956Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T11:50:04.142Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T11:51:02.396Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T11:52:17.466Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T11:53:14.095Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T11:54:10.350Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T11:55:04.793Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T11:56:03.620Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T11:57:29.088Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T11:58:41.544Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T12:00:41.011Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T12:04:21.469Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T12:10:14.883Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T14:55:10.397Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T15:01:39.293Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T15:10:11.636Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T16:04:05.555Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T16:08:55.663Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.989,
+      "at": "2026-10-20T16:19:19.330Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T19:00:44.363Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-20T19:07:26.798Z"
+    }
+  },
+  "why-is-javascript-essential-for-building-interactive-business-websites": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-21T00:47:57.452Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-21T00:49:18.675Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-21T06:59:54.783Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-21T07:01:42.220Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-21T07:03:03.254Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-21T07:04:54.241Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-21T07:06:09.798Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-21T07:07:31.133Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-21T07:09:31.202Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-21T07:11:11.007Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-21T07:16:07.627Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-21T07:34:30.429Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-21T11:04:36.821Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-21T11:15:32.426Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-14T21:45:53.272Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-14T21:48:34.916Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-14T21:51:15.842Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-14T21:53:02.218Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.99,
+      "at": "2026-11-14T21:56:31.428Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-14T21:58:51.411Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-14T22:00:20.235Z"
+    }
+  },
+  "how-can-travel-destination-pages-be-designed-to-increase-bookings": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-21T16:25:11.442Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-21T16:26:22.575Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-22T08:00:42.397Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-22T08:02:06.084Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-22T08:03:12.501Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-22T08:04:18.743Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-22T08:05:22.437Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-22T08:06:29.540Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-22T08:08:03.763Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-22T08:09:17.706Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-22T09:16:25.957Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-22T20:19:48.792Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-23T00:25:58.820Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 0.987,
+      "at": "2026-11-12T00:03:32.445Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 0.975,
+      "at": "2026-11-12T00:06:43.003Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T00:10:00.682Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 0.966,
+      "at": "2026-11-12T00:13:46.456Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 0.981,
+      "at": "2026-11-12T00:17:20.597Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.978,
+      "at": "2026-11-12T04:07:04.221Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T22:02:29.920Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T22:05:18.982Z"
+    }
+  },
+  "should-i-use-a-website-builder-or-hire-a-developer-for-a-custom-html": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-23T00:46:35.271Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-23T00:47:49.401Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T07:02:06.366Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T07:03:55.807Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T07:05:11.917Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T13:00:20.661Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T13:01:33.549Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T13:02:46.237Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T18:02:32.756Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T18:03:59.877Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T18:06:02.187Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T18:08:23.266Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T18:10:50.137Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 0.973,
+      "at": "2026-11-11T21:54:49.546Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T21:57:51.206Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 0.974,
+      "at": "2026-11-11T22:01:20.913Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 0.944,
+      "at": "2026-11-11T22:04:47.530Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T22:07:48.367Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.994,
+      "at": "2026-11-13T07:18:26.044Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 0.918,
+      "at": "2026-11-11T23:57:47.299Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T07:26:36.250Z"
+    }
+  },
+  "how-can-a-business-owner-protect-internal-data-from-common-cyber-threats": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-23T08:44:53.224Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-23T08:46:02.290Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-23T15:45:41.401Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-23T15:47:11.210Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-23T15:50:29.358Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-23T15:51:38.589Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-23T15:55:16.507Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-23T15:56:26.629Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-23T16:06:29.490Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T05:52:43.173Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T06:00:28.530Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T06:04:09.792Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T06:07:35.633Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T06:10:34.111Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T06:11:57.349Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T06:50:16.987Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T06:53:43.680Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T06:56:35.448Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.997,
+      "at": "2026-11-11T06:57:36.854Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T06:59:16.514Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T07:00:47.880Z"
+    }
+  },
+  "why-do-canonical-tags-prevent-duplicate-content-issues-on-global-sites": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-23T16:19:33.218Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-23T16:20:46.160Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-25T04:56:59.538Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-25T04:58:29.457Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-25T04:59:39.172Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-25T05:00:50.486Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-25T05:01:56.899Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-25T05:03:08.417Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-25T05:05:01.420Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-25T05:06:28.388Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-25T05:26:57.788Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-28T03:27:32.407Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-29T14:59:58.844Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-29T15:04:58.461Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-29T15:15:01.760Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T05:15:26.305Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T05:17:30.729Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T05:19:30.584Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.976,
+      "at": "2026-11-11T05:21:17.870Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T05:23:21.448Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T05:24:54.442Z"
+    }
+  },
+  "what-are-the-core-differences-between-saas-billing-and-one-time-software": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-30T16:45:59.139Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-30T16:47:12.522Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-31T07:53:16.018Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-31T07:54:46.908Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-31T07:55:51.019Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-31T07:57:00.988Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-31T07:58:06.671Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-31T08:00:40.162Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-31T08:02:43.830Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-31T08:04:18.639Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-31T08:26:16.245Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T21:01:16.111Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T21:04:06.833Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T21:06:43.534Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T21:08:30.232Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T21:10:44.560Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T21:16:25.969Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T00:05:40.044Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.982,
+      "at": "2026-11-08T00:17:08.739Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T00:34:12.172Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T05:13:26.061Z"
+    }
+  },
+  "why-should-travel-agencies-offer-multilingual-content-in-tamil-and-hindi": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-31T08:28:34.507Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-10-31T08:29:34.796Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T15:53:11.116Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T15:54:32.995Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T15:55:31.666Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T15:56:30.499Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T15:57:22.707Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T15:58:17.932Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T15:59:40.562Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T16:00:54.239Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T16:06:20.851Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T16:08:47.425Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T16:43:11.297Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T16:46:04.320Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T16:49:41.126Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T16:53:00.913Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T16:55:42.660Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T16:59:03.797Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.992,
+      "at": "2026-11-07T17:01:15.936Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T20:55:37.812Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T20:58:30.238Z"
+    }
+  },
+  "how-can-a-local-business-choose-between-wordpress-and-a-custom-next-js": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-01T09:00:17.181Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-01T09:01:21.253Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-01T09:44:00.955Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-01T09:45:39.984Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-01T09:46:46.057Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-01T09:48:04.819Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-01T09:49:01.396Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-01T09:50:01.804Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-01T09:51:39.340Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-01T09:52:53.690Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-01T10:05:08.105Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-01T15:19:18.322Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-01T15:32:13.342Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-01T15:57:02.278Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-01T16:04:18.709Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T14:03:19.480Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T14:06:30.649Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T14:09:30.923Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.977,
+      "at": "2026-11-07T14:13:34.011Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T14:19:48.231Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T15:52:00.785Z"
+    }
+  },
+  "how-can-a-retail-owner-manage-staff-access-levels-in-a-multi-user-pos": {
+    "ta": {
+      "status": "published",
+      "coverage": 0.973,
+      "at": "2026-11-01T17:01:24.404Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-01T17:02:37.224Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-02T23:51:34.930Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-02T23:55:36.061Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 0.973,
+      "at": "2026-11-03T00:05:52.527Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-03T00:06:58.733Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-03T00:08:04.078Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T14:55:26.733Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T14:57:17.801Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T23:17:12.715Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T23:19:48.695Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T23:22:32.769Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T23:24:51.096Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-06T06:01:58.621Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-06T06:15:46.539Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T11:49:26.240Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T11:53:38.392Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T11:58:34.392Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.981,
+      "at": "2026-11-07T12:03:15.895Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T12:08:24.592Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T13:58:40.006Z"
+    }
+  },
+  "how-do-i-configure-robots-txt-to-prevent-google-from-indexing-admin": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-03T16:55:00.752Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-03T16:56:24.479Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-04T04:54:44.247Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-04T04:56:18.709Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-04T04:57:28.552Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-04T04:58:41.974Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-04T04:59:49.767Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-04T05:01:06.433Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-04T05:03:13.688Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-04T05:05:11.462Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-04T05:20:40.518Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-04T13:31:16.384Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T04:09:06.170Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T04:20:59.350Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T04:31:23.222Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T13:07:48.239Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 0.998,
+      "at": "2026-11-05T13:14:30.711Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 0.998,
+      "at": "2026-11-05T13:18:58.616Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.99,
+      "at": "2026-11-05T13:31:24.200Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T14:51:18.924Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T14:54:06.844Z"
+    }
+  },
+  "how-can-a-business-owner-audit-developer-code-to-prevent-future": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T16:34:12.447Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T16:35:25.436Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T16:41:07.679Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T16:42:36.907Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T16:43:43.115Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T16:45:08.590Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T16:46:23.634Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T16:47:32.885Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T16:51:53.897Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T16:53:37.254Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T16:56:55.281Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T17:01:05.517Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T18:57:14.098Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T19:01:30.403Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T19:04:11.588Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T19:07:26.903Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T19:11:30.850Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T23:06:00.442Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.988,
+      "at": "2026-11-05T23:11:02.987Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T23:14:03.175Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-05T23:15:50.785Z"
+    }
+  },
+  "how-can-a-ministry-website-keep-user-data-private-during-online": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-06T08:38:14.334Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-06T08:39:28.413Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-06T18:41:14.286Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-06T18:42:43.888Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-06T18:43:58.924Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-06T18:46:16.192Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-06T18:47:24.585Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-06T18:48:36.651Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-06T18:50:34.829Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-06T18:52:12.650Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-06T18:57:23.758Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-06T19:07:05.725Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-06T23:56:11.219Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-06T23:59:58.590Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T00:02:27.696Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T00:05:16.576Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T00:16:48.387Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T06:50:04.602Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.975,
+      "at": "2026-11-07T06:55:19.892Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T06:59:19.847Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-07T07:08:06.425Z"
+    }
+  },
+  "what-are-the-essential-components-of-a-website-maintenance-contract": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T00:42:45.220Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T02:56:22.784Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T02:57:27.636Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T02:58:57.647Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T03:00:29.743Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T03:01:40.154Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T03:02:43.985Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T03:03:50.762Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T03:05:39.753Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T03:07:07.891Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T03:13:10.341Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T03:33:59.120Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T07:11:36.484Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T07:39:39.902Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T16:13:31.400Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T16:37:46.595Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T02:55:36.584Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T02:58:44.225Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.997,
+      "at": "2026-11-11T03:01:35.402Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T05:06:37.193Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T05:09:34.185Z"
+    }
+  },
+  "how-can-a-retail-owner-sync-inventory-across-multiple-physical-shop": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T16:41:57.753Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-08T16:43:08.984Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-10T13:42:29.019Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-10T13:44:07.983Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-10T13:47:43.477Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-10T13:48:52.476Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-10T13:51:37.097Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-10T13:52:52.380Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-10T13:54:37.518Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-10T13:55:59.263Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-10T14:04:36.788Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-10T23:57:20.686Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T00:00:46.387Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T00:03:46.218Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T00:06:02.507Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T00:09:03.581Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T00:11:22.177Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T00:15:18.730Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.99,
+      "at": "2026-11-11T02:44:19.692Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T02:50:38.848Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T02:52:40.535Z"
+    }
+  },
+  "why-should-i-prioritize-enquiry-tracking-over-vanity-traffic-metrics": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-09T08:56:12.014Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-09T09:00:12.322Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-09T15:43:13.875Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-09T15:46:08.552Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-09T15:48:13.174Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-09T15:49:47.049Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-09T15:51:11.848Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-09T15:52:52.401Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-09T15:55:33.504Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-09T15:57:26.574Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-09T16:25:46.429Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-09T22:56:27.284Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-09T23:01:16.719Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-09T23:14:31.668Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-09T23:59:27.273Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-10T00:05:26.278Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-10T01:01:05.488Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-10T01:14:10.306Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.983,
+      "at": "2026-11-10T07:13:08.133Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-10T07:23:09.999Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-10T13:14:19.778Z"
+    }
+  },
+  "which-programming-language-should-i-ask-for-when-building-a-pos-system": {
+    "ta": {
+      "status": "published",
+      "coverage": 0.999,
+      "at": "2026-11-11T08:38:50.496Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T08:40:09.461Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 0.955,
+      "at": "2026-11-11T09:52:57.027Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 0.999,
+      "at": "2026-11-11T09:54:33.158Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 0.999,
+      "at": "2026-11-11T09:56:40.167Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 0.955,
+      "at": "2026-11-11T09:58:04.715Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 0.999,
+      "at": "2026-11-11T09:59:21.653Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T10:00:44.326Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 0.999,
+      "at": "2026-11-11T10:02:33.929Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T10:04:05.983Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 0.954,
+      "at": "2026-11-11T10:06:40.173Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 0.946,
+      "at": "2026-11-11T10:09:41.081Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 0.999,
+      "at": "2026-11-11T10:13:09.418Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 0.999,
+      "at": "2026-11-11T10:45:13.474Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 0.999,
+      "at": "2026-11-11T10:52:11.334Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 0.998,
+      "at": "2026-11-11T10:57:49.526Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 0.998,
+      "at": "2026-11-11T11:02:47.052Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-11T12:46:39.918Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.945,
+      "at": "2026-11-11T12:51:20.343Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 0.999,
+      "at": "2026-11-11T12:55:20.051Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 0.999,
+      "at": "2026-11-11T12:59:02.991Z"
+    }
+  },
+  "how-can-ministry-sites-use-structured-data-to-improve-local-search": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T00:20:45.175Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T00:21:47.891Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T00:46:06.628Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T00:47:20.341Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T00:48:15.099Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T00:49:11.709Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T00:50:03.300Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T00:51:04.351Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T00:52:37.911Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T00:53:44.395Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T00:55:33.050Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T00:57:53.313Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T00:59:43.632Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T01:01:58.670Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T01:03:43.297Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T01:07:05.141Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T03:47:54.138Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T03:51:16.432Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.993,
+      "at": "2026-11-12T03:54:18.880Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T03:58:31.035Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T04:01:23.631Z"
+    }
+  },
+  "how-can-a-local-business-owner-optimize-images-for-faster-page-loading": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T08:24:02.065Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 0.957,
+      "at": "2026-11-12T08:26:04.282Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T08:56:57.242Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T08:58:28.339Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 0.957,
+      "at": "2026-11-12T08:59:39.291Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T09:01:08.005Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T09:02:31.079Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T09:04:01.576Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 0.957,
+      "at": "2026-11-12T09:05:48.298Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T09:07:18.145Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T09:10:38.723Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T09:15:57.419Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T10:51:51.992Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T10:55:03.194Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T10:59:20.030Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T11:03:37.154Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T11:05:52.004Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T11:08:48.511Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.963,
+      "at": "2026-11-12T11:11:23.365Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T12:09:57.498Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-12T12:15:35.535Z"
+    }
+  },
+  "how-can-a-retail-owner-set-up-automated-daily-sales-reports-via-email": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T17:02:13.445Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T17:03:33.592Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T17:45:03.562Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T17:46:55.389Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T17:48:14.935Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T17:49:29.440Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T17:50:38.989Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T17:51:51.940Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T17:53:39.092Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T17:55:05.279Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T18:10:22.271Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T18:47:09.364Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T19:01:46.499Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T19:57:13.011Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T20:02:33.631Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T20:14:46.191Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T20:52:22.451Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T21:12:08.430Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.997,
+      "at": "2026-11-13T21:55:21.957Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T21:58:58.807Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-13T22:00:02.842Z"
+    }
+  },
+  "how-do-i-redirect-non-www-urls-to-my-main-domain-for-better-seo": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T00:41:45.591Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T00:43:08.504Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T02:01:09.242Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T02:02:55.839Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T02:04:30.464Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T02:06:35.537Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T02:07:52.698Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T02:09:15.933Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T02:11:17.473Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T02:12:50.663Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T02:17:43.020Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T02:21:51.452Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T05:07:00.663Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T05:08:37.812Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T05:11:38.170Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T05:17:54.231Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T05:33:12.439Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-15T14:01:03.473Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.988,
+      "at": "2026-11-15T14:26:01.108Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-16T01:55:06.866Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-16T02:09:04.732Z"
+    }
+  },
+  "how-can-a-business-owner-verify-if-their-software-vendor-keeps-offline": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T00:29:30.455Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T00:31:03.108Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T01:58:01.316Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T01:59:46.001Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T02:01:38.567Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T02:02:54.823Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T02:04:07.123Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T02:05:32.838Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T02:07:37.003Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T02:09:12.755Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T02:12:28.963Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T02:15:01.333Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T02:17:51.847Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T05:48:57.520Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T05:50:49.459Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T05:51:58.231Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T05:53:51.993Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T05:58:28.923Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.983,
+      "at": "2026-11-18T06:00:14.534Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T06:01:53.572Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T06:03:14.567Z"
+    }
+  },
+  "how-can-a-travel-desk-structure-enquiry-forms-to-capture-group-trip": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T16:30:25.614Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T16:31:30.383Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T17:44:14.582Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T17:45:53.061Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T17:47:41.181Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T17:48:44.487Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T17:49:55.761Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T17:50:55.797Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T19:52:29.997Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T19:53:43.114Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T19:55:14.901Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T19:58:23.885Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T20:00:14.609Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T20:02:37.239Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T20:05:26.885Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T20:09:27.075Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T20:12:39.819Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T22:56:16.974Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.997,
+      "at": "2026-11-18T22:57:36.057Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T22:59:11.377Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-18T23:02:04.668Z"
+    }
+  },
+  "what-are-the-common-signs-that-a-website-needs-an-urgent-security-update": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T00:24:16.525Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T00:25:38.178Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T01:55:31.075Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T01:57:04.116Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T01:58:21.498Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T01:59:50.454Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T02:01:08.535Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T02:02:23.409Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T02:04:16.543Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T02:05:44.912Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T07:42:32.180Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T07:46:40.189Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T07:50:32.001Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T07:53:13.035Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T07:55:19.605Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T07:57:53.690Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T07:59:36.851Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T08:01:18.749Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.997,
+      "at": "2026-11-19T09:01:33.783Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T09:08:56.881Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-19T09:15:48.133Z"
+    }
+  },
+  "how-can-i-integrate-a-whatsapp-chatbot-to-handle-customer-service": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T00:26:07.547Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T00:27:44.526Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T06:53:54.538Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T06:55:45.093Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T06:57:11.427Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T06:58:33.155Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T06:59:44.376Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T07:01:02.898Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T07:03:03.774Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T07:04:36.891Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T07:07:48.096Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T07:09:18.247Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T07:11:46.819Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T08:05:54.966Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T08:07:56.096Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T08:10:58.931Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 0.997,
+      "at": "2026-11-20T08:14:45.185Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T08:16:46.401Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.962,
+      "at": "2026-11-20T08:19:16.750Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T08:21:48.488Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-20T08:24:10.520Z"
+    }
+  },
+  "how-can-i-check-if-my-website-images-are-slowing-down-mobile-conversions": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-21T08:30:07.280Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-21T08:31:10.035Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-21T10:42:27.406Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-21T10:47:45.187Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-21T10:48:53.698Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-21T10:49:50.760Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-21T10:50:44.815Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-21T10:51:41.974Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-21T10:53:12.146Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-21T10:54:20.315Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-21T11:02:29.080Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-21T15:48:19.960Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-21T15:53:06.789Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-21T15:58:52.828Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-21T16:02:28.419Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 0.903,
+      "at": "2026-11-24T20:21:37.588Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T21:54:08.537Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T21:55:53.245Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.961,
+      "at": "2026-11-24T21:58:34.439Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T22:01:31.114Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T22:03:43.632Z"
+    }
+  },
+  "can-i-use-a-custom-software-script-to-automate-my-gst-tax-filings": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-21T16:34:48.871Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-21T16:36:13.804Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-22T21:42:07.122Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-22T21:43:43.243Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-22T21:44:44.433Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-22T21:45:58.238Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-22T21:46:57.986Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-22T21:48:23.240Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-22T21:50:03.445Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-22T21:51:23.538Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-22T21:56:59.774Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-22T22:01:42.939Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-23T04:05:43.105Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-23T04:19:43.023Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T15:55:10.646Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T15:59:17.626Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T16:02:52.016Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T16:06:51.612Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.959,
+      "at": "2026-11-24T20:07:23.732Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T20:12:13.218Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 0.963,
+      "at": "2026-11-24T20:16:05.528Z"
+    }
+  },
+  "how-can-a-ministry-website-use-automated-backups-to-prevent-data-loss": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-23T08:36:11.011Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-23T09:47:06.969Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-23T09:48:08.994Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-23T09:49:31.066Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-23T09:50:32.122Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-23T09:51:33.659Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-23T09:52:35.343Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-23T09:53:37.285Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-23T09:55:15.673Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-23T09:56:36.843Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-23T10:12:44.902Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T08:05:02.015Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T08:18:17.455Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T14:44:39.235Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T14:46:55.285Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T14:48:54.090Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T14:53:09.603Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T14:56:18.174Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.997,
+      "at": "2026-11-24T15:01:04.463Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T15:11:13.473Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-24T15:52:03.837Z"
+    }
+  },
+  "what-are-the-common-pitfalls-when-migrating-a-local-shop-website-to-a": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T00:40:32.387Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T00:41:47.624Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T02:49:57.278Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T02:51:30.887Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T02:52:50.504Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T02:54:12.913Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T02:55:09.917Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T02:56:20.301Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T02:57:54.731Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T02:59:31.497Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T03:02:07.465Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T03:05:37.022Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T03:09:46.946Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T05:04:27.703Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T05:08:23.077Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T05:13:12.349Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T05:16:11.129Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T05:19:12.979Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.985,
+      "at": "2026-11-25T05:21:45.979Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T06:46:30.313Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-25T06:49:48.511Z"
+    }
+  },
+  "how-can-a-retail-business-use-automated-workflows-to-manage-vendor": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T00:29:04.765Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T00:30:29.471Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 0.962,
+      "at": "2026-11-26T02:45:23.051Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 0.962,
+      "at": "2026-11-26T02:47:07.235Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T02:48:18.337Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T02:49:29.578Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T02:50:40.729Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T02:53:23.993Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 0.966,
+      "at": "2026-11-26T02:55:12.978Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 0.966,
+      "at": "2026-11-26T02:56:40.450Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T02:58:43.342Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T03:01:29.739Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T03:04:34.313Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T03:55:10.043Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T03:59:41.347Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T04:03:39.054Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T04:07:54.130Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T04:11:21.792Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.979,
+      "at": "2026-11-26T05:05:35.372Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T05:08:20.198Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T05:10:18.089Z"
+    }
+  },
+  "how-do-i-use-structured-data-to-make-my-service-appear-in-local-search": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T08:18:40.078Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T08:19:47.821Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T09:49:07.838Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T09:50:29.495Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 0.964,
+      "at": "2026-11-26T09:51:32.447Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T09:52:41.708Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 0.964,
+      "at": "2026-11-26T09:53:40.051Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T09:55:00.922Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T09:56:39.601Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T09:58:03.773Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T10:01:24.651Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T10:05:19.303Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T10:09:07.315Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T13:04:03.457Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-27T14:01:23.879Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T13:11:53.482Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T13:14:11.465Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T13:17:15.451Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.997,
+      "at": "2026-11-26T13:19:11.071Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-26T13:22:37.243Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-27T16:55:17.804Z"
+    }
+  },
+  "how-can-a-business-owner-identify-if-a-software-project-needs-a-custom": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T00:13:13.475Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T00:14:16.064Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T00:43:06.443Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T00:44:49.504Z"
+    },
+    "kn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T00:45:45.183Z"
+    },
+    "bn": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T01:41:03.388Z"
+    },
+    "mr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T01:42:02.269Z"
+    },
+    "gu": {
+      "status": "published",
+      "coverage": 0.96,
+      "at": "2026-11-28T01:43:04.896Z"
+    },
+    "pa": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T01:44:39.889Z"
+    },
+    "ur": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T01:45:52.066Z"
+    },
+    "es": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T01:48:07.155Z"
+    },
+    "fr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T01:50:13.596Z"
+    },
+    "ar": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T01:52:41.851Z"
+    },
+    "de": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T01:54:45.542Z"
+    },
+    "pt": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T01:56:58.826Z"
+    },
+    "ru": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T01:58:44.808Z"
+    },
+    "ja": {
+      "status": "published",
+      "coverage": 0.932,
+      "at": "2026-11-28T02:00:33.460Z"
+    },
+    "ko": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T02:54:56.227Z"
+    },
+    "zh": {
+      "status": "published",
+      "coverage": 0.993,
+      "at": "2026-11-28T02:59:13.375Z"
+    },
+    "tr": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T03:07:50.339Z"
+    },
+    "id": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T03:18:50.869Z"
+    }
+  },
+  "how-can-a-ministry-website-use-email-automation-to-welcome-new-members": {
+    "ta": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T08:28:38.081Z"
+    },
+    "hi": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T08:29:50.773Z"
+    },
+    "te": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T11:05:40.201Z"
+    },
+    "ml": {
+      "status": "published",
+      "coverage": 1,
+      "at": "2026-11-28T11:44:34.425Z"
+    }
+  }
+}

@@ -65,3 +65,35 @@ export function searchNetworkTools(query: string, limit = 24): NetworkToolMeta[]
     .slice(0, limit)
     .map((x) => x.t);
 }
+
+/**
+ * Search that also understands the visitor's language: English scoring plus matches against the
+ * translated tool name/description (Tamil, Hindi, … queries have no a–z tokens).
+ */
+export function searchNetworkToolsLocalized(
+  query: string,
+  limit: number,
+  t?: (s: string) => string
+): NetworkToolMeta[] {
+  const q = query.trim().toLowerCase();
+  if (!q || !t) return searchNetworkTools(query, limit);
+  const english = searchNetworkTools(query, 100);
+  const base = new Map(english.map((tool, i) => [tool.slug, 1000 - i]));
+  const words = q.split(/\s+/).filter((w) => w.length >= 2);
+  const scored = getLiveTools()
+    .map((tool) => {
+      let score = base.get(tool.slug) || 0;
+      const name = t(tool.name).toLowerCase();
+      const desc = t(tool.description).toLowerCase();
+      if (name.includes(q)) score += 60;
+      else if (desc.includes(q)) score += 25;
+      for (const w of words) {
+        if (name.includes(w)) score += 12;
+        else if (desc.includes(w)) score += 4;
+      }
+      return { tool, score };
+    })
+    .filter((x) => x.score > 0)
+    .sort((a, b) => b.score - a.score);
+  return scored.slice(0, limit).map((x) => x.tool);
+}

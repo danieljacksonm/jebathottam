@@ -1,47 +1,34 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, Check, CheckCircle, Download, FileText, ShieldCheck, Star, Truck, Zap } from "lucide-react";
+import { ArrowUpRight, Check } from "lucide-react";
 import { StoreNav } from "../components/StoreNav";
-import { StoreCursor } from "../components/StoreCursor";
 import { StoreCart } from "../components/StoreCart";
-import { StoreMarquee } from "../components/StoreMarquee";
+import { ProductCover } from "../components/ProductCover";
+import { ProductCard } from "../components/ProductCard";
+import { StoreFooter } from "../components/StoreFooter";
 import { useStore } from "../components/StoreProvider";
 import { useStoreI18n } from "../i18n";
 import { localizeProduct } from "../product-i18n";
-import {
-  STORE_PRODUCTS,
-  formatINR,
-  type StoreProduct,
-  productTypeLabel,
-  productTypeShort,
-} from "../data";
+import { outboundAnchorProps } from "@/lib/outbound-link";
+import { STORE_PRODUCTS, formatINR, type StoreProduct, productTypeLabel } from "../data";
+import { productShots, productPageCount, type PreviewShot } from "../previews";
 import { getRelatedProducts } from "../related";
 import { AskAiPanel } from "@/components/AskAiPanel";
-import { SiteContactLinks } from "@/components/SiteContactLinks";
-import { SiteLegalLinks } from "@/components/SiteLegalLinks";
 import { formatProductsForAi } from "@/lib/ai";
 import { CROSS_SITE_BLOGS } from "@/lib/cross-site-blogs";
 import { SITE_NAV } from "@/lib/site-nav";
-
-const trustItems = [
-  { icon: <Truck className="h-4 w-4 text-[var(--s-brand)]" />, label: "Instant worldwide download" },
-  { icon: <FileText className="h-4 w-4 text-[var(--s-brand)]" />, label: "Files shown before you buy" },
-  { icon: <ShieldCheck className="h-4 w-4 text-[var(--s-brand)]" />, label: "USD pricing" },
-  { icon: <Zap className="h-4 w-4 text-[var(--s-brand)]" />, label: "Human support" },
-];
 
 export function ProductView({ product: raw }: { product: StoreProduct }) {
   const { addToCart } = useStore();
   const { t, rtl, locale, lp } = useStoreI18n();
   const product = localizeProduct(raw, locale);
-  const [activeImage, setActiveImage] = useState(product.gallery[0] || product.image);
-  const [imgBroken, setImgBroken] = useState(false);
   const [license, setLicense] = useState(product.license[0] || "Personal");
-  const related = getRelatedProducts(raw, 4);
-  const relatedFallback = related;
+  const related = getRelatedProducts(raw, 3);
+  const shots = productShots(raw);
+  const pages = productPageCount(raw);
+  const published = STORE_PRODUCTS.filter((p) => p.status === "published");
 
   const isInternalApp = Boolean(product.isSoftware && product.externalUrl?.startsWith("/"));
   const buyHref = product.isSoftware && product.externalUrl
@@ -49,568 +36,348 @@ export function ProductView({ product: raw }: { product: StoreProduct }) {
     : product.isFree || product.price === 0
     ? lp(`/products/success?product=${product.slug}&license=${encodeURIComponent(license)}`)
     : lp(`/products/checkout?product=${product.slug}&license=${encodeURIComponent(license)}`);
-
   const buyLabel = product.isSoftware
     ? (product.externalCta || t("getStartedFree"))
     : product.isFree || product.price === 0
     ? t("getFree")
     : t("buyNow");
+  const buyTarget =
+    product.isSoftware && product.externalUrl && !isInternalApp ? { target: "_blank", rel: "noopener noreferrer" } : {};
+  const previewHref = product.previewUrl || product.demoUrl;
+
+  const specs: [string, string][] = [
+    ["Type", productTypeLabel(product.productType)],
+    ...(pages ? [["Pages", String(pages)] as [string, string]] : []),
+    ...(product.fileFormats?.length ? [["Format", product.fileFormats.join(", ")] as [string, string]] : []),
+    ...(product.fileName ? [["Download", `${product.fileName}${product.fileSize ? ` (${product.fileSize.replace(/ ZIP$/, "")})` : ""}`] as [string, string]] : []),
+    ...(product.version ? [["Version", product.version] as [string, string]] : []),
+    ...(product.license.length === 1 ? [["Licence", product.license[0]] as [string, string]] : []),
+    ...(product.compatibility?.length ? [["Works with", product.compatibility.join(", ")] as [string, string]] : []),
+  ];
+
+  const bundleItems = (product.bundleItems || [])
+    .map((key) => published.find((p) => p.slug === key || p.id === key))
+    .filter(Boolean) as StoreProduct[];
+
+  const guides = CROSS_SITE_BLOGS.filter((b) => b.tags.includes("store") || b.tags.includes("saas")).slice(0, 4);
 
   return (
     <div className="store-root min-h-screen pb-20 md:pb-0" dir={rtl ? "rtl" : "ltr"}>
-      <StoreCursor />
       <StoreNav />
       <StoreCart />
 
-      {/* ── Breadcrumb ──────────────────────────────── */}
-      <div className="border-b border-[var(--s-line)] bg-[var(--s-surface)]">
-        <div className="s-page flex items-center gap-2 py-3 text-sm text-[var(--s-muted)]">
-          <Link href={lp("/products")} className="flex items-center gap-1 hover:text-[var(--s-brand)] transition-colors">
-            <ArrowLeft className="h-3.5 w-3.5" />
-            Store
-          </Link>
-          <span>/</span>
-          <span className="text-[var(--s-ink)]">{product.name}</span>
+      <main>
+        <div className="s-page pt-8">
+          <nav aria-label="Breadcrumb" className="text-sm text-[var(--s-muted)]">
+            <Link href={lp("/products")} className="hover:text-[var(--s-ink)]">Store</Link>
+            <span className="mx-2" aria-hidden="true">/</span>
+            <span className="text-[var(--s-ink)]">{product.name}</span>
+          </nav>
         </div>
-      </div>
 
-      {/* ── Main product section ─────────────────────── */}
-      <section className="s-page py-10">
-        <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-start">
-
-          {/* Left — images */}
-          <div>
-            <div className="relative aspect-[4/3] overflow-hidden rounded-xl border border-[var(--s-line)] bg-[var(--s-line-soft)]">
-              <Image
-                src={imgBroken ? "/og-store.png" : activeImage}
-                alt={product.name}
-                fill
-                priority
-                className="object-cover transition duration-300"
-                sizes="(max-width: 1024px) 100vw, 55vw"
-                onError={() => setImgBroken(true)}
-              />
-            </div>
-            {product.gallery.length > 1 && (
-              <div className="mt-3 flex gap-2 overflow-x-auto">
-                {product.gallery.map((img) => (
-                  <button
-                    key={img}
-                    type="button"
-                    onClick={() => setActiveImage(img)}
-                    className={`relative h-16 w-24 shrink-0 overflow-hidden rounded-lg border-2 transition-all ${
-                      activeImage === img
-                        ? "border-[var(--s-brand)] shadow-sm"
-                        : "border-[var(--s-line)] opacity-60 hover:opacity-100"
-                    }`}
-                  >
-                    <Image src={img} alt="" fill className="object-cover" sizes="96px" />
-                  </button>
-                ))}
-              </div>
-            )}
-          </div>
-
-          {/* Right — info + buy */}
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.1em] text-[var(--s-brand)]">
-              {productTypeShort(product.productType)} · {product.category}
-            </p>
-            <h1 className="mt-2 font-display text-3xl font-extrabold leading-tight text-[var(--s-ink)] sm:text-4xl">
-              {product.name}
-            </h1>
-            <p className="mt-3 text-[var(--s-muted)]">{product.tagline}</p>
-
-            {/* Rating */}
-            {(product.rating || product.reviews) && (
-              <div className="mt-3 flex items-center gap-2">
-                <div className="flex text-[var(--s-brand)]">
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <Star key={i} className={`h-4 w-4 ${i < Math.round(product.rating || 0) ? "fill-current" : "opacity-30"}`} />
-                  ))}
+        {/* Gallery + purchase panel */}
+        <section className="s-page pb-16 pt-6 lg:pb-24">
+          <div className="grid gap-10 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,0.75fr)] lg:gap-14">
+            <div className="min-w-0">
+              {shots.length > 0 ? (
+                <Gallery shots={shots} />
+              ) : (
+                <div className="s-frame">
+                  <ProductCover product={product} className="min-h-[18rem]" />
                 </div>
-                {product.reviews != null && (
-                  <span className="text-sm text-[var(--s-muted)]">{product.reviews} reviews</span>
+              )}
+            </div>
+
+            <div className="lg:sticky lg:top-24 lg:self-start">
+              <p className="text-sm text-[var(--s-muted)]">
+                {productTypeLabel(product.productType)}
+                {product.version ? ` · Version ${product.version}` : ""}
+              </p>
+              <h1 className="font-display mt-2 text-[2rem] leading-tight text-[var(--s-ink)] sm:text-[2.4rem]">{product.name}</h1>
+              <p className="mt-4 text-[var(--s-ink-2)]">{product.tagline}</p>
+
+              <div className="mt-6 flex items-baseline gap-3 border-t border-[var(--s-line)] pt-6">
+                <span className="font-display text-3xl text-[var(--s-ink)]">{formatINR(product.price)}</span>
+                {product.compareAt ? (
+                  <span className="text-[var(--s-muted)] line-through">{formatINR(product.compareAt)}</span>
+                ) : null}
+              </div>
+
+              {product.license.length > 1 && (
+                <fieldset className="mt-5">
+                  <legend className="mb-2 text-sm text-[var(--s-muted)]">Licence</legend>
+                  <div className="flex flex-wrap gap-2">
+                    {product.license.map((opt) => (
+                      <button
+                        key={opt}
+                        type="button"
+                        aria-pressed={license === opt}
+                        onClick={() => setLicense(opt)}
+                        className="s-chip"
+                      >
+                        {opt}
+                      </button>
+                    ))}
+                  </div>
+                </fieldset>
+              )}
+
+              <div className="mt-6 hidden gap-3 md:grid">
+                <Link href={buyHref} className="s-btn-primary w-full" {...buyTarget}>
+                  {buyLabel}
+                </Link>
+                {previewHref && (
+                  <a href={previewHref} target="_blank" rel="noopener noreferrer" className="s-btn-outline w-full">
+                    Open live preview <ArrowUpRight className="h-4 w-4" />
+                  </a>
+                )}
+                {!product.isSoftware && (
+                  <button
+                    type="button"
+                    onClick={() => addToCart(product.id)}
+                    className="justify-self-center text-sm font-medium text-[var(--s-muted)] underline underline-offset-4 hover:text-[var(--s-ink)]"
+                  >
+                    {t("addToCart")}
+                  </button>
                 )}
               </div>
-            )}
-
-            {/* Price */}
-            <div className="mt-5 flex items-baseline gap-3">
-              <span className={`font-display text-3xl font-extrabold ${product.isFree ? "text-[var(--s-brand)]" : "text-[var(--s-ink)]"}`}>
-                {formatINR(product.price)}
-              </span>
-              {product.compareAt && (
-                <span className="text-base text-[var(--s-muted)] line-through">{formatINR(product.compareAt)}</span>
-              )}
-            </div>
-
-            {/* License selector */}
-            {product.license.length > 0 && (
-              <div className="mt-5">
-                <p className="mb-2 text-xs font-semibold uppercase tracking-[0.08em] text-[var(--s-muted)]">License</p>
-                <div className="flex flex-wrap gap-2">
-                  {product.license.map((opt) => (
-                    <button
-                      key={opt}
-                      type="button"
-                      onClick={() => setLicense(opt)}
-                      className={`rounded-full border px-4 py-1.5 text-sm font-medium transition-all ${
-                        license === opt
-                          ? "border-[var(--s-brand)] bg-[var(--s-brand-bg)] text-[var(--s-brand-dk)]"
-                          : "border-[var(--s-line)] text-[var(--s-ink)] hover:border-[var(--s-brand)]"
-                      }`}
-                    >
-                      {opt}
-                    </button>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            {/* See files / preview */}
-            <div className="mt-4 flex flex-wrap gap-3">
-              <a href="#kit" className="inline-flex items-center gap-1 text-sm text-[var(--s-brand)] hover:underline">
-                <FileText className="h-3.5 w-3.5" />
-                See what you get
-              </a>
-              {product.previewUrl && (
-                <a
-                  href={product.previewUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-sm text-[var(--s-brand)] hover:underline"
-                >
-                  Live preview →
+              {previewHref && (
+                <a href={previewHref} target="_blank" rel="noopener noreferrer" className="s-btn-outline mt-6 w-full md:hidden">
+                  Open live preview <ArrowUpRight className="h-4 w-4" />
                 </a>
               )}
-              {!product.previewUrl && product.demoUrl && (
-                <a
-                  href={product.demoUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-sm text-[var(--s-brand)] hover:underline"
-                >
-                  Open demo →
-                </a>
-              )}
-            </div>
 
-            {/* Buy buttons — desktop */}
-            <div className="mt-6 hidden flex-col gap-3 md:flex">
-              <Link
-                href={buyHref}
-                className="s-btn-primary w-full justify-center rounded-xl text-base"
-                {...(product.isSoftware && product.externalUrl && !isInternalApp
-                  ? { target: "_blank", rel: "noopener noreferrer" }
-                  : {})}
-              >
-                {buyLabel}
-              </Link>
-              {!product.isSoftware && (
-                <button
-                  type="button"
-                  onClick={() => addToCart(product.id)}
-                  className="s-btn-outline w-full justify-center rounded-xl text-base"
-                >
-                  {t("addToCart")}
-                </button>
-              )}
-            </div>
-
-            {/* Trust chips */}
-            <div className="mt-5 flex flex-wrap gap-x-4 gap-y-2">
-              {trustItems.map((item) => (
-                <span key={item.label} className="flex items-center gap-1.5 text-xs text-[var(--s-muted)]">
-                  {item.icon}
-                  {item.label}
-                </span>
-              ))}
-            </div>
-
-            {/* Who it's for */}
-            {product.whoItIsFor && (
-              <div className="mt-5 rounded-xl border border-[var(--s-line)] bg-[var(--s-brand-bg)] p-4 text-sm">
-                <p className="font-semibold text-[var(--s-brand-dk)]">Best for</p>
-                <p className="mt-1 text-[var(--s-muted)]">{product.whoItIsFor}</p>
-              </div>
-            )}
-            {product.tags && product.tags.length > 0 && (
-              <div className="mt-4 flex flex-wrap gap-2">
-                {product.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="rounded-full border border-[var(--s-line)] px-2.5 py-0.5 text-xs text-[var(--s-muted)]"
-                  >
-                    {tag}
-                  </span>
+              <dl className="s-specs mt-8 border-t border-[var(--s-line)] pt-6">
+                {specs.map(([k, v]) => (
+                  <div key={k} className="contents">
+                    <dt>{k}</dt>
+                    <dd>{v}</dd>
+                  </div>
                 ))}
-              </div>
-            )}
+              </dl>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* ── Why this product ────────────────────────── */}
-      <section className="border-t border-[var(--s-line)] bg-[var(--s-surface)]">
-        <div className="s-page py-12">
-          <div className="grid gap-8 lg:grid-cols-2 lg:items-start">
+        {/* Overview */}
+        <section className="s-rule bg-[var(--s-surface)]">
+          <div className="s-page s-sec grid gap-12 lg:grid-cols-2 lg:gap-16">
             <div>
-              <span className="s-section-label">Why this product?</span>
-              <h2 className="text-2xl font-bold text-[var(--s-ink)] sm:text-3xl">{product.story}</h2>
-              <p className="mt-4 leading-relaxed text-[var(--s-muted)]">{product.description}</p>
-            </div>
-            <div className="grid gap-4 sm:grid-cols-2">
-              {product.features.map((f, i) => (
-                <div key={f} className="rounded-xl border border-[var(--s-line)] p-4">
-                  <p className="text-xs font-bold text-[var(--s-brand)]">{String(i + 1).padStart(2, "0")}</p>
-                  <p className="mt-2 font-semibold text-[var(--s-ink)]">{f}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ── Eben AI ─────────────────────────────────── */}
-      <section className="s-page py-8">
-        <AskAiPanel
-          mode="product"
-          tone="store"
-          title="Not sure if this fits?"
-          placeholder="Ask: Is this good for my shop / church / startup?"
-          context={`Current product:\nName: ${product.name}\nSlug: ${product.slug}\nPrice: ${product.isFree ? "FREE" : formatINR(product.price)}\nCategory: ${product.category}\nTagline: ${product.tagline}\nDescription: ${product.description}\nFeatures: ${product.features.join("; ")}\nIncludes: ${product.includes.join("; ")}\nWho: ${product.whoItIsFor || "worldwide"}\n\nCatalog:\n${formatProductsForAi(STORE_PRODUCTS)}`}
-          starters={[
-            "Is this product right for me?",
-            "Compare with similar products",
-            "What do I get after purchase?",
-          ]}
-        />
-      </section>
-
-      {/* ── Kit contents ────────────────────────────── */}
-      <section id="kit" className="scroll-mt-20 border-t border-[var(--s-line)] bg-[var(--s-surface)]">
-        <div className="s-page py-12">
-          <span className="s-section-label">What&apos;s inside</span>
-          <h2 className="mb-2 text-2xl font-bold text-[var(--s-ink)]">Every file you get</h2>
-          <p className="mb-8 max-w-xl text-sm text-[var(--s-muted)]">
-            Instant digital delivery worldwide. No shipping. Files shown here are exactly what you receive.
-          </p>
-
-          {/* Includes list */}
-          <div className="grid gap-3 sm:grid-cols-2">
-            {product.includes.map((item) => (
-              <div key={item} className="flex items-start gap-3 rounded-lg border border-[var(--s-line)] bg-[var(--s-surface)] p-4 text-sm">
-                <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-[var(--s-brand)]" />
-                <span className="text-[var(--s-ink)]">{item}</span>
-              </div>
-            ))}
-          </div>
-
-          {/* PDF links */}
-          {product.pdfs && product.pdfs.length > 0 && (
-            <div className="mt-8">
-              <p className="mb-3 text-sm font-semibold text-[var(--s-ink)]">Open PDFs right now</p>
-              <div className="grid gap-3 sm:grid-cols-2">
-                {product.pdfs.map((pdf) => (
-                  <a
-                    key={pdf.file}
-                    href={pdf.file}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-3 rounded-lg border border-[var(--s-line)] bg-[var(--s-surface)] px-4 py-3.5 text-sm transition hover:border-[var(--s-brand)] hover:shadow-sm"
-                  >
-                    <FileText className="h-5 w-5 shrink-0 text-[var(--s-brand)]" />
-                    <span className="min-w-0 flex-1">
-                      <span className="block font-medium text-[var(--s-ink)]">{pdf.label}</span>
-                      <span className="block truncate text-xs text-[var(--s-muted)]">{pdf.file.split("/").pop()}</span>
-                    </span>
-                    <span className="shrink-0 text-xs font-semibold text-[var(--s-brand)]">Open →</span>
-                  </a>
-                ))}
-              </div>
-            </div>
-          )}
-
-          {/* ZIP manifest */}
-          {product.downloadContentsPlan && product.downloadContentsPlan.length > 0 && (
-            <div className="mt-6 rounded-xl border border-[var(--s-line)] p-5">
-              <div className="flex items-center gap-2 text-sm font-semibold text-[var(--s-ink)]">
-                <Download className="h-4 w-4 text-[var(--s-brand)]" />
-                Files in the ZIP download
-              </div>
-              <ol className="mt-3 space-y-1.5">
-                {product.downloadContentsPlan.map((file, i) => (
-                  <li key={file} className="flex gap-3 font-mono text-sm text-[var(--s-ink)]">
-                    <span className="w-5 text-[var(--s-brand)]">{i + 1}.</span>
-                    {file}
-                  </li>
-                ))}
-              </ol>
-              {product.fileName && (
-                <p className="mt-3 text-xs text-[var(--s-muted)]">
-                  {product.fileName}{product.fileSize ? ` · ${product.fileSize}` : ""}
+              <p className="s-section-label">Overview</p>
+              <h2 className="font-display s-h2 text-[var(--s-ink)]">About this product</h2>
+              <p className="mt-5 leading-relaxed text-[var(--s-ink-2)]">{product.description}</p>
+              {product.story && <p className="mt-4 text-sm leading-relaxed text-[var(--s-muted)]">{product.story}</p>}
+              {product.whoItIsFor && (
+                <p className="mt-6 text-sm text-[var(--s-ink-2)]">
+                  <span className="font-semibold text-[var(--s-ink)]">Made for: </span>
+                  {product.whoItIsFor}
                 </p>
               )}
             </div>
-          )}
-        </div>
-      </section>
-
-      {/* ── Specs ───────────────────────────────────── */}
-      <section className="s-page py-10">
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          <div className="rounded-xl border border-[var(--s-line)] p-4">
-            <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[var(--s-muted)]">Product type</p>
-            <p className="mt-1 font-semibold text-[var(--s-ink)]">{productTypeLabel(product.productType)}</p>
-          </div>
-          {product.version && (
-            <div className="rounded-xl border border-[var(--s-line)] p-4">
-              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[var(--s-muted)]">Version</p>
-              <p className="mt-1 font-semibold text-[var(--s-ink)]">{product.version}</p>
-            </div>
-          )}
-          {product.accessMethod && (
-            <div className="rounded-xl border border-[var(--s-line)] p-4">
-              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[var(--s-muted)]">Access</p>
-              <p className="mt-1 font-semibold text-[var(--s-ink)]">{product.accessMethod.replace("_", " ")}</p>
-            </div>
-          )}
-          {product.techStack && product.techStack.length > 0 && (
-            <div className="rounded-xl border border-[var(--s-line)] p-4 sm:col-span-2">
-              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[var(--s-muted)]">Technology</p>
-              <p className="mt-1 font-semibold text-[var(--s-ink)]">{product.techStack.join(" · ")}</p>
-            </div>
-          )}
-          {product.platforms && product.platforms.length > 0 && (
-            <div className="rounded-xl border border-[var(--s-line)] p-4">
-              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[var(--s-muted)]">Platforms</p>
-              <p className="mt-1 font-semibold text-[var(--s-ink)]">{product.platforms.join(" · ")}</p>
-            </div>
-          )}
-          {product.fileFormats && product.fileFormats.length > 0 && (
-            <div className="rounded-xl border border-[var(--s-line)] p-4">
-              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[var(--s-muted)]">File format</p>
-              <p className="mt-1 font-semibold text-[var(--s-ink)]">{product.fileFormats.join(" · ")}</p>
-            </div>
-          )}
-          {product.setupRequirements && (
-            <div className="rounded-xl border border-[var(--s-line)] p-4 sm:col-span-2">
-              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[var(--s-muted)]">Setup</p>
-              <p className="mt-1 text-sm text-[var(--s-ink)]">{product.setupRequirements}</p>
-            </div>
-          )}
-          {product.updatePolicy && (
-            <div className="rounded-xl border border-[var(--s-line)] p-4">
-              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[var(--s-muted)]">Updates</p>
-              <p className="mt-1 text-sm text-[var(--s-ink)]">{product.updatePolicy}</p>
-            </div>
-          )}
-          {product.supportInfo && (
-            <div className="rounded-xl border border-[var(--s-line)] p-4">
-              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[var(--s-muted)]">Support</p>
-              <p className="mt-1 text-sm text-[var(--s-ink)]">{product.supportInfo}</p>
-            </div>
-          )}
-          {product.difficulty && (
-            <div className="rounded-xl border border-[var(--s-line)] p-4">
-              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[var(--s-muted)]">Difficulty</p>
-              <p className="mt-1 font-semibold capitalize text-[var(--s-ink)]">{product.difficulty}</p>
-            </div>
-          )}
-          {product.nextjsVersion && (
-            <div className="rounded-xl border border-[var(--s-line)] p-4">
-              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[var(--s-muted)]">Next.js</p>
-              <p className="mt-1 font-semibold text-[var(--s-ink)]">{product.nextjsVersion}</p>
-            </div>
-          )}
-          {product.nodeRequirement && (
-            <div className="rounded-xl border border-[var(--s-line)] p-4">
-              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[var(--s-muted)]">Node</p>
-              <p className="mt-1 font-semibold text-[var(--s-ink)]">{product.nodeRequirement}</p>
-            </div>
-          )}
-        </div>
-      </section>
-
-      {product.isBundle && product.bundleItems && product.bundleItems.length > 0 && (
-        <section className="s-page py-10">
-          <span className="s-section-label">Bundle includes</span>
-          <h2 className="mb-4 text-2xl font-bold text-[var(--s-ink)]">Open each product</h2>
-          <div className="grid gap-3 sm:grid-cols-2">
-            {product.bundleItems.map((slugOrId) => {
-              const item =
-                STORE_PRODUCTS.find((p) => p.slug === slugOrId || p.id === slugOrId) ||
-                null;
-              if (!item || item.status !== "published") {
-                return (
-                  <div key={slugOrId} className="rounded-lg border border-[var(--s-line)] p-4 text-sm text-[var(--s-muted)]">
-                    {slugOrId}
-                  </div>
-                );
-              }
-              return (
-                <Link
-                  key={item.id}
-                  href={lp(`/products/${item.slug}`)}
-                  className="rounded-lg border border-[var(--s-line)] p-4 text-sm hover:border-[var(--s-brand)]"
-                >
-                  <p className="font-semibold text-[var(--s-ink)]">{item.name}</p>
-                  <p className="mt-1 text-[var(--s-muted)]">{item.tagline}</p>
-                </Link>
-              );
-            })}
+            {product.features.length > 0 && (
+              <div>
+                <h3 className="text-sm font-semibold text-[var(--s-ink)]">Features</h3>
+                <ul className="mt-4 divide-y divide-[var(--s-line)] border-y border-[var(--s-line)]">
+                  {product.features.map((f) => (
+                    <li key={f} className="flex gap-3 py-3 text-sm text-[var(--s-ink-2)]">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[var(--s-brand)]" strokeWidth={2} aria-hidden="true" />
+                      {f}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </div>
         </section>
-      )}
 
-      {product.faq && product.faq.length > 0 && (
-        <section className="border-t border-[var(--s-line)] bg-[var(--s-surface)]">
+        {/* What's included */}
+        <section id="kit" className="s-rule">
+          <div className="s-page s-sec">
+            <p className="s-section-label">What&apos;s included</p>
+            <h2 className="font-display s-h2 text-[var(--s-ink)]">Exactly what you get</h2>
+            <div className="mt-10 grid gap-10 lg:grid-cols-2">
+              <ul className="space-y-3">
+                {product.includes.map((item) => (
+                  <li key={item} className="flex gap-3 text-[var(--s-ink-2)]">
+                    <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--s-ink)]" aria-hidden="true" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+              {product.downloadContentsPlan && product.downloadContentsPlan.length > 0 && (
+                <div className="rounded-[var(--s-radius)] border border-[var(--s-line)] bg-[var(--s-surface)]">
+                  <p className="border-b border-[var(--s-line)] px-5 py-3 text-sm font-medium text-[var(--s-ink)]">
+                    {product.fileName || "Files in the download"}
+                    {product.fileSize ? <span className="text-[var(--s-muted)]"> · {product.fileSize}</span> : null}
+                  </p>
+                  <ul className="space-y-1.5 px-5 py-4 font-mono text-[13px] leading-relaxed text-[var(--s-ink-2)]">
+                    {product.downloadContentsPlan.map((file) => (
+                      <li key={file} className="break-words">{file}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
+            {product.pdfs && product.pdfs.length > 0 && (
+              <ul className="mt-8 grid gap-3 sm:grid-cols-2">
+                {product.pdfs.map((pdf) => (
+                  <li key={pdf.file}>
+                    <a href={pdf.file} target="_blank" rel="noopener noreferrer" className="s-link text-sm">{pdf.label} (PDF)</a>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {(product.setupRequirements || product.updatePolicy || product.supportInfo) && (
+              <dl className="mt-12 grid gap-8 border-t border-[var(--s-line)] pt-8 text-sm md:grid-cols-3">
+                {product.setupRequirements && (
+                  <div><dt className="font-semibold text-[var(--s-ink)]">Setup</dt><dd className="mt-2 leading-relaxed text-[var(--s-muted)]">{product.setupRequirements}</dd></div>
+                )}
+                {product.updatePolicy && (
+                  <div><dt className="font-semibold text-[var(--s-ink)]">Updates</dt><dd className="mt-2 leading-relaxed text-[var(--s-muted)]">{product.updatePolicy}</dd></div>
+                )}
+                {product.supportInfo && (
+                  <div><dt className="font-semibold text-[var(--s-ink)]">Support</dt><dd className="mt-2 leading-relaxed text-[var(--s-muted)]">{product.supportInfo}</dd></div>
+                )}
+              </dl>
+            )}
+          </div>
+        </section>
+
+        {bundleItems.length > 0 && (
+          <section className="s-rule bg-[var(--s-surface)]">
+            <div className="s-page s-sec">
+              <p className="s-section-label">In this bundle</p>
+              <h2 className="font-display s-h2 text-[var(--s-ink)]">Open each product</h2>
+              <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                {bundleItems.map((item) => (
+                  <ProductCard key={item.id} product={item} />
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {product.faq && product.faq.length > 0 && (
+          <section className="s-rule">
+            <div className="s-page s-sec grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
+              <div>
+                <p className="s-section-label">FAQ</p>
+                <h2 className="font-display s-h2 text-[var(--s-ink)]">Common questions</h2>
+              </div>
+              <div className="s-faq border-t border-[var(--s-line)]">
+                {product.faq.map((item) => (
+                  <details key={item.q}>
+                    <summary>{item.q}</summary>
+                    <p>{item.a}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        <section className="s-rule s-ask">
           <div className="s-page py-12">
-            <span className="s-section-label">FAQ</span>
-            <h2 className="mb-6 text-2xl font-bold text-[var(--s-ink)]">Common questions</h2>
-            <div className="mx-auto max-w-3xl space-y-3">
-              {product.faq.map((item) => (
-                <details
-                  key={item.q}
-                  className="rounded-xl border border-[var(--s-line)] bg-[var(--s-surface)] px-4 py-3 open:shadow-sm"
-                >
-                  <summary className="cursor-pointer list-none font-semibold text-[var(--s-ink)]">{item.q}</summary>
-                  <p className="mt-2 text-sm leading-relaxed text-[var(--s-muted)]">{item.a}</p>
-                </details>
-              ))}
+            <div className="mb-5 max-w-xl">
+              <h2 className="font-display s-h3 text-[var(--s-ink)]">Not sure it fits?</h2>
+              <p className="mt-2 text-sm leading-6 text-[var(--s-muted)]">
+                Ask about {product.name} and get a straight answer before you download.
+              </p>
             </div>
+            <AskAiPanel
+              mode="product"
+              tone="store"
+              title="Have a question about this product?"
+              placeholder="For example: can I use this for my church or shop?"
+              context={`Current product:\nName: ${product.name}\nSlug: ${product.slug}\nPrice: ${product.isFree ? "FREE" : formatINR(product.price)}\nCategory: ${product.category}\nTagline: ${product.tagline}\nDescription: ${product.description}\nFeatures: ${product.features.join("; ")}\nIncludes: ${product.includes.join("; ")}\nWho: ${product.whoItIsFor || "worldwide"}\n\nCatalog:\n${formatProductsForAi(published)}`}
+              starters={["Is this right for me?", "What do I get after download?", "How do I edit it?"]}
+            />
           </div>
         </section>
-      )}
 
-      {/* ── Compatibility ───────────────────────────── */}
-      <section className="s-page py-10">
-        <p className="mb-4 text-sm font-semibold text-[var(--s-ink)]">Works with</p>
-        <div className="flex flex-wrap gap-2">
-          {product.compatibility.map((c) => (
-            <span
-              key={c}
-              className="rounded-full border border-[var(--s-line)] bg-[var(--s-surface)] px-4 py-1.5 text-sm text-[var(--s-ink)]"
-            >
-              {c}
-            </span>
-          ))}
-        </div>
-      </section>
-
-      {/* ── Related guides (Journal) ───────────────── */}
-      <section className="border-t border-[var(--s-line)] bg-[var(--s-surface)]">
-        <div className="s-page py-10">
-          <h3 className="text-lg font-bold text-[var(--s-ink)]">Guides on Ebenezer Journal</h3>
-          <p className="mt-1 text-sm text-[var(--s-muted)]">
-            Articles about digital products, billing, and shop workflows.
-          </p>
-          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-            {CROSS_SITE_BLOGS.filter((b) => b.tags.includes("store") || b.tags.includes("saas"))
-              .slice(0, 4)
-              .map((b) => (
-                <li key={b.slug}>
-                  <a
-                    href={`${SITE_NAV.journal}/${b.slug}`}
-                    className="block rounded-lg border border-[var(--s-line)] p-4 text-sm hover:border-[var(--s-brand)]"
-                  >
-                    <span className="font-semibold text-[var(--s-ink)]">{b.title}</span>
-                    <span className="mt-1 block text-[var(--s-muted)]">{b.excerpt}</span>
-                  </a>
-                </li>
-              ))}
-          </ul>
-        </div>
-      </section>
-
-      <StoreMarquee items={["You may also like", "More free tools", "Ebenezer Store", "USD pricing"]} />
-
-      {/* ── Related products ────────────────────────── */}
-      <section className="bg-[var(--s-surface)]">
-        <div className="s-page py-12">
-          <h3 className="mb-8 text-xl font-bold text-[var(--s-ink)]">You may also need</h3>
-          <div className="grid gap-5 sm:grid-cols-3">
-            {relatedFallback.map((p) => {
-              const rp = localizeProduct(p, locale);
-              return (
-                <Link key={p.id} href={lp(`/products/${rp.slug}`)} className="s-card group overflow-hidden">
-                  <div className="relative aspect-[16/10] overflow-hidden bg-[var(--s-line-soft)]">
-                    <Image
-                      src={rp.image}
-                      alt={rp.name}
-                      fill
-                      className="object-cover transition duration-500 group-hover:scale-105"
-                      sizes="33vw"
-                    />
-                  </div>
-                  <div className="p-4">
-                    <p className="text-[11px] font-semibold text-[var(--s-muted)]">{rp.category}</p>
-                    <p className="mt-1 font-semibold text-[var(--s-ink)] group-hover:text-[var(--s-brand)] transition-colors">{rp.name}</p>
-                    <div className="mt-2 flex items-center gap-2">
-                      {(rp.includes || []).slice(0, 1).map((item) => (
-                        <span key={item} className="flex items-center gap-1 text-xs text-[var(--s-muted)]">
-                          <Check className="h-3 w-3 text-[var(--s-brand)]" />{item}
-                        </span>
-                      ))}
-                    </div>
-                    <p className="mt-2 font-bold text-[var(--s-brand)]">{formatINR(rp.price)}</p>
-                  </div>
-                </Link>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      {/* ── Footer ──────────────────────────────────── */}
-      <footer className="border-t border-[var(--s-line)] bg-[var(--s-ink)]">
-        <div className="s-page py-10">
-          <div className="flex flex-wrap items-center justify-between gap-4">
-            <div>
-              <p className="font-display text-lg font-bold text-white">Ebenezer Store</p>
-              <SiteContactLinks
-                className="mt-2 text-sm text-[var(--s-muted)]"
-                linkClassName="hover:text-white transition-colors"
-              />
-              <SiteLegalLinks className="mt-4 text-xs" linkClassName="hover:text-white transition-colors" />
+        {related.length > 0 && (
+          <section className="s-rule bg-[var(--s-surface)]">
+            <div className="s-page s-sec">
+              <div className="mb-10 flex flex-wrap items-end justify-between gap-6">
+                <h2 className="font-display s-h2 text-[var(--s-ink)]">Related products</h2>
+                <Link href={lp("/products#all-products")} className="s-link text-sm">All products</Link>
+              </div>
+              <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                {related.map((p) => (
+                  <ProductCard key={p.id} product={p} />
+                ))}
+              </div>
             </div>
-            <Link href={lp("/products")} className="s-btn-outline rounded-lg border-white/20 text-white hover:border-white hover:text-white">
-              <ArrowLeft className="h-4 w-4" /> Back to store
-            </Link>
-          </div>
-        </div>
-      </footer>
+          </section>
+        )}
 
-      {/* ── Mobile sticky buy bar ────────────────────── */}
+        {guides.length > 0 && (
+          <section className="s-rule">
+            <div className="s-page py-12">
+              <h2 className="text-sm font-semibold text-[var(--s-ink)]">Further reading on Ebenezer Journal</h2>
+              <ul className="mt-4 grid gap-x-10 gap-y-3 sm:grid-cols-2">
+                {guides.map((b) => (
+                  <li key={b.slug}>
+                    <a
+                      href={`${SITE_NAV.journal}/${b.slug}`}
+                      className="text-sm text-[var(--s-ink-2)] underline decoration-[var(--s-line)] underline-offset-4 hover:decoration-[var(--s-ink)]"
+                      {...outboundAnchorProps(`${SITE_NAV.journal}/${b.slug}`, "store")}
+                    >
+                      {b.title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
+      </main>
+
+      <StoreFooter />
+
+      {/* Mobile buy bar */}
       <div className="store-buy-bar">
         <div className="min-w-0">
           <p className="truncate text-sm font-semibold text-[var(--s-ink)]">{product.name}</p>
-          <p className={`text-sm font-bold ${product.isFree ? "text-[var(--s-brand)]" : "text-[var(--s-ink)]"}`}>
-            {formatINR(product.price)}
-          </p>
+          <p className="s-price text-sm">{formatINR(product.price)}</p>
         </div>
-        <div className="flex shrink-0 gap-2">
-          {!product.isSoftware && (
-            <button
-              type="button"
-              onClick={() => addToCart(product.id)}
-              className="s-btn-outline rounded-lg px-4 text-sm"
-            >
-              Cart
-            </button>
-          )}
-          <Link
-            href={buyHref}
-            className="s-btn-primary rounded-lg px-5 text-sm"
-            {...(product.isSoftware && product.externalUrl && !isInternalApp
-              ? { target: "_blank", rel: "noopener noreferrer" }
-              : {})}
-          >
-            {buyLabel}
-          </Link>
-        </div>
+        <Link href={buyHref} className="s-btn-primary shrink-0 px-5" {...buyTarget}>
+          {buyLabel}
+        </Link>
       </div>
+    </div>
+  );
+}
+
+/** Real screenshots of the product itself, in a browser frame, with thumbnails. */
+function Gallery({ shots }: { shots: PreviewShot[] }) {
+  const [active, setActive] = useState(0);
+  const current = shots[Math.min(active, shots.length - 1)];
+  return (
+    <div>
+      <figure className="s-frame">
+        <div className="s-frame-bar" aria-hidden="true"><i /><i /><i /></div>
+        <img src={current.src} alt={current.alt} width={1600} height={1000} className="block aspect-[16/10] w-full object-cover object-top" />
+      </figure>
+      {shots.length > 1 && (
+        <div className="mt-4 grid grid-cols-5 gap-3" role="group" aria-label="Screenshots">
+          {shots.map((shot, i) => (
+            <button
+              key={shot.src}
+              type="button"
+              onClick={() => setActive(i)}
+              aria-label={`Show screenshot: ${shot.alt}`}
+              aria-pressed={i === active}
+              className={`overflow-hidden rounded-md border transition ${
+                i === active ? "border-[var(--s-ink)] ring-1 ring-[var(--s-ink)]" : "border-[var(--s-line)] opacity-80 hover:opacity-100"
+              }`}
+            >
+              <img src={shot.src} alt="" width={160} height={100} loading="lazy" className="block aspect-[16/10] w-full object-cover object-top" />
+            </button>
+          ))}
+        </div>
+      )}
+      <p className="mt-3 text-sm text-[var(--s-muted)]">{current.alt}. Screenshots are of the actual product.</p>
     </div>
   );
 }

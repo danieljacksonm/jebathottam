@@ -3,21 +3,32 @@ import "./discover.css";
 import DiscoverClient from "./DiscoverClient";
 import { HostWebSiteJsonLd } from "@/components/HostWebSiteJsonLd";
 import { pageMetadata } from "@/lib/site-url";
+import { classifyDiscoverQuery } from "@/lib/discover/classify";
+import { resolveRequestLocale } from "@/lib/i18n/request-locale";
+import { discoverShellCopy } from "@/lib/i18n/discover-shell";
 
-export const metadata: Metadata = pageMetadata({
-  title: "What are you looking for? | Ebenezer Digital",
-  description:
-    "Tell Ebenezer what you need. We’ll point you to the right place — Services, Store, Tools, Hardware, Guides, or AI — and you choose.",
-  path: "/discover",
-});
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = resolveRequestLocale();
+  const copy = discoverShellCopy(locale);
+  return pageMetadata({
+    title: `Ebenezer Discover | ${copy.h1.replace(/\.$/, "")}`,
+    description: copy.lead,
+    path: "/discover",
+    locale,
+  });
+}
 
-type Props = { searchParams: { q?: string } };
+type Props = { searchParams: { q?: string; goal?: string } };
 
 export default function DiscoverPage({ searchParams }: Props) {
+  const locale = resolveRequestLocale();
+  const copy = discoverShellCopy(locale);
+  const q = (searchParams.q || "").slice(0, 200).trim();
+  const initialResult = q ? classifyDiscoverQuery(q) : null;
   return (
     <>
       <HostWebSiteJsonLd kind="discover" />
-      <DiscoverClient initialQuery={searchParams.q || ""} />
+      <DiscoverClient initialQuery={q} initialResult={initialResult} initialGoal={searchParams.goal || "all"} />
     </>
   );
 }

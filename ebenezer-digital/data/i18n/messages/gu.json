@@ -1,328 +1,525 @@
 {
   "shell": {
-    "home": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 50 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "services": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 49 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "journal": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 49 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "news": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 48 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "store": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 47 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "tools": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 47 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "network": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 46 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "saas": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 46 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "contact": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 45 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "search": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 44 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "subscribe": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 44 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "readMore": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 43 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "language": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 43 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+    "home": "ઘર",
+    "services": "સેવાઓ",
+    "journal": "જર્નલ",
+    "news": "સમાચાર",
+    "store": "સ્ટોર",
+    "tools": "સાધનો",
+    "network": "નેટવર્ક",
+    "saas": "સાસ",
+    "ai": "AI",
+    "hardware": "હાર્ડવેર",
+    "discover": "શોધો",
+    "info": "માહિતી",
+    "contact": "સંપર્ક કરો",
+    "search": "શોધો",
+    "subscribe": "સબ્સ્ક્રાઇબ કરો",
+    "readMore": "વધુ વાંચો",
+    "language": "ભાષા"
   },
   "sections": {
-    "services": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 49 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "whatWeDeliver": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 42 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "howWeWork": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 41 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "technology": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 41 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "faq": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 40 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "relatedLinks": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 39 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "contactUs": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 39 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "allServices": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 38 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "whoItIsFor": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 38 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "serviceNotFound": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 37 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+    "services": "સેવાઓ",
+    "whatWeDeliver": "અમે શું પહોંચાડીએ છીએ",
+    "howWeWork": "અમે કેવી રીતે કામ કરીએ છીએ",
+    "technology": "ટેકનોલોજી",
+    "relatedLinks": "સંબંધિત કડીઓ",
+    "contactUs": "અમારો સંપર્ક કરો",
+    "allServices": "તમામ સેવાઓ",
+    "whoItIsFor": "તે કોના માટે છે",
+    "serviceNotFound": "સેવા મળી નથી."
+  },
+  "home": {
+    "metaTitle": "Ebenezer Digital સેવાઓ | તમારા વ્યવસાય માટે વિશ્વસનીય ડિજિટલ અને વેબ સેવાઓ",
+    "metaDescription": "વ્યાવસાયિક વેબ વિકાસ, ઇ-કોમર્સ, ઓટોમેશન અને ડિજિટલ સપોર્ટ. સ્પષ્ટ સંચાર અને સમયસર ડિલિવરી.",
+    "kicker": "Ebenezer Digital સેવાઓ",
+    "build": "નિર્માણ",
+    "digital": "ડિજિટલ",
+    "experiences": "અનુભવ.",
+    "sceneBuild": "વેબસાઇટ્સ, સિસ્ટમ્સ અને ઓપરેશન્સ કે જે સમયસર શિપ કરે છે.",
+    "sceneDigital": "કોડ સાફ કરો, વિશ્વસનીય ડિલિવરી કરો અને ઇન્ટરફેસો પર લોકો વિશ્વાસ કરે છે.",
+    "sceneExperiences": "વિશ્વસનીય ભાગીદારની જરૂર હોય તેવા વ્યવસાયો માટે ડિજિટલ કાર્ય.",
+    "subtextSuffix": "વેબ ડેવલપમેન્ટ, ઈ-કોમર્સ, ઓટોમેશન અને વિશ્વભરની ટીમો માટે ચાલુ સપોર્ટ.",
+    "ctaStart": "પ્રોજેક્ટ શરૂ કરો →",
+    "ctaWork": "અમારું કાર્ય જુઓ",
+    "ctaServices": "અમારી સેવાઓ"
+  },
+  "studio": {
+    "work": "કામ",
+    "process": "પ્રક્રિયા",
+    "about": "વિશે",
+    "whatWeDo": "આપણે શું કરીએ છીએ.",
+    "servicesIntro": "એડમિન કાર્યોથી વેબ ડેવલપમેન્ટ અને ટ્રાવેલ સપોર્ટ સુધી-તમારી જરૂરિયાતોને અનુરૂપ ડિજિટલ સેવાઓની શ્રેણી.",
+    "startProject": "પ્રોજેક્ટ શરૂ કરો →"
+  },
+  "pages": {
+    "common": {
+      "skipToContent": "સામગ્રી પર સ્કિપ કરો",
+      "menu": "મેનુ",
+      "close": "બંધ કરો",
+      "ecosystem": "ઇકોસિસ્ટમ",
+      "letsTalk": "ચાલો વાત કરીએ",
+      "loading": "લોડિંગ...",
+      "exploreServices": "સેવાઓનું અન્વેષણ કરો",
+      "all": "બધા",
+      "ongoing": "ચાલુ",
+      "completed": "પૂર્ણ થયું",
+      "web": "વેબ",
+      "travel": "મુસાફરી",
+      "project": "પ્રોજેક્ટ",
+      "viewCaseStudy": "જુઓ કેસ સ્ટડી →",
+      "seeHowWeBuild": "જુઓ કે આપણે કેવી રીતે નિર્માણ કરીએ છીએ",
+      "viewLiveSite": "લાઇવ સાઇટ જુઓ →",
+      "noProjectsFilter": "આ ફિલ્ટરમાં કોઈ પ્રોજેક્ટ નથી.",
+      "previous": "અગાઉના",
+      "continue": "ચાલુ રાખો",
+      "sending": "મોકલવા...",
+      "sendProject": "પ્રોજેક્ટ મોકલો →",
+      "privacy": "ગોપનીયતા",
+      "terms": "શરતો",
+      "rights": "તમામ અધિકારો અનામત છે."
+    },
+    "stats": [
+      {
+        "value": "બિલ્ડ",
+        "label": "સોફ્ટવેર અને વેબ ઉત્પાદનો"
+      },
+      {
+        "value": "જહાજ",
+        "label": "સ્ટોર, સાધનો, સાસ અને AI"
+      },
+      {
+        "value": "પ્રકાશિત કરો",
+        "label": "ન્યૂઝ એન્ડ જર્નલ"
+      },
+      {
+        "value": "ટેકો",
+        "label": "પ્રોજેક્ટ સંચાર સ્પષ્ટ કરો"
+      }
+    ],
+    "contact": {
+      "kicker": "શરૂ કરો",
+      "titleLine1": "ચાલો નિર્માણ કરીએ",
+      "titleLine2": "કંઈક",
+      "titleLine3": "અપવાદરૂપે.",
+      "intro": "તમારી જરૂરિયાતો સાથે સંદેશ મોકલો અને અમે શક્ય તેટલી વહેલી તકે તમને પાછા મળીશું.",
+      "email": "ઇમેઇલ",
+      "phone": "ફોન",
+      "whatsapp": "WhatsApp",
+      "location": "સ્થાન",
+      "locationValue": "દૂરસ્થ/વિશ્વભરમાં",
+      "hours": "કામના કલાકો",
+      "hoursValue": "Mon-Sat · જવાબ એક બિઝનેસ દિવસની અંદર",
+      "receivedKicker": "પ્રાપ્ત",
+      "receivedTitle": "પ્રોજેક્ટ પ્રાપ્ત થયો.",
+      "receivedBody": "અમે ટૂંક સમયમાં જવાબ આપીશું.",
+      "stepService": "તમે શું બનાવી રહ્યા છો?",
+      "stepBudget": "તમારું બજેટ શું છે?",
+      "stepMessage": "તેના વિશે અમને જણાવો.",
+      "stepDetails": "અમે તમારા સુધી કેવી રીતે પહોંચીએ છીએ?",
+      "optWeb": "વેબ ડેવલપમેન્ટ",
+      "optData": "ડેટા એન્ટ્રી & એડમિન",
+      "optTravel": "ટ્રાવેલ એન્ડ બુકિંગ",
+      "optOther": "અન્ય સેવાઓ",
+      "messagePlaceholder": "અમને તમારા પ્રોજેક્ટ વિશે જણાવો...",
+      "namePlaceholder": "તમારું નામ",
+      "emailPlaceholder": "your@email.com",
+      "errorBody": "કંઈક ખોટું થયું. મહેરબાની કરીને ફરીથી પ્રયાસ કરો અથવા અમને ઇમેઇલ કરો.",
+      "contactPageIntro": "તમારી જરૂરિયાતો સાથે સંદેશ મોકલો અને અમે શક્ય તેટલી વહેલી તકે તમને પાછા મળીશું."
+    },
+    "portfolio": {
+      "kicker": "પસંદ કરેલું કાર્ય",
+      "titleLine1": "કાર્ય",
+      "titleLine2": "ઇન ધ",
+      "titleLine3": "વિશ્વ.",
+      "intro": "વાસ્તવિક ક્લાયન્ટ પ્રોજેક્ટ્સ-વેબ, મુસાફરી અને બિઝનેસ સિસ્ટમ્સમાં ચાલુ બિલ્ડ્સ અને પૂર્ણ ડિલિવરી."
+    },
+    "footer": {
+      "titleLine1": "ચાલો",
+      "titleLine2": "મેક",
+      "titleLine3": "ડિજિટલ",
+      "titleAccent": "બાબત.",
+      "newsletterPlaceholder": "તમારો ઇમેઇલ દાખલ કરો",
+      "servicesHeading": "સેવાઓ",
+      "ecosystemHeading": "ઇકોસિસ્ટમ",
+      "companyHeading": "કંપની",
+      "supportHeading": "ટેકો",
+      "linkWebDev": "વેબ ડેવલપમેન્ટ",
+      "linkDataEntry": "ડેટા એન્ટ્રી",
+      "linkTravel": "ટ્રાવેલ બુકિંગ",
+      "linkVirtualAssist": "વર્ચ્યુઅલ સહાય",
+      "linkAbout": "અમારા વિશે",
+      "linkWork": "આપણું કાર્ય",
+      "linkCaseStudies": "કેસ સ્ટડીઝ",
+      "linkProducts": "ઉત્પાદનો",
+      "linkMedia": "મીડિયા",
+      "linkFaq": "વારંવાર પૂછાતા પ્રશ્નો",
+      "linkCareers": "કારકિર્દી",
+      "linkContact": "સંપર્ક કરો",
+      "linkPrivacy": "ગોપનીયતા નીતિ",
+      "linkTerms": "સેવાની શરતો",
+      "defaultDescription": "દરેક જગ્યાએ વ્યવસાયો માટે વિશ્વસનીય ડિજિટલ કાર્ય. અમે દરેક પ્રોજેક્ટમાં શ્રેષ્ઠતા પ્રદાન કરીએ છીએ."
+    },
+    "work": {
+      "kicker": "કામ",
+      "titleLine1": "અમારું",
+      "titleLine2": "કામ.",
+      "intro": "વાસ્તવિક ગ્રાહકો માટે ચાલુ બિલ્ડ્સ અને પૂર્ણ પ્રોજેક્ટ્સ-મંત્રાલયના પ્લેટફોર્મ, શોપ સિસ્ટમ્સ, મુસાફરી સાઇટ્સ અને વ્યવસાય સાધનો.",
+      "caseStudy": "કેસ સ્ટડી →",
+      "viewLive": "લાઇવ સાઇટ જુઓ →",
+      "loading": "પ્રોજેક્ટ્સ લોડ કરી રહ્યા છે...",
+      "emptyFilter": "આ ફિલ્ટરમાં કોઈ પ્રોજેક્ટ નથી.",
+      "screenshotAlt": "{title}-લાઇવ વેબસાઇટનો સ્ક્રીનશોટ"
+    },
+    "process": {
+      "kicker": "પ્રક્રિયા",
+      "titleLine1": "અમે કેવી રીતે",
+      "titleLine2": "તમારી સાથે કામ કરો.",
+      "intro": "પ્રથમ સંદેશથી અંતિમ ડિલિવરી સુધીની એક સરળ, પારદર્શક પ્રક્રિયા.",
+      "steps": [
+        {
+          "title": "તમે અમારો સંપર્ક કરો",
+          "body": "તમને જેની જરૂર છે તેના ટૂંકા વર્ણન સાથે ઇમેઇલ દ્વારા અથવા WhatsApp સંપર્ક કરો."
+        },
+        {
+          "title": "જરૂરિયાત ચર્ચા",
+          "body": "અમે તમારા લક્ષ્યો અને પસંદગીઓને સમજવા માટે પ્રશ્નો પૂછીએ છીએ."
+        },
+        {
+          "title": "ક્વોટ અને સમયરેખા સાફ કરો",
+          "body": "કામ શરૂ થાય તે પહેલાં તમને સ્પષ્ટ અવતરણ અને ડિલિવરી સમયરેખા મળે છે."
+        },
+        {
+          "title": "કાર્ય અમલ",
+          "body": "અમે કામ કરીએ છીએ અને તમને સંપૂર્ણ રીતે અપડેટ રાખતા રહીએ છીએ."
+        },
+        {
+          "title": "ડિલિવરી અને સપોર્ટ",
+          "body": "અમે સંમતિ મુજબ ડિલિવરી કરીએ છીએ અને લોન્ચ પછી તમને ટેકો આપીએ છીએ."
+        }
+      ]
+    },
+    "why": {
+      "kicker": "વિશે",
+      "titleLine1": "અમે ધ્યાન કેન્દ્રિત કરીએ છીએ",
+      "titleLine2": "શું વસ્તુઓ.",
+      "intro": "કામને સારી રીતે, સમયસર અને વાજબી કિંમતે કરવું.",
+      "pillars": [
+        {
+          "title": "સંદેશાવ્યવહાર પર તમે વિશ્વાસ કરી શકો છો",
+          "body": "અમે ઝડપથી અને સરળ ભાષામાં જવાબ આપીએ છીએ. તમે હંમેશા જાણશો કે તમારો પ્રોજેક્ટ ક્યાં છે."
+        },
+        {
+          "title": "શબ્દપ્રયોગ વગરની ગુણવત્તા",
+          "body": "અમે તમારા ધોરણોને પૂર્ણ કરતા કામ પહોંચાડીએ છીએ-પરિણામો જે તમારા વ્યવસાયને બંધબેસે છે."
+        },
+        {
+          "title": "પોસાય તેવી કિંમત",
+          "body": "પારદર્શક અવતરણો જેથી તમે આત્મવિશ્વાસ સાથે યોજના બનાવી શકો."
+        },
+        {
+          "title": "લાંબા ગાળાનો ટેકો",
+          "body": "અમે અનુવર્તી કાર્ય અને ચાલુ સમર્થન માટે અહીં છીએ."
+        }
+      ]
+    }
   },
   "services": {
     "web-development": {
-      "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 36 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "forWho": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 36 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "value": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 35 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+      "title": "વેબ વિકાસ",
+      "forWho": "વ્યવસાયો કે જે ઝડપી, સ્પષ્ટ વેબસાઇટ અથવા વેબ એપ્લિકેશનની જરૂર છે-ટેમ્પ્લેટ ક્લોન નહીં.",
+      "value": "અમે સ્વચ્છ આર્કિટેક્ચર, એસઇઓ ફાઉન્ડેશનો અને જાળવણીક્ષમ કોડ સાથે ઉત્પાદન વેબસાઇટ્સ ડિઝાઇન અને નિર્માણ કરીએ છીએ.",
       "capabilities": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 35 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 34 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 33 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 33 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "માર્કેટિંગ સાઇટ્સ અને પ્રોડક્ટ સાઇટ્સ",
+        "કસ્ટમ Next.js/પ્રતિક્રિયા એપ્લિકેશન્સ",
+        "સી. એમ. એસ. સમર્થિત સામગ્રી સિસ્ટમો",
+        "પ્રદર્શન અને કોર વેબ મહત્વપૂર્ણ કાર્ય"
       ],
       "process": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 32 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 32 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 31 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 30 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "શોધ અને અવકાશ",
+        "ડિઝાઇન અને માહિતી આર્કિટેક્ચર",
+        "બિલ્ડ & QA",
+        "લોન્ચ અને હેન્ડઓફ"
       ],
       "faq": [
         {
-          "q": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 30 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-          "a": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 29 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+          "q": "શું તમે માત્ર ટેમ્પ્લેટનો જ ઉપયોગ કરો છો?",
+          "a": "ના. અમે તમારી જરૂરિયાતો પરથી નિર્માણ કરીએ છીએ. ટેમ્પલેટ્સનો ઉપયોગ ત્યારે જ થાય છે જ્યારે તે સ્પષ્ટ રીતે કામમાં ફિટ થાય."
         },
         {
-          "q": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 28 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-          "a": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 28 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+          "q": "શું તમે હાલની સાઇટને સંભાળી શકો છો?",
+          "a": "હા-સ્ટેક, હોસ્ટિંગ અને સામગ્રી માલિકીની ટૂંકી તકનીકી સમીક્ષા પછી."
         }
       ]
     },
     "website-design": {
-      "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 27 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "forWho": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 26 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "value": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 26 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+      "title": "વેબસાઇટ ડિઝાઇન",
+      "forWho": "બ્રાન્ડ્સ કે જેને પ્રીમિયમ દ્રશ્ય ઓળખ અને રૂપાંતરણ-કેન્દ્રિત લેઆઉટની જરૂર છે.",
+      "value": "સંપાદકીય-ગુણવત્તાવાળી ડિઝાઇન સિસ્ટમ્સ, પ્રતિભાવશીલ લેઆઉટ અને સુલભ UI જે તમારા બજાર સાથે મેળ ખાય છે.",
       "capabilities": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 25 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 25 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 24 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 23 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "બ્રાન્ડ-સંરેખિત UI",
+        "મોબાઇલ-પ્રથમ લેઆઉટ",
+        "ડિઝાઇન સિસ્ટમો",
+        "લેન્ડિંગ પેજ ઓપ્ટિમાઇઝેશન"
       ],
       "process": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 22 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 21 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 20 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 19 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "બ્રાન્ડ ઓડિટ",
+        "વાયરફ્રેમ્સ",
+        "વિઝ્યુઅલ ડિઝાઇન",
+        "દેવ હેન્ડઓફ"
       ],
       "faq": [
         {
-          "q": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 17 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-          "a": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 17 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+          "q": "શું તમે હાલની સાઇટ્સને ફરીથી ડિઝાઇન કરો છો?",
+          "a": "હા-અમે શું કામ કરે છે તેનું ઓડિટ કરીએ છીએ અને વૃદ્ધિને શું અવરોધે છે તેનું પુનઃનિર્માણ કરીએ છીએ."
         }
       ]
     },
     "ecommerce-development": {
-      "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 16 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "forWho": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 15 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "value": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 14 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+      "title": "ઈકોમર્સ વિકાસ",
+      "forWho": "દુકાનો WhatsApp ઓર્ડરથી માળખાગત ઓનલાઇન વેચાણ તરફ આગળ વધી રહી છે.",
+      "value": "કેટલોગ, ચેકઆઉટ, ઇન્વેન્ટરી હૂક્સ અને એસઇઓ-તૈયાર ઉત્પાદન પૃષ્ઠો.",
       "capabilities": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 13 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 12 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 11 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 11 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "ઉત્પાદન કેટલોગ",
+        "ચેકઆઉટ પ્રવાહ",
+        "ચુકવણી એકીકરણ",
+        "ઓર્ડર સૂચનાઓ"
       ],
       "process": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 10 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 09 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 09 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 08 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "કેટલોગ આયોજન",
+        "સ્ટોર બિલ્ડ",
+        "ચુકવણી & પરીક્ષણ",
+        "લોન્ચ સપોર્ટ"
       ],
       "faq": [
         {
-          "q": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 07 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-          "a": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 07 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+          "q": "શું તમે હાલની ઇન્વેન્ટરી સાથે જોડાઈ શકો છો?",
+          "a": "હા-અવકાશ તમારા વર્તમાન સાધનો અને API પર આધાર રાખે છે."
         }
       ]
     },
     "saas-development": {
-      "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 06 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "forWho": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 06 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "value": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 05 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+      "title": "સાસ ડેવલપમેન્ટ",
+      "forWho": "બિલિંગ, ઇન્વેન્ટરી અથવા બહુ-ભાડૂત સાધનો બનાવતા સ્થાપકો.",
+      "value": "વ્યવહારુ સાસ ફાઉન્ડેશન્સ-લેખક, મલ્ટી-ટેનન્ટ ડેટા, ઇન્વોઇસિંગ ફ્લો અને એડમિન ટૂલ્સ.",
       "capabilities": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 04 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 04 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 03 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 03 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "બહુ-ભાડૂત એપ્લિકેશન માળખું",
+        "બિલિંગ અને ભરતિયું કાર્યપ્રવાહ",
+        "ભૂમિકા આધારિત એડમિન પેનલ્સ",
+        "વેબ અને મોબાઇલ ક્લાયન્ટ્સ માટે API ડિઝાઇન"
       ],
       "process": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 01 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 01 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 59 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "પ્રોડક્ટ ફ્રેમિંગ",
+        "આર્કિટેક્ચર",
+        "એમવીપી બિલ્ડ",
+        "વાસ્તવિક વપરાશકર્તાઓ સાથે પુનરાવર્તન કરો"
       ],
       "faq": [
         {
-          "q": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 59 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-          "a": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 58 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+          "q": "શું તમે ગ્રાહકો માટે Ebenezer સાસ બનાવો છો?",
+          "a": "Ebenezer SaaS એ અમારું ઉત્પાદન છે. કસ્ટમ સાસ કામ તમારા વ્યવસાય માટે અલગથી સ્કોપ કરેલું છે."
         }
       ]
     },
     "laravel-development": {
-      "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 57 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "forWho": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 57 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "value": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 56 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+      "title": "લારાવેલ વિકાસ",
+      "forWho": "મજબૂત પી. એચ. પી. બેકએન્ડ, એડમિન પેનલ્સ અથવા એ. પી. આઈ. સેવાઓની જરૂર હોય તેવી ટીમો.",
+      "value": "સ્પષ્ટ મોડેલો, કતારો અને જમાવટ માર્ગો સાથે લારાવેલ એપ્લિકેશનોને સુરક્ષિત કરો.",
       "capabilities": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 56 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 55 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 54 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 54 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        null,
+        "એડમિન ડેશબોર્ડ્સ",
+        "માયએસક્યુએલ એકીકરણ",
+        "પૃષ્ઠભૂમિ નોકરીઓ"
       ],
       "process": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 53 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 52 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 52 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 51 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "જરૂરિયાતો",
+        "યોજના ડિઝાઇન",
+        "બિલ્ડ & ટેસ્ટ",
+        "જમાવટ"
       ],
       "faq": [
         {
-          "q": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 50 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-          "a": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 50 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+          "q": "શું તમે વારસો PHP સ્થળાંતર કરો છો?",
+          "a": "હા-સુરક્ષા અને ડેટા અખંડિતતાની સમીક્ષા કર્યા પછી."
         }
       ]
     },
     "nextjs-development": {
-      "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 49 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "forWho": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 48 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "value": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 47 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+      "title": "Next.js વિકાસ",
+      "forWho": "ઉત્પાદનો કે જેને એસઇઓ, ઝડપ અને આધુનિક પ્રતિક્રિયા સ્ટેકની જરૂર છે.",
+      "value": "સર્વર ઘટકો, માળખાગત ડેટા અને બહુભાષી તૈયાર રાઉટિંગ સાથે એપ્લિકેશન રાઉટર સાઇટ્સ.",
       "capabilities": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 47 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 45 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 45 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 44 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "એસએસઆર/એસએસજી પૃષ્ઠો",
+        "API માર્ગો",
+        "બહુભાષી યુ. આર. એલ.",
+        "પ્રદર્શન ટ્યુનિંગ"
       ],
       "process": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 33 MINUTES 01 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 43 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 43 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 42 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "આર્કિટેક્ચર",
+        "અમલીકરણ",
+        "એસઇઓ પાસ",
+        "લોન્ચ કરો"
       ],
       "faq": [
         {
-          "q": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 41 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-          "a": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 41 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+          "q": "તમે અમારા VPS પર હોસ્ટ કરી શકો છો?",
+          "a": "હા-અમે PM2, nginx અને પ્રમાણભૂત નોડ જમાવટને ટેકો આપીએ છીએ."
         }
       ]
     },
     "ai-solutions": {
-      "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 40 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "forWho": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 39 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "value": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 39 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+      "title": "AI સોલ્યુશન્સ",
+      "forWho": "ટીમો કે જે AI સહાયકોને તેમના પોતાના ડેટામાં ગ્રાઉન્ડ કરવા માંગે છે-હાઇપ ડેમો નહીં.",
+      "value": "વ્યવહારુ AI: ચેટ, સારાંશ અને સ્પષ્ટ મર્યાદાઓ અને માનવ સમીક્ષા સાથે કાર્યપ્રવાહ.",
       "capabilities": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 38 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 38 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 37 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 36 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "પ્રોડક્ટ ચેટ સહાયકો",
+        "દસ્તાવેજ અને સમાચાર સારાંશ",
+        "માનવ ચેકપોઇન્ટ્સ સાથે વર્કફ્લો ઓટોમેશન",
+        "ખર્ચ અને ગુણવત્તા માટે મોડેલ રૂટિંગ"
       ],
       "process": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 36 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 35 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 34 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 33 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "ઉપયોગ-કેસ વ્યાખ્યા",
+        "ડેટા અને સલામતીની મર્યાદાઓ",
+        "પ્રોટોટાઇપ",
+        "ઉત્પાદન સખ્તાઇ"
       ],
       "faq": [
         {
-          "q": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 33 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-          "a": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 32 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+          "q": "શું તમે કસ્ટમ મોડેલ્સને તાલીમ આપો છો?",
+          "a": "સામાન્ય રીતે અમે તમારી સામગ્રી અને નિયમો સાથે હાલના મોડેલ્સની રચના કરીએ છીએ. કસ્ટમ તાલીમ સ્પષ્ટ રીતે વિસ્તૃત છે."
         }
       ]
     },
     "seo-services": {
-      "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 31 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "forWho": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 31 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "value": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 30 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+      "title": "એસઇઓ સેવાઓ",
+      "forWho": "તકનીકી એસઇઓ, સાઇટમેપ્સ અને ક્રોલ હેલ્થની જરૂર હોય તેવી સાઇટ્સ-કીવર્ડ સ્ટફિંગ નહીં.",
+      "value": "કેનોનિકલ URL, સ્ટ્રક્ચર્ડ ડેટા, સાઇટમેપ આર્કિટેક્ચર, કોર વેબ વાઇટલ અને સર્ચ કન્સોલ સેટઅપ.",
       "capabilities": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 30 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 29 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 28 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 28 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "ટેકનિકલ એસઇઓ ઓડિટ્સ",
+        "સાઇટમેપ & હ્રેફ્લાંગ",
+        "સ્ટ્રક્ચર્ડ ડેટા",
+        "પ્રદર્શન સુધારાઓ"
       ],
       "process": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 27 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 27 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 26 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 25 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "ક્રોલ ઓડિટ",
+        "બ્લોકર્સને ઠીક કરો",
+        "સામગ્રી જૂથો",
+        "મોનિટર જી. એસ. સી."
       ],
       "faq": [
         {
-          "q": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 25 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-          "a": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 24 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+          "q": "શું તમે રેન્કિંગની બાંયધરી આપો છો?",
+          "a": "ના. અમે તકનીકી અવરોધોને ઠીક કરીએ છીએ અને પ્રામાણિકપણે શોધનીયતામાં સુધારો કરીએ છીએ."
         }
       ]
     },
     "business-automation": {
-      "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 23 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "forWho": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 23 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "value": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 22 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+      "title": "બિઝનેસ ઓટોમેશન",
+      "forWho": "પુનરાવર્તિત WhatsApp, સ્પ્રેડશીટ અથવા ફોર્મ કાર્યમાં ડૂબી જતી દુકાનો અને કચેરીઓ.",
+      "value": "નાજુક મેન્યુઅલ પગલાંઓને સરળ સિસ્ટમો-ફોર્મ, સૂચનાઓ અને ડેશબોર્ડ્સ સાથે બદલો.",
       "capabilities": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 22 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 21 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 20 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 20 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "લીડ કેપ્ચર અને ફોલો-અપ ફ્લો",
+        "દસ્તાવેજ અને પીડીએફ પેક",
+        "ઓપ્સ ડેશબોર્ડ્સ",
+        "અસ્તિત્વમાં છે સાધનો વચ્ચે સંકલન"
       ],
       "process": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 19 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 19 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 18 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 17 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "વર્તમાન પ્રક્રિયાનો નકશો બનાવો",
+        "કચરો દૂર કરો",
+        "અવરોધને સ્વચાલિત કરો",
+        "ટીમને તાલીમ આપો"
       ],
       "faq": [
         {
-          "q": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 17 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-          "a": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 16 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+          "q": "શું તમે સંપૂર્ણ પુનઃલેખન માટે દબાણ કરશો?",
+          "a": "ના. અમે સૌથી નાની સિસ્ટમને પસંદ કરીએ છીએ જે પીડાને દૂર કરે છે."
         }
       ]
     },
     "travel-booking": {
-      "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 16 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "forWho": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 15 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "value": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 14 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+      "title": "ટ્રાવેલ બુકિંગ સપોર્ટ",
+      "forWho": "ટ્રાવેલ ડેસ્કને વિશ્વસનીય બુકિંગ કામગીરી અને વેબ હાજરીની જરૂર છે.",
+      "value": "બુકિંગ વર્કફ્લો, ઇન્ક્વાયરી કીટ અને ગ્રાહક-સામનો કરતી મુસાફરી સાઇટ્સ.",
       "capabilities": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 14 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 13 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 13 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 12 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "પૂછપરછ અને અવતરણ પ્રવાહ",
+        "ટ્રાવેલ એજન્સી વેબસાઇટ્સ",
+        "ઓપરેશનલ નમૂનાઓ",
+        "ડિજિટલ સપોર્ટ"
       ],
       "process": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 11 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 11 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 10 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 09 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "માર્ગો અને ઋતુઓને સમજો",
+        "બુકિંગ પાથ ડિઝાઇન કરો",
+        "સાધનોનો અમલ કરો",
+        "ટેકો"
       ],
       "faq": [
         {
-          "q": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 09 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-          "a": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 08 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+          "q": "શું તમે ટ્રાવેલ એજન્સી તરીકે ટિકિટ બુક કરો છો?",
+          "a": "અમે સિસ્ટમો બનાવીએ છીએ અને ડિજિટલ કામગીરીને ટેકો આપીએ છીએ. ટિકિટ ઇન્વેન્ટરી તમારી એજન્સીના સંબંધો પર આધાર રાખે છે."
         }
       ]
     },
     "data-entry": {
-      "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 08 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "forWho": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 07 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "value": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 06 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+      "title": "ડેટા એન્ટ્રી & એડમિન",
+      "forWho": "ટીમોને સાવચેત, ગુપ્ત ડિજિટાઇઝેશન અને એડમિન સપોર્ટની જરૂર છે.",
+      "value": "સચોટ ડેટા એન્ટ્રી, દસ્તાવેજ રૂપાંતરણ અને સ્પષ્ટ ટર્નઅરાઉન્ડ અપેક્ષાઓ સાથે વર્ચ્યુઅલ સહાય.",
       "capabilities": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 05 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 05 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 04 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 03 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "સ્પ્રેડશીટ અને ફોર્મ ડિજિટાઇઝેશન",
+        "દસ્તાવેજનું ફોર્મેટિંગ",
+        "વર્ચ્યુઅલ સહાય",
+        "ગોપનીય સંચાલન"
       ],
       "process": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 03 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 02 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 02 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 01 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "નમૂના બેચ",
+        "ગુણવત્તા તપાસ",
+        "સંપૂર્ણ રન",
+        "ડિલિવરી & આર્કાઇવ"
       ],
       "faq": [
         {
-          "q": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-          "a": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 32 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+          "q": "તમે ડેટાને કેવી રીતે સુરક્ષિત કરો છો?",
+          "a": "અમે સંમત ટ્રાન્સફર ચેનલોનો ઉપયોગ કરીએ છીએ અને ક્લાયન્ટ ડેટાને ફરીથી પ્રકાશિત કરતા નથી. પ્રોજેક્ટ દીઠ વિગતોની પુષ્ટિ થાય છે."
         }
       ]
     },
     "website-maintenance": {
-      "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 59 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "forWho": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 59 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "value": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 58 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+      "title": "વેબસાઇટની જાળવણી",
+      "forWho": "લાઇવ સાઇટ્સ ધરાવતા વ્યવસાયો કે જેને અપડેટ્સ, સુરક્ષા પેચો અને અપટાઇમ મોનિટરિંગની જરૂર છે.",
+      "value": "ચાલુ સંભાળ: નિર્ભરતા સુધારાઓ, બેકઅપ, સામગ્રી ફેરફારો અને પ્રદર્શન તપાસ.",
       "capabilities": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 57 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 57 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 56 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 55 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "સુરક્ષા સુધારાઓ",
+        "સામગ્રી સુધારાઓ",
+        "અપટાઇમ મોનિટરિંગ",
+        "બેકઅપ ચકાસણી"
       ],
       "process": [
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 55 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 54 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 54 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 53 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+        "બેઝલાઇન ઓડિટ",
+        "જાળવણી યોજના",
+        "માસિક ચકાસણીઓ",
+        "ઘટનાનો પ્રતિસાદ"
       ],
       "faq": [
         {
-          "q": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 52 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-          "a": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 52 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+          "q": "શું તમે એવી સાઇટ્સને સપોર્ટ કરો છો, જે તમે બનાવી નથી?",
+          "a": "હા-ટેકનિકલ ઓનબોર્ડિંગ સમીક્ષા પછી."
         }
       ]
     }
   },
   "journal": {
     "what-is-dns": {
-      "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 51 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "excerpt": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 51 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "body": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 50 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+      "title": "DNS શું છે? એક સંપૂર્ણ માર્ગદર્શિકા",
+      "excerpt": "ડોમેન નામો કેવી રીતે આઇપી સરનામાં બને છે-રેકોર્ડ્સ, પ્રચાર, સુરક્ષા અને મુશ્કેલીનિવારણ.",
+      "body": "##વ્યાખ્યા\n\nડી. એન. એસ. (ડોમેન નેમ સિસ્ટમ) એ ઈન્ટરનેટની ફોન બુક છે. તે example.com જેવા માનવ-વાંચી શકાય તેવા નામોનું અનુવાદ કમ્પ્યુટર્સ દ્વારા ઉપયોગમાં લેવાતા આઇ. પી. સરનામાંમાં કરે છે.\n\n##DNS કેવી રીતે કામ કરે છે\n\n1. તમે બ્રાઉઝરમાં ડોમેન ટાઇપ કરો છો.\n2. તમારું ઉપકરણ રિઝોલ્વરને પૂછે છે.\n3. રિઝોલ્વર અધિકૃત સર્વરોને પ્રશ્ન કરે છે.\n4. એક આઈપી સરનામું પાછું આવે છે અને જોડાણ શરૂ થાય છે.\n\n##સામાન્ય રેકોર્ડ પ્રકારો\n\n- * * A * *-IPv4 સરનામું\n- * * AAAA * *-IPv6 સરનામું\n- * * CNAME * *-ઉપનામ બીજા નામ માટે\n- * * એમએક્સ * *-મેઇલ રૂટીંગ\n- * * TXT * *-ચકાસણી અને SPF\n- * * NS * *-નેમસરવર પ્રતિનિધિમંડળ\n\n##FAQ\n\n###પ્રચારમાં કેટલો સમય લાગે છે?\nસામાન્ય રીતે TTL અને કેશના આધારે મિનિટથી 48 કલાક સુધી.\n\n###શું DNS હોસ્ટિંગ જેવું જ છે?\nNo. DNS સર્વર તરફ નિર્દેશ કરે છે; હોસ્ટિંગ ફાઇલોને સેવા આપે છે."
     },
     "what-is-seo": {
-      "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 49 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "excerpt": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 49 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "body": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 48 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+      "title": "એસઇઓ શું છે? સર્ચ એન્જિન ઓપ્ટિમાઇઝેશન સમજાવ્યું",
+      "excerpt": "ક્રોલિંગ, અનુક્રમણિકા, રેન્કિંગ, ટેકનિકલ એસઇઓ, સામગ્રી અને શોધ કન્સોલ-એક વ્યવહારુ ઝાંખી.",
+      "body": "##વ્યાખ્યા\n\nએસઇઓ એ વેબ સામગ્રીને શોધવામાં, ક્રોલ કરવા, અનુક્રમણિકા અને સર્ચ એન્જિનમાં ક્રમ મેળવવામાં સરળ બનાવવાની પ્રથા છે.\n\n##સર્ચ એન્જિન કેવી રીતે કામ કરે છે\n\n1. * * ક્રોલ * *-બૉટ્સ URL લાવો\n2. * * * અનુક્રમણિકા * *-પૃષ્ઠો શોધ ડેટાબેઝ દાખલ કરો\n3. * * ક્રમ * *-ક્વેરીઝ શ્રેષ્ઠ પરિણામો સાથે મેળ ખાય છે\n\n##ટેકનિકલ એસઇઓ ચેકલિસ્ટ\n\n- માન્ય sitemap.xml\n- સાચા કેનોનિકલ URL\n- બહુભાષી સાઇટ્સ માટે reflang\n- ફાસ્ટ કોર વેબ વિટલ્સ\n- કોઈ આકસ્મિક નોઇન્ડેક્સ નહીં\n\n##FAQ\n\n####એસઇઓ ટ્રાફિકની બાંયધરી આપે છે?\nના. તે ટેકનિકલ અવરોધોને દૂર કરે છે અને સુસંગતતામાં સુધારો કરે છે."
     },
     "what-is-ssl-tls": {
-      "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 47 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "excerpt": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 47 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "body": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  00 HOURS 31 MINUTES 46 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+      "excerpt": "HTTPS, પ્રમાણપત્રો, એન્ક્રિપ્શન અને શા માટે દરેક સાઇટને આજે TLS ની જરૂર છે.",
+      "body": "##વ્યાખ્યા\n\nSSL/TLS બ્રાઉઝર્સ અને સર્વર વચ્ચેનો ડેટા એન્ક્રિપ્ટ કરે છે. HTTPS એ HTTP છે જે TLS સાથે સુરક્ષિત છે.\n\n##શા માટે તે મહત્વનું છે\n\n- પાસવર્ડ અને ચૂકવણીનું રક્ષણ કરે છે\n- વપરાશકર્તા વિશ્વાસ બનાવે છે (પેડલોક)\n- આધુનિક બ્રાઉઝર સુવિધાઓ માટે જરૂરી\n\n##FAQ\n\n###ચાલો નાની સાઇટ્સ માટે પૂરતું એન્ક્રિપ્ટ કરીએ?\nઘણીવાર જાહેર વેબસાઇટ્સ માટે હા."
     }
   }
 }

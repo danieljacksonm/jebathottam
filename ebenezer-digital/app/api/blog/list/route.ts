@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
+import { db } from "@/lib/db";
 import { cached } from "@/lib/cache";
-import { getJournalPostsForPage } from "@/lib/journal-list";
+import { sortEditorialFirst } from "@/lib/journal-filter";
 
 export const dynamic = "force-dynamic";
 
@@ -9,19 +10,48 @@ export async function GET(request: Request) {
     const url = new URL(request.url);
     const q = (url.searchParams.get("q") || "").trim().toLowerCase();
     const cat = (url.searchParams.get("cat") || "").trim();
-    const locale = (url.searchParams.get("locale") || request.headers.get("x-eben-locale") || "en").toLowerCase();
     const page = Math.max(1, Number(url.searchParams.get("page") || "1") || 1);
     const limit = Math.min(48, Math.max(12, Number(url.searchParams.get("limit") || "36") || 36));
-    const cacheKey = `blog:list:${locale}:${q}:${cat}:${page}:${limit}`;
+    const cacheKey = `blog:list:${q}:${cat}:${page}:${limit}`;
 
     const payload = await cached(cacheKey, 120, async () => {
-      const listed = await getJournalPostsForPage({ q, cat, limit, locale });
+      const all = await db.getBlogPosts(true);
+      const categories = Array.from(new Set(all.map((p) => p.category).filter(Boolean))).sort((a, b) =>
+        a.localeCompare(b)
+      );
+
+      const filtered = all.filter((p) => {
+        const matchesCat = !cat || cat === "ALL" || p.category === cat;
+        const matchesQuery =
+          !q ||
+          p.title.toLowerCase().includes(q) ||
+          p.excerpt.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q) ||
+          (p.tags || []).some((t) => t.toLowerCase().includes(q));
+        return matchesCat && matchesQuery;
+      });
+
+      const start = (page - 1) * limit;
+      const ordered = sortEditorialFirst(filtered);
+      const slice = ordered.slice(start, start + limit).map((p) => ({
+        id: p.id,
+        title: p.title,
+        slug: p.slug,
+        excerpt: p.excerpt,
+        coverImage: p.coverImage,
+        category: p.category,
+        tags: p.tags,
+        author: p.author,
+        publishedAt: p.publishedAt,
+        relatedSlugs: p.relatedSlugs,
+      }));
+
       return {
-        posts: listed.posts,
-        total: listed.posts.length,
+        posts: slice,
+        total: filtered.length,
         page,
         limit,
-        categories: listed.categories,
+        categories,
       };
     });
 

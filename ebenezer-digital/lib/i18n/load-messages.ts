@@ -41,6 +41,7 @@ export type LocaleMessages = {
     allServices: string;
     whoItIsFor: string;
     serviceNotFound: string;
+    packages: string;
   };
   services: Record<string, ServiceTranslation>;
   journal?: Record<string, JournalTranslation>;
@@ -60,6 +61,7 @@ const EN_SECTIONS = {
   allServices: "All services",
   whoItIsFor: "Who it is for",
   serviceNotFound: "Service not found.",
+  packages: "Packages",
 };
 
 let enCache: LocaleMessages | null = null;

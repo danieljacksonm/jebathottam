@@ -7,7 +7,10 @@ import ServicesPageClient from "./ServicesPageClient";
 export default function ServicesPage() {
   const locale = resolveRequestLocale();
   const messages = loadMessages(locale);
-  const services = SERVICE_LANDINGS.map((s) => getLocalizedService(s.slug, locale)!);
+  const services = SERVICE_LANDINGS.map(
+    // Locales without service translations yet (e.g. es/fr) fall back to the English copy instead of crashing.
+    (s) => getLocalizedService(s.slug, locale) ?? s
+  );
 
   return (
     <ServicesPageClient

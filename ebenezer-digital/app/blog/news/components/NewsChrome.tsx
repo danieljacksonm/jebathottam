@@ -9,6 +9,7 @@ import { NewsTicker } from "./NewsTicker";
 import { NewsNav } from "./NewsNav";
 import { NewsSearch } from "./NewsSearch";
 import { NewsMobileBar } from "./NewsMobileBar";
+import { EcosystemNav } from "@/components/EcosystemNav";
 import "../news.css";
 
 export function NewsChrome({
@@ -24,13 +25,14 @@ export function NewsChrome({
     <NewsProvider initialArticles={initialArticles} initialUpdatedAt={initialUpdatedAt}>
       <LayoutGroup>
         <div className="news-root relative min-h-screen pb-16 md:pb-0">
+          <EcosystemNav active="news" variant="light" />
           <div className="news-grain" />
           <NewsProgress />
           <NewsCursor />
           <NewsTicker />
           <NewsNav />
           <NewsSearch />
-          {children}
+          <main id="main-content">{children}</main>
           <NewsMobileBar />
         </div>
       </LayoutGroup>

@@ -34,3 +34,28 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# translation memory (validated MT output, regenerated)
+/data/translate-cache/
+data/ai-night-queue/
+data/ai-images/
+
+# affiliate link conversion cache
+/.cache/
+
+# runtime click log (not source)
+/data/go-clicks.log
+*.log
+
+# local backup copies
+*.bak
+*.bak-*
+*.backup
+
+# generated sitemap cache (regenerated on server)
+/data/sitemap-cache/
+
+# env files (root .gitignore also covers these)
+.env
+.env.*
+!.env.example

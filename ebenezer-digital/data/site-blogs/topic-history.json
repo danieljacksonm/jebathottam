@@ -1,0 +1,770 @@
+[
+  {
+    "at": "2026-10-13T20:01:31.855Z",
+    "kind": "tools",
+    "title": "How can I write better prompts to get professional results from AI?",
+    "slug": "how-can-i-write-better-prompts-to-get-professional-results-from-ai",
+    "status": "published",
+    "reason": "AI Assistants"
+  },
+  {
+    "at": "2026-10-13T20:03:27.557Z",
+    "kind": "network",
+    "title": "How to calculate GST inclusive and exclusive prices for retail billing?",
+    "slug": "how-to-calculate-gst-inclusive-and-exclusive-prices-for-retail-billing",
+    "status": "published",
+    "reason": "GST & Business"
+  },
+  {
+    "at": "2026-10-13T20:04:59.033Z",
+    "kind": "discover",
+    "title": "Should I use a mobile app or a website for my daily business tasks?",
+    "slug": "should-i-use-a-mobile-app-or-a-website-for-my-daily-business-tasks",
+    "status": "published",
+    "reason": "Choosing Software & Apps"
+  },
+  {
+    "at": "2026-10-13T20:09:19.348Z",
+    "kind": "products",
+    "title": "What processor is best for phones?",
+    "slug": "what-processor-is-best-for-phones",
+    "status": "draft",
+    "reason": "Phones"
+  },
+  {
+    "at": "2026-10-13T20:12:53.149Z",
+    "kind": "ai",
+    "title": "How to use AI for customer replies?",
+    "slug": "how-to-use-ai-for-customer-replies",
+    "status": "draft",
+    "reason": "AI for Business"
+  },
+  {
+    "at": "2026-10-13T20:15:30.803Z",
+    "kind": "saas",
+    "title": "How to keep invoice numbers in order?",
+    "slug": "how-to-keep-invoice-numbers-in-order",
+    "status": "draft",
+    "reason": "GST Invoicing"
+  },
+  {
+    "at": "2026-10-13T20:18:31.897Z",
+    "kind": "store",
+    "title": "How can I customise a website template to match my brand?",
+    "slug": "how-can-i-customise-a-website-template-to-match-my-brand",
+    "status": "draft",
+    "reason": "Templates & Kits"
+  },
+  {
+    "at": "2026-10-13T20:23:59.985Z",
+    "kind": "info",
+    "title": "What is two-step verification?",
+    "slug": "what-is-two-step-verification",
+    "status": "draft",
+    "reason": "Online Safety"
+  },
+  {
+    "at": "2026-10-13T20:27:32.594Z",
+    "kind": "tools",
+    "title": "How do I create a consistent brand kit in Canva for my freelance business?",
+    "slug": "how-do-i-create-a-consistent-brand-kit-in-canva-for-my-freelance",
+    "status": "published",
+    "reason": "Design & Content"
+  },
+  {
+    "at": "2026-10-14T04:55:54.053Z",
+    "kind": "network",
+    "title": "How to compress large PDFs to meet government portal upload limits?",
+    "slug": "how-to-compress-large-pdfs-to-meet-government-portal-upload-limits",
+    "status": "published",
+    "reason": "PDF & Documents"
+  },
+  {
+    "at": "2026-10-14T19:36:41.917Z",
+    "kind": "store",
+    "title": "Is a SaaS starter kit better than building from scratch for my startup?",
+    "slug": "is-a-saas-starter-kit-better-than-building-from-scratch-for-my-startup",
+    "status": "published",
+    "reason": "Templates & Kits"
+  },
+  {
+    "at": "2026-10-15T12:36:24.641Z",
+    "kind": "ai",
+    "title": "How do I write high-converting product descriptions using AI?",
+    "slug": "how-do-i-write-high-converting-product-descriptions-using-ai",
+    "status": "draft",
+    "reason": "AI for Business"
+  },
+  {
+    "at": "2026-10-15T12:37:57.198Z",
+    "kind": "ai",
+    "title": "What are effective ways to use AI for local shop social media marketing?",
+    "slug": "what-are-effective-ways-to-use-ai-for-local-shop-social-media-marketing",
+    "status": "draft",
+    "reason": "AI for Business"
+  },
+  {
+    "at": "2026-10-15T15:39:39.581Z",
+    "kind": "saas",
+    "title": "What is the difference between a tax invoice and a bill of supply?",
+    "slug": "what-is-the-difference-between-a-tax-invoice-and-a-bill-of-supply",
+    "status": "published",
+    "reason": "GST Invoicing"
+  },
+  {
+    "at": "2026-10-16T01:00:49.317Z",
+    "kind": "products",
+    "title": "How many years of software updates should a smartphone actually have?",
+    "slug": "how-many-years-of-software-updates-should-a-smartphone-actually-have",
+    "status": "published",
+    "reason": "Phones"
+  },
+  {
+    "at": "2026-10-16T04:37:44.848Z",
+    "kind": "network",
+    "title": "How to resize a high-resolution photo for an online job application?",
+    "slug": "how-to-resize-a-high-resolution-photo-for-an-online-job-application",
+    "status": "draft",
+    "reason": "Images & Everyday"
+  },
+  {
+    "at": "2026-10-16T12:50:55.622Z",
+    "kind": "ai",
+    "title": "What AI prompts work best for local shop Instagram captions?",
+    "slug": "what-ai-prompts-work-best-for-local-shop-instagram-captions",
+    "status": "draft",
+    "reason": "AI for Business"
+  },
+  {
+    "at": "2026-10-16T12:56:01.065Z",
+    "kind": "ai",
+    "title": "What AI tools are best for customer data?",
+    "slug": "what-ai-tools-are-best-for-customer-data",
+    "status": "draft",
+    "reason": "AI for Business"
+  },
+  {
+    "at": "2026-10-16T15:22:53.991Z",
+    "kind": "ai",
+    "title": "How can small Indian businesses use AI for simple bookkeeping?",
+    "slug": "how-can-small-indian-businesses-use-ai-for-simple-bookkeeping",
+    "status": "draft",
+    "reason": "AI for Business"
+  },
+  {
+    "at": "2026-10-16T15:28:22.048Z",
+    "kind": "info",
+    "title": "How do I lock my bank app if I accidentally share an OTP?",
+    "slug": "how-do-i-lock-my-bank-app-if-i-accidentally-share-an-otp",
+    "status": "published",
+    "reason": "Online Safety"
+  },
+  {
+    "at": "2026-10-16T17:27:50.197Z",
+    "kind": "ai",
+    "title": "How do I create an AI-powered training manual for my new shop staff?",
+    "slug": "how-do-i-create-an-ai-powered-training-manual-for-my-new-shop-staff",
+    "status": "draft",
+    "reason": "AI for Business"
+  },
+  {
+    "at": "2026-10-16T17:30:14.252Z",
+    "kind": "discover",
+    "title": "Should I use a website template or hire a custom developer for my business?",
+    "slug": "should-i-use-a-website-template-or-hire-a-custom-developer-for-my",
+    "status": "published",
+    "reason": "Choosing Services"
+  },
+  {
+    "at": "2026-10-16T21:20:24.922Z",
+    "kind": "ai",
+    "title": "How can I automate WhatsApp customer queries for my small business?",
+    "slug": "how-can-i-automate-whatsapp-customer-queries-for-my-small-business",
+    "status": "draft",
+    "reason": "AI for Business"
+  },
+  {
+    "at": "2026-10-16T21:21:54.553Z",
+    "kind": "products",
+    "title": "Is active noise cancellation really worth the extra cost for daily commuters?",
+    "slug": "is-active-noise-cancellation-really-worth-the-extra-cost-for-daily",
+    "status": "published",
+    "reason": "Audio"
+  },
+  {
+    "at": "2026-10-17T01:01:54.238Z",
+    "kind": "ai",
+    "title": "Can I use AI to translate my product catalogue for regional customers?",
+    "slug": "can-i-use-ai-to-translate-my-product-catalogue-for-regional-customers",
+    "status": "published",
+    "reason": "AI for Business"
+  },
+  {
+    "at": "2026-10-17T07:00:20.797Z",
+    "kind": "saas",
+    "title": "How to track daily stock levels in a small retail shop?",
+    "slug": "how-to-track-daily-stock-levels-in-a-small-retail-shop",
+    "status": "published",
+    "reason": "Billing & Stock"
+  },
+  {
+    "at": "2026-10-17T09:21:27.073Z",
+    "kind": "store",
+    "title": "What is the difference between personal and commercial digital licenses?",
+    "slug": "what-is-the-difference-between-personal-and-commercial-digital-licenses",
+    "status": "published",
+    "reason": "Digital Downloads"
+  },
+  {
+    "at": "2026-10-18T12:49:02.289Z",
+    "kind": "ai",
+    "title": "How can I use AI to draft a professional resume for Indian job markets?",
+    "slug": "how-can-i-use-ai-to-draft-a-professional-resume-for-indian-job-markets",
+    "status": "published",
+    "reason": "AI for Individuals"
+  },
+  {
+    "at": "2026-10-18T13:16:58.086Z",
+    "kind": "info",
+    "title": "Is this WhatsApp message a scam or real news?",
+    "slug": "is-this-whatsapp-message-a-scam-or-real-news",
+    "status": "published",
+    "reason": "Verify & Learn"
+  },
+  {
+    "at": "2026-10-19T12:38:18.255Z",
+    "kind": "ai",
+    "title": "What sensitive business information should I never share with AI tools?",
+    "slug": "what-sensitive-business-information-should-i-never-share-with-ai-tools",
+    "status": "published",
+    "reason": "AI Workflows & Safety"
+  },
+  {
+    "at": "2026-10-20T12:39:21.693Z",
+    "kind": "ai",
+    "title": "How can I use AI to generate daily inventory update emails?",
+    "slug": "how-can-i-use-ai-to-generate-daily-inventory-update-emails",
+    "status": "draft",
+    "reason": "AI for Business"
+  },
+  {
+    "at": "2026-10-20T15:43:59.363Z",
+    "kind": "saas",
+    "title": "How to reconcile cash transactions for your small business?",
+    "slug": "how-to-reconcile-cash-transactions-for-your-small-business",
+    "status": "draft",
+    "reason": "Small Business Accounts"
+  },
+  {
+    "at": "2026-10-21T06:58:30.231Z",
+    "kind": "discover",
+    "title": "How to check a digital template quality before buying?",
+    "slug": "how-to-check-a-digital-template-quality-before-buying",
+    "status": "published",
+    "reason": "Buying Digital Products"
+  },
+  {
+    "at": "2026-10-23T04:39:59.370Z",
+    "kind": "network",
+    "title": "How to convert an image to a specific file size for web uploads?",
+    "slug": "how-to-convert-an-image-to-a-specific-file-size-for-web-uploads",
+    "status": "draft",
+    "reason": "Images & Everyday"
+  },
+  {
+    "at": "2026-10-23T15:44:32.685Z",
+    "kind": "saas",
+    "title": "How should I prepare my monthly sales data for my GST accountant?",
+    "slug": "how-should-i-prepare-my-monthly-sales-data-for-my-gst-accountant",
+    "status": "draft",
+    "reason": "Small Business Accounts"
+  },
+  {
+    "at": "2026-10-25T04:55:44.291Z",
+    "kind": "network",
+    "title": "How to convert a high-quality PNG image to a small JPEG file?",
+    "slug": "how-to-convert-a-high-quality-png-image-to-a-small-jpeg-file",
+    "status": "draft",
+    "reason": "Images & Everyday"
+  },
+  {
+    "at": "2026-11-01T09:42:51.434Z",
+    "kind": "products",
+    "title": "Which laptop configuration is best for engineering and design students?",
+    "slug": "which-laptop-configuration-is-best-for-engineering-and-design-students",
+    "status": "published",
+    "reason": "Laptops & Accessories"
+  },
+  {
+    "at": "2026-11-01T15:37:29.653Z",
+    "kind": "saas",
+    "title": "Why should small businesses switch from paper ledgers to digital billing?",
+    "slug": "why-should-small-businesses-switch-from-paper-ledgers-to-digital-billing",
+    "status": "draft",
+    "reason": "Small Business Accounts"
+  },
+  {
+    "at": "2026-11-04T04:53:28.823Z",
+    "kind": "network",
+    "title": "How to make a passport size photo online for free without software?",
+    "slug": "how-to-make-a-passport-size-photo-online-for-free-without-software",
+    "status": "draft",
+    "reason": "Images & Everyday"
+  },
+  {
+    "at": "2026-11-04T12:53:51.355Z",
+    "kind": "ai",
+    "title": "How can I use AI to create a weekly staff duty roster?",
+    "slug": "how-can-i-use-ai-to-create-a-weekly-staff-duty-roster",
+    "status": "draft",
+    "reason": "AI for Business"
+  },
+  {
+    "at": "2026-11-07T06:45:43.334Z",
+    "kind": "discover",
+    "title": "Should I use a free app or pay for a premium subscription?",
+    "slug": "should-i-use-a-free-app-or-pay-for-a-premium-subscription",
+    "status": "published",
+    "reason": "Choosing Software & Apps"
+  },
+  {
+    "at": "2026-11-07T15:47:52.136Z",
+    "kind": "saas",
+    "title": "What are the essential documents I need to share with my GST accountant?",
+    "slug": "what-are-the-essential-documents-i-need-to-share-with-my-gst-accountant",
+    "status": "published",
+    "reason": "Small Business Accounts"
+  },
+  {
+    "at": "2026-11-08T16:01:26.633Z",
+    "kind": "saas",
+    "title": "What details must appear on every GST tax invoice?",
+    "slug": "what-details-must-appear-on-every-gst-tax-invoice",
+    "status": "published",
+    "reason": "GST Invoicing"
+  },
+  {
+    "at": "2026-11-09T09:37:29.991Z",
+    "kind": "products",
+    "title": "Does a higher megapixel count always mean better smartphone photos?",
+    "slug": "does-a-higher-megapixel-count-always-mean-better-smartphone-photos",
+    "status": "draft",
+    "reason": "Phones"
+  },
+  {
+    "at": "2026-11-09T15:40:37.220Z",
+    "kind": "saas",
+    "title": "How to set up a thermal printer for instant bill printing?",
+    "slug": "how-to-set-up-a-thermal-printer-for-instant-bill-printing",
+    "status": "draft",
+    "reason": "Billing & Stock"
+  },
+  {
+    "at": "2026-11-09T22:50:34.529Z",
+    "kind": "info",
+    "title": "How can I store my official documents safely in DigiLocker?",
+    "slug": "how-can-i-store-my-official-documents-safely-in-digilocker",
+    "status": "draft",
+    "reason": "Digital Life"
+  },
+  {
+    "at": "2026-11-10T06:56:48.533Z",
+    "kind": "discover",
+    "title": "How to compare three website developers in India for a small project?",
+    "slug": "how-to-compare-three-website-developers-in-india-for-a-small-project",
+    "status": "draft",
+    "reason": "Choosing Services"
+  },
+  {
+    "at": "2026-11-10T12:52:54.350Z",
+    "kind": "ai",
+    "title": "Can AI help me create a professional monthly budget for my shop?",
+    "slug": "can-ai-help-me-create-a-professional-monthly-budget-for-my-shop",
+    "status": "draft",
+    "reason": "AI for Business"
+  },
+  {
+    "at": "2026-11-11T05:04:51.882Z",
+    "kind": "network",
+    "title": "How to compress image quality for faster website loading?",
+    "slug": "how-to-compress-image-quality-for-faster-website-loading",
+    "status": "draft",
+    "reason": "Images & Everyday"
+  },
+  {
+    "at": "2026-11-11T06:44:39.179Z",
+    "kind": "discover",
+    "title": "Should I use managed hosting or a basic VPS for my business website?",
+    "slug": "should-i-use-managed-hosting-or-a-basic-vps-for-my-business-website",
+    "status": "published",
+    "reason": "Choosing Services"
+  },
+  {
+    "at": "2026-11-11T09:50:54.329Z",
+    "kind": "products",
+    "title": "How much battery capacity is enough for a heavy smartphone user?",
+    "slug": "how-much-battery-capacity-is-enough-for-a-heavy-smartphone-user",
+    "status": "draft",
+    "reason": "Phones"
+  },
+  {
+    "at": "2026-11-11T12:42:11.291Z",
+    "kind": "ai",
+    "title": "How can I use AI to generate personalized discount offers for my customers?",
+    "slug": "how-can-i-use-ai-to-generate-personalized-discount-offers-for-my",
+    "status": "draft",
+    "reason": "AI for Business"
+  },
+  {
+    "at": "2026-11-12T05:07:03.112Z",
+    "kind": "network",
+    "title": "How to calculate age in years, months, and days from a birthdate?",
+    "slug": "how-to-calculate-age-in-years-months-and-days-from-a-birthdate",
+    "status": "draft",
+    "reason": "Images & Everyday"
+  },
+  {
+    "at": "2026-11-12T06:36:23.482Z",
+    "kind": "discover",
+    "title": "How to tell if a digital course is legitimate or a scam?",
+    "slug": "how-to-tell-if-a-digital-course-is-legitimate-or-a-scam",
+    "status": "draft",
+    "reason": "Buying Digital Products"
+  },
+  {
+    "at": "2026-11-12T12:40:40.341Z",
+    "kind": "ai",
+    "title": "How can I use AI to write professional email replies to unhappy customers?",
+    "slug": "how-can-i-use-ai-to-write-professional-email-replies-to-unhappy",
+    "status": "draft",
+    "reason": "AI for Business"
+  },
+  {
+    "at": "2026-11-13T07:00:21.163Z",
+    "kind": "discover",
+    "title": "How do I understand different digital product license types?",
+    "slug": "how-do-i-understand-different-digital-product-license-types",
+    "status": "published",
+    "reason": "Buying Digital Products"
+  },
+  {
+    "at": "2026-11-13T19:45:28.289Z",
+    "kind": "store",
+    "title": "How can I use an ebook template to generate leads for my small business?",
+    "slug": "how-can-i-use-an-ebook-template-to-generate-leads-for-my-small-business",
+    "status": "published",
+    "reason": "Selling & Business"
+  },
+  {
+    "at": "2026-11-15T01:59:20.980Z",
+    "kind": "tools",
+    "title": "Should my small team use Notion or Google Workspace for project documentation?",
+    "slug": "should-my-small-team-use-notion-or-google-workspace-for-project",
+    "status": "published",
+    "reason": "Productivity & SaaS"
+  },
+  {
+    "at": "2026-11-15T04:59:50.385Z",
+    "kind": "network",
+    "title": "How to convert inches to centimeters for office project dimensions?",
+    "slug": "how-to-convert-inches-to-centimeters-for-office-project-dimensions",
+    "status": "draft",
+    "reason": "Images & Everyday"
+  },
+  {
+    "at": "2026-11-15T07:05:06.174Z",
+    "kind": "discover",
+    "title": "How to check if a mobile app is safe before installing it?",
+    "slug": "how-to-check-if-a-mobile-app-is-safe-before-installing-it",
+    "status": "draft",
+    "reason": "Choosing Software & Apps"
+  },
+  {
+    "at": "2026-11-16T01:47:10.617Z",
+    "kind": "tools",
+    "title": "Which AI chatbot is most reliable for fact-checking research?",
+    "slug": "which-ai-chatbot-is-most-reliable-for-fact-checking-research",
+    "status": "published",
+    "reason": "AI Assistants"
+  },
+  {
+    "at": "2026-11-16T15:38:12.708Z",
+    "kind": "saas",
+    "title": "How can I automate pending payment reminders for my customers?",
+    "slug": "how-can-i-automate-pending-payment-reminders-for-my-customers",
+    "status": "published",
+    "reason": "Billing & Stock"
+  },
+  {
+    "at": "2026-11-17T22:38:25.738Z",
+    "kind": "info",
+    "title": "How can I speed up my home Wi-Fi for smoother video calls?",
+    "slug": "how-can-i-speed-up-my-home-wi-fi-for-smoother-video-calls",
+    "status": "draft",
+    "reason": "Digital Life"
+  },
+  {
+    "at": "2026-11-18T01:56:46.232Z",
+    "kind": "tools",
+    "title": "How can I edit professional short videos using only my smartphone?",
+    "slug": "how-can-i-edit-professional-short-videos-using-only-my-smartphone",
+    "status": "draft",
+    "reason": "Design & Content"
+  },
+  {
+    "at": "2026-11-18T06:49:30.369Z",
+    "kind": "discover",
+    "title": "Should I use a password manager or save passwords in my browser?",
+    "slug": "should-i-use-a-password-manager-or-save-passwords-in-my-browser",
+    "status": "draft",
+    "reason": "Choosing Software & Apps"
+  },
+  {
+    "at": "2026-11-18T15:40:11.892Z",
+    "kind": "saas",
+    "title": "How can I verify if my GST input tax credit matches my purchase bills?",
+    "slug": "how-can-i-verify-if-my-gst-input-tax-credit-matches-my-purchase-bills",
+    "status": "draft",
+    "reason": "Small Business Accounts"
+  },
+  {
+    "at": "2026-11-18T19:50:40.735Z",
+    "kind": "store",
+    "title": "What should I check in a website template before I launch my store?",
+    "slug": "what-should-i-check-in-a-website-template-before-i-launch-my-store",
+    "status": "published",
+    "reason": "Templates & Kits"
+  },
+  {
+    "at": "2026-11-18T22:54:00.165Z",
+    "kind": "info",
+    "title": "How can I clear phone storage without deleting my important photos?",
+    "slug": "how-can-i-clear-phone-storage-without-deleting-my-important-photos",
+    "status": "draft",
+    "reason": "Digital Life"
+  },
+  {
+    "at": "2026-11-19T01:54:14.326Z",
+    "kind": "tools",
+    "title": "How can I create professional social media templates in under ten minutes?",
+    "slug": "how-can-i-create-professional-social-media-templates-in-under-ten",
+    "status": "published",
+    "reason": "Design & Content"
+  },
+  {
+    "at": "2026-11-20T06:52:10.934Z",
+    "kind": "discover",
+    "title": "What are the hidden costs in free SaaS software trials?",
+    "slug": "what-are-the-hidden-costs-in-free-saas-software-trials",
+    "status": "published",
+    "reason": "Choosing Software & Apps"
+  },
+  {
+    "at": "2026-11-20T09:38:53.632Z",
+    "kind": "products",
+    "title": "Does higher fast charging wattage actually damage my smartphone battery?",
+    "slug": "does-higher-fast-charging-wattage-actually-damage-my-smartphone-battery",
+    "status": "draft",
+    "reason": "Phones"
+  },
+  {
+    "at": "2026-11-20T12:38:06.943Z",
+    "kind": "ai",
+    "title": "How can I use AI to draft personalized WhatsApp follow-ups for leads?",
+    "slug": "how-can-i-use-ai-to-draft-personalized-whatsapp-follow-ups-for-leads",
+    "status": "draft",
+    "reason": "AI for Business"
+  },
+  {
+    "at": "2026-11-20T15:55:06.081Z",
+    "kind": "saas",
+    "title": "How can I organize my monthly purchase bills to save time on GST filing?",
+    "slug": "how-can-i-organize-my-monthly-purchase-bills-to-save-time-on-gst-filing",
+    "status": "published",
+    "reason": "Small Business Accounts"
+  },
+  {
+    "at": "2026-11-20T23:00:06.802Z",
+    "kind": "info",
+    "title": "How can I set up a secure digital backup for my family's medical records?",
+    "slug": "how-can-i-set-up-a-secure-digital-backup-for-my-familys-medical-records",
+    "status": "published",
+    "reason": "Digital Life"
+  },
+  {
+    "at": "2026-11-21T15:41:18.968Z",
+    "kind": "saas",
+    "title": "When should I issue a credit note for a returned product?",
+    "slug": "when-should-i-issue-a-credit-note-for-a-returned-product",
+    "status": "published",
+    "reason": "GST Invoicing"
+  },
+  {
+    "at": "2026-11-23T09:45:58.720Z",
+    "kind": "products",
+    "title": "Which smartphone camera sensor size is better for low-light photography?",
+    "slug": "which-smartphone-camera-sensor-size-is-better-for-low-light-photography",
+    "status": "draft",
+    "reason": "Phones"
+  },
+  {
+    "at": "2026-11-24T15:45:52.641Z",
+    "kind": "saas",
+    "title": "How do I manage party ledgers to track pending dues accurately?",
+    "slug": "how-do-i-manage-party-ledgers-to-track-pending-dues-accurately",
+    "status": "published",
+    "reason": "Billing & Stock"
+  },
+  {
+    "at": "2026-11-24T19:58:07.242Z",
+    "kind": "store",
+    "title": "Which file formats do I need for professional graphic design projects?",
+    "slug": "which-file-formats-do-i-need-for-professional-graphic-design-projects",
+    "status": "published",
+    "reason": "Digital Downloads"
+  },
+  {
+    "at": "2026-11-25T05:00:32.903Z",
+    "kind": "network",
+    "title": "How to calculate the percentage increase or decrease for shop inventory?",
+    "slug": "how-to-calculate-the-percentage-increase-or-decrease-for-shop-inventory",
+    "status": "draft",
+    "reason": "Images & Everyday"
+  },
+  {
+    "at": "2026-11-25T06:42:32.388Z",
+    "kind": "discover",
+    "title": "Can I automate customer support?",
+    "slug": "can-i-automate-customer-support",
+    "status": "draft",
+    "reason": "Choosing Services"
+  },
+  {
+    "at": "2026-11-25T09:57:19.235Z",
+    "kind": "products",
+    "title": "Which smartphone features actually matter for long-term daily performance?",
+    "slug": "which-smartphone-features-actually-matter-for-long-term-daily",
+    "status": "published",
+    "reason": "Phones"
+  },
+  {
+    "at": "2026-11-25T12:37:47.661Z",
+    "kind": "ai",
+    "title": "How can I use AI to summarize customer feedback from WhatsApp chats?",
+    "slug": "how-can-i-use-ai-to-summarize-customer-feedback-from-whatsapp-chats",
+    "status": "published",
+    "reason": "AI for Business"
+  },
+  {
+    "at": "2026-11-25T22:58:21.206Z",
+    "kind": "info",
+    "title": "How can I identify a fake courier delivery message on WhatsApp?",
+    "slug": "how-can-i-identify-a-fake-courier-delivery-message-on-whatsapp",
+    "status": "published",
+    "reason": "Online Safety"
+  },
+  {
+    "at": "2026-11-26T05:01:36.064Z",
+    "kind": "network",
+    "title": "How to resize a photo to 2MB for bank KYC document uploads?",
+    "slug": "how-to-resize-a-photo-to-2mb-for-bank-kyc-document-uploads",
+    "status": "draft",
+    "reason": "Images & Everyday"
+  },
+  {
+    "at": "2026-11-26T09:46:16.841Z",
+    "kind": "products",
+    "title": "Which Bluetooth codecs do you actually need for high-quality audio?",
+    "slug": "which-bluetooth-codecs-do-you-actually-need-for-high-quality-audio",
+    "status": "draft",
+    "reason": "Audio"
+  },
+  {
+    "at": "2026-11-26T15:45:30.149Z",
+    "kind": "saas",
+    "title": "Is it safe to store my shop's billing and customer data on the cloud?",
+    "slug": "is-it-safe-to-store-my-shops-billing-and-customer-data-on-the-cloud",
+    "status": "published",
+    "reason": "Small Business Accounts"
+  },
+  {
+    "at": "2026-11-26T19:55:33.502Z",
+    "kind": "store",
+    "title": "How can I turn my professional expertise into a sellable digital ebook?",
+    "slug": "how-can-i-turn-my-professional-expertise-into-a-sellable-digital-ebook",
+    "status": "published",
+    "reason": "Selling & Business"
+  },
+  {
+    "at": "2026-11-26T23:02:06.673Z",
+    "kind": "info",
+    "title": "How can I verify if a health tip on WhatsApp is medically accurate?",
+    "slug": "how-can-i-verify-if-a-health-tip-on-whatsapp-is-medically-accurate",
+    "status": "published",
+    "reason": "Verify & Learn"
+  },
+  {
+    "at": "2026-11-27T01:36:30.350Z",
+    "kind": "tools",
+    "title": "Which CRM is a good fit for a small Indian service-based business?",
+    "slug": "which-crm-is-a-good-fit-for-a-small-indian-service-based-business",
+    "status": "published",
+    "reason": "Productivity & SaaS"
+  },
+  {
+    "at": "2026-11-27T04:41:00.386Z",
+    "kind": "network",
+    "title": "How to convert a scanned PDF to a smaller image for WhatsApp?",
+    "slug": "how-to-convert-a-scanned-pdf-to-a-smaller-image-for-whatsapp",
+    "status": "draft",
+    "reason": "Images & Everyday"
+  },
+  {
+    "at": "2026-11-27T06:49:26.148Z",
+    "kind": "discover",
+    "title": "Should I buy SaaS or hire a developer to build a custom tool?",
+    "slug": "should-i-buy-saas-or-hire-a-developer-to-build-a-custom-tool",
+    "status": "draft",
+    "reason": "Choosing Services"
+  },
+  {
+    "at": "2026-11-27T10:00:04.973Z",
+    "kind": "products",
+    "title": "Should you choose earbuds with stem design or stemless for a secure fit?",
+    "slug": "should-you-choose-earbuds-with-stem-design-or-stemless-for-a-secure-fit",
+    "status": "draft",
+    "reason": "Audio"
+  },
+  {
+    "at": "2026-11-27T22:52:43.691Z",
+    "kind": "info",
+    "title": "How can I teach my parents to make video calls safely?",
+    "slug": "how-can-i-teach-my-parents-to-make-video-calls-safely",
+    "status": "published",
+    "reason": "Digital Life"
+  },
+  {
+    "at": "2026-11-28T01:38:38.382Z",
+    "kind": "tools",
+    "title": "How can I protect private client data when using AI chatbots for work?",
+    "slug": "how-can-i-protect-private-client-data-when-using-ai-chatbots-for-work",
+    "status": "draft",
+    "reason": "AI Assistants"
+  },
+  {
+    "at": "2026-11-28T04:37:07.249Z",
+    "kind": "network",
+    "title": "How to convert a photo to a specific pixel size for ID card printing?",
+    "slug": "how-to-convert-a-photo-to-a-specific-pixel-size-for-id-card-printing",
+    "status": "draft",
+    "reason": "Images & Everyday"
+  },
+  {
+    "at": "2026-11-28T06:41:26.225Z",
+    "kind": "discover",
+    "title": "When should I choose a cloud-based SaaS over custom software?",
+    "slug": "when-should-i-choose-a-cloud-based-saas-over-custom-software",
+    "status": "draft",
+    "reason": "Choosing Services"
+  }
+]

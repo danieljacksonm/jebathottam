@@ -1,0 +1,113 @@
+{
+  "tag": "ebenezerdigit-21",
+  "links": [
+    {
+      "id": "best-laptop",
+      "slug": "best-laptop",
+      "topic": "how to choose a laptop in India",
+      "searchLabel": "best laptop",
+      "audience": "someone comparing laptops for study, office work, or everyday use in India",
+      "url": "https://www.amazon.in/s?k=laptop&tag=ebenezerdigit-21",
+      "image": "/guides/laptop-commons-desk.jpg",
+      "imageAlt": "Open laptop on a desk, public-domain photo from Wikimedia Commons. Not a specific Amazon.in product.",
+      "checklist": [
+        "RAM size and whether it can be upgraded",
+        "SSD versus hard drive, and the capacity printed on the listing",
+        "display size and resolution",
+        "processor family and generation as written by the seller",
+        "battery claim and warranty period on that listing",
+        "whether the seller is Amazon or a marketplace seller"
+      ]
+    },
+    {
+      "id": "laptop-under-50000",
+      "slug": "laptop-under-50000",
+      "topic": "how to choose a laptop under a 50000 rupee budget in India",
+      "searchLabel": "laptop under 50000",
+      "audience": "students and first-time buyers with a tight budget",
+      "url": "https://www.amazon.in/s?k=laptop+under+50000&tag=ebenezerdigit-21",
+      "image": "/guides/laptop-under-50000-commons.jpg",
+      "imageAlt": "Laptop on a wooden table, public-domain photo from Wikimedia Commons. Not a specific Amazon.in product.",
+      "checklist": [
+        "the price filter on Amazon.in, because prices change",
+        "at least an SSD rather than a hard drive when the listing says so",
+        "RAM as printed on the listing",
+        "a full HD screen if the listing states the resolution",
+        "the return window and warranty text",
+        "reviews that mention heat, keyboard, and battery without treating star averages as our rating"
+      ]
+    },
+    {
+      "id": "kindle-ebooks",
+      "slug": "kindle-ebooks",
+      "topic": "how to choose Kindle ebooks on Amazon.in",
+      "searchLabel": "kindle ebooks",
+      "audience": "readers who want digital books rather than a physical copy",
+      "url": "https://www.amazon.in/s?k=kindle+ebooks&tag=ebenezerdigit-21",
+      "image": "/guides/kindle-ebooks-commons.jpg",
+      "imageAlt": "Amazon Kindle Paperwhite displaying a novel page, CC BY-SA photo from Wikimedia Commons (Wandelopa). Not a specific Amazon.in ebook listing.",
+      "checklist": [
+        "Kindle edition versus paperback on the same title",
+        "the sample or look-inside when Amazon shows one",
+        "file compatibility with the Kindle app or a Kindle device",
+        "language of the edition",
+        "whether Kindle Unlimited is mentioned on that listing",
+        "the current price on the listing, which we do not copy here"
+      ]
+    },
+    {
+      "id": "pc-software-downloads",
+      "slug": "pc-software-download",
+      "topic": "how to choose PC software downloads on Amazon.in",
+      "searchLabel": "pc software download",
+      "audience": "people buying a software licence or digital download instead of a boxed disc",
+      "url": "https://www.amazon.in/s?k=pc+software+download&tag=ebenezerdigit-21",
+      "image": "/guides/pc-software-download-commons.jpg",
+      "imageAlt": "Hand on a Windows laptop keyboard, public-domain (CC0) photo from Wikimedia Commons (www.Pixel.la). Not a specific Amazon.in software listing.",
+      "checklist": [
+        "digital delivery versus a physical box",
+        "Windows or Mac as stated on the listing",
+        "number of devices the licence mentions",
+        "subscription versus one-time purchase as written on the listing",
+        "the publisher name",
+        "how the product key or download link is delivered"
+      ]
+    },
+    {
+      "id": "antivirus-software",
+      "slug": "antivirus-software-download",
+      "topic": "how to choose antivirus software downloads in India",
+      "searchLabel": "antivirus software download",
+      "audience": "households and small offices in India choosing a security subscription for Windows, Mac, or phones",
+      "url": "https://www.amazon.in/s?k=antivirus+software+download&tag=ebenezerdigit-21",
+      "image": "/guides/antivirus-software-download-commons.jpg",
+      "imageAlt": "Padlock resting on a laptop keyboard, CC BY 2.0 photo by Yuri Samoilov from Wikimedia Commons. Not a specific Amazon.in antivirus listing.",
+      "checklist": [
+        "whether built-in protection such as Microsoft Defender is already enough",
+        "number of devices covered and what the listing means by user",
+        "subscription length printed on the listing",
+        "which operating systems the listing names",
+        "digital code or key card, and new licence or renewal",
+        "auto-renewal terms and the seller and publisher name"
+      ]
+    },
+    {
+      "id": "photo-video-software",
+      "slug": "photo-video-editing-software",
+      "topic": "how to choose photo and video editing software downloads on Amazon.in",
+      "searchLabel": "photo video editing software download",
+      "audience": "creators and students in India comparing photo or video editing software licences",
+      "url": "https://www.amazon.in/s?k=photo+video+editing+software+download&tag=ebenezerdigit-21",
+      "image": "/guides/photo-video-editing-software-commons.jpg",
+      "imageAlt": "Video editing colour keyboard and Yamaha AW4416 workstation on a desk, CC0 photo by Ben2742 from Wikimedia Commons (via Pixabay). Not a specific Amazon.in software listing.",
+      "checklist": [
+        "photo, video, or both, as the listing describes",
+        "subscription versus perpetual licence if stated",
+        "Windows or Mac support on the listing",
+        "device or user count printed by the seller",
+        "digital code versus key card delivery",
+        "new licence versus renewal or upgrade"
+      ]
+    }
+  ]
+}

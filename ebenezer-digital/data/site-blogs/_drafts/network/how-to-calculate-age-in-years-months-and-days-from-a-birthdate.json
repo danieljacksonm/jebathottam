@@ -1,0 +1,41 @@
+{
+  "kind": "network",
+  "slug": "how-to-calculate-age-in-years-months-and-days-from-a-birthdate",
+  "title": "How to calculate age in years, months, and days from a birthdate?",
+  "excerpt": "Learn the exact method to find your age in years, months, and days. This guide covers the manual math, common mistakes, and how to use free online tools for quick, accurate results for forms or records.",
+  "body": "**Quick answer:** Subtract your birth year, month, and day from the current date. If the current day is smaller than your birth day, borrow one month and add the previous month’s days. The result is your exact age in years, months, and days.\n\nYou often need this breakdown for school forms, job applications, or insurance paperwork. A simple year difference is not enough. The steps below show you how to do it by hand and how to let a free tool do it for you.\n\n## Simple details\n\n- The formula works on three separate subtractions: years, months, days.\n- Borrow one month when the current day is less than the birth day.\n- Leap years add a day to February; tools handle this automatically.\n- Official forms usually ask for the full breakdown, not just years.\n- A free online calculator removes the chance of arithmetic errors.\n\n## How to calculate manually\n\nFollow these four steps on paper or in a spreadsheet. The logic is plain subtraction with a single borrowing rule.\n\n1. Write today’s date as year, month, day.\n2. Subtract the birth year from the current year → provisional years.\n3. Subtract the birth month from the current month → provisional months.\n4. Compare the current day with the birth day. If the current day is equal or larger, keep the months. If it is smaller, reduce the months by one and add the number of days in the previous month to the day difference.\n\n### Illustrative examples\n\n- Born 15 June 1990, today 12 Nov 2026 → 36 years, 4 months, 28 days.\n- Born 31 Jan 2000, today 28 Feb 2026 → 26 years, 0 months, 28 days (borrow one month, February has 28 days).\n- Born 29 Feb 1992, today 1 Mar 2026 (non‑leap year) → 34 years, 0 months, 1 day (tool treats 29 Feb as 28 Feb).\n\n## Use the free age calculator\n\nAn online tool does the same math instantly and handles leap‑year rules for you.\n\n1. Open the [age calculator](https://ebenezerdigital.net/tools/age-calculator).\n2. Enter your date of birth in the shown format (day, month, year).\n3. The “as of” field defaults to today; change it if you need a past or future reference date.\n4. Press calculate. The result shows years, months, days, and total days.\n\nYou can also try the [date calculator](https://ebenezerdigital.net/tools/date-calculator) for the same purpose.\n\n## Reality check\n\n- Tools use the Gregorian calendar; other calendars will give different results.\n- February 29 is treated as 28 Feb or 1 Mar in non‑leap years depending on the tool.\n- The output is a mathematical figure, not legal proof. Verify with an official document when required.\n\n## Who this is for and who should skip\n\n### Ideal users\n\n- Students filling admission forms that demand exact age.\n- HR staff updating employee records for benefits or retirement.\n- Parents checking eligibility for sports categories or school entry.\n\n### Who should skip\n\n- Anyone who only needs a rough year count.\n- Users working with historic or non‑Gregorian dates; they need specialised software.\n\n## Verdict\n\nManual calculation works if you are careful, but the free calculator is faster and eliminates borrowing errors. Use the tool for any official form; keep a screenshot for your records.\n\n## Quick checklist before you submit\n\n- Confirm the date format (day‑month‑year) matches the tool.\n- Verify the “as of” date is the one required by the form.\n- Read the result: years, months, days should all be non‑negative.\n- Save or print the output for future reference.\n- Cross‑check with a birth certificate or ID for legal submissions.\n\n## Frequently asked questions\n\n### Does the calculator handle leap years?\n\nYes. It adds the extra day in February automatically and follows a consistent rule for 29 Feb birthdays.\n\n### Can I calculate age for a future date?\n\nYes. Change the “as of” field to any future date and the tool will recompute the breakdown.\n\n### Is the result legally binding?\n\nNo. It is a mathematical aid. For legal matters, present an official birth document.\n\n### What if I only know the birth year?\n\nYou can only estimate the age. Exact months and days require the full date.\n\n## Summary\n\n- Subtract year, month, day; borrow a month when the day is smaller.\n- Leap years are handled automatically by the calculator.\n- Use the free age calculator for speed and accuracy.\n- Always double‑check the input format and reference date.\n- Keep a copy of the result for any official requirement.",
+  "category": "Images & Everyday",
+  "tags": [
+    "age calculator",
+    "date of birth",
+    "date math",
+    "online tools",
+    "everyday math"
+  ],
+  "seoTitle": "Calculate Age in Years, Months, and Days",
+  "seoDescription": "Find your exact age in years, months, and days. Learn the simple math method and use free online tools for quick, accurate results for official forms.",
+  "author": "Ebenezer Free Tools Editorial",
+  "publishedAt": "2026-11-12T05:07:03.112Z",
+  "updatedAt": "2026-11-12T05:07:03.112Z",
+  "status": "draft",
+  "words": 708,
+  "provider": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "gate": {
+    "words": 708,
+    "h2": 9,
+    "faqQs": 4,
+    "avgSent": 10.9,
+    "ownLinks": 2,
+    "maxSim": 0.002,
+    "maxWith": "journal:how-do-i-switch-from-a-traditional-meter-to-a-prepaid-smart-meter",
+    "reviewed": false,
+    "problems": [
+      "too short: 704 words (min 1200) — add depth: explanation, examples, steps",
+      "only 3 main \"## \" sections besides FAQ/Summary (need 4-7)",
+      "only 10 paragraphs — it reads like a wall of text; use more, shorter paragraphs",
+      "only 2 contractions — write naturally (it's, don't, you'll, isn't)",
+      "mentions a year: 1990"
+    ]
+  },
+  "journal": []
+}

@@ -2,22 +2,34 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/site-url";
 import { SITE_NAV } from "@/lib/site-nav";
+import { SITE_EMAIL } from "@/lib/site-contact";
 import { SiteContactLinks } from "@/components/SiteContactLinks";
 import { SiteLegalLinks } from "@/components/SiteLegalLinks";
 import { SaasHeader } from "./SaasHeader";
 import { EcosystemFooter } from "@/components/EcosystemFooter";
 import { BILLING_LOGIN_PATH, BILLING_REGISTER_PATH } from "@/lib/billing-url";
 import "./saas.css";
+import { outboundAnchorProps } from "@/lib/outbound-link";
+import { resolveRequestLocale } from "@/lib/i18n/request-locale";
+import { saasLandingCopy } from "@/lib/i18n/saas-landing";
+import { canonicalFor } from "@/lib/site-url";
 
-export const metadata: Metadata = pageMetadata({
-  title: "Yegova Billing | Free Cloud Billing for Traders & Shops",
-  description:
-    "Yegova Billing is free cloud billing for Indian shops — GST invoices, stock, party ledger, thermal print, and reports. No credit card needed.",
-  path: "/saas",
-});
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = resolveRequestLocale();
+  const copy = saasLandingCopy(locale);
+  const en = canonicalFor("/saas", "en");
+  const canonical = canonicalFor("/saas", locale);
+  return pageMetadata({
+    title: copy.metaTitle,
+    description: copy.metaDescription,
+    path: "/saas",
+  });
+}
 
 const BILLING_URL = BILLING_LOGIN_PATH;
 const REGISTER_URL = BILLING_REGISTER_PATH;
+/** "Coming soon" plans: ask to be notified by email — never open the sign-in form. */
+const NOTIFY_URL = `mailto:${SITE_EMAIL}?subject=${encodeURIComponent("Notify me: Eben Billing plans")}`;
 
 const features = [
   {
@@ -47,23 +59,23 @@ const features = [
 ];
 
 export default function SaasLandingPage() {
+  const locale = resolveRequestLocale();
+  const copy = saasLandingCopy(locale);
+  const features = copy.features;
   return (
-    <main className="saas-root">
+    <main className="saas-root" lang={locale}>
       <SaasHeader />
 
       <section className="saas-hero">
-        <p className="saas-kicker">Free cloud billing for Indian shops</p>
-        <h1>Yegova Billing</h1>
-        <p className="saas-lead">
-          Invoices, GST reports, stock, party ledger, and thermal print — built for traders who need a calm,
-          clear counter tool. Free to start. No credit card.
-        </p>
+        <p className="saas-kicker">{copy.kicker}</p>
+        <h1>{copy.brand}</h1>
+        <p className="saas-lead">{copy.lead}</p>
         <div className="saas-cta-row">
           <a className="saas-btn saas-btn-gold" href={REGISTER_URL}>
-            Start free
+            {copy.ctaStart}
           </a>
           <a className="saas-btn saas-btn-ghost" href={BILLING_URL}>
-            Sign in to your shop
+            {copy.ctaLogin}
           </a>
         </div>
 
@@ -78,11 +90,8 @@ export default function SaasLandingPage() {
       </section>
 
       <section className="saas-section">
-        <h2>What your shop gets</h2>
-        <p className="saas-sub">
-          Built for kirana stores, mobile shops, travel desks, and small traders who need billing without
-          complicated software.
-        </p>
+        <h2>{copy.shopGets}</h2>
+        <p className="saas-sub">{copy.shopGetsSub}</p>
         <div className="saas-grid">
           {features.map((f) => (
             <article key={f.title} className="saas-card">
@@ -94,30 +103,30 @@ export default function SaasLandingPage() {
       </section>
 
       <section className="saas-section saas-section-soft">
-        <h2>Start in three steps</h2>
+        <h2>{copy.stepsTitle}</h2>
         <ol className="saas-steps">
           <li>
             <strong>1</strong>
-            <span>Register your shop</span>
+            <span>{copy.step1}</span>
           </li>
           <li>
             <strong>2</strong>
-            <span>Add products and customers</span>
+            <span>{copy.step2}</span>
           </li>
           <li>
             <strong>3</strong>
-            <span>Create your first invoice</span>
+            <span>{copy.step3}</span>
           </li>
         </ol>
         <a className="saas-btn saas-btn-gold" href={REGISTER_URL}>
-          Create free shop account
+          {copy.ctaAccount}
         </a>
       </section>
 
       <section className="saas-section">
-        <h2>SEO guides</h2>
+        <h2>{copy.guidesTitle}</h2>
         <p className="saas-lead" style={{ maxWidth: "42rem", marginBottom: "1rem" }}>
-          Learn how Yegova Billing helps Indian shops with GST invoices, stock, and thermal print.
+          {copy.guidesLead}
         </p>
         <div className="flex flex-wrap gap-3">
           <Link href="/saas/gst-billing" className="saas-btn saas-btn-ghost">
@@ -133,19 +142,19 @@ export default function SaasLandingPage() {
         <h2>Plans</h2>
         <div className="saas-grid saas-grid-3">
           <article className="saas-card">
-            <h3>Free trial</h3>
-            <p>Use the core billing tools free. No card required to begin.</p>
+            <h3>{copy.planFree}</h3>
+            <p>{copy.planFreeDesc}</p>
             <a href={REGISTER_URL}>Start free</a>
           </article>
           <article className="saas-card">
-            <h3>Online plan</h3>
-            <p>Cloud sync, multi-device access, and team seats — coming soon.</p>
-            <a href={BILLING_URL}>Get notified</a>
+            <h3>{copy.planOnline}</h3>
+            <p>{copy.planOnlineDesc}</p>
+            <a href={NOTIFY_URL}>{copy.getNotified}</a>
           </article>
           <article className="saas-card">
-            <h3>Offline plan</h3>
-            <p>Work without internet and sync later — coming soon.</p>
-            <a href={BILLING_URL}>Get notified</a>
+            <h3>{copy.planOffline}</h3>
+            <p>{copy.planOfflineDesc}</p>
+            <a href={NOTIFY_URL}>{copy.getNotified}</a>
           </article>
         </div>
       </section>
@@ -154,11 +163,11 @@ export default function SaasLandingPage() {
       <footer className="saas-foot">
         <SiteContactLinks className="saas-contact" linkClassName="saas-contact-link" />
         <p>
-          <Link href={SITE_NAV.store}>Browse store kits</Link>
+          <Link href={SITE_NAV.store} {...outboundAnchorProps(SITE_NAV.store, "saas")}>{copy.browseKits}</Link>
           {" · "}
-          <Link href={SITE_NAV.home}>Ebenezer Digital</Link>
+          <Link href={SITE_NAV.home} {...outboundAnchorProps(SITE_NAV.home, "saas")}>Ebenezer Digital</Link>
         </p>
-        <p className="saas-copy">© {new Date().getFullYear()} Ebenezer Digital · Yegova Billing</p>
+        <p className="saas-copy">© {new Date().getFullYear()} Ebenezer Digital · Eben Billing</p>
         <SiteLegalLinks className="saas-copy mt-2" linkClassName="saas-contact-link" />
       </footer>
     </main>

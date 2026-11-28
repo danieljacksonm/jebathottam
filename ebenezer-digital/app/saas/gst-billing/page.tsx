@@ -1,16 +1,26 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { pageMetadata } from "@/lib/site-url";
+import { NETWORK_URL, pageMetadata } from "@/lib/site-url";
 import { SaasHeader } from "../SaasHeader";
 import { BILLING_LOGIN_PATH, BILLING_REGISTER_PATH } from "@/lib/billing-url";
 import "../saas.css";
 
-export const metadata: Metadata = pageMetadata({
-  title: "GST Billing Software for Small Business | Yegova Billing",
+// The saas host (separate Yegova app) has no /gst-billing page, so canonicalise to the
+// Eben-side copy on ebenezerdigital.net instead of a 404 on saas.ebenezerdigital.com.
+const CANONICAL = `${NETWORK_URL}/saas/gst-billing`;
+const baseMetadata = pageMetadata({
+  title: "GST Billing Software for Small Business | Eben Billing",
   description:
     "Free cloud GST billing for Indian shops — invoices, stock, party ledger, CGST/SGST reports, and thermal print. Built for retail and traders.",
   path: "/saas/gst-billing",
 });
+
+export const metadata: Metadata = {
+  ...baseMetadata,
+  metadataBase: new URL(NETWORK_URL),
+  alternates: { canonical: CANONICAL, languages: { en: CANONICAL, "x-default": CANONICAL } },
+  openGraph: { ...baseMetadata.openGraph, url: CANONICAL },
+};
 
 export default function GstBillingPage() {
   return (
@@ -20,7 +30,7 @@ export default function GstBillingPage() {
         <p className="saas-kicker">Capability</p>
         <h1>GST billing software for small business</h1>
         <p className="saas-lead">
-          Yegova Billing helps Indian shops create GST invoices, track stock, manage party ledgers, and print on
+          Eben Billing helps Indian shops create GST invoices, track stock, manage party ledgers, and print on
           thermal or A4 — without a credit card to start.
         </p>
         <div className="saas-cta-row">

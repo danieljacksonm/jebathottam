@@ -2,14 +2,8 @@
 
 import { createContext, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { NewsArticle, NewsNavId } from "../data";
-import { localeFromPathname } from "@/lib/i18n/locale-utils";
+import { useRequestLocale } from "@/lib/i18n/use-shell-messages";
 
-function newsLocaleQuery(): string {
-  const path = typeof window === "undefined" ? "/" : window.location.pathname;
-  return `locale=${localeFromPathname(path)}`;
-}
-
-const CACHE_KEY = "eben-news-cache-v6";
 const POLL_MS = 90_000;
 const PAGE = 120;
 
@@ -65,14 +59,21 @@ export function NewsProvider({
   const [updatedAt, setUpdatedAt] = useState<string>(initialUpdatedAt);
   const articlesRef = useRef(initialArticles);
   articlesRef.current = articles;
+  const locale = useRequestLocale();
+  const cacheKey = `eben-news-cache-v6-${locale}`;
+  const withLocale = (path: string) => {
+    const url = new URL(path, "http://local");
+    url.searchParams.set("locale", locale);
+    return `${url.pathname}${url.search}`;
+  };
 
   const refreshNews = async () => {
     const since = articlesRef.current[0]?.publishedAt || "";
     setRefreshing(true);
     try {
       const url = since
-        ? `/api/news?limit=${PAGE}&since=${encodeURIComponent(since)}&${newsLocaleQuery()}`
-        : `/api/news?limit=${PAGE}&${newsLocaleQuery()}`;
+        ? withLocale(`/api/news?limit=${PAGE}&since=${encodeURIComponent(since)}`)
+        : withLocale(`/api/news?limit=${PAGE}`);
       const res = await fetch(url, { cache: "no-store" });
       const data = await res.json();
       const items = Array.isArray(data.items) ? (data.items as NewsArticle[]) : [];
@@ -92,7 +93,7 @@ export function NewsProvider({
 
   const loadMore = async () => {
     const offset = articlesRef.current.length;
-    const res = await fetch(`/api/news?limit=${PAGE}&offset=${offset}&${newsLocaleQuery()}`, { cache: "no-store" });
+    const res = await fetch(withLocale(`/api/news?limit=${PAGE}&offset=${offset}`), { cache: "no-store" });
     const data = await res.json();
     const items = Array.isArray(data.items) ? (data.items as NewsArticle[]) : [];
     setHasMore(Boolean(data.hasMore) && items.length > 0);
@@ -108,7 +109,6 @@ export function NewsProvider({
     let hasWarmCache = initialArticles.length > 0;
 
     try {
-      const cacheKey = `${CACHE_KEY}-${localeFromPathname(window.location.pathname)}`;
       const raw = localStorage.getItem(cacheKey);
       if (raw) {
         const parsed = JSON.parse(raw) as { items?: NewsArticle[]; updatedAt?: string };
@@ -129,7 +129,7 @@ export function NewsProvider({
 
     const load = (first = false) => {
       if (first && initialArticles.length === 0 && !hasWarmCache) setLoading(true);
-      fetch(`/api/news?limit=${PAGE}&locale=${localeFromPathname(window.location.pathname)}`, { cache: "no-store" })
+      fetch(withLocale(`/api/news?limit=${PAGE}`), { cache: "no-store" })
         .then((r) => r.json())
         .then((data) => {
           if (!alive) return;
@@ -139,10 +139,7 @@ export function NewsProvider({
             setArticles(items);
             setUpdatedAt(latestStamp(items));
             try {
-              localStorage.setItem(
-                `${CACHE_KEY}-${localeFromPathname(window.location.pathname)}`,
-                JSON.stringify({ items, updatedAt: latestStamp(items) })
-              );
+              localStorage.setItem(cacheKey, JSON.stringify({ items, updatedAt: latestStamp(items) }));
             } catch {
               /* ignore */
             }
@@ -156,7 +153,10 @@ export function NewsProvider({
         });
     };
 
-    load(true);
+    // The layout already server-rendered the first page: don't refetch it during load,
+    // just refresh once the page has settled.
+    const deferred = initialArticles.length ? window.setTimeout(() => load(), 20000) : 0;
+    if (!initialArticles.length) load(true);
     const timer = window.setInterval(() => void refreshNews(), POLL_MS);
     const onVisible = () => {
       if (document.visibilityState === "visible") void refreshNews();
@@ -166,10 +166,11 @@ export function NewsProvider({
     return () => {
       alive = false;
       window.clearInterval(timer);
+      if (deferred) window.clearTimeout(deferred);
       document.removeEventListener("visibilitychange", onVisible);
       window.removeEventListener("focus", onVisible);
     };
-  }, []);
+  }, [locale, cacheKey]);
 
   const value = useMemo(
     () => ({

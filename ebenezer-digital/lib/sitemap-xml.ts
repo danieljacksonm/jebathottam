@@ -18,17 +18,24 @@ function safeIsoDate(value: Date | string | number | undefined): string | null {
   return d.toISOString();
 }
 
-/** Build GSC-safe urlset. Always sets hreflang en + x-default equal to `<loc>`. */
+/**
+ * Build GSC-safe urlset with xhtml hreflang cluster.
+ * Prefer explicit alternates.languages.en / x-default when present so locale
+ * sitemaps can keep <loc> on /ta|/hi while en + x-default stay unprefixed English.
+ * Fall back to self-referencing <loc> only when en is missing (English chunks).
+ */
 export function buildUrlsetXml(entries: Entry[]): string {
   const urls = entries
     .filter((entry) => typeof entry.url === "string" && entry.url.length > 0)
     .map((entry) => {
     const loc = escapeXml(entry.url);
     const langs = entry.alternates?.languages;
-    // Prefer explicit en if present and matching; otherwise always self-reference loc
-    const en = langs?.en && langs.en === entry.url ? langs.en : entry.url;
+    const en =
+      typeof langs?.en === "string" && langs.en.length > 0 ? langs.en : entry.url;
     const xDefault =
-      langs?.["x-default"] && langs["x-default"] === en ? langs["x-default"] : en;
+      typeof langs?.["x-default"] === "string" && langs["x-default"].length > 0
+        ? langs["x-default"]
+        : en;
 
     const extraLocales = langs
       ? (Object.entries(langs).filter(

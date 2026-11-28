@@ -9,11 +9,16 @@ import { SITE_NAV } from "@/lib/site-nav";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { siteChrome } from "@/lib/i18n/site-chrome";
 import { useRequestLocale } from "@/lib/i18n/use-shell-messages";
+import { newsHomeHref } from "@/lib/news-url";
+import { useHostPages } from "@/lib/i18n/use-host-pages";
+import { outboundAnchorProps } from "@/lib/outbound-link";
 
 export function NewsNav() {
   const { setSearchOpen, menuOpen, setMenuOpen, setActiveNav, activeNav, refreshNews, refreshing } = useNews();
   const [solid, setSolid] = useState(false);
-  const t = siteChrome(useRequestLocale());
+  const newsLocale = useRequestLocale();
+  const t = siteChrome(newsLocale);
+  const n = useHostPages().news;
 
   useEffect(() => {
     const onScroll = () => setSolid(window.scrollY > 24);
@@ -43,10 +48,13 @@ export function NewsNav() {
             <span className="hidden sm:inline">{t.menu}</span>
           </button>
 
-          <Link href="/blog/news" className="flex flex-col items-center" data-cursor="HOME" aria-label="Ebenezer News home">
-            <span className="text-[9px] font-semibold uppercase tracking-[0.42em] text-[var(--n-gold)]">The</span>
-            <span className="news-display text-[17px] tracking-[0.12em] sm:text-[22px]">
-              Ebenezer News
+          <Link href={newsHomeHref(newsLocale)} className="flex items-center gap-2" data-cursor="HOME">
+            <img src="/brand/eben-mark.svg" alt="" width={28} height={28} className="h-7 w-7 rounded-md" />
+            <span className="flex flex-col items-center">
+              <span className="text-[9px] font-semibold uppercase tracking-[0.42em] text-[var(--n-gold)]">The</span>
+              <span className="news-display text-[17px] tracking-[0.12em] sm:text-[22px]">
+                Ebenezer News
+              </span>
             </span>
           </Link>
 
@@ -110,7 +118,7 @@ export function NewsNav() {
       {menuOpen && (
         <div className="fixed inset-0 z-[92] bg-[var(--n-paper)] px-6 py-8">
           <div className="mb-10 flex items-center justify-between">
-            <p className="news-kicker text-[var(--n-live)]">Sections</p>
+            <p className="news-kicker text-[var(--n-live)]">{n.sectionsMenu}</p>
             <button type="button" onClick={() => setMenuOpen(false)} aria-label="Close menu">
               <X className="h-6 w-6" />
             </button>
@@ -131,13 +139,13 @@ export function NewsNav() {
             ))}
           </div>
           <div className="mt-12 space-y-3 text-sm text-[var(--n-muted)]">
-            <Link href={`${SITE_NAV.ai}?mode=news`} onClick={() => setMenuOpen(false)} className="block text-[var(--n-live)]">
+            <Link href={`${SITE_NAV.ai}?mode=news`} onClick={() => setMenuOpen(false)} className="block text-[var(--n-live)]" {...outboundAnchorProps(`${SITE_NAV.ai}?mode=news`, "news")}>
               Ask Eben AI
             </Link>
-            <Link href={SITE_NAV.journal} onClick={() => setMenuOpen(false)}>
-              Journal
+            <Link href={SITE_NAV.journal} onClick={() => setMenuOpen(false)} {...outboundAnchorProps(SITE_NAV.journal, "news")}>
+              {n.journalLink}
             </Link>
-            <Link href={SITE_NAV.store} onClick={() => setMenuOpen(false)} className="block">
+            <Link href={SITE_NAV.store} onClick={() => setMenuOpen(false)} className="block" {...outboundAnchorProps(SITE_NAV.store, "news")}>
               Store
             </Link>
             <a href={SITE_NAV.newsRss} className="block">
@@ -161,7 +169,7 @@ export function NewsNav() {
             <a href="/api/news/ical" className="block">
               iCal
             </a>
-            <Link href={SITE_NAV.home} className="block">
+            <Link href={SITE_NAV.home} className="block" {...outboundAnchorProps(SITE_NAV.home, "news")}>
               Studio
             </Link>
           </div>

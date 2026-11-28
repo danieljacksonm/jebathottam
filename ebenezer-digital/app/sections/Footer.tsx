@@ -1,10 +1,16 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { SITE_EMAIL, SITE_PHONE_DISPLAY, SITE_PHONE_TEL, SITE_WHATSAPP_URL } from "@/lib/site-contact";
+import { useHostPages } from "@/lib/i18n/use-host-pages";
 import { SITE_NAV } from "@/lib/site-nav";
+import { outboundAnchorProps } from "@/lib/outbound-link";
+import { useSiteKind } from "@/components/SiteKindProvider";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
+import { SocialIconLinks } from "@/components/SocialIconLinks";
+import { defaultFooterSocialHrefs } from "@/lib/social-profiles";
 import { useLocalePath, useShellMessages, useStudioSiteCopy } from "@/lib/i18n/use-shell-messages";
 
 const TwitterXIcon = () => (
@@ -28,23 +34,42 @@ const InstagramIcon = () => (
   </svg>
 );
 
+const _defaults = defaultFooterSocialHrefs();
 const socialLinks = [
-  { icon: TwitterXIcon, href: "", label: "Twitter" },
+  { icon: TwitterXIcon, href: _defaults.x, label: "Twitter" },
   { icon: LinkedinIcon, href: "", label: "LinkedIn" },
   { icon: GithubIcon, href: "", label: "GitHub" },
-  { icon: InstagramIcon, href: "", label: "Instagram" },
+  { icon: InstagramIcon, href: _defaults.instagram, label: "Instagram" },
 ];
 
 function isRealUrl(href?: string) {
   return Boolean(href && href !== "#" && /^https?:\/\//i.test(href));
 }
 
-export default function Footer() {
+export type FooterSettings = {
+  siteName?: string;
+  siteDescription?: string;
+  socialLinks?: { twitter?: string; linkedin?: string; github?: string; instagram?: string };
+};
+
+function socialFrom(s: FooterSettings["socialLinks"] = {}) {
+  const d = defaultFooterSocialHrefs();
+  return [
+    { icon: TwitterXIcon, href: s.twitter || d.x, label: "Twitter" },
+    { icon: LinkedinIcon, href: s.linkedin || "", label: "LinkedIn" },
+    { icon: GithubIcon, href: s.github || "", label: "GitHub" },
+    { icon: InstagramIcon, href: s.instagram || d.instagram, label: "Instagram" },
+  ];
+}
+
+export default function Footer({ settings }: { settings?: FooterSettings } = {}) {
   const copy = useStudioSiteCopy();
+  const host = useHostPages();
   const f = copy.footer;
   const t = useShellMessages();
   const common = copy.common;
   const lp = useLocalePath();
+  const siteKind = useSiteKind();
 
   const footerLinks = {
     services: [
@@ -54,8 +79,9 @@ export default function Footer() {
       { label: f.linkVirtualAssist, href: lp("/services#digital") },
     ],
     company: [
-      { label: f.linkAbout, href: lp("/about") },
+      { label: f.linkAbout, href: lp("/why") },
       { label: f.linkWork, href: lp("/work") },
+      { label: "Pricing", href: lp("/pricing") },
       { label: f.linkCaseStudies, href: lp("/case-studies") },
       { label: f.linkProducts, href: lp("/products-overview") },
       { label: f.linkMedia, href: lp("/media") },
@@ -80,26 +106,29 @@ export default function Footer() {
     ],
   };
 
-  const [siteName, setSiteName] = useState("Ebenezer");
-  const [siteDescription, setSiteDescription] = useState(f.defaultDescription);
-  const [dynamicSocial, setDynamicSocial] = useState(socialLinks);
+  const [siteName, setSiteName] = useState(settings?.siteName || "Ebenezer");
+  const [siteDescription, setSiteDescription] = useState(settings?.siteDescription || f.defaultDescription);
+  const [dynamicSocial, setDynamicSocial] = useState(settings ? socialFrom(settings.socialLinks) : socialLinks);
 
   useEffect(() => {
+    // Server-rendered settings (studio pages) make the client fetch unnecessary.
+    if (settings) return;
     fetch("/api/content")
       .then((r) => r.json())
       .then((data) => {
         if (data.settings?.siteName) setSiteName(data.settings.siteName);
         if (data.settings?.siteDescription) setSiteDescription(data.settings.siteDescription);
         const s = data.settings?.socialLinks || {};
+        const d = defaultFooterSocialHrefs();
         setDynamicSocial([
-          { icon: TwitterXIcon, href: s.twitter || "", label: "Twitter" },
+          { icon: TwitterXIcon, href: s.twitter || d.x, label: "Twitter" },
           { icon: LinkedinIcon, href: s.linkedin || "", label: "LinkedIn" },
           { icon: GithubIcon, href: s.github || "", label: "GitHub" },
-          { icon: InstagramIcon, href: s.instagram || "", label: "Instagram" },
+          { icon: InstagramIcon, href: s.instagram || d.instagram, label: "Instagram" },
         ]);
       })
       .catch(() => {});
-  }, []);
+  }, [settings]);
 
   return (
     <footer className="relative overflow-hidden border-t border-[var(--st-line,#1f1f20)] bg-[#050505]">
@@ -123,23 +152,22 @@ export default function Footer() {
 
         <div className="mt-16 grid grid-cols-2 gap-10 md:grid-cols-5">
           <div>
-            <Link href={lp("/")} className="font-display text-lg text-white">
+            <Link href={lp("/")} className="inline-flex items-center gap-2 font-display text-lg text-white">
+              <Image src="/brand/eben-mark.svg" alt="" width={28} height={28} className="h-7 w-7 rounded-md" />
               {siteName.replace(/\s*Digital.*$/i, "") || "Ebenezer"}
             </Link>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-[var(--st-muted,#8d887e)]">{siteDescription}</p>
-            <div className="mt-5 flex gap-3">
-              {dynamicSocial.filter((s) => isRealUrl(s.href)).map((social) => (
-                <a
-                  key={social.label}
-                  href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-white/40 hover:text-white"
-                  aria-label={social.label}
-                >
-                  <social.icon />
-                </a>
-              ))}
+            <div className="mt-5">
+              <SocialIconLinks
+                overrides={{
+                  twitter: dynamicSocial.find((s) => s.label === "Twitter")?.href,
+                  linkedin: dynamicSocial.find((s) => s.label === "LinkedIn")?.href,
+                  github: dynamicSocial.find((s) => s.label === "GitHub")?.href,
+                  instagram: dynamicSocial.find((s) => s.label === "Instagram")?.href || defaultFooterSocialHrefs().instagram,
+                  youtube: defaultFooterSocialHrefs().youtube,
+                  x: defaultFooterSocialHrefs().x,
+                }}
+              />
             </div>
           </div>
           <div>
@@ -147,7 +175,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2">
               {footerLinks.services.map((link) => (
                 <li key={link.label}>
-                  <Link href={link.href} className="text-sm text-white/60 hover:text-white">
+                  <Link href={link.href} {...outboundAnchorProps(link.href, siteKind)} className="text-sm text-white/60 hover:text-white">
                     {link.label}
                   </Link>
                 </li>
@@ -159,7 +187,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2">
               {footerLinks.ecosystem.map((link) => (
                 <li key={link.label}>
-                  <Link href={link.href} className="text-sm text-white/60 hover:text-white">
+                  <Link href={link.href} {...outboundAnchorProps(link.href, siteKind)} className="text-sm text-white/60 hover:text-white">
                     {link.label}
                   </Link>
                 </li>
@@ -171,7 +199,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2">
               {footerLinks.company.map((link) => (
                 <li key={link.label}>
-                  <Link href={link.href} className="text-sm text-white/60 hover:text-white">
+                  <Link href={link.href} {...outboundAnchorProps(link.href, siteKind)} className="text-sm text-white/60 hover:text-white">
                     {link.label}
                   </Link>
                 </li>
@@ -183,7 +211,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2">
               {footerLinks.support.map((link) => (
                 <li key={link.label}>
-                  <Link href={link.href} className="text-sm text-white/60 hover:text-white">
+                  <Link href={link.href} {...outboundAnchorProps(link.href, siteKind)} className="text-sm text-white/60 hover:text-white">
                     {link.label}
                   </Link>
                 </li>
@@ -194,12 +222,20 @@ export default function Footer() {
             </p>
             <p className="mt-1 text-sm text-white/40">
               <a href={SITE_PHONE_TEL}>{SITE_PHONE_DISPLAY}</a>
-              {" · "}
-              <a href={SITE_WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
-                WhatsApp
-              </a>
-              {" · "}Remote / Worldwide
+              {" · "}Madurai, Tamil Nadu
             </p>
+            <nav aria-label={host.channels.heading} className="mt-5 space-y-1.5 text-sm">
+              <p className="text-[10px] uppercase tracking-[0.2em] text-white/40">{host.channels.heading}</p>
+              <a
+                href={SITE_WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block text-white/70 hover:text-white"
+              >
+                {host.channels.whatsapp}
+                <span className="mt-0.5 block text-xs text-white/40">{SITE_WHATSAPP_URL}</span>
+              </a>
+            </nav>
           </div>
         </div>
       </div>

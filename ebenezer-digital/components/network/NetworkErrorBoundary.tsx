@@ -1,6 +1,19 @@
 "use client";
 
 import { Component, type ErrorInfo, type ReactNode } from "react";
+import { useNxT } from "@/components/network/NxI18n";
+
+function Fallback({ onRetry }: { onRetry: () => void }) {
+  const t = useNxT();
+  return (
+    <div className="nx-panel">
+      <p className="nx-error">{t("Something went wrong with this tool. Please refresh and try again.")}</p>
+      <button type="button" className="nx-btn nx-btn-ghost mt-3" onClick={onRetry}>
+        {t("Try again")}
+      </button>
+    </div>
+  );
+}
 
 type Props = { children: ReactNode; fallback?: ReactNode };
 type State = { hasError: boolean };
@@ -20,14 +33,7 @@ export class NetworkErrorBoundary extends Component<Props, State> {
   render() {
     if (this.state.hasError) {
       return (
-        this.props.fallback || (
-          <div className="nx-panel">
-            <p className="nx-error">Something went wrong with this tool. Please refresh and try again.</p>
-            <button type="button" className="nx-btn nx-btn-ghost mt-3" onClick={() => this.setState({ hasError: false })}>
-              Try again
-            </button>
-          </div>
-        )
+        this.props.fallback || <Fallback onRetry={() => this.setState({ hasError: false })} />
       );
     }
     return this.props.children;

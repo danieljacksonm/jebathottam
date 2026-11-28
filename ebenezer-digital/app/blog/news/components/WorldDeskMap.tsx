@@ -3,9 +3,13 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { WORLD_DESKS, type NewsArticle } from "../data";
-import { newsHref } from "@/lib/news-url";
+import { newsHref, NEWS_STORY_LINK_PROPS } from "@/lib/news-url";
+import { useRequestLocale } from "@/lib/i18n/use-shell-messages";
+import { useHostPages } from "@/lib/i18n/use-host-pages";
 
 export function WorldDeskMap({ stories }: { stories: NewsArticle[] }) {
+  const newsLocale = useRequestLocale();
+  const n = useHostPages().news;
   const [active, setActive] = useState<(typeof WORLD_DESKS)[number]>(WORLD_DESKS[0]);
 
   const counts = useMemo(() => {
@@ -26,8 +30,8 @@ export function WorldDeskMap({ stories }: { stories: NewsArticle[] }) {
     <section id="desk-world" className="bg-[#111] px-4 py-20 text-[var(--n-paper)] sm:px-8 lg:px-12">
       <div className="mb-10 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="news-kicker text-white/50">World</p>
-          <h2 className="news-display mt-3 text-5xl sm:text-7xl">Where the desk is watching.</h2>
+          <p className="news-kicker text-white/50">{n.world}</p>
+          <h2 className="news-display mt-3 text-5xl sm:text-7xl">{n.watching}</h2>
         </div>
         <p className="max-w-sm text-sm text-white/55">
           Hover a city. See how many stories are on that desk. Click through to the lead.
@@ -82,7 +86,7 @@ export function WorldDeskMap({ stories }: { stories: NewsArticle[] }) {
             {top ? (
               <>
                 <p className="mt-6 text-sm text-white/55">Lead</p>
-                <Link href={newsHref(top)} className="mt-2 block font-serif text-2xl leading-snug" data-cursor="READ">
+                <Link href={newsHref(top, newsLocale)} {...NEWS_STORY_LINK_PROPS} className="mt-2 block font-serif text-2xl leading-snug" data-cursor="READ">
                   {top.title}
                 </Link>
                 <p className="mt-3 text-[10px] uppercase tracking-[0.18em] text-white/45">{top.sourceLabel}</p>

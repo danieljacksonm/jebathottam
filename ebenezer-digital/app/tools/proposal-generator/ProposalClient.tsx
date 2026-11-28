@@ -61,11 +61,11 @@ ul{padding-left:1.1rem} .price{font-size:1.4rem;font-weight:700;margin:.75rem 0}
     <div className="mx-auto max-w-5xl px-4 py-10">
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <div>
-          <p className="text-sm font-semibold text-sky-700">Free tool · Ebenezer Store</p>
+          <p className="text-sm font-semibold text-emerald-700">Free tool · Ebenezer Store</p>
           <h1 className="text-3xl font-bold text-slate-900">Freelance Proposal Generator</h1>
           <p className="mt-1 text-slate-600">Fill the form, print a clean client proposal. Not a tips PDF.</p>
         </div>
-        <Link href="/products/proposal-generator" className="text-sm font-medium text-sky-800 hover:underline">
+        <Link href="/products/proposal-generator" className="text-sm font-medium text-emerald-800 hover:underline">
           ← Product page
         </Link>
       </div>
@@ -128,7 +128,7 @@ ul{padding-left:1.1rem} .price{font-size:1.4rem;font-weight:700;margin:.75rem 0}
             ))}
             <button
               type="button"
-              className="text-sm font-medium text-sky-800"
+              className="text-sm font-medium text-emerald-800"
               onClick={() => setItems((list) => [...list, { id: uid(), title: "New deliverable", detail: "" }])}
             >
               + Add deliverable
@@ -138,7 +138,7 @@ ul{padding-left:1.1rem} .price{font-size:1.4rem;font-weight:700;margin:.75rem 0}
             Terms
             <textarea className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2" rows={2} value={terms} onChange={(e) => setTerms(e.target.value)} />
           </label>
-          <button type="button" onClick={printProposal} className="rounded-lg bg-sky-700 px-4 py-2.5 text-sm font-semibold text-white">
+          <button type="button" onClick={printProposal} className="rounded-lg bg-emerald-700 px-4 py-2.5 text-sm font-semibold text-white">
             Print / Save PDF
           </button>
         </form>

@@ -4,10 +4,13 @@ import { useEffect, useMemo, useState } from "react";
 
 type Heading = { id: string; text: string; level: 2 | 3 };
 
+// Keep letters/marks of every script (Tamil, Hindi…) so localized headings get usable ids.
+const HEADING_STRIP_RE = new RegExp("[^\\p{L}\\p{M}\\p{N}\\s-]", "gu");
+
 function slugifyHeading(text: string): string {
   return text
     .toLowerCase()
-    .replace(/[^a-z0-9\s-]/g, "")
+    .replace(HEADING_STRIP_RE, "")
     .trim()
     .replace(/\s+/g, "-")
     .slice(0, 60);
