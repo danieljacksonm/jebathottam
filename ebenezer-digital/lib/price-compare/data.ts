@@ -62,7 +62,11 @@ export function compare(p: PcProduct, now = Date.now()): Comparison {
       row.price = sp.price;
       row.state = "live";
     } else if (sp?.status === "out_of_stock" && now - Date.parse(sp.checkedAt) < STALE_MS) row.state = "out_of_stock";
-    else if (sp?.lastOkAt) row.state = "stale";
+    else if (sp?.lastOkPrice) {
+      // Keep the last Amazon (and other store) price on the page when a refresh is late.
+      row.price = sp.lastOkPrice;
+      row.state = "stale";
+    } else if (sp?.lastOkAt) row.state = "stale";
     if (link.kind === "search") row.linkOnly = true;
     if (s === "amazon") {
       const us = prices.amazon_us;

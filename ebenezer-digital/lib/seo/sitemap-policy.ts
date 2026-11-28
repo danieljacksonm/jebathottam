@@ -32,9 +32,29 @@ const REDIRECTING: Partial<Record<SiteKind, ReadonlySet<string>>> = {
   products: new Set(["/compare"]),
 };
 
-/** Public-path patterns whose /{locale}/… variant is locale-aware (self-canonical, translated). */
+/**
+ * Public-path patterns whose /{locale}/… variant is locale-aware (self-canonical, translated).
+ * Host homes and the SaaS capability pages render real translations and canonicalise to themselves.
+ */
 const LOCALE_AWARE: Partial<Record<SiteKind, readonly RegExp[]>> = {
   studio: [/^\/$/, /^\/services(\/[^/]+)?$/, /^\/work$/, /^\/contact$/, /^\/process$/, /^\/why$/],
+  ai: [/^\/$/],
+  tools: [/^\/$/],
+  discover: [/^\/$/],
+  saas: [/^\/$/],
+  store: [/^\/$/],
+};
+
+/**
+ * Host homes whose shell is only translated into these locales.
+ * Other published locales fall back to English, so they must not be submitted.
+ */
+const HOST_SHELL_LOCALES: Partial<Record<SiteKind, readonly string[]>> = {
+  ai: ["ta", "hi", "kn", "ml", "te", "ar"],
+  tools: ["ta", "hi", "kn", "ml", "te", "ar"],
+  discover: ["ta", "hi", "kn", "ml", "te", "ar"],
+  saas: ["ta", "hi", "ml"],
+  store: ["ta", "hi", "te", "ml", "kn", "ar", "fr", "de", "es"],
 };
 
 export function publicPathOf(url: string): string {
@@ -100,9 +120,12 @@ export function localeSitemapAllowed(kind: SiteKind, englishUrl: string, locale:
   const p = publicPathOf(englishUrl);
   if (REDIRECTING[kind]?.has(p) || UTILITY.has(p)) return false;
   if (kind === "products") {
+    if (p === "/" && (locale === "ta" || locale === "hi")) return true;
     const m = /^\/guides\/([^/]+)$/.exec(p);
     return m ? catalogGuideTranslated(m[1], locale) : false;
   }
+  const shell = HOST_SHELL_LOCALES[kind];
+  if (shell && p === "/" && !shell.includes(locale)) return false;
   return (LOCALE_AWARE[kind] || []).some((re) => re.test(p));
 }
 

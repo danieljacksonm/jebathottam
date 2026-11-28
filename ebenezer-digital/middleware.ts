@@ -78,6 +78,7 @@ function nextWithSiteKind(request: NextRequest, locale = "en"): NextResponse {
   const requestHeaders = new Headers(request.headers);
   requestHeaders.set("x-eben-site-kind", kind);
   requestHeaders.set("x-eben-locale", locale);
+  requestHeaders.set("x-eben-public-path", request.nextUrl.pathname || "/");
   const res = NextResponse.next({ request: { headers: requestHeaders } });
   return applyLocale(request, res, locale, requestHeaders);
 }
@@ -88,6 +89,7 @@ function rewriteWithLocale(request: NextRequest, url: URL, locale = "en"): NextR
   const requestHeaders = new Headers(request.headers);
   requestHeaders.set("x-eben-site-kind", kind);
   requestHeaders.set("x-eben-locale", locale);
+  requestHeaders.set("x-eben-public-path", request.nextUrl.pathname || "/");
   const res = NextResponse.rewrite(url, { request: { headers: requestHeaders } });
   return applyLocale(request, res, locale, requestHeaders);
 }
@@ -922,8 +924,9 @@ export function middleware(request: NextRequest) {
 
   // Move SaaS off path-on-.com → saas subdomain
   if (isProdStudio && (pathname === "/saas" || pathname.startsWith("/saas/"))) {
-    // Never keep the path: the saas host has no /saas/* routes (login/register handled above).
-    return absoluteRedirect(request, SAAS_URL, "/");
+    const rest =
+      pathname === "/saas" || pathname === "/saas/" ? "/" : pathname.replace(/^\/saas/, "") || "/";
+    return absoluteRedirect(request, SAAS_URL, rest);
   }
 
   // Move Discover off path-on-.com → discover subdomain
@@ -1047,6 +1050,15 @@ export function middleware(request: NextRequest) {
   }
 
   if (isSaasHost(host)) {
+    const saasPath = pathname.replace(/\/+$/, "") || "/";
+    if (saasPath === "/gst-billing" || saasPath === "/shop-inventory") {
+      const url = request.nextUrl.clone();
+      url.pathname = `/saas${saasPath}`;
+      return NextResponse.rewrite(url);
+    }
+    if (saasPath === "/saas/gst-billing" || saasPath === "/saas/shop-inventory" || saasPath === "/saas") {
+      return absoluteRedirect(request, `https://${hostName(host)}`, saasPath.replace(/^\/saas/, "") || "/");
+    }
     if (pathname === "/" || pathname === "") {
       const url = request.nextUrl.clone();
       url.pathname = "/saas";

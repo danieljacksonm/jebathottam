@@ -16,33 +16,33 @@ const WA = "WhatsApp: +91 98944 96560";
 const LAUNCH: { id: string; title: string; shot: string; caption: string }[] = [
   {
     id: "launch-business-website",
-    title: "Business Website from ₹9,999",
+    title: "Not just a vendor. Your digital friend.",
     shot: "canaan-desktop.webp",
-    caption: `I build business websites from ₹9,999. They work properly on a phone. WhatsApp and enquiry buttons are included, plus basic SEO. I can set up the domain and hosting too. I work with clients in India and overseas.\n\n${PRICING}\n${WA}\n\n#WebDesign #EbenezerDigital`,
+    caption: `Not just a vendor. Your digital friend. We stay with you until your idea reaches real customers. One plan covers SEO, the website and content. It starts around $100 a month. Pay what feels fair.\n\n${PRICING}\n${WA}\n\n#WebDesign #EbenezerDigital`,
   },
   {
     id: "launch-online-store",
-    title: "Online Store from ₹19,999",
+    title: "We stay until customers find you",
     shot: "sri-krishna-mobiles-desktop.webp",
-    caption: `I set up online stores from ₹19,999. Product catalogue, cart and checkout, or WhatsApp ordering if that fits the shop better. Payment gateway setup is included.\n\nDetails: ${PRICING}\n${WA}`,
+    caption: `We don't finish one piece and leave. Shops, stores and sites sit in the same plan. The price is not fixed. Talk to us and we will make it work.\n\n${PRICING}\n${WA}`,
   },
   {
     id: "launch-yegova-billing",
-    title: "Ebenezer billing from ₹4,999 setup",
+    title: "Billing, with us still around",
     shot: "ebenezer-saas-desktop.webp",
-    caption: `I built Ebenezer billing for shops and wholesale businesses that need invoices and stock in one place. Setup starts at ₹4,999, then a monthly plan. Used by clients in India and overseas.\n\nMore here: ${PRICING}\n${WA}`,
+    caption: `Ebenezer billing is for shops that need invoices and stock in one place. It sits inside the same ongoing help. Talk to us about a fair price.\n\n${PRICING}\n${WA}`,
   },
   {
     id: "launch-facebook-instagram-ads",
-    title: "Facebook & Instagram Ads from ₹4,999/month",
+    title: "Facebook & Instagram ads from ₹200",
     shot: "raju-stickers-desktop.webp",
-    caption: `I set up and run Facebook and Instagram ads from ₹4,999 a month. I handle targeting, help with the creatives, and send a monthly report. Ad budget is separate. You pay that part to Meta.\n\nIf you want this for your page, ${WA}.\n${PRICING}\n\n#FacebookAds #InstagramAds`,
+    caption: `Facebook and Instagram ads start at ₹200 per campaign. Many others charge about ₹1,000. We set it up with you. The ad spend goes to Meta, not to us.\n\n${WA}\n${PRICING}\n\n#FacebookAds #InstagramAds`,
   },
   {
     id: "launch-website-maintenance",
-    title: "Website Maintenance from ₹999/month",
+    title: "We stay after launch",
     shot: "yegova-fusion-desktop.webp",
-    caption: `Once a website is live, it still needs care. I handle updates, security checks, backups, and small content or design changes. Starts at ₹999 a month.\n\nPlans: ${PRICING}\n${WA}`,
+    caption: `After the site is live we still stay. Updates, care and the next step sit in the same plan. Pay what feels fair.\n\n${PRICING}\n${WA}`,
   },
 ];
 

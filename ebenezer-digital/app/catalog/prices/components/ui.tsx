@@ -50,10 +50,10 @@ export function PriceCell({ row, isLowest }: { row?: Row; isLowest?: boolean }) 
 }
 
 function PriceCellIn({ row, isLowest }: { row: Row; isLowest?: boolean }) {
-  if (row.state === "live" && row.price)
+  if ((row.state === "live" || row.state === "stale") && row.price)
     return (
       <span className={`pz-price${isLowest ? " pz-low" : ""}`}>
-        {row.priceKind === "from" ? <small>from </small> : null}
+        {row.state === "stale" ? <small>last </small> : row.priceKind === "from" ? <small>from </small> : null}
         {inr(row.price)}
       </span>
     );

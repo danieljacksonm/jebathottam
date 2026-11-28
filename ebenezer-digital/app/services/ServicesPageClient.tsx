@@ -4,17 +4,22 @@ import Link from "next/link";
 import type { ServiceLanding } from "@/lib/services-catalog";
 import type { LocaleMessages } from "@/lib/i18n/load-messages";
 import { useLocalePath, useShellMessages } from "@/lib/i18n/use-shell-messages";
-import { FEATURED_SERVICES, REAL_WORK, SERVICE_SHORT } from "@/lib/services-pro";
+import { FEATURED_SERVICES, REAL_WORK, SERVICE_SHORT, type Package } from "@/lib/services-pro";
 import { WorkGrid } from "@/components/studio-services/WorkGrid";
 import { CtaBand, StepsList } from "@/components/studio-services/CtaBand";
+import { CurrencyScope, Price } from "@/components/studio-services/Currency";
+import { SITE_WHATSAPP_URL } from "@/lib/site-contact";
+import type { FriendCopy } from "@/lib/i18n/friend-plan";
 
 type Props = {
   services: ServiceLanding[];
   sections: LocaleMessages["sections"];
   studio: LocaleMessages["studio"];
+  plan: FriendCopy;
+  packages: Package[];
 };
 
-export default function ServicesPageClient({ services, sections, studio }: Props) {
+export default function ServicesPageClient({ services, sections, studio, plan, packages }: Props) {
   const t = useShellMessages();
   const lp = useLocalePath();
   const featured = FEATURED_SERVICES.map((s) => services.find((x) => x.slug === s)).filter(Boolean) as ServiceLanding[];
@@ -26,21 +31,36 @@ export default function ServicesPageClient({ services, sections, studio }: Props
       <header className="grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:items-end">
         <div>
           <p className="studio-kicker">{sections.services}</p>
-          <h1 className="studio-display mt-4 text-6xl sm:text-8xl">{studio.whatWeDo}</h1>
-          <p className="mt-6 max-w-2xl text-lg text-[var(--st-muted)]">
-            From websites and billing software to ads and automation, we handle all your digital work. Websites, online stores, ads, custom software and AI tools for businesses in Madurai, across Tamil
-            Nadu and beyond — designed and built by one accountable team.
-          </p>
+          <h1 className="studio-display mt-4 max-w-4xl text-5xl sm:text-7xl">{plan.lead}</h1>
+          <p className="mt-6 max-w-2xl text-lg text-[var(--st-muted)]">{plan.body}</p>
         </div>
         <div className="flex flex-wrap gap-3 lg:justify-end">
-          <Link href={lp("/quote")} className="studio-btn" data-cursor="START">
-            Get a free quote →
-          </Link>
+          <a href={SITE_WHATSAPP_URL} target="_blank" rel="noopener" className="studio-btn" data-cursor="START">
+            {plan.talk}
+          </a>
           <Link href={lp("/work")} className="studio-btn studio-btn-ghost">
-            See our work
+            {studio.work}
           </Link>
         </div>
       </header>
+
+      <section className="mt-14" aria-label={plan.startsAround}>
+        <CurrencyScope initial="INR" auto />
+        <ul className="grid gap-4 md:grid-cols-2">
+          {packages.map((p) => (
+            <li key={p.id} className="rounded-2xl border border-[var(--st-line)] p-6">
+              <h2 className="text-xl text-white">{p.name}</h2>
+              <p className="mt-2 text-sm leading-relaxed text-[var(--st-muted)]">{p.for}</p>
+              <p className="mt-5 text-[10px] uppercase tracking-[0.2em] text-white/45">{plan.startsAround}</p>
+              <p className="mt-1 text-3xl text-white">
+                <Price inr={p.from.inr} usd={p.from.usd} />
+                {p.priceSuffix ? <span className="text-base text-white/55">{p.priceSuffix}</span> : null}
+              </p>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-4 max-w-2xl text-sm text-white/45">{plan.pricingNote}</p>
+      </section>
 
       <ul className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-[var(--st-line)] bg-[var(--st-line)] md:grid-cols-2 xl:grid-cols-3">
         {featured.map((s, i) => (

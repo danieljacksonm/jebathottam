@@ -361,24 +361,40 @@ export function pageMetadata({
   description: string;
   path: string;
   index?: boolean;
-  /** Self-canonical locale — never point /ta/… at English. */
+  /** Self-canonical locale. Omit to use the URL locale (published locales stay on their own URL). */
   locale?: SeoLocale;
 }): Metadata {
-  // Pages that do not pass `locale` render English metadata and canonicalise to the
-  // English URL even when served under /{locale}/…, so advertising a full hreflang
-  // cluster for them points Google at non-canonical URLs. Only locale-aware pages
-  // (those passing `locale`) get the published hreflang cluster.
-  const localeAware = locale !== undefined;
-  locale = locale ?? "en";
-  const unpublished = localeAware && !isPublishedLocale(locale);
-  const shouldIndex = index && !unpublished;
-  const url = canonicalFor(path, locale);
+  // Pass the URL locale from generateMetadata. A published locale canonicalises to itself.
+  // Pass locale "en" and index: false when this URL has no real translation.
+  const chosen = locale ?? "en";
+  const self = isPublishedLocale(chosen);
+  const effective: SeoLocale = self ? chosen : "en";
+  const shouldIndex = index && self;
+  const url = canonicalFor(path, effective);
   const image = ogImageForPath(path);
   const origin = originForPath(path);
   const kind = siteKindFromPath(path);
   const google = gscVerificationForKind(kind);
   const ogLocale =
-    locale === "ta" ? "ta_IN" : locale === "hi" ? "hi_IN" : locale === "ml" ? "ml_IN" : "en_US";
+    effective === "ta"
+      ? "ta_IN"
+      : effective === "hi"
+        ? "hi_IN"
+        : effective === "ml"
+          ? "ml_IN"
+          : effective === "te"
+            ? "te_IN"
+            : effective === "kn"
+              ? "kn_IN"
+              : effective === "ar"
+                ? "ar_AE"
+                : effective === "fr"
+                  ? "fr_FR"
+                  : effective === "de"
+                    ? "de_DE"
+                    : effective === "es"
+                      ? "es_ES"
+                      : "en_US";
   return {
     metadataBase: new URL(origin),
     title,
@@ -386,7 +402,7 @@ export function pageMetadata({
     icons: SITE_ICONS,
     alternates: {
       canonical: url,
-      languages: localeAware
+      languages: shouldIndex
         ? publishedLanguageAlternates(path, origin, kind)
         : { en: canonicalFor(path, "en"), "x-default": canonicalFor(path, "en") },
     },

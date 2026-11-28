@@ -4,7 +4,8 @@ import { canonicalFor } from "@/lib/site-url";
 import { CatalogNav } from "../components/CatalogNav";
 import { CatalogAskAi } from "../components/CatalogAskAi";
 import { TrackView } from "../components/TrackView";
-import { getProductBySlug } from "@/lib/catalog/query";
+import { formatINR, getBestOffer, getProductBySlug } from "@/lib/catalog/query";
+import { bandLabel } from "@/lib/catalog/bands";
 import { getCompareRows } from "@/lib/catalog/scoring";
 import { discloseAffiliate } from "@/lib/catalog/affiliate";
 import { resolveProductImage } from "@/lib/affiliate/images";
@@ -67,10 +68,10 @@ export default function ComparePage({ searchParams }: Props) {
                 Ebenezer note
               </p>
               <p className="mt-2 font-semibold text-lg">
-                Compare specs below. We do not list a stored price or star rating.
+                Compare specs below. Amazon prices are shown when we have a checked figure.
               </p>
               <p className="mt-2 text-sm text-[var(--aff-muted)]">
-                Check the live price on the merchant site. CPU, RAM, GPU, and your use case matter more than a stale figure.
+                The price on Amazon.in at checkout is the one that counts. CPU, RAM, and your use case still matter more than a number from last week.
               </p>
             </div>
 
@@ -106,9 +107,11 @@ export default function ComparePage({ searchParams }: Props) {
                 <tbody>
                   <tr>
                     <th>Price</th>
-                    {products.map((p) => (
-                      <td key={p.id}>Check latest price</td>
-                    ))}
+                    {products.map((p) => {
+                      const offer = getBestOffer(p.id);
+                      const price = typeof offer?.price === "number" ? formatINR(offer.price) : bandLabel(p.budgetBand);
+                      return <td key={p.id}>{price ? `${price} on Amazon.in` : "Check price on Amazon.in"}</td>;
+                    })}
                   </tr>
                   {specKeys.map((key) => (
                     <tr key={key}>

@@ -6,10 +6,12 @@ export function CtaBand({
   title = "Tell us what you need.",
   body = "Share a few details and we'll reply with a clear scope, timeline and written quote. No obligation.",
   service,
+  cta = "Talk to us",
 }: {
   title?: string;
   body?: string;
   service?: string;
+  cta?: string;
 }) {
   const wa = `${SITE_WHATSAPP_URL}?text=${encodeURIComponent(
     `Hi Ebenezer Digital, I'd like a quote${service ? ` for ${service}` : ""}.`
@@ -21,7 +23,7 @@ export function CtaBand({
       <p className="mt-5 max-w-xl text-[var(--st-muted)]">{body}</p>
       <div className="mt-8 flex flex-wrap gap-3">
         <Link href={`/quote${service ? `?service=${encodeURIComponent(service)}` : ""}`} className="studio-btn" data-cursor="START">
-          Get a free quote →
+          {cta} →
         </Link>
         <a href={wa} target="_blank" rel="noopener" className="studio-btn studio-btn-ghost">
           WhatsApp us

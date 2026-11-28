@@ -10,6 +10,7 @@ import { listActiveProducts } from "@/lib/catalog/query";
 import { BuyButton } from "../../components/BuyButton";
 import { ProductGuideLinks } from "../../components/ProductGuideLinks";
 import {
+  formatINR,
   getBestOffer,
   getCategory,
   getMerchant,
@@ -20,7 +21,7 @@ import { bandLabel, bandMax } from "@/lib/catalog/bands";
 import { canonicalFor, pageMetadata } from "@/lib/site-url";
 import { resolveRequestLocale } from "@/lib/i18n/request-locale";
 import { buyerUi, productTa, specLabelLocalized } from "@/lib/catalog/buyer-i18n";
-
+import { plainSummary, productIsEmpty, productSeoDescription, productSeoTitle, specRows } from "@/lib/catalog/product-copy";
 type Props = { params: { slug: string } };
 
 export const revalidate = 3600;
@@ -30,30 +31,6 @@ export function generateStaticParams() {
 }
 
 const SITE = "https://products.ebenezerdigital.com";
-
-const SPEC_UNITS: Record<string, string> = {
-  ram_gb: " GB",
-  storage_gb: " GB",
-  refresh_hz: " Hz",
-  battery_mah: " mAh",
-  charging_w: " W",
-  main_camera_mp: " MP",
-  capacity_mah: " mAh",
-  output_w: " W",
-  playback_hours: " hours",
-  latency_ms: " ms",
-  capacity_gb: " GB",
-  vram_gb: " GB",
-  display_inches: '"',
-  weight_kg: " kg",
-  battery_wh: " Wh",
-};
-
-function specValue(k: string, v: unknown, yes: string, no: string) {
-  if (v === null || v === undefined || v === "") return "—";
-  if (typeof v === "boolean") return v ? yes : no;
-  return `${v}${SPEC_UNITS[k] || ""}`;
-}
 
 function buildFaq(
   p: NonNullable<ReturnType<typeof getProductBySlug>>,
@@ -107,32 +84,29 @@ export function generateMetadata({ params }: Props): Metadata {
   if (!product) return { title: "Product | Ebenezer Products", robots: { index: false, follow: false } };
   const locale = resolveRequestLocale();
   const ov = locale === "en" ? null : productTa(product, locale);
+  const empty = productIsEmpty(product);
   const band = bandLabel(product.budgetBand);
-  const short = ov?.shortDescription || product.shortDescription;
-  const titleEn =
-    product.seoTitle ||
-    (product.categoryId === "smartphones"
-      ? `${product.name} — Specs, Pros & Cons, Price on Amazon`
-      : `${product.name} — Specs, Review & Price on Amazon`);
-  const title = ov
-    ? `${product.name} — விவரங்கள், நன்மைகள், Amazon விலை`
-    : titleEn;
+  const short = ov?.shortDescription || plainSummary(product);
+  const title =
+    ov && locale === "ta"
+      ? `${product.name} — விவரங்கள், நன்மைகள், Amazon விலை`
+      : ov && locale === "hi"
+        ? `${product.name} — स्पेसिफिकेशन, फायदे और Amazon कीमत`
+        : productSeoTitle(product);
   const description = ov
-    ? `${short}${band ? ` ${band}.` : ""} முழு விவரங்கள், நன்மைகள்/குறைகள் — பிறகு Amazon.in-ல் இன்றைய விலையைப் பாருங்கள்.`.slice(0, 300)
-    : (
-        product.seoDescription ||
-        `${product.shortDescription}${band ? ` ${band}.` : ""} Full specs, pros & cons, who should buy — then check today's price on Amazon.in.`
-      ).slice(0, 300);
+    ? `${short}${band ? ` ${band}.` : ""}`.slice(0, 300)
+    : productSeoDescription(product);
   const ip = `/catalog/p/${params.slug}`;
   const en = canonicalFor(ip);
-  const canonical = ov ? canonicalFor(ip, "ta") : en;
+  const canonical = ov ? canonicalFor(ip, locale) : en;
   const languages: Record<string, string> = { en, "x-default": en };
   if (productTa(product, "ta")) languages.ta = canonicalFor(ip, "ta");
   if (productTa(product, "hi")) languages.hi = canonicalFor(ip, "hi");
-  const base = pageMetadata({ title, description, path: ip });
+  const base = pageMetadata({ title, description, path: ip, index: !empty, locale: ov ? locale : "en" });
   return {
     ...base,
     alternates: { canonical, languages },
+    robots: empty ? { index: false, follow: true } : { index: true, follow: true },
     openGraph: {
       ...base.openGraph,
       title: product.name,
@@ -149,11 +123,12 @@ export default function ProductDetailPage({ params }: Props) {
 
   const locale = resolveRequestLocale();
   const ov = locale === "en" ? null : productTa(product, locale);
-  const u = buyerUi(ov ? "ta" : "en");
+  const uiLocale = ov ? (locale === "hi" ? "hi" : "ta") : "en";
+  const u = buyerUi(uiLocale);
   const L = (h: string) => (ov ? `/${locale}${h}` : h);
-  const loc = ov ? "ta" : "en";
+  const loc = uiLocale;
 
-  const short = ov?.shortDescription || product.shortDescription;
+  const short = ov?.shortDescription || plainSummary(product);
   const verdict = ov?.verdict || product.verdict;
   const pros = ov?.pros?.length ? ov.pros : product.pros;
   const cons = ov?.cons?.length ? ov.cons : product.cons;
@@ -170,8 +145,10 @@ export default function ProductDetailPage({ params }: Props) {
     .filter((p) => p.id !== product.id)
     .sort((a, b) => Math.abs(bandMax(a.budgetBand) - myMax) - Math.abs(bandMax(b.budgetBand) - myMax))
     .slice(0, 8);
-  const specEntries = Object.entries(product.specs).filter(([k]) => !k.endsWith("_score"));
-  const faq = buildFaq(product, band, loc, short, verdict, bestFor, notIdealFor);
+  const rows = specRows(product, (k) => specLabelLocalized(k, loc === "hi" ? "hi" : loc), u.pdYes, u.pdNo);
+  const faq = buildFaq(product, band, loc === "ta" ? "ta" : "en", short, verdict, bestFor, notIdealFor);
+  const priceText = best && typeof best.price === "number" ? formatINR(best.price) : band;
+  const offerUrl = best ? best.affiliateUrl || best.url : undefined;
   const url = `${SITE}${ov ? `/${locale}` : ""}/p/${product.slug}`;
 
   const jsonLd = {
@@ -186,13 +163,30 @@ export default function ProductDetailPage({ params }: Props) {
     mpn: product.mpn,
     gtin: product.gtin,
     url,
-    inLanguage: loc === "ta" ? "ta" : "en",
+    inLanguage: loc === "ta" ? "ta" : loc === "hi" ? "hi" : "en",
     category: category?.name,
-    additionalProperty: specEntries.slice(0, 12).map(([k, v]) => ({
+    additionalProperty: rows.slice(0, 12).map((row) => ({
       "@type": "PropertyValue",
-      name: specLabelLocalized(k, loc),
-      value: specValue(k, v, u.pdYes, u.pdNo),
+      name: row.label,
+      value: row.value,
     })),
+    offers: best
+      ? {
+          "@type": "Offer",
+          url: offerUrl,
+          priceCurrency: best.currency || "INR",
+          ...(typeof best.price === "number" ? { price: best.price } : {}),
+          availability:
+            best.availability === "in_stock"
+              ? "https://schema.org/InStock"
+              : best.availability === "limited"
+                ? "https://schema.org/LimitedAvailability"
+                : best.availability === "out_of_stock"
+                  ? "https://schema.org/OutOfStock"
+                  : "https://schema.org/OnlineOnly",
+          seller: { "@type": "Organization", name: merchantName || "Amazon.in" },
+        }
+      : undefined,
     positiveNotes: pros.length
       ? { "@type": "ItemList", itemListElement: pros.map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t })) }
       : undefined,
@@ -311,14 +305,12 @@ export default function ProductDetailPage({ params }: Props) {
               <div className="pd-spec">
                 <table>
                   <tbody>
-                    {specEntries.map(([k, v]) => (
-                      <tr key={k}>
-                        <th scope="row">{specLabelLocalized(k, loc)}</th>
-                        <td>{specValue(k, v, u.pdYes, u.pdNo)}</td>
+                    {rows.map((row) => (
+                      <tr key={row.key}>
+                        <th scope="row">{row.label}</th>
+                        <td>{row.value}</td>
                       </tr>
                     ))}
-                    <tr><th scope="row">{u.pdBrand}</th><td>{product.brand}</td></tr>
-                    <tr><th scope="row">{u.pdModel}</th><td>{product.model}</td></tr>
                   </tbody>
                 </table>
               </div>
@@ -341,8 +333,9 @@ export default function ProductDetailPage({ params }: Props) {
           <aside className="pd-aside" aria-label={u.buy}>
             <div className="pd-buybox">
               <p className="pd-buybox-k">{u.pdPrice}</p>
-              <p className="pd-buybox-price">{u.checkPrice}</p>
-              {band ? <p className="pd-buybox-band">{u.pdBand} {band}</p> : null}
+              <p className="pd-buybox-price">{priceText || u.checkPrice}</p>
+              <p className="pd-buybox-band">{u.pdSoldVia} {merchantName || "Amazon.in"}</p>
+              {band && priceText !== band ? <p className="pd-buybox-band">{u.pdBand} {band}</p> : null}
               {best ? (
                 <BuyButton offerId={best.id} size="lg" label={u.checkPrice} className="w-full justify-center" />
               ) : (

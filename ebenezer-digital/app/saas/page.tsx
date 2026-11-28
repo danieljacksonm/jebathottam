@@ -11,18 +11,17 @@ import { BILLING_LOGIN_PATH, BILLING_REGISTER_PATH } from "@/lib/billing-url";
 import "./saas.css";
 import { outboundAnchorProps } from "@/lib/outbound-link";
 import { resolveRequestLocale } from "@/lib/i18n/request-locale";
-import { saasLandingCopy } from "@/lib/i18n/saas-landing";
-import { canonicalFor } from "@/lib/site-url";
+import { saasLandingCopy, saasLandingHas } from "@/lib/i18n/saas-landing";
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = resolveRequestLocale();
   const copy = saasLandingCopy(locale);
-  const en = canonicalFor("/saas", "en");
-  const canonical = canonicalFor("/saas", locale);
   return pageMetadata({
     title: copy.metaTitle,
     description: copy.metaDescription,
     path: "/saas",
+    locale: saasLandingHas(locale) ? locale : "en",
+    index: locale === "en" || saasLandingHas(locale),
   });
 }
 

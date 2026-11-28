@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { HostWebSiteJsonLd } from "@/components/HostWebSiteJsonLd";
 import { pageMetadata } from "@/lib/site-url";
+import { resolveRequestLocale } from "@/lib/i18n/request-locale";
+import { saasLandingHas } from "@/lib/i18n/saas-landing";
 import { readFileSync } from "fs";
 import path from "path";
 import "./saas.css";
@@ -16,11 +18,15 @@ function saasCriticalCss(): string {
 }
 
 export async function generateMetadata(): Promise<Metadata> {
+  const requested = resolveRequestLocale();
+  const ok = requested === "en" || saasLandingHas(requested);
   return pageMetadata({
     title: "Eben Billing | Free Cloud Billing for Traders & Shops",
     description:
       "Eben is a free cloud billing app for Indian traders — GST invoices, stock management, party ledger, thermal print, and reports. No credit card needed.",
     path: "/saas",
+    locale: ok ? requested : "en",
+    index: ok,
   });
 }
 
