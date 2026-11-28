@@ -37,13 +37,28 @@ export function generateMetadata({ params, searchParams }: Props): Metadata {
   if (RESERVED.has(params.category)) return { title: "Catalog" };
   const cat = getCategory(params.category);
   if (!cat) return { title: "Category" };
-  const canonical = canonicalFor(`/catalog/${cat.slug}`);
-  const band = cat.id === "smartphones" ? bandLabel(searchParams?.band) : null;
+  const base = canonicalFor(`/catalog/${cat.slug}`);
+  const bandKey =
+    cat.id === "smartphones" && searchParams?.band && (PHONE_BAND_FILTERS as readonly string[]).includes(searchParams.band)
+      ? searchParams.band
+      : null;
+  const extra = new URLSearchParams();
+  for (const [k, v] of Object.entries(searchParams || {})) if (v && k !== "band") extra.set(k, v);
+  const filtered = extra.has("brand") || extra.has("q") || (extra.has("page") && extra.get("page") !== "1");
+  const band = bandKey ? bandLabel(bandKey) : null;
+  const canonical = filtered
+    ? `${base}?${new URLSearchParams(
+        Object.entries(searchParams || {}).filter((pair): pair is [string, string] => Boolean(pair[1]))
+      ).toString()}`
+    : bandKey
+      ? `${base}?band=${bandKey}`
+      : base;
   const t = band ? `Best 5G Mobiles ${band} on Amazon.in` : SEO_TITLES[cat.id] || cat.name;
   return {
     title: t,
     description: cat.description,
     alternates: { canonical, languages: { en: canonical, "x-default": canonical } },
+    robots: filtered ? { index: false, follow: true } : { index: true, follow: true },
     openGraph: { title: cat.name, description: cat.description, url: canonical, siteName: "Ebenezer Products", type: "website" },
   };
 }
@@ -62,7 +77,7 @@ export default function CategoryPage({ params, searchParams }: Props) {
     .sort((a, b) => stockRank(a.p.id) - stockRank(b.p.id) || a.i - b.i)
     .map((x) => x.p);
   const page = Number(searchParams.page || 1);
-  const pageData = paginate(products, page, 24);
+  const pageData = paginate(products, page, 60);
 
   const itemListLd = {
     "@context": "https://schema.org",

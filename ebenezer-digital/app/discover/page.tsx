@@ -5,7 +5,7 @@ import { HostWebSiteJsonLd } from "@/components/HostWebSiteJsonLd";
 import { pageMetadata } from "@/lib/site-url";
 import { classifyDiscoverQuery } from "@/lib/discover/classify";
 import { resolveRequestLocale } from "@/lib/i18n/request-locale";
-import { discoverShellCopy } from "@/lib/i18n/discover-shell";
+import { discoverShellCopy, discoverShellHas } from "@/lib/i18n/discover-shell";
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = resolveRequestLocale();
@@ -14,7 +14,8 @@ export async function generateMetadata(): Promise<Metadata> {
     title: `Ebenezer Discover | ${copy.h1.replace(/\.$/, "")}`,
     description: copy.lead,
     path: "/discover",
-    locale,
+    locale: discoverShellHas(locale) ? locale : "en",
+    index: locale === "en" || discoverShellHas(locale),
   });
 }
 

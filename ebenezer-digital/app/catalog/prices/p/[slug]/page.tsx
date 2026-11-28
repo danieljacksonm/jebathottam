@@ -35,7 +35,8 @@ export default function PriceProduct({ params }: Props) {
   const p = getPcProduct(params.slug);
   if (!p) notFound();
   const cmp = compare(p);
-  const cat = PC_CATEGORIES.find((c) => c.id === p.category)!;
+  const cat = PC_CATEGORIES.find((c) => c.id === p.category);
+  if (!cat) notFound();
   const hist = history(p.id);
   const full = `${p.name}${p.variant ? ` (${p.variant})` : ""}`;
   const url = `${SITE}/prices/p/${p.slug}`;

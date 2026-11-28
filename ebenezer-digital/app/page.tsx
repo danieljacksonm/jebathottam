@@ -9,6 +9,7 @@ import Contact from "./sections/Contact";
 import { pageMetadata } from "@/lib/site-url";
 import { resolveRequestLocale } from "@/lib/i18n/request-locale";
 import { loadMessages } from "@/lib/i18n/load-messages";
+import { friendCopy, friendPackages } from "@/lib/i18n/friend-plan";
 import { SERVICE_LANDINGS } from "@/lib/services-catalog";
 import { getLocalizedService } from "@/lib/i18n/localize-service";
 
@@ -55,18 +56,19 @@ export default async function Home() {
   return (
     <main className="min-h-screen bg-[#070708]">
       <Hero home={messages.home} />
-      <Services featuredServices={featuredServices} sectionsLabel={messages.sections.services} servicesIntro={messages.studio.servicesIntro} />
+      <Services featuredServices={featuredServices} sectionsLabel={messages.sections.services} servicesIntro={friendCopy(locale).homeLine} />
       <Packages
         copy={{
           kicker: messages.sections.packages || "Packages",
-          title: messages.home.packagesTitle || "Clear starting prices.",
-          intro: messages.home.packagesIntro || "Pick the package closest to what you need. Final price depends on your requirements — message us for a free quote. Prices are in INR; international clients get a quote in their currency.",
-          startingFrom: messages.home.packagesStartingFrom || "Starting from",
-          getQuote: messages.home.packagesGetQuote || "Get a quote",
-          whatsapp: messages.home.packagesWhatsapp || "WhatsApp",
-          note: messages.home.packagesNote || "Final price depends on your requirements. Message us for a free quote. Prices are in INR; international clients get a quote in their currency.",
+          title: friendCopy(locale).startsAround,
+          intro: friendCopy(locale).pricingNote,
+          startingFrom: friendCopy(locale).startsAround,
+          getQuote: friendCopy(locale).talk,
+          whatsapp: "WhatsApp",
+          note: friendCopy(locale).pricingNote,
           viewAll: messages.home.packagesViewAll || "All packages & pricing",
         }}
+        packages={friendPackages(locale)}
       />
       <Portfolio initialItems={portfolio} />
       <OurProducts />

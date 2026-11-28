@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { PACKAGES } from "@/lib/services-pro";
+import { PACKAGES, type Package } from "@/lib/services-pro";
 import { SITE_WHATSAPP_URL } from "@/lib/site-contact";
 import { CurrencyScope, CurrencyToggle, Price } from "@/components/studio-services/Currency";
 import { resolveRequestLocale } from "@/lib/i18n/request-locale";
@@ -18,13 +18,13 @@ type PackagesCopy = {
 
 const DEFAULT_COPY: PackagesCopy = {
   kicker: "Packages",
-  title: "Clear starting prices.",
+  title: "Starts around",
   intro:
-    "Pick the package closest to what you need. Final price depends on your requirements — message us for a free quote. Prices are in INR; international clients get a quote in their currency.",
-  startingFrom: "Starting from",
-  getQuote: "Get a quote",
+    "About $100 a month, or the same in your currency. Pay what feels fair for the results. Talk to us and we will make it work.",
+  startingFrom: "Starts around",
+  getQuote: "Talk to us",
   whatsapp: "WhatsApp",
-  note: "Final price depends on your requirements. Message us for a free quote. Prices are in INR; international clients get a quote in their currency.",
+  note: "About $100 a month, or the same in your currency. Pay what feels fair for the results. Talk to us and we will make it work.",
   viewAll: "All packages & pricing",
 };
 
@@ -32,13 +32,16 @@ export default function Packages({
   copy = DEFAULT_COPY,
   currency = "INR",
   autoCurrency = true,
+  packages: packagesProp,
 }: {
   copy?: PackagesCopy;
   currency?: "INR" | "USD";
   autoCurrency?: boolean;
+  packages?: Package[];
 }) {
   const locale = resolveRequestLocale();
-  const { popular, learnMore, packages } = localizePackages(PACKAGES, locale);
+  const { popular, learnMore, packages: localized } = localizePackages(packagesProp || PACKAGES, locale);
+  const packages = packagesProp || localized;
   return (
     <section id="packages" className="relative overflow-hidden px-4 py-24 sm:px-8 lg:px-10" data-cur-root={currency} lang={locale}>
       <CurrencyScope initial={currency} auto={autoCurrency} />

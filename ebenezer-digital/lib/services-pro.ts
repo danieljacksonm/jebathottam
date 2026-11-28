@@ -153,16 +153,19 @@ export const SERVICE_SHORT: Record<string, string> = {
   "facebook-instagram-ads": "Facebook & Instagram Ads",
 };
 
-/** Engagement types with approved starting prices (2026-11-09). Final price is always a written quote. */
+/**
+ * What we show on the site. The monthly plan is a starting point, not a fixed quote.
+ * Ads are ₹200 per campaign (about $3). About $100 a month is ₹8,500.
+ */
 export type Package = {
+  id: "friend" | "ads";
   name: string;
   for: string;
   includes: string[];
   service: string;
   from: { inr: number; usd: number };
-  /** Shown after the amount, e.g. "/month" or " setup + monthly plan". */
+  /** Shown after the amount, e.g. "/month" or " per campaign". */
   priceSuffix?: string;
-  /** Optional detail page or product URL. */
   detailHref?: string;
   detailLabel?: string;
   quoteService: string;
@@ -170,82 +173,47 @@ export type Package = {
 };
 export const PACKAGES: Package[] = [
   {
-    name: "Business Website",
-    for: "Shops, clinics, schools, churches and service businesses that need a professional place online.",
+    id: "friend",
+    name: "One plan, everything",
+    for: "SEO, AI search, social ads, your website and content. We stay with you. The price is not fixed.",
     includes: [
-      "Mobile-friendly site",
-      "Contact / WhatsApp enquiry",
-      "Basic SEO",
-      "Domain & hosting setup help",
+      "SEO and AI search (GEO)",
+      "Website and content",
+      "Social ads, when you need them",
+      "We stay until real customers find you",
     ],
-    service: "website-design",
-    from: { inr: 9999, usd: 200 },
-    quoteService: "Business website",
+    service: "all",
+    from: { inr: 8500, usd: 100 },
+    priceSuffix: "/month",
+    quoteService: "One plan, everything",
     featured: true,
   },
   {
-    name: "Online Store",
-    for: "Businesses that want to take product orders online or over WhatsApp.",
+    id: "ads",
+    name: "Facebook & Instagram ads",
+    for: "We run the campaign with you. Others often charge about ₹1,000. We start at ₹200 per campaign.",
     includes: [
-      "Product catalogue",
-      "Cart/checkout or WhatsApp ordering",
-      "Payment gateway setup",
-    ],
-    service: "ecommerce-development",
-    from: { inr: 19999, usd: 400 },
-    quoteService: "Online store",
-  },
-  {
-    name: "Billing Software (Ebenezer billing)",
-    for: "Shops and wholesalers that need billing, invoices and stock in one place.",
-    includes: [
-      "Billing and invoices",
-      "Stock tracking",
-      "Setup from ₹4,999 + monthly plan",
-    ],
-    service: "saas-development",
-    from: { inr: 4999, usd: 100 },
-    priceSuffix: " setup + monthly plan",
-    detailHref: "https://saas.ebenezerdigital.com",
-    detailLabel: "Open Ebenezer billing",
-    quoteService: "Billing software (Ebenezer billing)",
-  },
-  {
-    name: "Facebook & Instagram Ads",
-    for: "Businesses ready to run paid ads that bring enquiries and sales.",
-    includes: [
-      "Campaign set-up and targeting",
-      "Creatives support",
-      "Monthly reporting",
-      "Ad budget paid separately",
+      "Campaign setup and targeting",
+      "Help with the creative",
+      "Ad spend is paid to Meta, not to us",
     ],
     service: "facebook-instagram-ads",
-    from: { inr: 4999, usd: 100 },
-    priceSuffix: "/month",
+    from: { inr: 200, usd: 3 },
+    priceSuffix: " per campaign",
     detailHref: "/services/facebook-instagram-ads",
     detailLabel: "Ads service details",
     quoteService: "Facebook & Instagram Ads",
   },
-  {
-    name: "Website Maintenance",
-    for: "Sites that need steady updates, backups, security and small changes.",
-    includes: [
-      "Updates and security checks",
-      "Backups",
-      "Small content or design changes",
-    ],
-    service: "website-maintenance",
-    from: { inr: 999, usd: 20 },
-    priceSuffix: "/month",
-    quoteService: "Website maintenance",
-  },
 ];
 
 export function packagesForService(slug: string): Package[] {
-  return PACKAGES.filter((p) => p.service === slug);
+  const plan = PACKAGES.find((p) => p.id === "friend");
+  const ads = PACKAGES.find((p) => p.id === "ads");
+  if (slug === "facebook-instagram-ads") return [ads, plan].filter(Boolean) as Package[];
+  return plan ? [plan] : [];
 }
 
-/** schema.org Offers: one per currency, so each price carries its own priceCurrency. */
+/** schema.org Offers: a starting amount, not a fixed quote. */
 export function packageOffers(pkgs: Package[], url: string) {
   return pkgs.flatMap((p) =>
     (["INR", "USD"] as const).map((c) => ({
@@ -255,11 +223,18 @@ export function packageOffers(pkgs: Package[], url: string) {
       priceCurrency: c,
       price: c === "INR" ? p.from.inr : p.from.usd,
       priceSpecification: {
-        "@type": "PriceSpecification",
+        "@type": "UnitPriceSpecification",
         priceCurrency: c,
         minPrice: c === "INR" ? p.from.inr : p.from.usd,
+        description:
+          p.id === "ads"
+            ? "Starts at ₹200 per campaign. The price is not fixed."
+            : "Starts around $100 a month, or the same in local currency. The price is not fixed.",
       },
-      description: `Starting price for ${p.name.toLowerCase()}; final price agreed in a written quote.`,
+      description:
+        p.id === "ads"
+          ? "Facebook and Instagram ads management from ₹200 per campaign. Others often charge about ₹1,000. Talk to us; we will make it work."
+          : "One plan for SEO, AI search, social ads, website and content. Starts around $100 a month. Pay what feels fair. Talk to us.",
     }))
   );
 }

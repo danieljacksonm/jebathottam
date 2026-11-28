@@ -25,3 +25,7 @@ export function aiShellCopy(locale?: string): AiShellCopy {
   const all = packs();
   return all[loc] || all.en;
 }
+
+export function aiShellHas(locale: string): boolean {
+  return locale === "en" || Boolean(packs()[locale]);
+}

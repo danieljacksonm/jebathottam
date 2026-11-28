@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { CatalogNav } from "../../components/CatalogNav";
 import { ProductVisual } from "../../components/ProductVisual";
 import { BuyButton } from "../../components/BuyButton";
-import { getBestOffer, getCategory, getProductById } from "@/lib/catalog/query";
+import { formatINR, getBestOffer, getCategory, getProductById } from "@/lib/catalog/query";
 import { getBestPage } from "@/lib/catalog/autopilot";
 import { bandLabel } from "@/lib/catalog/bands";
 import { COMPARE_PAGES, getComparePage } from "@/lib/catalog/editorial";
@@ -119,6 +119,7 @@ export default function ComparePairPage({ params }: Props) {
                 <Link href={L(`/p/${p.slug}`)} className="mx-auto block w-32"><ProductVisual product={p} /></Link>
                 <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-[var(--c-muted)]">{p.brand}{bandLabel(p.budgetBand) ? ` · ${bandLabel(p.budgetBand)}` : ""}</p>
                 <h2 className="mt-1 text-lg font-bold"><Link href={L(`/p/${p.slug}`)} className="hover:text-[var(--c-brand)]">{p.name}</Link></h2>
+                <p className="mt-2 text-base font-semibold">{typeof offer?.price === "number" ? formatINR(offer.price) : bandLabel(p.budgetBand) || u.checkPrice} <span className="text-sm font-normal text-[var(--c-muted)]">on Amazon.in</span></p>
                 
                 <div className="mt-3 grid gap-3 text-sm">
                   <div><p className="font-semibold text-emerald-700">{u.pros}</p><ul className="mt-1 list-disc space-y-0.5 pl-5">{tx.pros.slice(0, 4).map((x) => <li key={x}>{x}</li>)}</ul></div>

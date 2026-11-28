@@ -55,10 +55,10 @@
     "ctaStart": "Start a project →",
     "ctaWork": "View our work",
     "ctaServices": "Our services",
-    "packagesTitle": "Clear starting prices.",
-    "packagesIntro": "Pick the package closest to what you need. Final price depends on your requirements — message us for a free quote. Prices are in INR; international clients get a quote in their currency.",
-    "packagesStartingFrom": "Starting from",
-    "packagesGetQuote": "Get a quote",
+    "packagesTitle": "Starts around",
+    "packagesIntro": "About $100 a month, or the same in your currency. Pay what feels fair for the results. Talk to us and we will make it work.",
+    "packagesStartingFrom": "Starts around",
+    "packagesGetQuote": "Talk to us",
     "packagesWhatsapp": "WhatsApp",
     "packagesNote": "Final price depends on your requirements. Message us for a free quote. Prices are in INR; international clients get a quote in their currency.",
     "packagesViewAll": "All packages & pricing",
@@ -99,7 +99,7 @@
     "process": "Process",
     "about": "About",
     "whatWeDo": "WHAT WE DO.",
-    "servicesIntro": "From websites and billing software to ads and automation, we handle all your digital work.",
+    "servicesIntro": "Not just a vendor. Your digital friend. We stay until your idea reaches real customers.",
     "startProject": "Start a project →"
   },
   "pages": {

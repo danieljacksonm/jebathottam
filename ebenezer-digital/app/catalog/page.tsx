@@ -9,7 +9,6 @@ import { risingCatalogProducts, risingComparedProducts } from "@/lib/catalog/int
 import { bandMax } from "@/lib/catalog/bands";
 import { resolveRequestLocale } from "@/lib/i18n/request-locale";
 import { catalogHomeUi } from "@/lib/catalog/buyer-i18n";
-import { canonicalFor } from "@/lib/site-url";
 
 export const revalidate = 600;
 
@@ -17,15 +16,17 @@ export async function generateMetadata(): Promise<Metadata> {
   const locale = resolveRequestLocale();
   const h = catalogHomeUi(locale);
   const en = "https://products.ebenezerdigital.com";
-  const canonical = locale === "en" ? en : canonicalFor("/catalog", locale).replace("/catalog", "") || `${en}/${locale}`;
+  const translated = locale === "ta" || locale === "hi";
   const locUrl = (loc: string) => (loc === "en" ? en : `${en}/${loc}`);
+  const canonical = translated ? locUrl(locale) : en;
   return {
     title: { absolute: h.title },
     description: h.description,
     alternates: {
-      canonical: locUrl(locale),
+      canonical,
       languages: { en, ta: locUrl("ta"), hi: locUrl("hi"), "x-default": en },
     },
+    robots: translated || locale === "en" ? { index: true, follow: true } : { index: false, follow: true },
   };
 }
 
@@ -55,7 +56,7 @@ export default function CatalogHomePage() {
   const guides = listGuides().slice(0, 3);
   const rising = risingCatalogProducts(8);
   const risingCompared = risingComparedProducts(6);
-  const cats = CATS.map((id) => CATALOG_CATEGORIES.find((c) => c.id === id)).filter(Boolean) as typeof CATALOG_CATEGORIES;
+  const cats = CATALOG_CATEGORIES.filter((c) => getProductsByCategory(c.id).length > 0);
 
   return (
     <>

@@ -1,22 +1,29 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/site-url";
-import { PACKAGES, packageOffers } from "@/lib/services-pro";
+import { packageOffers } from "@/lib/services-pro";
+import { friendCopy, friendPackages } from "@/lib/i18n/friend-plan";
+import { resolveRequestLocale } from "@/lib/i18n/request-locale";
 import { SITE_NAV } from "@/lib/site-nav";
 import { SITE_WHATSAPP_URL } from "@/lib/site-contact";
 import { CurrencyScope, CurrencyToggle, Price } from "@/components/studio-services/Currency";
 import { detectCurrency } from "@/components/studio-services/currency-server";
 import { CtaBand } from "@/components/studio-services/CtaBand";
 
-export const metadata: Metadata = pageMetadata({
-  title: "Pricing & Packages | Ebenezer Digital",
-  description:
-    "Starting prices for business websites (from ₹9,999), online stores, Ebenezer billing software, Facebook & Instagram ads management and website maintenance from Ebenezer Digital Services.",
-  path: "/pricing",
-});
+export function generateMetadata(): Metadata {
+  const plan = friendCopy(resolveRequestLocale());
+  return pageMetadata({
+    title: `${plan.lead} | Ebenezer Digital`,
+    description: plan.body,
+    path: "/pricing",
+    locale: resolveRequestLocale(),
+  });
+}
 
 export default function PricingPage() {
   const { cur, auto } = detectCurrency();
+  const plan = friendCopy(resolveRequestLocale());
+  const packages = friendPackages(resolveRequestLocale());
   const home = SITE_NAV.home.replace(/\/$/, "");
   const ld = {
     "@context": "https://schema.org",
@@ -33,7 +40,7 @@ export default function PricingPage() {
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Packages & starting prices",
-      itemListElement: packageOffers(PACKAGES, `${home}/pricing`),
+      itemListElement: packageOffers(packages, `${home}/pricing`),
     },
   };
 
@@ -42,11 +49,12 @@ export default function PricingPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <CurrencyScope initial={cur} auto={auto} />
       <p className="studio-kicker">Pricing</p>
-      <h1 className="studio-display mt-4 max-w-4xl text-5xl sm:text-7xl">PACKAGES &amp; STARTING PRICES.</h1>
-      <p className="mt-6 max-w-2xl text-lg text-[var(--st-muted)]">
-        Clear starting prices for websites, online stores, billing software, Facebook &amp; Instagram ads and maintenance.
-        Final price depends on your requirements. Message us for a free quote. Prices are in INR; international clients get
-        a quote in their currency.
+      <h1 className="studio-display mt-4 max-w-4xl text-5xl sm:text-7xl">{plan.lead}</h1>
+      <p className="mt-6 max-w-2xl text-lg text-[var(--st-muted)]">{plan.body}</p>
+      <p className="mt-4">
+        <a href={SITE_WHATSAPP_URL} target="_blank" rel="noopener" className="studio-btn">
+          {plan.talk}
+        </a>
       </p>
 
       <div className="mt-10 flex flex-wrap items-center gap-4">
@@ -55,7 +63,7 @@ export default function PricingPage() {
       </div>
 
       <ul className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-        {PACKAGES.map((p) => {
+        {packages.map((p) => {
           const wa = `${SITE_WHATSAPP_URL}?text=${encodeURIComponent(
             `Hi Ebenezer Digital, I'd like a quote for ${p.quoteService}.`
           )}`;
@@ -73,7 +81,7 @@ export default function PricingPage() {
               ) : null}
               <h2 className="studio-display text-3xl">{p.name}</h2>
               <p className="mt-3 text-sm leading-relaxed text-[var(--st-muted)]">{p.for}</p>
-              <p className="mt-6 text-[10px] uppercase tracking-[0.2em] text-white/45">Starting from</p>
+              <p className="mt-6 text-[10px] uppercase tracking-[0.2em] text-white/45">{plan.startsAround}</p>
               <p className="mt-1 text-4xl text-white">
                 <Price inr={p.from.inr} usd={p.from.usd} />
                 {p.priceSuffix ? <span className="text-base text-white/55">{p.priceSuffix}</span> : null}
@@ -103,7 +111,7 @@ export default function PricingPage() {
                   className="studio-btn"
                   data-cursor="START"
                 >
-                  Get a quote →
+                  {plan.talk} →
                 </Link>
                 <a href={wa} target="_blank" rel="noopener" className="studio-btn studio-btn-ghost">
                   WhatsApp
@@ -115,8 +123,7 @@ export default function PricingPage() {
       </ul>
 
       <p className="mt-10 max-w-3xl text-sm text-white/45">
-        Final price depends on your requirements. Message us for a free quote. Prices are in INR; international clients get a
-        quote in their currency.
+        {plan.pricingNote}
       </p>
 
       <section className="mt-24 grid gap-10 border-t border-[var(--st-line)] pt-12 lg:grid-cols-[1fr_2fr]">
@@ -136,10 +143,7 @@ export default function PricingPage() {
         </ul>
       </section>
 
-      <CtaBand
-        title="Get a written quote."
-        body="Tell us about the project. You'll get scope, timeline and price in writing — free, with no obligation."
-      />
+      <CtaBand title={plan.lead} body={plan.pricingNote} cta={plan.talk} />
     </main>
   );
 }

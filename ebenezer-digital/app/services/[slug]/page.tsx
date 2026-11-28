@@ -10,6 +10,7 @@ import { SITE_NAV } from "@/lib/site-nav";
 import { ecosystemLinksForTopic } from "@/lib/internal-links";
 import { loadArticles } from "@/lib/content-engine";
 import { SERVICE_SHORT, workForService, packagesForService, packageOffers } from "@/lib/services-pro";
+import { friendCopy, friendPackages } from "@/lib/i18n/friend-plan";
 import { CurrencyScope, CurrencyToggle, Price } from "@/components/studio-services/Currency";
 import { detectCurrency } from "@/components/studio-services/currency-server";
 import { SITE_WHATSAPP_URL } from "@/lib/site-contact";
@@ -65,7 +66,9 @@ export default function ServiceLandingPage({ params }: { params: { slug: string 
   }
 
   const work = workForService(service.slug, 3);
-  const pkgs = packagesForService(service.slug);
+  const plan = friendCopy(locale);
+  const ids = new Set(packagesForService(service.slug).map((p) => p.id));
+  const pkgs = friendPackages(locale).filter((p) => ids.has(p.id));
   const { cur, auto } = detectCurrency();
   const short = SERVICE_SHORT[service.slug] || service.title;
   const others = SERVICE_LANDINGS.filter((s) => s.slug !== service.slug).slice(0, 12);
@@ -132,7 +135,7 @@ export default function ServiceLandingPage({ params }: { params: { slug: string 
           <p className="mt-3 text-sm leading-relaxed text-white/80">{service.forWho}</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link href={`/quote?service=${encodeURIComponent(short)}`} className="studio-btn" data-cursor="START">
-              Get a quote →
+              {plan.talk} →
             </Link>
             <a href={wa} target="_blank" rel="noopener" className="studio-btn studio-btn-ghost">
               WhatsApp
@@ -164,10 +167,10 @@ export default function ServiceLandingPage({ params }: { params: { slug: string 
               <li key={p.name} className="flex flex-col rounded-2xl border border-[var(--st-line)] p-7">
                 <h3 className="text-xl text-white">{p.name}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-[var(--st-muted)]">{p.for}</p>
-                <p className="mt-5 text-[10px] uppercase tracking-[0.2em] text-white/45">Starting from</p>
+                <p className="mt-5 text-[10px] uppercase tracking-[0.2em] text-white/45">{plan.startsAround}</p>
                 <p className="mt-1 text-3xl text-white"><Price inr={p.from.inr} usd={p.from.usd} />{p.priceSuffix ? <span className="text-base text-white/55">{p.priceSuffix}</span> : null}</p>
                 <div className="mt-6 flex flex-wrap gap-3">
-                  <Link href={`/quote?service=${encodeURIComponent(p.quoteService || short)}`} className="studio-btn">Get a quote →</Link>
+                  <a href={SITE_WHATSAPP_URL} target="_blank" rel="noopener" className="studio-btn">{plan.talk}</a>
                   <Link href="/pricing" className="studio-btn studio-btn-ghost">All packages</Link>
                 </div>
               </li>
@@ -224,7 +227,7 @@ export default function ServiceLandingPage({ params }: { params: { slug: string 
         </div>
       </section>
 
-      <CtaBand title={`Planning ${short.toLowerCase()}?`} service={short} />
+      <CtaBand title={plan.lead} body={plan.body} service={short} cta={plan.talk} />
 
       <section className="mt-20 border-t border-[var(--st-line)] pt-10">
         <h2 className="text-[11px] uppercase tracking-[0.22em] text-white/50">{labels.relatedLinks}</h2>

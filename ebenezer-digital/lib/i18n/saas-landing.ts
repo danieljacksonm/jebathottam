@@ -53,3 +53,7 @@ export function saasLandingCopy(locale: string = "en"): SaasLandingCopy {
   const all = packs();
   return all[locale] || all.en;
 }
+
+export function saasLandingHas(locale: string): boolean {
+  return locale === "en" || Boolean(packs()[locale]);
+}
